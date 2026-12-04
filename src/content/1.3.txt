@@ -28,7 +28,7 @@
 - There is no general statute of torts in India. The law is largely uncodified and judge-made.
 - In the Presidency towns, English common law applied. Elsewhere, courts were directed by Regulations (from 1781) and later statutes to decide according to **justice, equity and good conscience** where no rule existed.
 
-CASE: Waghela Rahsanji v Sheikh Masludin (1887) :: The Privy Council said that justice, equity and good conscience generally means the rules of English law, if found applicable to Indian society and circumstances.
+CASE: Waghela Rahsanji v Sheikh Masludin (1887) :: Facts: An appeal from western India raised a question for which there was no Indian statute or settled local rule, so the court had to decide by "justice, equity and good conscience". || Issue: What does "justice, equity and good conscience" mean in India? || Held: The Privy Council said that it generally means the rules of English law, if found applicable to Indian society and circumstances. || Significance: Explains how English tort law came to be applied in India without a statute.
 
 - Indian courts therefore apply English principles but adapt them: for example, absolute liability in M.C. Mehta (1987) went beyond English law.
 - Several statutes deal with particular torts: the Fatal Accidents Act, 1855; the Motor Vehicles Act, 1988; the Railways Act, 1989; the Consumer Protection Act, 2019; the Environment (Protection) Act, 1986.
@@ -54,13 +54,13 @@ CASE: Waghela Rahsanji v Sheikh Masludin (1887) :: The Privy Council said that j
 | Damnum sine injuria | Actual loss without violation of a legal right | No |
 | Injuria sine damno | Violation of a legal right without actual loss | Yes |
 
-CASE: Gloucester Grammar School Case (1410) :: A rival schoolmaster set up a school nearby, causing the plaintiff to reduce fees. Held: no action. Competition causes loss, but infringes no legal right.
+CASE: Gloucester Grammar School Case (1410) :: Facts: The masters of an established grammar school in Gloucester sued a rival schoolmaster who set up a school nearby, which forced them to reduce their fees from 40 pence to 12 pence a quarter. || Issue: Is loss caused by competition actionable? || Held: No action lay. Competition causes loss, but it infringes no legal right of the plaintiff. || Significance: The classic example of damnum sine injuria.
 
-CASE: Mogul Steamship Co v McGregor, Gow and Co (1892) :: Shipowners combined to offer low freight rates to drive a rival out of the China tea trade. Held: no tort. Loss caused by lawful competition is damnum sine injuria.
+CASE: Mogul Steamship Co v McGregor, Gow and Co (1892) :: Facts: A group of shipowners combined to offer very low freight rates and rebates in the China tea trade, to drive a rival shipping company out of the trade. The rival sued. || Issue: Is a combination to compete by lowering rates a tort? || Held: No. The combination used lawful means to protect its trade, and loss caused by lawful competition is damnum sine injuria. || Significance: Business competition, however harsh, is not by itself a tort.
 
-CASE: Ashby v White (1703) :: A returning officer wrongly refused to register the plaintiff's vote; his candidate won anyway. Held: the plaintiff could sue. Holt CJ said every injury imports a damage; the violation of a right is actionable without proof of loss.
+CASE: Ashby v White (1703) :: Facts: Ashby, a qualified voter, was wrongly prevented from voting by the returning officer at an election in Aylesbury. His candidate won anyway, so he suffered no loss. || Issue: Is the violation of a legal right actionable without proof of damage? || Held: Yes. Holt CJ said that every injury imports a damage; the violation of a right is actionable without proof of loss. || Significance: The classic example of injuria sine damno.
 
-CASE: Bhim Singh v State of Jammu and Kashmir (1985) :: A member of the State Legislative Assembly was arrested and detained to prevent him from attending the Assembly session. The Supreme Court awarded ₹50,000 as exemplary compensation for violation of his personal liberty, an injuria for which compensation was given though no pecuniary loss was proved.
+CASE: Bhim Singh v State of Jammu and Kashmir (1985) :: Facts: Bhim Singh, a member of the Jammu and Kashmir Legislative Assembly, was arrested and detained by the police while on his way to attend an Assembly session, and was not produced before a magistrate in time. || Issue: What remedy is available for such an unlawful detention? || Held: The Supreme Court awarded ₹50,000 as exemplary compensation for violation of his personal liberty, an injuria for which compensation was given though no pecuniary loss was proved. || Significance: Links injuria sine damno with public law compensation.
 
 ## Tort distinguished from crime and breach of contract
 | Point | Tort | Crime | Breach of contract |
@@ -138,12 +138,12 @@ Professional codes (medical council regulations, Bar Council rules, advertising 
 | Carriers Act, 1865 and Carriage by Road Act, 2007 | Common carriers liable for loss or damage to goods, subject to the Act's conditions |
 | Insurance laws | Third-party insurance is compulsory for motor vehicles (s.146 MV Act); insurers must satisfy judgments against the insured (s.149) |
 
-CASE: Union of India v Prabhakaran Vijaya Kumar (2008) :: A passenger fell from a crowded train. The Supreme Court held that s.124A creates strict liability; "accidental falling" must be interpreted liberally as a beneficial provision, and negligence of the passenger is not a defence unless the case falls within the statutory exceptions.
+CASE: Union of India v Prabhakaran Vijaya Kumar (2008) :: Facts: A woman fell from a crowded train while trying to board it at a station and died. Her family claimed compensation from the railways under s.124A of the Railways Act, 1989. || Issue: Is the railway liable without proof of its negligence, and does "accidental falling" cover such a case? || Held: Section 124A creates strict liability. "Accidental falling" must be interpreted liberally as a beneficial provision, and negligence of the passenger is not a defence unless the case falls within the statutory exceptions. || Significance: Railway accident compensation is a no-fault remedy.
 
 ## 2.8 Place of motive in torts
 Motive (the ulterior reason for an act) is generally irrelevant. A lawful act does not become unlawful because of a bad motive, and an unlawful act is not excused by a good motive.
 
-CASE: Bradford Corporation v Pickles (1895) :: Pickles drained water from his own land so as to reduce the water flowing to the Corporation's reservoir, intending to force the Corporation to buy his land at a high price. Held: no tort. He had a legal right to do what he did, and his malicious motive was irrelevant.
+CASE: Bradford Corporation v Pickles (1895) :: Facts: Pickles drained water from his own land so as to reduce the water flowing to the Corporation's reservoir, intending to force the Corporation to buy his land at a high price. || Issue: Does a malicious motive make a lawful act a tort? || Held: No tort. He had a legal right to do what he did, and his malicious motive was irrelevant. || Significance: In general, motive does not make a lawful act unlawful.
 
 Exceptions where motive (malice) matters:
 - malicious prosecution (malice is an essential);
@@ -211,14 +211,14 @@ MCQ: Compensation under s.164 of the Motor Vehicles Act for death is || ₹50,00
 
 Consent may be express or implied: a spectator at a cricket or motor-racing event, a player in a contact sport, a patient consenting to surgery.
 
-CASE: Hall v Brooklands Auto Racing Club (1933) :: A spectator at a car race was injured when two cars collided and one flew into the crowd. Held: the risk was inherent in the sport and accepted by spectators; the defendants were not liable.
+CASE: Hall v Brooklands Auto Racing Club (1933) :: Facts: A spectator who paid to watch a motor race was injured when two cars collided and one flew over the railings into the crowd. No such accident had happened before at the track. || Issue: Were the organisers liable? || Held: No. The risk was inherent in the sport and accepted by spectators, and the organisers had taken reasonable precautions. || Significance: Spectators accept the ordinary risks of a sport (volenti non fit injuria).
 
-CASE: Padmavati v Dugganaika (1975) :: Two strangers took a lift in a jeep; a wheel came off due to a loose nut, and they were injured. Held: the driver was not liable; the accident was due to a sudden mechanical failure (inevitable accident), and the passengers had voluntarily taken the lift.
+CASE: Padmavati v Dugganaika (1975) :: Facts: The driver of a jeep gave a lift to two strangers. A wheel came off because of a loose nut, the jeep overturned, and the passengers were thrown out; one died. || Issue: Was the driver or owner liable? || Held: No. The accident was due to a sudden mechanical failure (inevitable accident), and the passengers had voluntarily taken the lift. || Significance: Inevitable accident and voluntary acceptance as defences.
 
 ### Mere knowledge is not consent
 *Scienti non fit injuria* is not the law: knowing of a risk is not the same as agreeing to bear it.
 
-CASE: Smith v Baker and Sons (1891) :: A workman drilling rocks knew that stones were being swung by crane over his head without warning. A stone fell and injured him. Held: knowledge of the risk did not mean he consented to it; volenti did not apply, especially as an employee does not freely accept risks created by the employer's negligence.
+CASE: Smith v Baker and Sons (1891) :: Facts: A workman drilling rocks in a cutting knew that a crane was swinging stones over his head without warning. A stone fell and injured him. || Issue: Did his knowledge of the risk mean that he consented to it (volenti non fit injuria)? || Held: No. Knowledge of the risk is not consent to it; volenti did not apply, especially as an employee does not freely accept risks created by the employer's negligence. || Significance: Scienti non fit injuria: knowing is not consenting.
 
 ### Limits of volenti
 - Consent must be free, not obtained by fraud or under compulsion.
@@ -226,21 +226,21 @@ CASE: Smith v Baker and Sons (1891) :: A workman drilling rocks knew that stones
 - Consent to an illegal act is no defence in many cases.
 - **Rescue cases**: a person who is injured while trying to rescue others from danger created by the defendant's negligence is not volens.
 
-CASE: Haynes v Harwood (1935) :: A policeman was injured stopping runaway horses left unattended in a crowded street. Held: the owner was liable; the rescuer acted under a moral duty and was not volens.
+CASE: Haynes v Harwood (1935) :: Facts: The defendant's servant left a horse-drawn van unattended in a crowded street. A boy threw a stone at the horses, and they bolted. A policeman was injured stopping them. || Issue: Was the rescuer barred by volenti non fit injuria? || Held: No. The owner was liable; the rescuer acted under a moral duty and was not volens. || Significance: The rescue cases: rescuers are not treated as consenting.
 
 - **Unfair Contract Terms**: in consumer contracts, exclusion of liability for negligence causing death or personal injury is treated as an unfair term (s.2(46), CPA 2019).
 
 ### Informed consent in medical treatment
-CASE: Samira Kohli v Dr Prabha Manchanda (2008) :: During a diagnostic laparoscopy to which the patient had consented, the surgeon removed her uterus and ovaries, taking consent from her mother while she was unconscious. The Supreme Court held that consent for diagnosis is not consent for therapeutic surgery; the patient must be given adequate information about the nature, purpose, risks and alternatives. The doctor was liable for the unauthorised surgery.
+CASE: Samira Kohli v Dr Prabha Manchanda (2008) :: Facts: A woman consented to a diagnostic laparoscopy. While she was under anaesthesia, the surgeon took consent from her mother and removed her uterus and ovaries. || Issue: Was the consent to diagnosis sufficient for the surgery? || Held: No. Consent for diagnosis is not consent for therapeutic surgery; the patient must be given adequate information about the nature, purpose, risks and alternatives. The doctor was liable for the unauthorised surgery. || Significance: The leading Indian case on informed consent.
 
 ## 3.2 Necessity
 An act done to prevent greater harm to the public or to the defendant's own interests is justified if reasonable.
 - **Public necessity**: destroying property to stop a fire spreading or pulling down houses to prevent the spread of a conflagration.
 - **Private necessity**: protecting one's own person or property.
 
-CASE: Leigh v Gladstone (1909) :: Force-feeding a suffragette prisoner on hunger strike to save her life was held justified by necessity; no battery.
+CASE: Leigh v Gladstone (1909) :: Facts: A suffragette prisoner went on hunger strike, and prison officers force-fed her through a tube to keep her alive. She sued the Home Secretary for battery. || Issue: Was force-feeding a battery? || Held: No. Force-feeding to save her life was justified by necessity. || Significance: Necessity as a defence.
 
-CASE: Cope v Sharpe (1912) :: The defendant entered the plaintiff's land to prevent a fire from spreading to adjoining land where his master had shooting rights. Held: a reasonable act done in necessity, even if it turned out unnecessary, was justified.
+CASE: Cope v Sharpe (1912) :: Facts: A fire broke out on the plaintiff's land. The defendant, a gamekeeper, entered and burnt strips of heather to stop the fire spreading to adjoining land where his master had shooting rights. The fire was in fact put out by others. || Issue: Was his entry a trespass? || Held: No. A reasonable act done in necessity, even if it turned out to be unnecessary, was justified. || Significance: Necessity is judged by what was reasonable at the time.
 
 ## 3.3 Plaintiff's default
 Where the harm is due to the plaintiff's own wrongful act or fault, he cannot recover, or his damages are reduced.
@@ -251,26 +251,26 @@ Where the harm is due to the plaintiff's own wrongful act or fault, he cannot re
 ### Act of God (vis major)
 An extraordinary natural event, without human intervention, that could not have been foreseen or prevented by reasonable care: exceptionally heavy rainfall, earthquake, lightning, storm.
 
-CASE: Nichols v Marsland (1876) :: Artificial lakes on the defendant's land burst their banks after extraordinary rainfall, "greater and more violent than any within the memory of witnesses". Held: the defendant was not liable under Rylands v Fletcher; the escape was due to an act of God.
+CASE: Nichols v Marsland (1876) :: Facts: Artificial lakes on the defendant's land burst their banks after extraordinary rainfall, "greater and more violent than any within the memory of witnesses", and the water swept away the plaintiff's bridges. || Issue: Was the defendant liable under Rylands v Fletcher? || Held: No. The escape was due to an act of God. || Significance: The classic case on act of God.
 
 ### Inevitable accident
 An accident that could not have been avoided by the exercise of ordinary care, caution and skill. Unlike act of God, it need not involve natural forces.
 
-CASE: Stanley v Powell (1891) :: During a shooting party, a pellet from the defendant's gun glanced off a tree and hit the plaintiff. Held: an inevitable accident; no liability, as the defendant was not negligent.
+CASE: Stanley v Powell (1891) :: Facts: During a shooting party, a pellet from the defendant's gun glanced off a tree and hit the plaintiff, who was carrying cartridges. || Issue: Was the defendant liable without negligence? || Held: No. It was an inevitable accident, and the defendant had not been negligent. || Significance: Inevitable accident as a defence.
 
-CASE: Holmes v Mather (1875) :: Horses driven carefully on a highway bolted on being startled by a barking dog and knocked down the plaintiff. Held: inevitable accident.
+CASE: Holmes v Mather (1875) :: Facts: The defendant's horses, being driven carefully on a highway, were startled by a barking dog, bolted and knocked down the plaintiff. || Issue: Was the defendant liable? || Held: No. It was an inevitable accident. || Significance: No liability where the harm could not have been avoided by reasonable care.
 
 ## 3.5 Private defence
 A person may use reasonable force to protect his person or property against unlawful force. The force must be proportionate to the threat and used only while the danger lasts.
 
-CASE: Bird v Holbrook (1828) :: The defendant set a spring-gun in his garden without notice. A trespasser who entered to retrieve a peahen was injured. Held: liable; using such a dangerous device without warning was more than reasonable defence of property.
+CASE: Bird v Holbrook (1828) :: Facts: The defendant set a spring-gun in his walled garden, without any notice, to protect his tulips. A young man climbed in to retrieve a stray peahen and was shot. || Issue: Was the defendant justified in defending his property this way? || Held: No. He was liable; using such a dangerous device without warning went beyond reasonable defence of property. || Significance: Force used to defend property must be reasonable.
 
 ## 3.6 Statutory authority
 An act authorised by statute is not actionable, even if it causes harm, provided it is done without negligence. Where the statute gives absolute authority, there is no liability even for unavoidable nuisance; where it is conditional, the act must be done without causing nuisance.
 
-CASE: Vaughan v Taff Vale Railway Co (1860) :: Sparks from a railway engine, authorised by statute to run on the line, set fire to the plaintiff's wood. Held: the railway was not liable, as it had used all reasonable care.
+CASE: Vaughan v Taff Vale Railway Co (1860) :: Facts: Sparks from a railway engine set fire to the plaintiff's wood next to the line. The railway was authorised by statute to run engines on the line. || Issue: Was the railway liable for damage caused by its authorised activity? || Held: No. It was not liable, as it had used all reasonable care. || Significance: Statutory authority as a defence.
 
-CASE: Hammersmith and City Railway Co v Brand (1869) :: Vibration from trains running under statutory authority reduced the value of the plaintiff's house. Held: no action, as the damage was the inevitable result of the authorised activity.
+CASE: Hammersmith and City Railway Co v Brand (1869) :: Facts: Vibration from trains running on a railway built under statutory authority reduced the value of the plaintiff's house. || Issue: Could the owner sue for nuisance? || Held: No. The damage was the inevitable result of the authorised activity, so no action lay. || Significance: Statutory authority can defeat nuisance claims.
 
 ## 3.7 Judicial and quasi-judicial acts
 Judges are not liable for acts done in the discharge of their judicial duties, even if in excess of jurisdiction, provided they acted in good faith believing they had jurisdiction. Protection in India is given by the Judicial Officers' Protection Act, 1850 and the Judges (Protection) Act, 1985. Similar protection extends to quasi-judicial authorities and to executive officers carrying out judicial orders.
@@ -317,15 +317,15 @@ SEC: Art. 300(1) :: The Government of India may sue or be sued by the name of th
 - **Art. 294** provides for succession of the Union and States to the property, assets, rights, liabilities and obligations of the former Dominion and Provinces. This means the State inherits the liabilities of the East India Company and the Secretary of State.
 
 ## Judicial development
-CASE: Peninsular and Oriental Steam Navigation Co v Secretary of State for India (1861) :: A servant of the plaintiff company was injured when government workmen in the Kidderpore dockyard negligently dropped an iron funnel on a road, frightening the horses. Peacock CJ held the government liable, distinguishing between sovereign functions (for which the East India Company was not liable) and non-sovereign or commercial functions which a private person could perform (for which it was liable). Maintaining a dockyard was non-sovereign.
+CASE: Peninsular and Oriental Steam Navigation Co v Secretary of State for India (1861) :: Facts: A servant of the P&O company was injured when government workmen at the Kidderpore dockyard negligently dropped an iron funnel on a road, frightening the horses of the carriage. || Issue: Was the government liable for its servants' negligence? || Held: Peacock CJ held the government liable, distinguishing between sovereign functions (for which the East India Company was not liable) and non-sovereign or commercial functions that a private person could perform (for which it was liable). Maintaining a dockyard was non-sovereign. || Significance: Origin of the sovereign/non-sovereign distinction.
 
-CASE: State of Rajasthan v Vidyawati (1962) :: A government jeep, kept for the Collector's use, was being driven back from repair by a government driver who negligently knocked down and killed a pedestrian. The Supreme Court held the State liable like any other employer. The State has no immunity in a modern welfare State for such acts; the activity was not sovereign.
+CASE: State of Rajasthan v Vidyawati (1962) :: Facts: A government jeep, kept for the Collector's use, was being driven back from repair by a government driver who negligently knocked down and killed a pedestrian. His widow sued the State. || Issue: Was the State liable for its driver's negligence? || Held: Yes. The State is liable like any other employer; it has no immunity in a modern welfare State for such acts, and the activity was not sovereign. || Significance: Applies vicarious liability to the State.
 
-CASE: Kasturilal Ralia Ram Jain v State of Uttar Pradesh (1965) :: Police seized gold from a jeweller on suspicion and kept it in the malkhana; a constable absconded with it. The Supreme Court held the State not liable: the power to arrest, search and seize is a sovereign power, so the State was immune, though the act was negligent. The Court urged Parliament to legislate.
+CASE: Kasturilal Ralia Ram Jain v State of Uttar Pradesh (1965) :: Facts: Police at Meerut arrested a jeweller on suspicion and seized gold from him, keeping it in the police malkhana. A head constable absconded with the gold. The jeweller sued the State. || Issue: Was the State liable for the loss? || Held: No. The power to arrest, search and seize is a sovereign power, so the State was immune, though its officers were negligent. The Court urged Parliament to legislate. || Significance: Criticised and confined to its facts in Nagendra Rao.
 
-CASE: N. Nagendra Rao and Co v State of Andhra Pradesh (1994) :: Goods seized under the Essential Commodities Act deteriorated through negligence of officers. The Supreme Court held the State liable. It said the doctrine of sovereign immunity has no place in a welfare State, except for functions such as defence, foreign affairs, administration of justice and legislation; Kasturilal should be confined to its own facts.
+CASE: N. Nagendra Rao and Co v State of Andhra Pradesh (1994) :: Facts: Stocks of fertiliser and foodgrains were seized from a dealer under the Essential Commodities Act and deteriorated through the negligence of officers. The dealer was later found not guilty and sued for the loss. || Issue: Was the State immune as the seizure was a sovereign function? || Held: No. The State was liable. The doctrine of sovereign immunity has no place in a welfare State, except for functions such as defence, foreign affairs, administration of justice and legislation; Kasturilal should be confined to its own facts. || Significance: The modern view of State liability.
 
-CASE: State of Andhra Pradesh v Challa Ramakrishna Reddy (2000) :: A prisoner killed in jail by a bomb attack, despite requests for protection, was held entitled to compensation. The Court held that the right to life is available even to prisoners, and the doctrine of sovereign immunity is not available where Fundamental Rights are violated.
+CASE: State of Andhra Pradesh v Challa Ramakrishna Reddy (2000) :: Facts: Under-trial prisoners in a sub-jail in Andhra Pradesh had asked for protection because they feared an attack. Their enemies threw bombs into the jail, killing one prisoner and injuring another. || Issue: Was the State liable, and could it plead sovereign immunity? || Held: Yes, it was liable. The right to life is available even to prisoners, and the doctrine of sovereign immunity is not available where Fundamental Rights are violated. || Significance: Sovereign immunity does not defeat claims for violation of Article 21.
 
 ### Public law compensation
 In Rudul Sah (1983), Bhim Singh (1985) and Nilabati Behera (1993), the Supreme Court awarded compensation under Arts. 32 and 226 for violation of Art. 21. This is a public law remedy based on strict liability, and the defence of sovereign immunity does not apply to it. The private law action in tort remains available separately.
@@ -336,11 +336,11 @@ The First Law Commission (1956, its First Report) recommended a statute defining
 ## Act of State
 An act of the sovereign power of a State against a foreign State or its subjects, done in exercise of sovereign power, not cognisable by municipal courts.
 
-CASE: Buron v Denman (1848) :: A British naval commander destroyed a Spanish slave trader's property and released slaves on the West African coast. The British government ratified the act. Held: it became an act of State, and the Spaniard could not sue in English courts.
+CASE: Buron v Denman (1848) :: Facts: A British naval commander destroyed a Spanish slave trader's barracoons (slave pens) on the West African coast and released the slaves. The British government later ratified his act. The Spaniard sued him. || Issue: Could the commander be sued in an English court? || Held: No. Once ratified, the act became an act of State, and the Spaniard, a foreigner, could not sue in English courts. || Significance: The doctrine of act of State.
 
-CASE: Secretary of State in Council of India v Kamachee Boye Sahaba (1859) :: The East India Company seized the property of the deceased Raja of Tanjore, claiming the Raj had lapsed. The Privy Council held it an act of State not cognisable by municipal courts.
+CASE: Secretary of State in Council of India v Kamachee Boye Sahaba (1859) :: Facts: When the Raja of Tanjore died without a male heir, the East India Company declared that the Raj had lapsed and seized all his property, including private property. His widow sued. || Issue: Could the municipal courts examine the seizure? || Held: No. The Privy Council held it was an act of State, not cognisable by municipal courts, whether it was just or unjust. || Significance: Acts of State against foreign sovereigns are outside the courts.
 
-CASE: State of Saurashtra v Memon Haji Ismail (1959) :: After Junagadh's accession, the State took possession of property; the Supreme Court held that acts during the transition from one sovereign to another were acts of State.
+CASE: State of Saurashtra v Memon Haji Ismail (1959) :: Facts: After Junagadh acceded to India in 1947, the new administration took possession of certain property granted by the former Nawab. The holder sued. || Issue: Could the courts examine acts done during the change of sovereignty? || Held: No. Acts done during the transition from one sovereign to another were acts of State, and the courts could not enforce rights against the new sovereign that it had not recognised. || Significance: Act of State in the Indian context.
 
 Points:
 - An act of State cannot be pleaded against a citizen of the State itself, nor against a friendly alien resident within the territory (Johnstone v Pedlar, 1921).
@@ -357,7 +357,7 @@ TIP: Arrange the cases chronologically to show how immunity has shrunk: P&O (186
 
 ## Recent judgments (2025–26)
 
-CASE: Lahra Bai Tamre v State (2026) :: In a custodial death case, the Supreme Court transferred the probe to the CBI and awarded ₹25 lakh compensation, reaffirming public-law compensation for violation of Art. 21 by the police.
+CASE: Lahra Bai Tamre v State (2026) :: Facts: A man died in police custody, and his family alleged that the investigation into his death was not being conducted fairly. || Issue: What relief should the Court give? || Held: The Supreme Court transferred the probe to the CBI and awarded ₹25 lakh compensation, reaffirming public law compensation for violation of Article 21 by the police. || Significance: Continues the Nilabati Behera line.
 
 * Custodial death: CBI probe and ₹25 lakh public-law compensation (Lahra Bai Tamre, 2026).
 * Art. 300 continues the pre-Constitution liability of the government; Art. 294 makes it successor to former liabilities.
@@ -409,7 +409,7 @@ The control test is unsuited to skilled professionals (surgeons, pilots), so cou
 ### Borrowed servant
 Where a servant is lent by his general employer to another, the general employer usually remains liable unless he clearly proves that control over the manner of work passed to the hirer.
 
-CASE: Mersey Docks and Harbour Board v Coggins and Griffith (1947) :: The Board lent a crane with its driver to stevedores, who directed what to load but not how to work the crane. The driver negligently injured a person. Held: the Board, as general employer, remained liable; the burden of shifting liability is heavy.
+CASE: Mersey Docks and Harbour Board v Coggins and Griffith (1947) :: Facts: The Board lent a mobile crane with its driver to stevedores, who directed what was to be loaded but not how the crane was to be worked. The driver negligently injured a person. || Issue: Who was the driver's employer for vicarious liability, the general employer or the hirer? || Held: The Board, as general employer, remained liable; the burden of shifting liability to the temporary employer is heavy. || Significance: The leading case on lent servants.
 
 ### Independent contractor
 An employer is generally not liable for torts of an independent contractor, because he does not control how the work is done. Exceptions:
@@ -421,19 +421,19 @@ An employer is generally not liable for torts of an independent contractor, beca
 ### Course of employment
 The most important question. Salmond's test: a master is liable for a wrongful act of his servant if it is (a) a wrongful act authorised by the master, or (b) a wrongful and unauthorised **mode** of doing some act authorised by the master.
 
-CASE: Century Insurance Co v Northern Ireland Road Transport Board (1942) :: A driver delivering petrol lit a cigarette and threw away a lighted match while petrol was being transferred, causing an explosion. Held: the master was liable; the driver was doing his authorised job of delivering petrol, though in a negligent way.
+CASE: Century Insurance Co v Northern Ireland Road Transport Board (1942) :: Facts: A tanker driver delivering petrol to a garage lit a cigarette and threw away a lighted match while petrol was being transferred, causing an explosion. || Issue: Was the act within the course of employment? || Held: Yes. The master was liable; the driver was doing his authorised job of delivering petrol, though in a negligent way. || Significance: A negligent way of doing the job is still within the course of employment.
 
-CASE: Limpus v London General Omnibus Co (1862) :: A bus driver, against express instructions, raced with a rival bus and caused an accident. Held: the master was liable; the prohibited act was only a wrongful mode of doing his job of driving.
+CASE: Limpus v London General Omnibus Co (1862) :: Facts: A bus driver, against his employer's express instructions, raced with a rival bus to get passengers and caused an accident. || Issue: Was the employer liable despite the prohibition? || Held: Yes. The prohibited act was only a wrongful mode of doing his job of driving. || Significance: An express prohibition does not always take an act outside employment.
 
-CASE: Beard v London General Omnibus Co (1900) :: A bus conductor, in the absence of the driver, drove the bus himself and caused an accident. Held: the employer was not liable, because driving was not within the conductor's employment.
+CASE: Beard v London General Omnibus Co (1900) :: Facts: At the end of a journey, the bus conductor, in the absence of the driver, drove the bus himself to turn it around and caused an accident. || Issue: Was the employer liable? || Held: No. Driving was not within the conductor's employment. || Significance: Contrast Limpus: the act must be a mode of doing one's own job.
 
-CASE: Rose v Plenty (1976) :: A milkman, against orders, took a boy on his float to help deliver milk; the boy was injured. Held: the employer was liable, as the boy was being used to further the employer's business.
+CASE: Rose v Plenty (1976) :: Facts: A milkman, against his employer's orders, took a boy on his milk float to help deliver milk. The boy was injured through the milkman's negligent driving. || Issue: Was the employer liable to the boy? || Held: Yes. The boy was being used to further the employer's business, so the act was within the course of employment. || Significance: Contrasts with earlier "unauthorised passenger" cases.
 
-CASE: Lloyd v Grace, Smith and Co (1912) :: A solicitor's managing clerk fraudulently induced a client to transfer her properties to him. Held: the firm was liable, even though the fraud was for the clerk's own benefit, because it was committed within the apparent scope of his authority.
+CASE: Lloyd v Grace, Smith and Co (1912) :: Facts: A widow went to a firm of solicitors for advice about her properties. The firm's managing clerk fraudulently induced her to transfer them to him and then disposed of them for his own benefit. || Issue: Was the firm liable for its clerk's fraud? || Held: Yes. The firm was liable even though the fraud was for the clerk's own benefit, because it was committed within the apparent scope of his authority. || Significance: Employers can be liable for employees' fraud.
 
-CASE: State Bank of India v Shyama Devi (1978) :: A bank employee, who was a friend of the plaintiff's husband, received money from the plaintiff to deposit and misappropriated it without following bank procedure. Held: the bank was not liable, because he received the money as a friend, not as part of his employment.
+CASE: State Bank of India v Shyama Devi (1978) :: Facts: A bank employee, a friend of the plaintiff's husband, received money and cheques from the plaintiff to deposit in her account. He misappropriated them, without following the bank's procedure. || Issue: Was the bank liable? || Held: No. He received the money as a friend, not as part of his employment, so the bank was not liable. || Significance: The act must be within the course of employment.
 
-CASE: Pushpabai Purshottam Udeshi v Ranjit Ginning and Pressing Co (1977) :: A company's manager, driving the company car on company business, gave a lift to a person, and an accident killed him. The Supreme Court held the company liable, applying the modern trend of treating such acts as within the course of employment.
+CASE: Pushpabai Purshottam Udeshi v Ranjit Ginning and Pressing Co (1977) :: Facts: A company's manager, driving the company car on company business, gave a lift to a person, and an accident killed him. His widow sued the company. || Issue: Was the company liable for injury to a passenger given a lift? || Held: Yes. The Supreme Court held the company liable, applying the modern trend of treating such acts as within the course of employment. || Significance: Widens vicarious liability for lifts given in company vehicles.
 
 ### The close connection test
 English courts now ask whether the tort was so closely connected with the employment that it would be fair and just to hold the employer liable: **Lister v Hesley Hall (2001)** (warden's sexual abuse of boys in a boarding house) and **Mohamud v Wm Morrison Supermarkets (2016)** (petrol station attendant's assault on a customer).
@@ -476,16 +476,16 @@ MCQ: A bank was held NOT liable for misappropriation by its employee acting as a
 - **Battery**: intentional application of unlawful force to another without lawful justification. The least touching in anger is a battery (Cole v Turner, 1704).
 - **Mayhem**: maiming, depriving a person of a member of the body useful for fighting; now covered by battery and grievous hurt.
 
-CASE: Tuberville v Savage (1669) :: The defendant laid his hand on his sword and said, "If it were not assize-time, I would not take such language from you." Held: no assault. The words showed that he did not intend to strike.
+CASE: Tuberville v Savage (1669) :: Facts: In a quarrel, the defendant laid his hand on his sword and said, "If it were not assize-time, I would not take such language from you." || Issue: Was this an assault? || Held: No. The words showed that he did not intend to strike, since it was assize-time. || Significance: Words can negate an apparent threat.
 
-CASE: Stephens v Myers (1830) :: At a parish meeting, the defendant advanced with a clenched fist towards the chairman but was stopped before reaching him. Held: assault, since he was close enough and intended to strike.
+CASE: Stephens v Myers (1830) :: Facts: At a parish meeting, the defendant advanced with a clenched fist towards the chairman but was stopped by others before he reached him. || Issue: Was this an assault, though no blow landed? || Held: Yes. He was close enough to strike and intended to do so. || Significance: Assault needs a reasonable apprehension of immediate force.
 
 ## 6.2 False imprisonment
 Total restraint of a person's liberty without lawful justification, however short. Physical force is not needed; a show of authority is enough.
 
-CASE: Bird v Jones (1845) :: Part of a public footway was fenced off for spectators; the plaintiff was prevented from going forward but was free to go back. Held: no false imprisonment, as the restraint was partial, not total.
+CASE: Bird v Jones (1845) :: Facts: During a regatta, part of a public footway on Hammersmith Bridge was fenced off for spectators. The plaintiff was prevented from going forward but was free to go back. || Issue: Was this false imprisonment? || Held: No. The restraint was partial, not total. || Significance: False imprisonment requires total restraint.
 
-CASE: Meering v Grahame-White Aviation Co (1919) :: The plaintiff was kept in a room by works police, without knowing he was being watched. Held: false imprisonment; knowledge of the restraint by the plaintiff is not necessary, though it may affect damages.
+CASE: Meering v Grahame-White Aviation Co (1919) :: Facts: An employee suspected of theft was asked to wait in a room. Without his knowledge, works police stood outside to stop him leaving. || Issue: Is there false imprisonment if the person does not know he is restrained? || Held: Yes. Knowledge of the restraint is not necessary, though it may affect damages. || Significance: Later approved by the House of Lords.
 
 - In India, unlawful arrest or detention by the police gives rise to both a private law claim and public law compensation (Rudul Sah, Bhim Singh).
 
@@ -507,11 +507,11 @@ Criminal defamation is now punishable under s.356 of the Bharatiya Nyaya Sanhita
 2. **It must refer to the plaintiff**: the test is whether reasonable people would understand it as referring to him, even if the defendant did not intend it.
 3. **It must be published**: communicated to at least one person other than the plaintiff.
 
-CASE: Cassidy v Daily Mirror Newspapers (1929) :: A newspaper published a photo of Mr Cassidy with a woman, saying their engagement had been announced. His wife's acquaintances thought she had been living with him unmarried. Held: defamatory of the wife by innuendo, though the paper did not know he was married.
+CASE: Cassidy v Daily Mirror Newspapers (1929) :: Facts: A newspaper published a photo of Mr Cassidy with a woman, saying their engagement had been announced. In fact he was married. His wife's acquaintances thought she had been living with him without being married. || Issue: Was the report defamatory of the wife, though it did not mention her? || Held: Yes. It was defamatory of the wife by innuendo, though the paper did not know he was married. || Significance: Innuendo and unintentional defamation.
 
-CASE: Newstead v London Express Newspapers (1940) :: A report that "Harold Newstead, a thirty-year-old Camberwell man" had been convicted of bigamy was true of one Newstead but read as referring to another of the same name and age. Held: the paper was liable to the plaintiff; lack of intention is no defence.
+CASE: Newstead v London Express Newspapers (1940) :: Facts: A report that "Harold Newstead, a thirty-year-old Camberwell man" had been convicted of bigamy was true of one Harold Newstead but was read as referring to another man of the same name and age. || Issue: Was the paper liable to the other Newstead? || Held: Yes. Lack of intention is no defence; the words were reasonably understood to refer to the plaintiff. || Significance: Defamation can be committed unintentionally.
 
-CASE: Mahendra Ram v Harnandan Prasad (1958) :: A defamatory letter in Urdu was sent to the plaintiff, who could not read Urdu and had it read by a third person. Held: no publication by the defendant, since he did not know or intend that a third person would read it.
+CASE: Mahendra Ram v Harnandan Prasad (1958) :: Facts: The defendant sent the plaintiff a defamatory letter written in Urdu. The plaintiff could not read Urdu and had it read out by a third person. || Issue: Was there publication by the defendant? || Held: No. The defendant did not know or intend that a third person would read it, so he had not published it. || Significance: Publication requires communication to a third person by the defendant.
 
 ### Defences
 - **Justification (truth)**: the statement is substantially true. Truth is a complete defence in civil cases.
@@ -519,7 +519,7 @@ CASE: Mahendra Ram v Harnandan Prasad (1958) :: A defamatory letter in Urdu was 
 - **Absolute privilege**: statements in Parliament and State legislatures (Arts. 105, 194), in judicial proceedings by judges, advocates, parties and witnesses, and communications between high officers of State. No action lies even if made maliciously.
 - **Qualified privilege**: statements made in discharge of a legal, social or moral duty to a person with a corresponding interest (references for employees, reports to police, fair reports of public proceedings). Lost if the statement was made with malice.
 
-CASE: R. Rajagopal v State of Tamil Nadu (1994) :: The Court held that, in matters of public record and conduct of public officials in discharge of official duties, no action for damages lies for publication of the truth, and even for false statements, the official must show that the publication was made with reckless disregard for truth (adopting the actual-malice principle of New York Times v Sullivan).
+CASE: R. Rajagopal v State of Tamil Nadu (1994) :: Facts: A Tamil magazine planned to publish the autobiography of a condemned prisoner, Auto Shankar, which described links between prisoners and officials. Prison officials sought to stop publication. || Issue: Can officials prevent publication about them, and when can they claim damages? || Held: In matters of public record and the conduct of public officials in discharge of official duties, no action for damages lies for publication of the truth; even for false statements, the official must show that the publication was made with reckless disregard for truth (adopting the actual-malice principle of New York Times v Sullivan). || Significance: Recognised the right to privacy and the right to publish on public officials.
 
 ## 6.4 Torts against domestic and personal relations
 - **Marital relations**: historically, a husband could sue for loss of consortium caused by injury to his wife, for enticement or harbouring of the wife, and (formerly) for adultery. Modern law treats spouses equally; actions for enticement and adultery have largely disappeared. In India, after Joseph Shine v Union of India (2018), adultery is no longer a crime.
@@ -534,25 +534,25 @@ Essentials (the plaintiff must prove all):
 4. Termination of the prosecution in favour of the plaintiff.
 5. Damage to reputation, person or property.
 
-CASE: West Bengal State Electricity Board v Dilip Kumar Ray (2007) :: The Supreme Court restated the elements: the defendant must have initiated proceedings without reasonable and probable cause, with malice, and the proceedings must have ended in the plaintiff's favour. Reasonable and probable cause means an honest belief, based on reasonable grounds, in the guilt of the accused.
+CASE: West Bengal State Electricity Board v Dilip Kumar Ray (2007) :: Facts: A person against whom the Board had started criminal proceedings was acquitted and sued the Board for malicious prosecution. || Issue: What must be proved in an action for malicious prosecution? || Held: The plaintiff must show that the defendant initiated proceedings without reasonable and probable cause, with malice, and that the proceedings ended in the plaintiff's favour. Reasonable and probable cause means an honest belief, based on reasonable grounds, in the guilt of the accused. || Significance: Restates the elements of malicious prosecution.
 
 ## 6.6 Shortened expectation of life
 Damages may be awarded for loss of expectation of life caused by injury. Courts award a moderate, conventional sum rather than attempt to value life.
 
-CASE: Benham v Gambling (1941) :: The House of Lords held that damages for loss of expectation of life should be moderate, since the court is not valuing a life but compensating the loss of a prospect of happiness; a small conventional sum was awarded for a child's death.
+CASE: Benham v Gambling (1941) :: Facts: A child of about two and a half was killed in a road accident, and his father claimed damages on behalf of the estate for the child's loss of expectation of life. || Issue: How should loss of expectation of life be valued? || Held: Damages should be moderate, since the court is not valuing a life but compensating the loss of a prospect of happiness; a small conventional sum was awarded. || Significance: A conventional award for loss of expectation of life.
 
 In Indian motor accident cases, courts award conventional amounts for loss of estate, loss of consortium and funeral expenses, following National Insurance Co v Pranay Sethi (2017).
 
 ## 6.7 Nervous shock
 Psychiatric injury (a recognised mental illness, not mere grief or distress) caused by the defendant's negligence.
 
-CASE: Dulieu v White and Sons (1901) :: A pregnant woman suffered shock and a premature birth when a horse-drawn van crashed into the bar where she was serving. Held: she could recover, as she feared for her own safety.
+CASE: Dulieu v White and Sons (1901) :: Facts: A pregnant woman was serving behind the bar of a public house when the defendant's servant negligently drove a horse-drawn van into it. She suffered shock and gave birth prematurely. || Issue: Can damages be recovered for nervous shock without physical impact? || Held: Yes. She could recover, as she feared for her own safety. || Significance: Early recognition of nervous shock.
 
-CASE: Hambrook v Stokes Bros (1925) :: A mother suffered shock and died after seeing a runaway lorry heading towards where she had left her children. Held: recoverable though she feared for her children, not herself.
+CASE: Hambrook v Stokes Bros (1925) :: Facts: A runaway lorry rushed down a hill towards where a mother had just left her children. She feared for them, suffered shock and later died. || Issue: Can a person recover for shock suffered through fear for others? || Held: Yes. Damages were recoverable though she feared for her children, not herself. || Significance: Extended Dulieu.
 
-CASE: Bourhill v Young (1943) :: A pregnant fishwife heard a motorcycle accident and later saw blood on the road; she suffered shock and a stillbirth. Held: no duty owed to her, as she was outside the area of foreseeable danger.
+CASE: Bourhill v Young (1943) :: Facts: A pregnant fishwife alighting from a tram heard a motorcycle accident some distance away and later saw blood on the road. She suffered shock and her baby was stillborn. || Issue: Did the motorcyclist owe her a duty of care? || Held: No. She was outside the area of foreseeable danger, so no duty was owed to her. || Significance: Duty is owed only to foreseeable plaintiffs.
 
-CASE: Alcock v Chief Constable of South Yorkshire Police (1992) :: Arising from the Hillsborough stadium disaster, the House of Lords distinguished primary victims (in danger themselves) from secondary victims (witnesses), who must show close ties of love and affection with the victim, proximity in time and space to the event or its immediate aftermath, and perception by their own unaided senses.
+CASE: Alcock v Chief Constable of South Yorkshire Police (1992) :: Facts: Relatives of people crushed in the Hillsborough football stadium disaster suffered psychiatric injury; some saw it on television, others at the ground or later in the mortuary. They sued the police. || Issue: When can a secondary victim recover for psychiatric injury? || Held: The House of Lords distinguished primary victims (in danger themselves) from secondary victims (witnesses), who must show close ties of love and affection with the victim, proximity in time and space to the event or its immediate aftermath, and perception by their own unaided senses. || Significance: The control mechanisms for nervous shock claims.
 
 ## 6.8 Defences to these torts
 Consent, private defence, necessity, lawful authority (arrest by police under law), parental authority, statutory authority, and for defamation, truth, fair comment and privilege.
@@ -575,7 +575,7 @@ Unjustified intrusion on land in the possession of another: entering, remaining,
 - **Deceit**: a false statement made knowingly or recklessly, intended to be acted on, causing damage (Derry v Peek, 1889).
 - **Passing off**: misrepresenting one's goods or services as those of another, damaging his goodwill. The elements (from **Erven Warnink v Townend, 1979**) are a misrepresentation, in the course of trade, to prospective customers, calculated to injure the business or goodwill of another, causing actual damage.
 
-CASE: Cadila Health Care Ltd v Cadila Pharmaceuticals Ltd (2001) :: Concerning drugs sold as "Falcigo" and "Falcitab", the Supreme Court held that in passing off actions for medicinal products a stricter approach is needed to prevent confusion, and set out factors for deciding deceptive similarity.
+CASE: Cadila Health Care Ltd v Cadila Pharmaceuticals Ltd (2001) :: Facts: Two companies that had once been one group sold anti-malarial drugs under the names "Falcigo" and "Falcitab". One sued the other for passing off. || Issue: How is deceptive similarity to be judged for medicines? || Held: In passing off actions for medicinal products a stricter approach is needed to prevent confusion, since mistakes can harm health; the Court set out factors for deciding deceptive similarity. || Significance: The leading test for deceptive similarity in drug names.
 
 TIP: For defamation problems, write the three essentials (defamatory, refers to plaintiff, published) and then go through the defences in order: truth, fair comment, absolute privilege, qualified privilege. Mention Rajagopal if a public official is involved.
 
@@ -615,9 +615,9 @@ MCQ: The Six Carpenters' Case concerns || conversion | *trespass ab initio | mal
 - Negligence as a tort has three elements: (1) a duty of care owed to the plaintiff; (2) breach of that duty; (3) damage caused by the breach that is not too remote.
 
 ### Duty of care
-CASE: Donoghue v Stevenson (1932) :: A woman drank ginger beer, bought by a friend, from an opaque bottle containing a decomposed snail and fell ill. Held: the manufacturer owed her a duty of care despite the absence of a contract. Lord Atkin's "neighbour principle": you must take reasonable care to avoid acts or omissions which you can reasonably foresee would be likely to injure your neighbour, meaning persons so closely and directly affected by your act that you ought reasonably to have them in contemplation.
+CASE: Donoghue v Stevenson (1932) :: Facts: A woman drank ginger beer, bought for her by a friend in a café in Paisley, from an opaque bottle that contained a decomposed snail, and fell ill. She had no contract with the manufacturer. || Issue: Did the manufacturer owe a duty of care to the ultimate consumer? || Held: Yes, despite the absence of a contract. Lord Atkin's "neighbour principle": you must take reasonable care to avoid acts or omissions that you can reasonably foresee would be likely to injure your neighbour, meaning persons so closely and directly affected by your act that you ought reasonably to have them in contemplation. || Significance: The foundation of the modern tort of negligence.
 
-CASE: Caparo Industries v Dickman (1990) :: The House of Lords set a three-stage test for new duty situations: foreseeability of damage, proximity of relationship, and whether it is fair, just and reasonable to impose a duty.
+CASE: Caparo Industries v Dickman (1990) :: Facts: Caparo bought shares in a company and later took it over, relying on audited accounts that showed a profit when there was a loss. It sued the auditors. || Issue: Did the auditors owe a duty of care to investors? || Held: No. The House of Lords set a three-stage test for new duty situations: foreseeability of damage, proximity of relationship, and whether it is fair, just and reasonable to impose a duty. The auditors' duty was owed to the shareholders as a body for governing the company, not to investors. || Significance: The standard test for a duty of care.
 
 ## 7.3 Standard of care and breach
 The standard is that of the reasonable man: "Negligence is the omission to do something which a reasonable man would do, or doing something which a prudent and reasonable man would not do" (**Blyth v Birmingham Waterworks Co, 1856**).
@@ -636,32 +636,32 @@ Where the plaintiff's own lack of care contributes to his harm.
 - England: Law Reform (Contributory Negligence) Act, 1945 provides for **apportionment**: damages reduced to the extent the court thinks just.
 - India has no general statute, but courts apply apportionment as a rule of justice, equity and good conscience.
 
-CASE: Municipal Corporation of Greater Bombay v Laxman Iyer (2003) :: The Supreme Court explained that contributory negligence means failure by a person to use reasonable care for his own safety; where both parties are negligent, damages are apportioned according to the degree of fault.
+CASE: Municipal Corporation of Greater Bombay v Laxman Iyer (2003) :: Facts: A claim arising from a road accident raised the question of how far the injured person's own carelessness should reduce the damages. || Issue: What is contributory negligence, and how is it applied? || Held: Contributory negligence means failure by a person to use reasonable care for his own safety; where both parties are negligent, damages are apportioned according to the degree of fault. || Significance: Restates contributory negligence in India.
 
 ## 7.5 Res ipsa loquitur
 "The thing speaks for itself." Where the cause of the accident is unknown, the plaintiff may raise an inference of negligence if: (1) the thing causing harm was under the management and control of the defendant; (2) the accident is such as in the ordinary course does not happen if proper care is used; (3) the cause is not known.
 
-CASE: Scott v London and St Katherine Docks Co (1865) :: Bags of sugar fell from a crane onto a customs officer. Erle CJ laid down the doctrine: where the thing is under the defendant's management and the accident is one that does not ordinarily happen with care, it is reasonable evidence of negligence in the absence of explanation.
+CASE: Scott v London and St Katherine Docks Co (1865) :: Facts: A customs officer passing a warehouse was injured when bags of sugar fell on him from a crane. He could not show how it happened. || Issue: Could negligence be inferred? || Held: Yes. Erle CJ laid down that where the thing is under the defendant's management and the accident is one that does not ordinarily happen if care is used, it is reasonable evidence of negligence in the absence of explanation. || Significance: The classic statement of res ipsa loquitur.
 
-CASE: Municipal Corporation of Delhi v Subhagwanti (1966) :: The Chandni Chowk clock tower collapsed, killing several people. The Supreme Court applied res ipsa loquitur: the tower was under the Corporation's control and such collapse does not happen without negligence in maintenance.
+CASE: Municipal Corporation of Delhi v Subhagwanti (1966) :: Facts: The clock tower at Chandni Chowk, Delhi, owned by the Corporation and about eighty years old, suddenly collapsed, killing several people. Their families sued. || Issue: Was the Corporation liable without direct proof of negligence? || Held: Yes. The Supreme Court applied res ipsa loquitur: the tower was under the Corporation's control and such a collapse does not happen without negligence in maintenance. || Significance: Applies res ipsa loquitur in India.
 
 - The effect is to shift the evidential burden to the defendant to explain the accident consistently with no negligence.
 
 ## 7.6 Professional negligence, especially under consumer law
 ### Medical negligence
-CASE: Jacob Mathew v State of Punjab (2005) :: A patient died when an oxygen cylinder was found empty. The Supreme Court adopted the **Bolam test** (Bolam v Friern Hospital Management Committee, 1957): a doctor is not negligent if he acts in accordance with a practice accepted as proper by a responsible body of medical opinion. For criminal liability, negligence must be gross or reckless. It also laid down guidelines that a private complaint against a doctor should be supported by credible medical opinion.
+CASE: Jacob Mathew v State of Punjab (2005) :: Facts: A patient in a Ludhiana hospital had difficulty breathing. The oxygen cylinder brought to him was found empty, and he died. The doctors were prosecuted under s.304A IPC (causing death by negligence). || Issue: What standard of negligence applies to doctors, especially for criminal liability? || Held: The Court adopted the Bolam test: a doctor is not negligent if he acts in accordance with a practice accepted as proper by a responsible body of medical opinion. For criminal liability, negligence must be gross or reckless. A private complaint against a doctor should be supported by credible medical opinion. The prosecution was quashed. || Significance: The leading case on medical negligence.
 
-CASE: Kusum Sharma v Batra Hospital (2010) :: The Court summarised principles of medical negligence: a doctor must exercise reasonable skill; a mere error of judgment or choice of one reasonable course over another is not negligence; doctors must not be harassed by frivolous complaints.
+CASE: Kusum Sharma v Batra Hospital (2010) :: Facts: A patient died after surgery for a tumour at Batra Hospital, Delhi, and his widow claimed that the surgeon had been negligent in choosing that procedure. || Issue: When is a doctor negligent? || Held: The claim failed. The Court summarised the principles: a doctor must exercise reasonable skill; a mere error of judgment or choice of one reasonable course over another is not negligence; doctors must not be harassed by frivolous complaints. || Significance: A summary of medical negligence principles.
 
-CASE: V. Kishan Rao v Nikhil Super Speciality Hospital (2010) :: A patient treated for typhoid when she had malaria died. The Court held that expert evidence is not needed in every case before a consumer forum; where negligence is obvious, res ipsa loquitur may apply.
+CASE: V. Kishan Rao v Nikhil Super Speciality Hospital (2010) :: Facts: A woman was treated for typhoid when she in fact had malaria, and she died. Her husband complained to the consumer forum, which dismissed the complaint for want of expert evidence. || Issue: Is expert evidence always needed to prove medical negligence? || Held: No. Expert evidence is not needed in every case before a consumer forum; where negligence is obvious, res ipsa loquitur may apply. Compensation was awarded. || Significance: Eases proof of obvious medical negligence.
 
 ### Professionals under the Consumer Protection Act
-CASE: Indian Medical Association v V.P. Shantha (1995) :: Medical services rendered for payment (including services paid for through insurance or by an employer) are "services" under consumer law; only services rendered entirely free of charge, or under a contract of personal service, are excluded.
+CASE: Indian Medical Association v V.P. Shantha (1995) :: Facts: Doctors' associations argued that medical services were outside the Consumer Protection Act. || Issue: Are services rendered by doctors and hospitals "services" under consumer law? || Held: Medical services rendered for payment (including services paid for through insurance or by an employer) are "services" under consumer law; only services rendered entirely free of charge, or under a contract of personal service, are excluded. || Significance: Opened consumer forums to medical negligence claims.
 
-CASE: Bar of Indian Lawyers v D.K. Gandhi PS National Institute of Communicable Diseases (2024) :: The Supreme Court held that services of advocates are not within the Consumer Protection Act, 2019, because the advocate-client relationship involves a high degree of direct control by the client and is a contract of personal service, and the profession is sui generis. It also referred the correctness of V.P. Shantha to a larger bench.
+CASE: Bar of Indian Lawyers v D.K. Gandhi PS National Institute of Communicable Diseases (2024) :: Facts: A consumer commission held that a complaint lay against an advocate for deficiency in service. Bar associations challenged the view that advocates are covered by the Consumer Protection Act. || Issue: Are advocates' services within the Consumer Protection Act, 2019? || Held: No. The advocate-client relationship involves a high degree of direct control by the client and is a contract of personal service, and the profession is sui generis. The Court also referred the correctness of V.P. Shantha to a larger bench. || Significance: Advocates are outside consumer law.
 
 ## 7.7 to 7.9 Strict liability: the rule in Rylands v Fletcher
-CASE: Rylands v Fletcher (1868) :: The defendants had a reservoir built on their land by independent contractors, who negligently failed to block old mine shafts. Water flooded the plaintiff's mine. Blackburn J held: a person who for his own purposes brings on his land and collects and keeps there anything likely to do mischief if it escapes must keep it in at his peril; if he does not, he is prima facie answerable for all damage which is the natural consequence of its escape. The House of Lords added that the use of land must be "non-natural".
+CASE: Rylands v Fletcher (1868) :: Facts: The defendants had a reservoir built on their land by independent contractors, who negligently failed to block old mine shafts underneath. When filled, water flooded through the shafts into the plaintiff's mine. || Issue: Was the defendant liable without his own negligence? || Held: Blackburn J held that a person who for his own purposes brings on his land and collects and keeps there anything likely to do mischief if it escapes must keep it in at his peril; if he does not, he is prima facie answerable for all damage that is the natural consequence of its escape. The House of Lords added that the use of land must be "non-natural". || Significance: The rule of strict liability.
 
 Essentials:
 1. A dangerous thing (likely to do mischief if it escapes): water, gas, electricity, explosives, fire, noxious fumes, vibrations.
@@ -678,7 +678,7 @@ Exceptions:
 In **Cambridge Water Co v Eastern Counties Leather (1994)** the House of Lords added a requirement that the type of damage be foreseeable.
 
 ## Absolute liability: the Indian development
-CASE: M.C. Mehta v Union of India (1987) :: Oleum gas leaked from a unit of Shriram Foods and Fertilisers in Delhi in December 1985, affecting many people. The Supreme Court (Bhagwati CJ) held that an enterprise engaged in a hazardous or inherently dangerous industry which poses a potential threat to the health and safety of persons working in the factory and residing in the surrounding areas owes an absolute and non-delegable duty to the community. If harm results, the enterprise is absolutely liable, and none of the exceptions to Rylands v Fletcher apply. The measure of compensation must be correlated to the magnitude and capacity of the enterprise, so that it has a deterrent effect.
+CASE: M.C. Mehta v Union of India (1987) :: Facts: Oleum gas leaked from a unit of Shriram Foods and Fertilisers in Delhi in December 1985, affecting many people, a year after the Bhopal disaster. A public interest petition was already pending about the plant. || Issue: What is the liability of an enterprise carrying on a hazardous industry? || Held: Bhagwati CJ held that an enterprise engaged in a hazardous or inherently dangerous industry owes an absolute and non-delegable duty to the community. If harm results, the enterprise is absolutely liable, and none of the exceptions to Rylands v Fletcher apply. Compensation must be correlated to the magnitude and capacity of the enterprise, so that it deters. || Significance: The rule of absolute liability.
 
 ### Bhopal gas disaster
 - On the night of 2 to 3 December 1984, methyl isocyanate gas leaked from the Union Carbide India Ltd plant in Bhopal, killing thousands and injuring hundreds of thousands.
@@ -690,7 +690,7 @@ CASE: M.C. Mehta v Union of India (1987) :: Oleum gas leaked from a unit of Shri
 - **Machhu dam failure (Morbi, Gujarat, 1979)**: the dam burst after heavy rain, causing massive loss of life; it raised questions of State liability, act of God and design negligence.
 - **Nuclear installations**: the Civil Liability for Nuclear Damage Act, 2010 channelled liability for nuclear incidents to the operator on a no-fault basis, with a cap and a right of recourse against suppliers. It was repealed, together with the Atomic Energy Act, 1962, by the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act, 2025, which keeps strict liability of the operator but replaces the flat cap with a tiered structure and removes the open-ended supplier liability.
 
-CASE: Indian Council for Enviro-Legal Action v Union of India (1996) :: Chemical industries at Bichhri village in Rajasthan polluted groundwater with sludge. The Court applied absolute liability and the "polluter pays" principle, ordering the polluters to pay for remediation.
+CASE: Indian Council for Enviro-Legal Action v Union of India (1996) :: Facts: Chemical industries at Bichhri village in Rajasthan produced H-acid and left toxic sludge that polluted the groundwater and soil, ruining wells and crops. || Issue: What is the liability of the polluting industries? || Held: The Court applied absolute liability and the "polluter pays" principle, ordering the polluters to pay for remediation. || Significance: Applies M.C. Mehta to environmental damage.
 
 | Point | Strict liability (Rylands) | Absolute liability (M.C. Mehta) |
 |---|---|---|
@@ -743,7 +743,7 @@ Nuisance is an unlawful interference with a person's use or enjoyment of land, o
 - A private individual can sue for public nuisance only if he suffers **special damage** beyond that suffered by the public in general.
 - Remedies: suit by the Advocate-General or two or more persons with leave of court under s.91 of the CPC (no special damage needed); magistrate's conditional order to remove a public nuisance under s.152 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (earlier s.133 CrPC).
 
-CASE: Municipal Council, Ratlam v Vardhichand (1980) :: Residents complained of open drains and filth. The magistrate ordered the municipality to construct drains under s.133 CrPC. The Supreme Court upheld the order: a municipality cannot plead lack of funds to escape its statutory duty to remove a public nuisance.
+CASE: Municipal Council, Ratlam v Vardhichand (1980) :: Facts: Residents of a locality in Ratlam complained of open drains and filth. The magistrate ordered the municipality to construct drains under s.133 CrPC. The municipality pleaded lack of funds. || Issue: Can a municipality avoid its statutory duty because of financial difficulty? || Held: No. The Supreme Court upheld the order: a municipality cannot plead lack of funds to escape its statutory duty to remove a public nuisance. || Significance: A landmark on public nuisance and municipal duties.
 
 ### Private nuisance
 An unlawful interference with a person's use or enjoyment of land or some right over it. Kinds:
@@ -756,13 +756,13 @@ An unlawful interference with a person's use or enjoyment of land or some right 
 2. **With use or enjoyment of land or a right over it**.
 3. **Damage**: actual damage, or, in cases of interference with comfort, substantial discomfort.
 
-CASE: St Helen's Smelting Co v Tipping (1865) :: Fumes from a copper smelter damaged trees and shrubs on the plaintiff's estate. Held: nuisance. Where there is material physical damage to property, the character of the locality is irrelevant.
+CASE: St Helen's Smelting Co v Tipping (1865) :: Facts: Fumes from a copper smelter damaged trees and shrubs on the plaintiff's estate in an industrial area. || Issue: Is the character of the locality a defence? || Held: No. It was a nuisance. Where there is material physical damage to property, the character of the locality is irrelevant. || Significance: Distinguishes physical damage from mere discomfort.
 
-CASE: Robinson v Kilvert (1889) :: Heat from the defendant's cellar damaged the plaintiff's unusually sensitive brown paper stored above. Held: no nuisance, because ordinary paper would not have been damaged; a person carrying on an exceptionally delicate trade cannot complain.
+CASE: Robinson v Kilvert (1889) :: Facts: Heat from the defendant's cellar, used for making paper boxes, damaged the plaintiff's unusually sensitive brown paper stored above. || Issue: Was the heat a nuisance? || Held: No. Ordinary paper would not have been damaged; a person carrying on an exceptionally delicate trade cannot complain. || Significance: Hypersensitive uses are not protected.
 
-CASE: Christie v Davey (1893) :: The defendant, annoyed by music lessons next door, banged trays and shouted to disrupt them. Held: nuisance; his malicious intent made the noise unreasonable.
+CASE: Christie v Davey (1893) :: Facts: The defendant, annoyed by music lessons next door, banged trays, whistled and shouted to disrupt them. || Issue: Was the defendant's noise a nuisance? || Held: Yes. His malicious intent made the noise unreasonable, and an injunction was granted. || Significance: Malice can matter in nuisance.
 
-CASE: Sturges v Bridgman (1879) :: A doctor built a consulting room at the end of his garden and then complained of noise from a confectioner's machines which had been used for years. Held: nuisance; it is no defence that the plaintiff came to the nuisance.
+CASE: Sturges v Bridgman (1879) :: Facts: A doctor built a consulting room at the end of his garden, next to a confectioner's premises where noisy machines had been used for many years, and then complained of the noise. || Issue: Is "coming to the nuisance" a defence? || Held: No. It was a nuisance; it is no defence that the plaintiff came to the nuisance. || Significance: Locality and coming to the nuisance.
 
 ## 8.2 Acts which constitute nuisance
 | Nuisance | Illustrations and cases |
@@ -773,11 +773,11 @@ CASE: Sturges v Bridgman (1879) :: A doctor built a consulting room at the end o
 | Noise | Machines, loudspeakers, firecrackers: In re Noise Pollution (2005), Supreme Court guidelines on loudspeakers and firecrackers at night; Noise Pollution (Regulation and Control) Rules, 2000 |
 | Interference with light and air | Building that obstructs ancient lights: Colls v Home and Colonial Stores (1904): actionable only if it leaves the premises with substantially less light than an ordinary person would require; in India an easement of light and air is acquired by 20 years' uninterrupted enjoyment (s.15, Indian Easements Act, 1882) |
 
-CASE: Radhey Shyam v Gur Prasad Sharma (1978) :: Running a flour mill with heavy noise and vibration in a residential locality was held to be a private nuisance, and an injunction was granted.
+CASE: Radhey Shyam v Gur Prasad Sharma (1978) :: Facts: A flour mill was set up in a residential locality, causing heavy noise and vibration. A neighbour sought an injunction. || Issue: Was running the mill a private nuisance? || Held: Yes. It was a private nuisance, and an injunction was granted. || Significance: Applies private nuisance in India.
 
-CASE: Ram Raj Singh v Babulal (1982) :: A brick-grinding machine set up next to a doctor's clinic emitted red brick dust that entered the clinic. Held: a private nuisance even without proof of injury to health; substantial discomfort was enough.
+CASE: Ram Raj Singh v Babulal (1982) :: Facts: A brick-grinding machine set up next to a doctor's clinic emitted red brick dust that entered the clinic and settled on clothes and equipment. || Issue: Was proof of injury to health needed? || Held: No. It was a private nuisance even without proof of injury to health; substantial discomfort was enough. || Significance: Discomfort is enough for nuisance.
 
-CASE: Kuldip Singh v Subhash Chander Jain (2000) :: A neighbour sought an injunction against construction of a bakery oven, fearing future nuisance. The Supreme Court held that a quia timet injunction for an apprehended nuisance requires proof of strong probability that the thing will be a nuisance when in operation.
+CASE: Kuldip Singh v Subhash Chander Jain (2000) :: Facts: A neighbour sought an injunction against the construction of a bakery oven, fearing that it would cause a nuisance once in use. || Issue: When can an injunction be granted against a future nuisance? || Held: A quia timet injunction for an apprehended nuisance requires proof of a strong probability that the thing will be a nuisance when in operation; that was not shown. || Significance: The test for quia timet injunctions.
 
 ### Defences
 - **Prescription**: a right to commit a private nuisance may be acquired by 20 years' continuous enjoyment (Indian Easements Act). There is no prescriptive right to commit a public nuisance.
@@ -824,16 +824,16 @@ MCQ: The magistrate's power to remove a public nuisance is now in || s.133 CrPC 
 | Aggravated | Additional compensation for injury to feelings caused by the manner of the wrong |
 | Exemplary or punitive | To punish and deter. In England, limited to oppressive action by government servants, conduct calculated to make a profit, and where authorised by statute (Rookes v Barnard, 1964) |
 
-CASE: M.C. Mehta v Kamal Nath (2000) :: The Supreme Court held that, although a fine (a criminal penalty) cannot be imposed without a trial, exemplary damages can be awarded against a polluter in addition to the cost of restoring the environment, under the polluter pays principle.
+CASE: M.C. Mehta v Kamal Nath (2000) :: Facts: Following its earlier finding that a motel had interfered with the flow of the river Beas, the Court considered what penalty the motel should pay. || Issue: Can the Court fine a polluter in writ proceedings? || Held: A fine (a criminal penalty) cannot be imposed without a trial, but exemplary damages can be awarded against a polluter in addition to the cost of restoring the environment, under the polluter pays principle. || Significance: Exemplary damages for environmental harm.
 
 Indian courts also award exemplary compensation under public law for custodial violence and illegal detention (Bhim Singh, 1985).
 
 ## 9.3 Remoteness of damage
 ### Directness test
-CASE: Re Polemis and Furness, Withy and Co (1921) :: Stevedores negligently dropped a plank into a ship's hold; it caused a spark that ignited petrol vapour and the ship was destroyed. Held: the defendants were liable for all direct consequences of their negligence, even if unforeseeable.
+CASE: Re Polemis and Furness, Withy and Co (1921) :: Facts: Stevedores negligently dropped a plank into a ship's hold. It caused a spark that ignited petrol vapour, and the ship was destroyed. || Issue: Were the defendants liable for damage that could not be foreseen? || Held: Yes. They were liable for all direct consequences of their negligence, even if unforeseeable. || Significance: The directness test, rejected in The Wagon Mound.
 
 ### Foreseeability test
-CASE: Overseas Tankship (UK) v Morts Dock and Engineering Co, The Wagon Mound (No. 1) (1961) :: Oil negligently spilled from a ship in Sydney harbour spread to a wharf where welding was going on. The oil, which was not thought capable of catching fire on water, ignited and destroyed the wharf. The Privy Council rejected Re Polemis: the defendant is liable only for damage of a kind that was reasonably foreseeable.
+CASE: Overseas Tankship (UK) v Morts Dock and Engineering Co, The Wagon Mound (No. 1) (1961) :: Facts: Oil negligently spilled from a ship in Sydney harbour spread to a wharf where welding was going on. The oil, which was not thought capable of catching fire on water, ignited and destroyed the wharf. || Issue: Is a defendant liable for unforeseeable kinds of damage? || Held: No. The Privy Council rejected Re Polemis: the defendant is liable only for damage of a kind that was reasonably foreseeable. || Significance: The foreseeability test of remoteness in tort.
 
 Refinements:
 - If the type of harm is foreseeable, the exact manner or extent need not be: **Hughes v Lord Advocate (1963)**, where a boy knocked a paraffin lamp into a manhole and it exploded.
@@ -889,9 +889,9 @@ TIP: For remoteness, write Re Polemis (direct consequences) against Wagon Mound 
 
 ## 9.9 Recent judgments (2025–26)
 
-CASE: Shishu Pal v Surjeet (2026) :: Recognising the economic value of a homemaker's work, the Court awarded compensation under a separate head for 'loss of domestic care' (assessed at ₹30,000 a month) in a motor accident claim.
+CASE: Shishu Pal v Surjeet (2026) :: Facts: In a motor accident claim, the question arose how to compensate for the death or injury of a homemaker whose work had no salary. || Issue: How should a homemaker's work be valued? || Held: Recognising the economic value of a homemaker's work, the Court awarded compensation under a separate head for "loss of domestic care", assessed at ₹30,000 a month. || Significance: Values unpaid domestic work.
 
-CASE: New India Assurance Co v Dolly Gandhi (2026) :: Amounts received under a mediclaim policy cannot be deducted from motor accident compensation; they come from a separate contract paid for by the claimant.
+CASE: New India Assurance Co v Dolly Gandhi (2026) :: Facts: In a motor accident claim, the insurer sought to deduct from the compensation the amount the claimant had received under her own mediclaim policy. || Issue: Can mediclaim receipts be deducted from accident compensation? || Held: No. They come from a separate contract paid for by the claimant. || Significance: No deduction for benefits the claimant paid for.
 
 * New MACT head 'loss of domestic care' for homemakers (Shishu Pal, 2026); mediclaim not deductible (Dolly Gandhi, 2026).
 * Damages may be nominal, contemptuous, compensatory, aggravated or exemplary; exemplary damages awarded for pollution (Kamal Nath).
@@ -956,7 +956,7 @@ SEC: s.84, CPA, 2019 :: A product manufacturer is liable in a product liability 
 ## 10.6 Right to common property resources
 Members of the public and communities have rights over common resources: rights of way along pathways (public rights of way, and customary easements under s.18 of the Indian Easements Act, 1882), village grazing lands, tanks and ponds. Courts protect these through the public trust doctrine and Art. 21.
 
-CASE: Jagpal Singh v State of Punjab (2011) :: The Supreme Court directed State governments to remove illegal encroachments on village common lands (gram sabha, gram panchayat, poramboke, shamlat lands) and restore them to the common use of villagers.
+CASE: Jagpal Singh v State of Punjab (2011) :: Facts: Village common land (gram panchayat land) in Punjab had been encroached upon and built over, and the encroachers sought to regularise their possession. || Issue: Can encroachments on village commons be regularised? || Held: No. The Supreme Court directed State governments to remove illegal encroachments on village common lands (gram sabha, gram panchayat, poramboke, shamlat lands) and restore them to the common use of villagers. || Significance: Protects village commons as public trust property.
 
 ## 10.7 The Consumer Protection Act, 2019
 The Act replaced the Consumer Protection Act, 1986 and came into force on 20 July 2020 (most provisions).
@@ -991,23 +991,23 @@ The pecuniary limits were revised by the Consumer Protection (Jurisdiction of th
 - Relief available (s.39): removal of defect, replacement, refund, compensation for loss or injury, punitive damages, discontinuance of unfair practices, withdrawal of hazardous goods, corrective advertisement.
 
 ### Leading consumer cases
-CASE: Lucknow Development Authority v M.K. Gupta (1994) :: Housing construction by a development authority is a "service"; delay in delivery of a flat is deficiency. Compensation may be awarded for harassment and mental agony, and the Court said the public authority should recover the amount from the officers responsible.
+CASE: Lucknow Development Authority v M.K. Gupta (1994) :: Facts: A buyer who had been allotted a flat by the Lucknow Development Authority complained of long delay in completing and delivering it. || Issue: Is housing construction by a development authority a "service" under consumer law? || Held: Yes. Delay in delivery of a flat is deficiency in service. Compensation may be awarded for harassment and mental agony, and the public authority should recover the amount from the officers responsible. || Significance: Public authorities are answerable under consumer law.
 
-CASE: Laxmi Engineering Works v P.S.G. Industrial Institute (1995) :: Whether a purchase is for a "commercial purpose" depends on the facts; a person who buys goods to use himself exclusively to earn his livelihood by self-employment is a consumer.
+CASE: Laxmi Engineering Works v P.S.G. Industrial Institute (1995) :: Facts: A small manufacturer bought a machine that turned out to be defective and complained to the consumer forum. The seller argued it was bought for a commercial purpose. || Issue: When is a purchase for a "commercial purpose"? || Held: It depends on the facts; a person who buys goods to use himself exclusively to earn his livelihood by self-employment is a consumer. || Significance: The self-employment exception (now in the 2019 Act).
 
-CASE: Spring Meadows Hospital v Harjol Ahluwalia (1998) :: A child became permanently brain-damaged after a wrong injection by a nurse. The Court held that both the child and the parents are consumers and awarded compensation to each; the hospital was vicariously liable.
+CASE: Spring Meadows Hospital v Harjol Ahluwalia (1998) :: Facts: A child admitted to a hospital was given a wrong injection by a nurse and became permanently brain-damaged. || Issue: Who is a consumer, and is the hospital liable? || Held: Both the child and the parents are consumers, and compensation was awarded to each; the hospital was vicariously liable for its staff. || Significance: Hospitals answer for the negligence of their staff.
 
-CASE: Dr Balram Prasad v Dr Kunal Saha (2013) :: In a medical negligence claim arising from the death of Dr Kunal Saha's wife, the Supreme Court enhanced compensation to nearly ₹6 crore plus interest, one of the largest awards for medical negligence in India, and apportioned liability among the hospital and doctors.
+CASE: Dr Balram Prasad v Dr Kunal Saha (2013) :: Facts: Dr Kunal Saha's wife, Anuradha, died after wrong treatment of a skin reaction at a Kolkata hospital in 1998. He pursued claims against the hospital and doctors for years. || Issue: How should compensation be assessed? || Held: The Supreme Court enhanced compensation to nearly ₹6 crore plus interest, one of the largest awards for medical negligence in India, and apportioned liability among the hospital and doctors. || Significance: Shows the scale of awards for medical negligence.
 
 TIP: Learn the 2019 Act by structure: definitions (consumer, defect, deficiency, unfair trade practice), the CCPA (new regulator), three-tier commissions with ₹50 lakh and ₹2 crore limits, product liability (ss.82 to 87), mediation, and penalties.
 
 ## 10.8 Recent judgments (2025–26)
 
-CASE: Canara Bank v Kavita Chowdhary (2026) :: A collecting bank's delay in presenting a cheque for clearance is a deficiency in service under the Consumer Protection Act.
+CASE: Canara Bank v Kavita Chowdhary (2026) :: Facts: A customer complained that her bank had delayed presenting a cheque for clearance. || Issue: Is such delay a deficiency in service? || Held: Yes. A collecting bank's delay in presenting a cheque for clearance is a deficiency in service under the Consumer Protection Act. || Significance: Applies consumer law to banking services.
 
-CASE: T.K.A. Padmanabhan v Union of India (2026) :: An arbitration clause in a contract does not oust the jurisdiction of consumer commissions; the consumer remedy is an additional remedy.
+CASE: T.K.A. Padmanabhan v Union of India (2026) :: Facts: A consumer complaint was resisted on the ground that the contract contained an arbitration clause. || Issue: Does an arbitration clause bar a consumer complaint? || Held: No. An arbitration clause does not oust the jurisdiction of consumer commissions; the consumer remedy is an additional remedy. || Significance: Follows the settled view that consumer disputes are not compelled to arbitration.
 
-CASE: Habib Alladin v State (2026) :: Landowners who enter into a joint development agreement with a builder are not 'consumers' of the builder.
+CASE: Habib Alladin v State (2026) :: Facts: Landowners who had entered into a joint development agreement with a builder filed a consumer complaint against the builder. || Issue: Are such landowners "consumers" of the builder? || Held: No. Landowners who enter into a joint development agreement with a builder are not consumers of the builder. || Significance: Limits who can use consumer forums in real estate.
 
 * Bank delay is deficiency in service (Canara Bank, 2026); arbitration clause does not bar consumer forum (Padmanabhan, 2026).
 * Manufacturers owe a duty to consumers (Donoghue); s.16 SGA states caveat emptor with exceptions.

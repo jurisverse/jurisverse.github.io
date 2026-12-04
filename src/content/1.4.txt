@@ -55,7 +55,7 @@ SEC: s.1, BNS :: (1) This Act may be called the Bharatiya Nyaya Sanhita, 2023. (
 - **Intra-territorial jurisdiction**: every person, citizen or foreigner, for offences within India. Exceptions: the President and Governors (Art. 361), foreign sovereigns, ambassadors and diplomats, alien enemies in war, and foreign armed forces and warships with permission.
 - **Extra-territorial jurisdiction**: Indian citizens anywhere; persons on Indian ships or aircraft; and offences targeting computer resources in India.
 
-CASE: Mobarik Ali Ahmed v State of Bombay (1957) :: A Pakistani national in Karachi made false representations to a firm in Bombay by letters, telegrams and phone calls and obtained money. He was held liable for cheating under the IPC though he was physically outside India, because the offence was committed in Bombay where the representations were received and acted upon.
+CASE: Mobarik Ali Ahmed v State of Bombay (1957) :: Facts: A Pakistani national, while in Karachi, made false representations by letters, telegrams and telephone calls to a firm in Bombay and induced it to part with money for a supply of rice that never came. He was later arrested in India and tried for cheating. || Issue: Can a foreigner who was outside India when he acted be tried for an offence committed in India? || Held: Yes. The offence of cheating was committed in Bombay, where the representations were received and acted upon, so he was liable under the IPC though he was physically outside India. || Significance: Territorial jurisdiction depends on where the offence takes effect (now s.1(2) BNS).
 
 ## 1.6 Salient features of the BNS
 - **Structure**: 358 sections in 20 chapters (the IPC had 511 sections in 23 chapters).
@@ -106,9 +106,9 @@ MCQ: Mobarik Ali Ahmed is a leading case on || mens rea | *jurisdiction over a f
 ### Corporate criminal liability
 Earlier courts held that a company could not be prosecuted for offences carrying mandatory imprisonment, because it cannot be imprisoned.
 
-CASE: Standard Chartered Bank v Directorate of Enforcement (2005) :: A Constitution Bench held that a company can be prosecuted and convicted for an offence carrying mandatory imprisonment and fine; the court will impose the fine on the company. It cannot escape liability merely because imprisonment cannot be imposed.
+CASE: Standard Chartered Bank v Directorate of Enforcement (2005) :: Facts: A bank was prosecuted under the Foreign Exchange Regulation Act for an offence punishable with mandatory imprisonment and fine. It argued that since a company cannot be imprisoned, it could not be prosecuted for such an offence. || Issue: Can a company be prosecuted for an offence carrying mandatory imprisonment? || Held: Yes. A Constitution Bench held that a company can be prosecuted and convicted, and the court will impose the fine on it; it cannot escape liability merely because imprisonment cannot be imposed. || Significance: Corporate criminal liability.
 
-CASE: Iridium India Telecom Ltd v Motorola Inc (2011) :: A company can be held liable for offences requiring mens rea (here cheating). The mens rea of the persons who are its "directing mind and will" (alter ego) is attributed to the company.
+CASE: Iridium India Telecom Ltd v Motorola Inc (2011) :: Facts: Iridium India invested in a satellite telephone project on the basis of a private placement memorandum issued by Motorola, which it alleged was deliberately misleading. It filed a complaint of cheating, which the High Court quashed on the ground that a company cannot have mens rea. || Issue: Can a company be liable for an offence requiring mens rea? || Held: Yes. The mens rea of the persons who are its "directing mind and will" (alter ego) is attributed to the company; the complaint was restored. || Significance: Applies the alter ego doctrine in India.
 
 - But directors are not automatically vicariously liable for a company's offence under the general penal law, unless the statute so provides (Sunil Bharti Mittal v CBI, 2015).
 
@@ -126,11 +126,11 @@ CASE: Iridium India Telecom Ltd v Motorola Inc (2011) :: A company can be held l
 | Dishonestly | Intention to cause wrongful gain or wrongful loss | Theft (s.303), cheating (s.318) |
 | Fraudulently | Intention to defraud | Forgery (s.336) |
 
-CASE: Nathulal v State of Madhya Pradesh (1966) :: A food-grain dealer stored grain beyond the licensed quantity while his licence application was pending, honestly believing he would get it. The Supreme Court held that mens rea is an essential ingredient of a criminal offence unless the statute expressly or by necessary implication excludes it. He was acquitted.
+CASE: Nathulal v State of Madhya Pradesh (1966) :: Facts: A food-grain dealer stored grain beyond the licensed quantity while his application for a licence was pending, honestly believing that he would get it. He was prosecuted under the Essential Commodities Act. || Issue: Is mens rea required for this statutory offence? || Held: Yes. Mens rea is an essential ingredient of a criminal offence unless the statute expressly or by necessary implication excludes it. He had no guilty mind and was acquitted. || Significance: The presumption of mens rea in Indian statutory offences.
 
-CASE: R v Prince (1875) :: Prince took a girl under sixteen out of her father's custody, honestly and reasonably believing she was eighteen. He was convicted, because the statute was read as not requiring knowledge of her age; the act of taking a girl from her father was itself wrong. Compare R v Tolson (1889), where a woman who remarried believing on reasonable grounds that her husband was dead was acquitted of bigamy: an honest and reasonable mistake of fact negatived mens rea.
+CASE: R v Prince (1875) :: Facts: Prince took Annie Phillips, a girl under sixteen, out of her father's custody. She looked older and had told him she was eighteen, and he honestly and reasonably believed it. || Issue: Was his honest mistake about her age a defence? || Held: No. He was convicted, because the statute was read as not requiring knowledge of her age; the act of taking a girl from her father was itself wrong. Compare R v Tolson (1889), where a woman who remarried believing on reasonable grounds that her husband was dead was acquitted of bigamy. || Significance: Shows strict liability as to one element of an offence.
 
-CASE: Sherras v De Rutzen (1895) :: Wright J held that there is a presumption that mens rea is an essential ingredient of every offence; it may be displaced by the words of the statute or its subject-matter.
+CASE: Sherras v De Rutzen (1895) :: Facts: A publican served liquor to a police constable on duty. The constable had removed his armlet, which showed that he was on duty, and the publican reasonably believed he was off duty. The statute did not use the word "knowingly". || Issue: Was the publican guilty without knowledge? || Held: No. Wright J held that there is a presumption that mens rea is an essential ingredient of every offence; it may be displaced by the words of the statute or its subject-matter, which was not so here. || Significance: The classic statement of the presumption of mens rea.
 
 ## 2.4 Strict liability in socio-economic offences
 In public welfare and socio-economic legislation (food adulteration, foreign exchange, customs, environmental protection, drugs), statutes often dispense with mens rea, because:
@@ -139,7 +139,7 @@ In public welfare and socio-economic legislation (food adulteration, foreign exc
 - penalties are usually moderate;
 - businesses can be expected to take care.
 
-CASE: State of Maharashtra v Mayer Hans George (1965) :: A German smuggler passing through Bombay on a flight from Zurich to Manila carried gold in breach of an RBI notification published only days earlier, of which he claimed ignorance. The Supreme Court (majority) convicted him under the Foreign Exchange Regulation Act and the Sea Customs Act. Mens rea was excluded by necessary implication, given the object of the statute; ignorance of the notification was no defence. Subba Rao J dissented, holding mens rea should not be excluded.
+CASE: State of Maharashtra v Mayer Hans George (1965) :: Facts: A German, flying from Zurich to Manila, carried gold concealed on him while passing through Bombay in transit, in breach of an RBI notification published only days earlier, of which he claimed ignorance. || Issue: Was mens rea required, and was ignorance of the notification a defence? || Held: The Supreme Court (majority) convicted him under the Foreign Exchange Regulation Act and the Sea Customs Act. Mens rea was excluded by necessary implication, given the object of the statute; ignorance of the notification was no defence. Subba Rao J dissented. || Significance: The leading case on exclusion of mens rea.
 
 The **Santhanam Committee (1964)** and the **Law Commission's 47th Report (1972)** recommended stricter liability for socio-economic offences. Such offences often place a reverse burden on the accused, for example presumptions under the NDPS Act (ss.35, 54).
 
@@ -183,11 +183,11 @@ SEC: s.3(5), BNS :: When a criminal act is done by several persons in furtheranc
 - It is a rule of evidence and liability, not a separate offence; it must be read with a substantive offence.
 - Elements: (1) a criminal act; (2) done by several persons; (3) in furtherance of the common intention of all; (4) participation by each accused in some form.
 
-CASE: Barendra Kumar Ghosh v King-Emperor (1925) :: In the Shankaritola post office robbery, several men attacked the postmaster; one fired and killed him. Barendra stood outside the door. The Privy Council held him liable for murder: "they also serve who only stand and wait". Participation need not be in the actual killing.
+CASE: Barendra Kumar Ghosh v King-Emperor (1925) :: Facts: In the Shankaritola post office robbery in Calcutta, several men attacked the postmaster, and one fired and killed him. Barendra stood outside the door, armed with a pistol. || Issue: Was he liable for murder though he did not fire the shot? || Held: Yes. The Privy Council held him liable for murder under s.34: "they also serve who only stand and wait". Participation need not be in the actual killing. || Significance: The leading early case on common intention.
 
-CASE: Mahbub Shah v Emperor (1945) :: The Privy Council held that common intention implies a pre-arranged plan and a prior meeting of minds; it is different from similar intention. Mahbub Shah was acquitted of murder because the fatal shot was fired by another person on the spur of the moment, not shown to be in furtherance of a pre-arranged plan.
+CASE: Mahbub Shah v Emperor (1945) :: Facts: During a quarrel over cutting reeds, Mahbub Shah and Wali Shah came to the help of a relative. Wali Shah fired and killed a man; Mahbub Shah also fired, but his shots did not kill. || Issue: Was Mahbub Shah liable for murder by common intention? || Held: No. Common intention implies a pre-arranged plan and a prior meeting of minds; it is different from similar intention. The fatal shot was fired on the spur of the moment, not shown to be in furtherance of a pre-arranged plan, and his conviction for murder was set aside. || Significance: Distinguishes common from similar intention.
 
-CASE: Pandurang v State of Hyderabad (1955) :: The Supreme Court held that common intention may develop on the spot, but there must be a prior meeting of minds; several persons acting with the same or similar intention independently are not liable under this rule.
+CASE: Pandurang v State of Hyderabad (1955) :: Facts: Several persons attacked and killed a man; the question was whether all were liable for murder by common intention. || Issue: When is common intention established? || Held: Common intention may develop on the spot, but there must be a prior meeting of minds; several persons acting with the same or similar intention independently are not liable under s.34. || Significance: Follows Mahbub Shah.
 
 ## 3.3 Abetment: ss.45 to 60 BNS (ss.107 to 120 IPC)
 SEC: s.45, BNS :: A person abets the doing of a thing who (a) instigates any person to do that thing; or (b) engages with one or more other persons in any conspiracy for the doing of that thing, if an act or illegal omission takes place in pursuance of that conspiracy; or (c) intentionally aids, by any act or illegal omission, the doing of that thing.
@@ -197,7 +197,7 @@ Three forms:
 2. **Conspiracy**: agreement plus an act in pursuance.
 3. **Intentional aiding**: facilitating the commission of the act.
 
-CASE: Ramesh Kumar v State of Chhattisgarh (2001) :: Words uttered in a fit of anger or emotion, without intending the consequences, do not amount to instigation. Instigation requires goading or urging forward with intent.
+CASE: Ramesh Kumar v State of Chhattisgarh (2001) :: Facts: A woman committed suicide after a quarrel in which her husband allegedly said hurtful words to her. He was convicted of abetment of suicide. || Issue: Do words spoken in anger amount to instigation? || Held: No. Words uttered in a fit of anger or emotion, without intending the consequences, do not amount to instigation; instigation requires goading or urging forward with intent. He was acquitted. || Significance: A leading case on abetment of suicide (now s.108 BNS).
 
 ### 3.3.2 Mere abetment is punishable
 - Abetment is punishable even if the act abetted is not committed, or the person abetted is not capable of committing it (s.46, Explanations).
@@ -218,7 +218,7 @@ SEC: s.190, BNS :: If an offence is committed by any member of an unlawful assem
 | Participation | Active participation required | Mere membership of the unlawful assembly suffices |
 | Nature | Rule of liability, not an offence | Creates a specific offence by membership |
 
-CASE: Masalti v State of Uttar Pradesh (1965) :: Where a large crowd commits an offence, every member who shares the common object is guilty, even without an overt act. But courts must be cautious and may require consistent testimony of at least two or more witnesses to convict members of a large mob.
+CASE: Masalti v State of Uttar Pradesh (1965) :: Facts: A large armed mob attacked a family in a village in Uttar Pradesh and killed several people. Many members of the mob were convicted on the evidence of eyewitnesses. || Issue: How is liability of members of an unlawful assembly to be proved? || Held: Where a large crowd commits an offence, every member who shares the common object is guilty, even without an overt act. But courts must be cautious and may require consistent testimony of at least two or more witnesses to convict members of a large mob. || Significance: The leading case on s.149 IPC (now s.190 BNS).
 
 ## 3.5 Organised crime: s.111 BNS (new)
 SEC: s.111(1), BNS :: Any continuing unlawful activity including kidnapping, robbery, vehicle theft, extortion, land grabbing, contract killing, economic offence, cyber-crimes, trafficking in persons, drugs, weapons or illicit goods or services, human trafficking for prostitution or ransom, by any person or a group of persons acting in concert, singly or jointly, either as a member of an organised crime syndicate or on behalf of such syndicate, by use of violence, threat of violence, intimidation, coercion, or by any other unlawful means to obtain direct or indirect material benefit including a financial benefit, constitutes organised crime.
@@ -232,11 +232,11 @@ SEC: s.61(1), BNS :: When two or more persons agree with the common object to do
 - The essence is the agreement. For conspiracy to commit an offence, no overt act is needed; for other illegal acts, an overt act is required.
 - Punishment (s.61(2)): for conspiracy to commit an offence punishable with death, life imprisonment or rigorous imprisonment of two years or more, as if the conspirator abetted the offence; in other cases, up to six months, fine or both.
 
-CASE: Topandas v State of Bombay (1955) :: Two or more persons are needed for a conspiracy. Where four persons were charged and three were acquitted, the fourth could not be convicted of conspiracy with them alone.
+CASE: Topandas v State of Bombay (1955) :: Facts: Four persons were charged with conspiracy to use forged documents. Three were acquitted. || Issue: Could the fourth be convicted of conspiracy alone? || Held: No. Two or more persons are needed for a conspiracy, so the fourth could not be convicted of conspiracy with the three who were acquitted. || Significance: One person alone cannot conspire.
 
-CASE: Kehar Singh v State (Delhi Administration) (1988) :: In the Indira Gandhi assassination case, the Court held that conspiracy is generally proved by circumstantial evidence; the agreement need not be proved by direct evidence, and conspirators need not know all details or all members.
+CASE: Kehar Singh v State (Delhi Administration) (1988) :: Facts: Prime Minister Indira Gandhi was assassinated in 1984 by two of her security guards. Kehar Singh, a relative of one of them, was convicted of conspiracy on circumstantial evidence. || Issue: How is conspiracy proved? || Held: Conspiracy is generally proved by circumstantial evidence; the agreement need not be proved by direct evidence, and conspirators need not know all details or all members. || Significance: A leading case on proof of conspiracy.
 
-CASE: State (NCT of Delhi) v Navjot Sandhu (2005) :: In the Parliament attack case, the Court explained that conspiracy can be inferred from circumstances and conduct, but suspicion is not enough; the circumstances must point unerringly to an agreement.
+CASE: State (NCT of Delhi) v Navjot Sandhu (2005) :: Facts: Armed terrorists attacked Parliament House in December 2001. Several persons were tried for conspiracy; one was acquitted and others convicted. || Issue: What evidence is enough to prove conspiracy? || Held: Conspiracy can be inferred from circumstances and conduct, but suspicion is not enough; the circumstances must point unerringly to an agreement. || Significance: Applies the strict standard for circumstantial proof of conspiracy.
 
 | Point | Abetment by conspiracy (s.45(b)) | Criminal conspiracy (s.61) |
 |---|---|---|
@@ -261,7 +261,7 @@ Cyber offences are crimes in which a computer, network or electronic device is t
 | Online fraud and cyber-crime by syndicates | s.318 BNS (cheating); s.111 BNS (organised crime includes cyber-crimes) |
 | Electronic records as documents | "Document" includes electronic and digital records (s.2(8) BNS), so forgery provisions apply |
 
-CASE: Shreya Singhal v Union of India (2015) :: Section 66A of the IT Act, which punished sending "grossly offensive" or "menacing" messages through a computer, was struck down as vague and violating Art. 19(1)(a).
+CASE: Shreya Singhal v Union of India (2015) :: Facts: Two young women in Palghar were arrested under s.66A of the IT Act for a Facebook post. Petitions challenged s.66A. || Issue: Was s.66A, which punished sending "grossly offensive" or "menacing" messages through a computer, valid? || Held: No. It was struck down as vague and violating Article 19(1)(a). || Significance: Persons can no longer be prosecuted under s.66A.
 
 TIP: Examiners frequently ask for the difference between common intention and common object. Use the table above and cite Mahbub Shah for prior meeting of minds and Masalti for liability of mob members.
 
@@ -336,15 +336,15 @@ SEC: s.62, BNS (s.511 IPC) :: Whoever attempts to commit an offence punishable b
 | Impossibility test | Attempt is punishable even if the offence was impossible to complete (illustrations to s.62: picking an empty pocket) |
 | Social danger test | The seriousness of the harm and apprehension caused |
 
-CASE: Abhayanand Mishra v State of Bihar (1961) :: The accused applied to Patna University for permission to sit for the MA exam as a private candidate, supported by forged certificates of being a graduate and a headmaster. Admit card was issued but the fraud was discovered. The Supreme Court held this was an attempt to cheat, not mere preparation. Preparation was complete when he prepared the application; the attempt began when he sent it to the University. An attempt need not be the penultimate act; it is an act done towards the commission after preparation, during the course of committing the offence.
+CASE: Abhayanand Mishra v State of Bihar (1961) :: Facts: The accused applied to Patna University for permission to sit for the MA exam as a private candidate, supported by forged certificates of being a graduate and a headmaster. An admit card was issued, but the fraud was discovered before the exam. || Issue: Was this an attempt to cheat or only preparation? || Held: It was an attempt. Preparation was complete when he prepared the application; the attempt began when he sent it to the University. An attempt need not be the penultimate act; it is an act done towards the commission after preparation, during the course of committing the offence. || Significance: The leading Supreme Court case on attempt.
 
-CASE: Malkiat Singh v State of Punjab (1969) :: A truck carrying 75 bags of paddy from Malerkotla to Delhi without a permit was stopped at the Samalkha barrier, about 32 miles from Delhi, while still well inside Punjab (the boundary was at about the 18th mile). The Supreme Court acquitted the driver and cleaner of attempting to export paddy: the acts were only preparation, because the paddy had not crossed the border and they could still have changed their minds before reaching it (locus poenitentiae). Decided on 8 November 1968; reported at (1969) 1 SCC 157 and AIR 1970 SC 713.
+CASE: Malkiat Singh v State of Punjab (1969) :: Facts: A truck carrying 75 bags of paddy from Malerkotla to Delhi without a permit was stopped at the Samalkha barrier, about 32 miles from Delhi, while still well inside Punjab (the boundary was at about the 18th mile). The driver and cleaner were convicted of attempting to export paddy. || Issue: Was this an attempt or only preparation? || Held: Only preparation. The paddy had not crossed the border and they could still have changed their minds before reaching it (locus poenitentiae). They were acquitted. || Significance: Decided on 8 November 1968; reported at (1969) 1 SCC 157 and AIR 1970 SC 713. Contrast Mohd. Yakub.
 
-CASE: State of Maharashtra v Mohd. Yakub (1980) :: The accused brought silver bars in a truck to a lonely spot near the sea coast at night, waiting for a launch, and the sound of a boat's engine was heard. Held: attempt to export silver illegally, not preparation. Sarkaria J said an attempt begins where preparation ends, and is a direct movement towards commission; it need not be the last act.
+CASE: State of Maharashtra v Mohd. Yakub (1980) :: Facts: The accused brought silver bars in a truck at night to a lonely spot near the sea coast, waiting for a launch, and the sound of a boat's engine was heard when customs officers intercepted them. || Issue: Was this an attempt to export silver illegally, or only preparation? || Held: It was an attempt. Sarkaria J said an attempt begins where preparation ends, and is a direct movement towards commission; it need not be the last act. || Significance: Contrast Malkiat Singh.
 
-CASE: Aman Kumar v State of Haryana (2004) :: The Court distinguished attempt to rape from indecent assault: to constitute attempt, the accused must have gone beyond preparation with determination to commit the offence at all events, notwithstanding resistance.
+CASE: Aman Kumar v State of Haryana (2004) :: Facts: The accused was convicted of attempt to rape. The evidence showed that he had assaulted the woman but had not gone further. || Issue: When does an assault become an attempt to rape? || Held: To constitute attempt, the accused must have gone beyond preparation with determination to commit the offence at all events, notwithstanding resistance; otherwise the act may be only indecent assault. || Significance: Distinguishes attempt to rape from outraging modesty.
 
-CASE: R v Taylor (1859) :: An accused who lit a match intending to set fire to a haystack, but blew it out when he saw he was observed, was held guilty only of preparation in England; the test of locus poenitentiae applied.
+CASE: R v Taylor (1859) :: Facts: The accused lit a match intending to set fire to a haystack, but blew it out when he saw he was being watched. || Issue: Was this an attempt to commit arson? || Held: No; in England it was held to be only preparation, since he could still withdraw (locus poenitentiae). || Significance: A classic illustration of the locus poenitentiae test.
 
 ### 4.3.1 When attempt is punishable: specific BNS provisions
 Several attempts are made separate offences with their own punishments, so s.62 does not apply to them:
@@ -359,7 +359,7 @@ Several attempts are made separate offences with their own punishments, so s.62 
 | Attempt in offences against the State, such as assaulting the President with intent | s.151 (s.124) |
 In other offences, s.62 is the general provision.
 
-CASE: Om Prakash v State of Punjab (1961) :: A husband deprived his wife of food intending to starve her to death; she escaped. He was convicted of attempt to murder. A person commits an attempt when he does an act towards the commission of the offence with intent, even if it is not the last act needed.
+CASE: Om Prakash v State of Punjab (1961) :: Facts: A husband deprived his wife of food for a long time, intending to starve her to death. She escaped from the house and survived. || Issue: Was this attempt to murder? || Held: Yes. A person commits an attempt when he does an act towards the commission of the offence with intent, even if it is not the last act needed. || Significance: Attempt need not be the penultimate act.
 
 TIP: Every "stages of crime" answer should: (1) list the four stages; (2) explain why intention and preparation are generally not punished; (3) give the exceptions (s.149, s.310(4), counterfeiting, terrorist act preparatory acts); (4) give the tests for attempt with Abhayanand Mishra and Mohd. Yakub.
 
@@ -411,11 +411,11 @@ The section is based on the **McNaghten Rules (1843)**. Daniel McNaghten, under 
 - **Medical insanity**: any mental illness recognised by psychiatry.
 - **Legal insanity**: only that unsoundness which destroys the cognitive faculty (knowledge of the nature of the act, or of its wrongness or illegality) at the time of the act. Emotional imbalance, uncontrollable impulse, or loss of self-control alone is not enough.
 
-CASE: Dahyabhai Chhaganbhai Thakker v State of Gujarat (1964) :: The Supreme Court held that the accused must prove legal insanity at the time of the offence on a preponderance of probabilities. Even if he fails to prove it fully, if the evidence raises a reasonable doubt about mens rea, he is entitled to acquittal, because the general burden of proving mens rea stays on the prosecution.
+CASE: Dahyabhai Chhaganbhai Thakker v State of Gujarat (1964) :: Facts: The accused killed his wife by stabbing her many times. He pleaded insanity. || Issue: Who must prove insanity, and to what standard? || Held: The accused must prove legal insanity at the time of the offence on a preponderance of probabilities. Even if he fails to prove it fully, if the evidence raises a reasonable doubt about mens rea, he is entitled to acquittal, because the general burden of proving mens rea stays on the prosecution. On the facts, his conviction was upheld. || Significance: The leading case on the burden of proving insanity.
 
-CASE: Surendra Mishra v State of Jharkhand (2011) :: Every person suffering from a mental disease is not exempted. The accused must prove legal insanity, not merely medical insanity, at the time of the act; abnormal behaviour or treatment for mental illness is not enough.
+CASE: Surendra Mishra v State of Jharkhand (2011) :: Facts: The accused shot and killed a man and pleaded that he was mentally ill, pointing to earlier treatment. || Issue: Is a history of mental illness enough for the defence under s.84? || Held: No. Every person suffering from a mental disease is not exempted. The accused must prove legal insanity, not merely medical insanity, at the time of the act; abnormal behaviour or treatment for mental illness is not enough. || Significance: Legal insanity is narrower than medical insanity.
 
-CASE: Ratan Lal v State of Madhya Pradesh (1971) :: The accused set fire to a haystack and, when asked why, said he burnt it; a psychiatrist had found him a lunatic. He was acquitted under s.84, since he was incapable of knowing the nature of the act at the time.
+CASE: Ratan Lal v State of Madhya Pradesh (1971) :: Facts: The accused set fire to a heap of grass belonging to another. When asked why, he simply said he had burnt it. A psychiatrist had found him a lunatic. || Issue: Was he protected by s.84? || Held: Yes. He was acquitted, since he was incapable of knowing the nature of the act at the time. || Significance: An example of successful insanity defence.
 
 Criticism: the McNaghten test ignores volitional insanity (irresistible impulse). Other tests: the irresistible impulse test, the Durham "product" test (US, 1954), and the diminished responsibility test (UK Homicide Act, 1957).
 
@@ -425,9 +425,9 @@ SEC: s.24, BNS (s.86 IPC) :: In cases where an act is not an offence unless done
 - Only **involuntary** intoxication is a complete defence.
 - Voluntary intoxication: the law presumes the knowledge of a sober man, but not intention. So intention may be negatived by evidence of extreme intoxication.
 
-CASE: Basdev v State of PEPSU (1956) :: A retired army officer, drunk at a wedding, shot a boy who would not move aside. The Court held that voluntary drunkenness is no excuse; he is presumed to have the knowledge of a sober man. Intention may be inferred from the circumstances, and since he was not so drunk as to be incapable of forming intent, he was guilty of murder.
+CASE: Basdev v State of PEPSU (1956) :: Facts: A retired army officer, drunk at a wedding, shot a boy who would not move aside so that he could sit, and the boy died. || Issue: Did voluntary intoxication reduce his liability? || Held: No. Voluntary drunkenness is no excuse; he is presumed to have the knowledge of a sober man. Intention may be inferred from the circumstances, and since he was not so drunk as to be incapable of forming intent, he was guilty of murder. || Significance: The leading Indian case on intoxication (ss.23-24 BNS).
 
-CASE: Director of Public Prosecutions v Beard (1920) :: Drunkenness is a defence only if it renders the accused incapable of forming the specific intent essential to the crime; evidence of drunkenness falling short of this does not rebut the presumption that a man intends the natural consequences of his acts.
+CASE: Director of Public Prosecutions v Beard (1920) :: Facts: While drunk, Beard raped a young girl and put his hand over her mouth to stop her screaming, suffocating her. He was charged with murder. || Issue: When is drunkenness a defence? || Held: Drunkenness is a defence only if it renders the accused incapable of forming the specific intent essential to the crime; evidence of drunkenness falling short of this does not rebut the presumption that a man intends the natural consequences of his acts. || Significance: The English rule on intoxication.
 
 ## 5.3 Private defence: ss.34 to 44 BNS (ss.96 to 106 IPC)
 SEC: s.34, BNS (s.96 IPC) :: Nothing is an offence which is done in the exercise of the right of private defence.
@@ -445,24 +445,24 @@ SEC: s.41, BNS (s.103 IPC) :: The right of private defence of property extends t
 - In other cases, the right extends only to causing harm other than death (ss.39, 42).
 - s.44: in defending against a deadly assault, the defender may run the risk of harming an innocent person, if there is no other way.
 
-CASE: Darshan Singh v State of Punjab (2010) :: The Supreme Court laid down principles: self-preservation is a basic instinct; the right is available when there is reasonable apprehension; a person under threat cannot be expected to weigh with "golden scales" the precise force needed; the accused need not prove the right beyond reasonable doubt; and the right is not available to an aggressor.
+CASE: Darshan Singh v State of Punjab (2010) :: Facts: In a dispute over land, the accused's side was attacked, and the accused fired shots in defence. He claimed the right of private defence. || Issue: What are the principles of private defence? || Held: Self-preservation is a basic instinct; the right is available when there is reasonable apprehension; a person under threat cannot be expected to weigh with "golden scales" the precise force needed; the accused need not prove the right beyond reasonable doubt; and the right is not available to an aggressor. He was acquitted. || Significance: A summary of the law of private defence.
 
-CASE: Deo Narain v State of Uttar Pradesh (1973) :: The right of private defence arises as soon as a reasonable apprehension of danger arises; one need not wait to be actually injured first.
+CASE: Deo Narain v State of Uttar Pradesh (1973) :: Facts: In a fight over land, the accused struck a blow after his side was attacked. He claimed private defence. || Issue: When does the right of private defence arise? || Held: It arises as soon as a reasonable apprehension of danger arises; one need not wait to be actually injured first. || Significance: Private defence is preventive.
 
 ## 5.4 Necessity
 SEC: s.19, BNS (s.81 IPC) :: Nothing is an offence merely by reason of its being done with the knowledge that it is likely to cause harm, if it be done without any criminal intention to cause harm, and in good faith for the purpose of preventing or avoiding other harm to person or property.
 Illustration: a captain who, to avoid a collision with a crowded boat, steers into a smaller boat with fewer people, acting in good faith, commits no offence.
 
-CASE: R v Dudley and Stephens (1884) :: Shipwrecked sailors killed and ate the cabin boy to survive. Held: necessity is no defence to murder; one cannot take an innocent life to save one's own. Their death sentences were commuted.
+CASE: R v Dudley and Stephens (1884) :: Facts: After their yacht, the Mignonette, sank, three men and a cabin boy were adrift in a lifeboat for many days without food. Dudley and Stephens killed the weak cabin boy and ate him to survive; they were rescued days later. || Issue: Is necessity a defence to murder? || Held: No. One cannot take an innocent life to save one's own. Their death sentences were commuted. || Significance: The leading case on necessity and murder.
 
 ## 5.5 Mistake of fact
 SEC: s.14, BNS (s.76 IPC) :: Nothing is an offence which is done by a person who is, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith believes himself to be, bound by law to do it.
 SEC: s.17, BNS (s.79 IPC) :: Nothing is an offence which is done by any person who is justified by law, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith believes himself to be justified by law, in doing it.
 - The mistake must be of fact, not of law (*ignorantia juris non excusat*); it must be in good faith, meaning with due care and attention (s.2(11)).
 
-CASE: Chirangi v State of Nagpur (1952) :: Under a temporary delusion, the accused killed his son with an axe, believing he was attacking a tiger. He was acquitted under s.79 IPC (now s.17 BNS), as he acted under a mistake of fact in good faith believing he was justified.
+CASE: Chirangi v State of Nagpur (1952) :: Facts: Under a temporary delusion, the accused killed his son with an axe, believing that he was attacking a tiger. || Issue: Was he protected by the general exceptions? || Held: Yes. He was acquitted under s.79 IPC (now s.17 BNS), as he acted under a mistake of fact in good faith believing he was justified. || Significance: Mistake of fact as a defence.
 
-CASE: R v Tolson (1889) :: An honest and reasonable belief in the death of her husband was a good defence to bigamy.
+CASE: R v Tolson (1889) :: Facts: Mrs Tolson's husband went to America and was reported lost at sea. Believing him dead, she remarried within seven years. He then returned. || Issue: Was her honest belief a defence to bigamy? || Held: Yes. An honest and reasonable belief in the death of her husband was a good defence. || Significance: Contrast R v Prince.
 
 ## Other general exceptions in brief
 | Section (BNS) | IPC | Exception |
@@ -510,17 +510,17 @@ SEC: s.4, BNS (s.53 IPC) :: The punishments to which offenders are liable under 
 Offences punishable with death under the BNS include: murder (s.103); murder by a life convict (s.104); murder by a mob on grounds of race, caste and similar grounds (s.103(2)); rape causing death or persistent vegetative state (s.66); gang rape of a woman under 18 (s.70(2)); rape of a girl under 12 (s.65(2)); repeat offenders of rape (s.71); waging war (s.147); abetment of mutiny actually committed (s.160); giving false evidence leading to conviction and execution of an innocent person (s.230(2)); kidnapping for ransom (s.140(2)); dacoity with murder (s.310(3)); organised crime resulting in death (s.111(2)(a)); terrorist act resulting in death (s.113(2)(a)); abetment of suicide of a child or person of unsound mind (s.107).
 
 ### Constitutional validity and the "rarest of rare" doctrine
-CASE: Jagmohan Singh v State of Uttar Pradesh (1973) :: The death penalty was held not violative of Arts. 14, 19 and 21; the discretion of the judge in sentencing is guided by judicial principles.
+CASE: Jagmohan Singh v State of Uttar Pradesh (1973) :: Facts: A man sentenced to death for murder challenged the death penalty as unconstitutional, arguing that the judge's discretion was unguided. || Issue: Is the death penalty valid? || Held: The death penalty was held not to violate Articles 14, 19 and 21; the judge's sentencing discretion is guided by judicial principles. || Significance: Later refined in Bachan Singh.
 
-CASE: Bachan Singh v State of Punjab (1980) :: A Constitution Bench (4:1) upheld the death penalty for murder, but held it should be imposed only in the "rarest of rare cases", when the alternative option is unquestionably foreclosed. Life imprisonment is the rule, death the exception. Courts must weigh aggravating and mitigating circumstances relating to both the crime and the criminal. Bhagwati J dissented.
+CASE: Bachan Singh v State of Punjab (1980) :: Facts: Bachan Singh, sentenced to death for murder, challenged the death penalty for murder and the sentencing provision of the new Code of Criminal Procedure, 1973. || Issue: Is the death penalty for murder valid, and when may it be imposed? || Held: A Constitution Bench (4:1) upheld the death penalty, but held it should be imposed only in the "rarest of rare cases", when the alternative option is unquestionably foreclosed. Life imprisonment is the rule, death the exception. Courts must weigh aggravating and mitigating circumstances relating to both the crime and the criminal. Bhagwati J dissented. || Significance: The governing law on the death sentence.
 
-CASE: Machhi Singh v State of Punjab (1983) :: The Court gave guidance on the rarest of rare cases by reference to the manner of commission, motive, anti-social or abhorrent nature of the crime, magnitude, and personality of the victim.
+CASE: Machhi Singh v State of Punjab (1983) :: Facts: In a family feud, Machhi Singh and his companions killed seventeen people, including women and children, in a series of night attacks in Punjab villages. || Issue: Which cases are "rarest of rare"? || Held: The Court gave guidance on the rarest of rare cases by reference to the manner of commission, motive, anti-social or abhorrent nature of the crime, magnitude, and personality of the victim, and upheld the death sentences. || Significance: The categories used after Bachan Singh.
 
-CASE: Mithu v State of Punjab (1983) :: Section 303 IPC, which made death the mandatory punishment for murder by a life convict, was struck down as violating Arts. 14 and 21, because it took away judicial discretion. (BNS s.104 now provides death or life imprisonment for the remainder of natural life, not a mandatory death sentence.)
+CASE: Mithu v State of Punjab (1983) :: Facts: Section 303 IPC made death the mandatory punishment for murder committed by a person already serving a life sentence. Persons sentenced under it challenged it. || Issue: Is a mandatory death sentence valid? || Held: No. Section 303 was struck down as violating Articles 14 and 21, because it took away judicial discretion. || Significance: BNS s.104 now provides death or life imprisonment for the remainder of natural life, not a mandatory death sentence.
 
-CASE: Manoj v State of Madhya Pradesh (2022) :: The Court required the trial court to collect material on mitigating circumstances (psychological evaluation, background, conduct in prison) before considering a death sentence.
+CASE: Manoj v State of Madhya Pradesh (2022) :: Facts: Three men were sentenced to death for murder, and the courts had considered little about their background before sentencing. || Issue: What must a court consider before imposing death? || Held: The trial court must collect material on mitigating circumstances (psychological evaluation, background, conduct in prison) before considering a death sentence. The death sentences were commuted. || Significance: Makes mitigation a real part of sentencing.
 
-CASE: Shatrughan Chauhan v Union of India (2014) :: Unexplained and inordinate delay in deciding mercy petitions, solitary confinement, and mental illness of the convict are grounds for commuting the death sentence to life imprisonment.
+CASE: Shatrughan Chauhan v Union of India (2014) :: Facts: Several prisoners on death row, whose mercy petitions had remained pending for many years, sought commutation. || Issue: Can delay and other factors after sentencing justify commutation? || Held: Yes. Unexplained and inordinate delay in deciding mercy petitions, solitary confinement, and mental illness of the convict are grounds for commuting the death sentence to life imprisonment. The Court also laid down procedural safeguards. || Significance: Governs the final stage of capital cases.
 
 ### 6.1.1 Social relevance: arguments for and against capital punishment
 | For retention | For abolition |
@@ -602,12 +602,12 @@ Melvill J in **Reg v Govinda (1876)** set the two sections side by side:
 
 The key is the degree of probability of death: "likely" (culpable homicide) versus "sufficient in the ordinary course of nature" or "in all probability" (murder).
 
-CASE: Reg v Govinda (1876) :: The accused knocked his wife down, put a knee on her chest and struck her two or three times on the face with his fist, causing extravasation of blood on the brain; she died. Melvill J held that the injury was likely to cause death but not sufficient in the ordinary course of nature to cause death, and convicted him of culpable homicide not amounting to murder.
+CASE: Reg v Govinda (1876) :: Facts: The accused knocked his wife down, put a knee on her chest and struck her two or three times on the face with his fist, causing extravasation of blood on the brain; she died. || Issue: Was this murder or culpable homicide not amounting to murder? || Held: Melvill J held that the injury was likely to cause death but not sufficient in the ordinary course of nature to cause death, and convicted him of culpable homicide not amounting to murder. || Significance: The classic analysis of ss.299 and 300 IPC.
 
-CASE: State of Andhra Pradesh v Rayavarapu Punnayya (1976) :: The Supreme Court explained that culpable homicide is the genus and murder its species. There are three degrees: culpable homicide of the first degree (murder, s.300); of the second degree (punishable under the first part of s.304); and of the third degree (the lowest, punishable under the second part of s.304). It is the degree of probability of death that decides.
+CASE: State of Andhra Pradesh v Rayavarapu Punnayya (1976) :: Facts: The accused beat the victim with heavy sticks, mostly on the legs and arms, causing multiple fractures; he died of shock and haemorrhage. The High Court reduced the conviction to culpable homicide not amounting to murder. || Issue: How are culpable homicide and murder distinguished? || Held: Culpable homicide is the genus and murder its species. There are three degrees: the first degree (murder, s.300); the second (punishable under the first part of s.304); and the third (the lowest, under the second part of s.304). It is the degree of probability of death that decides. The conviction for murder was restored. || Significance: The standard guide to ss.299-300 (now ss.100-101 BNS).
 
 ## 7.2 The mental element in murder: clause (c)
-CASE: Virsa Singh v State of Punjab (1958) :: The accused thrust a spear into the deceased's abdomen, causing an injury that was sufficient in the ordinary course of nature to cause death. Vivian Bose J laid down four steps for clause thirdly of s.300: the prosecution must prove (1) that a bodily injury is present; (2) the nature of the injury; (3) that there was an intention to inflict that particular injury, that is, it was not accidental or unintentional, or some other kind of injury was intended; (4) that the injury of the type described is sufficient to cause death in the ordinary course of nature. Once these are proved, it is murder, whether or not the accused intended to kill.
+CASE: Virsa Singh v State of Punjab (1958) :: Facts: The accused thrust a spear into the victim's abdomen, causing an injury that was sufficient in the ordinary course of nature to cause death. He argued that he had not intended to cause so serious an injury. || Issue: What must be proved under clause thirdly of s.300? || Held: Vivian Bose J laid down four steps: (1) that a bodily injury is present; (2) the nature of the injury; (3) that there was an intention to inflict that particular injury, that is, it was not accidental or unintentional, or some other kind of injury was intended; (4) that the injury of the type described is sufficient to cause death in the ordinary course of nature. Once these are proved, it is murder, whether or not the accused intended to kill. || Significance: The leading test for clause thirdly.
 
 Clause (d) covers acts of imminent danger without excuse, for example firing into a crowd or driving a car at high speed into people on a footpath knowing it will in all probability kill.
 
@@ -617,7 +617,7 @@ Culpable homicide is not murder in the five Exceptions to s.101, punishable unde
 ### 7.3.1 Grave and sudden provocation (Exception 1)
 The offender, deprived of the power of self-control by grave and sudden provocation, causes the death of the person who gave the provocation, or of any other person by mistake or accident. Provisos: the provocation must not be sought or voluntarily provoked; not given by anything done in obedience to law or by a public servant lawfully exercising powers; nor by a lawful act of private defence.
 
-CASE: K.M. Nanavati v State of Maharashtra (1962) :: A naval commander learned from his wife that she was having an affair with Ahuja. He took his revolver from his ship, went to Ahuja's flat and shot him dead some three hours later. The Court held that the provocation was not "sudden", since he had time to cool down; the test is whether a reasonable man of the same class of society, placed in the situation, would be so provoked as to lose self-control. He was convicted of murder. The Court also recognised that words and gestures may, under certain circumstances, amount to grave and sudden provocation, and that the mental background created by previous acts may be considered.
+CASE: K.M. Nanavati v State of Maharashtra (1962) :: Facts: A naval commander learned from his wife that she was having an affair with Ahuja. He took his revolver from his ship, went to Ahuja's flat and shot him dead some three hours later. A jury acquitted him; the High Court convicted him. || Issue: Was the killing done under grave and sudden provocation? || Held: No. The provocation was not "sudden", since he had time to cool down; the test is whether a reasonable man of the same class of society, placed in the situation, would be so provoked as to lose self-control. He was convicted of murder. Words and gestures may, in some circumstances, amount to grave and sudden provocation, and the mental background created by previous acts may be considered. || Significance: The leading case on provocation; also hastened the end of jury trials.
 
 ### 7.3.2 Exceeding the right of private defence (Exception 2)
 The offender, in good faith exercising the right of private defence, exceeds the power given by law and causes death without premeditation and without intention of doing more harm than necessary.
@@ -635,9 +635,9 @@ Euthanasia:
 - **Active euthanasia** (a positive act to end life, such as a lethal injection) is murder or culpable homicide; consent at most brings it within Exception 5.
 - **Passive euthanasia** (withdrawing or withholding life support) is permitted under court-approved safeguards.
 
-CASE: Aruna Ramchandra Shanbaug v Union of India (2011) :: A nurse in a persistent vegetative state for 37 years after a sexual assault. The Court rejected active euthanasia but permitted passive euthanasia with the approval of the High Court in each case.
+CASE: Aruna Ramchandra Shanbaug v Union of India (2011) :: Facts: Aruna Shanbaug, a nurse at a Mumbai hospital, had been in a persistent vegetative state for 37 years after a sexual assault by a ward boy. A writer filed a petition as her "next friend" seeking that she be allowed to die. || Issue: Is euthanasia permissible? || Held: The Court rejected active euthanasia but permitted passive euthanasia with the approval of the High Court in each case. On the facts, the hospital staff who cared for her opposed withdrawal, and the petition was dismissed. || Significance: Replaced by the Common Cause (2018) guidelines.
 
-CASE: Common Cause v Union of India (2018) :: A Constitution Bench held that the right to die with dignity is part of Art. 21; it recognised advance medical directives (living wills) and laid down guidelines for passive euthanasia, which were simplified by the Court in January 2023.
+CASE: Common Cause v Union of India (2018) :: Facts: A public interest organisation sought recognition of the right to die with dignity and of "living wills". || Issue: Is there a right to refuse life-prolonging treatment, and can a person make an advance directive? || Held: A Constitution Bench held that the right to die with dignity is part of Article 21; it recognised advance medical directives (living wills) and laid down guidelines for passive euthanasia, which were simplified in January 2023. || Significance: The current framework for passive euthanasia.
 
 ### 7.3.6 Death of a person other than the person intended
 SEC: s.102, BNS (s.301 IPC) :: If a person, by doing anything which he intends or knows to be likely to cause death, commits culpable homicide by causing the death of any person whose death he neither intends nor knows himself to be likely to cause, the culpable homicide is of the description of which it would have been if he had caused the death of the person whose death he intended or knew himself likely to cause.
@@ -660,9 +660,9 @@ SEC: s.106(2), BNS :: Whoever causes death of any person by rash and negligent d
 - s.106(2) (hit and run) has **not been brought into force**. After a nationwide transporters' strike, the government announced in January 2024 that it would not be implemented without further consultation, and it was excluded from the commencement notification of 1 July 2024. The Gauhati High Court (December 2024) directed police not to register cases under it. Until it is notified, such cases fall under s.106(1).
 - **Rashness** means acting with consciousness of the risk but hoping no harm will follow; **negligence** means failure to take care that a reasonable person would take.
 
-CASE: Jacob Mathew v State of Punjab (2005) :: For criminal liability of a doctor under s.304A, negligence must be gross or of a very high degree; mere lack of care or error of judgment is not enough.
+CASE: Jacob Mathew v State of Punjab (2005) :: Facts: A patient died in hospital when the oxygen cylinder brought to him was found empty, and the doctors were prosecuted under s.304A IPC. || Issue: What degree of negligence makes a doctor criminally liable? || Held: For criminal liability of a doctor under s.304A, negligence must be gross or of a very high degree; mere lack of care or error of judgment is not enough. || Significance: Now s.106(1) BNS.
 
-CASE: Alister Anthony Pareira v State of Maharashtra (2012) :: The accused, driving drunk at high speed, ran over people sleeping on a footpath in Mumbai, killing seven. The Court upheld his conviction for culpable homicide not amounting to murder (s.304 Part II), not merely s.304A, since he had knowledge that his act was likely to cause death.
+CASE: Alister Anthony Pareira v State of Maharashtra (2012) :: Facts: The accused, driving drunk at high speed in Mumbai, ran over people sleeping on a footpath, killing seven. || Issue: Was this only causing death by negligence (s.304A), or culpable homicide? || Held: The Court upheld his conviction for culpable homicide not amounting to murder (s.304 Part II), since he had knowledge that his act was likely to cause death. || Significance: Knowledge-based culpable homicide in drunken driving cases.
 
 ## 7.5 Hurt and grievous hurt
 SEC: s.114, BNS (s.319 IPC) :: Whoever causes bodily pain, disease or infirmity to any person is said to cause hurt.
@@ -686,9 +686,9 @@ SEC: s.137(1), BNS :: Kidnapping is of two kinds: (a) kidnapping from India: con
 - Punishment: up to seven years and fine (s.137(2)).
 - Aggravated forms: kidnapping or maiming a child for begging (s.139); kidnapping or abducting in order to murder, or for ransom (s.140); importation of a girl or boy from a foreign country (s.141).
 
-CASE: S. Varadarajan v State of Madras (1965) :: A girl nearly eighteen, of her own accord, left her father's house and joined the accused, who married her. The Court held that "taking" requires some active part by the accused in causing the minor to leave; where the minor voluntarily leaves the guardian's protection and the accused merely facilitates it, it is not kidnapping.
+CASE: S. Varadarajan v State of Madras (1965) :: Facts: Savitri, a girl nearly eighteen, of her own accord left her father's house and joined the accused, whom she knew, and they registered a marriage. He was convicted of kidnapping. || Issue: Did the accused "take" her out of lawful guardianship? || Held: No. "Taking" requires some active part by the accused in causing the minor to leave; where the minor voluntarily leaves the guardian's protection and the accused merely facilitates it, it is not kidnapping. || Significance: Distinguishes taking from merely allowing a minor to accompany.
 
-CASE: State of Haryana v Raja Ram (1973) :: The accused, through a go-between, persuaded a fourteen-year-old girl to leave her father's house. Held: kidnapping. Persuasion by the accused creating willingness in the minor to leave is "enticing"; the consent of the minor is immaterial.
+CASE: State of Haryana v Raja Ram (1973) :: Facts: The accused, through a go-between, persuaded a fourteen-year-old girl to leave her father's house and come to him. || Issue: Was this kidnapping, though the girl went willingly? || Held: Yes. Persuasion by the accused creating willingness in the minor to leave is "enticing"; the consent of the minor is immaterial. || Significance: Contrast Varadarajan.
 
 ## 7.8 Abduction: s.138 BNS (s.362 IPC)
 Whoever by force compels, or by any deceitful means induces, any person to go from any place, is said to abduct that person. Abduction is punishable only when done with a particular intent (for example, s.140 for murder or ransom; s.87 to compel a woman to marry).
@@ -706,13 +706,13 @@ SEC: s.124(1), BNS :: Whoever causes permanent or partial damage or deformity to
 - s.124(2): attempt to throw acid: five to seven years and fine.
 - These provisions came into the IPC by the Criminal Law (Amendment) Act, 2013, after the Justice J.S. Verma Committee report.
 
-CASE: Laxmi v Union of India (2014) :: On a petition by an acid attack survivor, the Supreme Court directed regulation of over-the-counter sale of acid, a minimum compensation of ₹3 lakh to victims by State governments, and free medical treatment by private hospitals.
+CASE: Laxmi v Union of India (2014) :: Facts: Laxmi, who had been attacked with acid as a teenager in Delhi, filed a petition seeking regulation of the sale of acid and relief for survivors. || Issue: What should be done to prevent acid attacks and help survivors? || Held: The Supreme Court directed regulation of over-the-counter sale of acid, minimum compensation of ₹3 lakh to victims by State governments, and free medical treatment by private hospitals. || Significance: Acid attack is now a separate offence (s.124 BNS).
 
 TIP: In a homicide problem, always ask in order: (1) Was death caused? (2) Was it culpable homicide under s.100? (3) Does it fall within one of the four clauses of s.101? (4) Does any Exception apply? (5) If not culpable homicide, is it s.106 (rash or negligent)?
 
 ## 7.10 Recent judgments (2025–26)
 
-CASE: Harish Rana v Union of India (2026) :: The Court permitted withdrawal of life support for a patient in a persistent vegetative state for about 13 years, the first case in which passive euthanasia was actually allowed under the Common Cause guidelines. Active euthanasia remains an offence.
+CASE: Harish Rana v Union of India (2026) :: Facts: A young man had been in a persistent vegetative state for about thirteen years after a fall, and his parents sought withdrawal of life support. || Issue: Can life support be withdrawn under the Common Cause guidelines? || Held: The Court permitted withdrawal of life support, the first case in which passive euthanasia was actually allowed under the Common Cause guidelines. Active euthanasia remains an offence. || Significance: Applies the right to die with dignity in practice.
 
 * Passive euthanasia actually allowed (Harish Rana, 2026); active euthanasia still an offence.
 * Culpable homicide (s.100) is the genus; murder (s.101) is the species. The difference is the degree of probability of death (Govinda; Punnayya).
@@ -751,7 +751,7 @@ Uttering any word, making any sound or gesture, exhibiting any object in any for
 ## 8.2 Assault or criminal force to outrage modesty: s.74 BNS (s.354 IPC)
 Punishment: one to five years and fine.
 
-CASE: Rupan Deol Bajaj v Kanwar Pal Singh Gill (1995) :: A senior police officer slapped a woman IAS officer on her posterior at a party. The Court held that the essence of a woman's modesty is her sex; the test is whether the act is capable of shocking the sense of decency of a woman. Outraging modesty was made out.
+CASE: Rupan Deol Bajaj v Kanwar Pal Singh Gill (1995) :: Facts: At a party in 1988, a senior police officer slapped a woman IAS officer on her posterior in the presence of others. She filed a complaint for outraging her modesty. || Issue: Did the act outrage her modesty? || Held: Yes. The essence of a woman's modesty is her sex; the test is whether the act is capable of shocking the sense of decency of a woman. || Significance: The leading case on outraging modesty (now s.74 BNS).
 
 ## 8.3 and 8.4 Miscarriage without consent and death thereby
 Causing miscarriage without the woman's consent (s.89, s.313 IPC) is punishable with imprisonment for life or up to ten years and fine; death caused by an act done with intent to cause miscarriage (s.90, s.314 IPC) up to ten years, or life if done without consent (see Unit 7).
@@ -768,9 +768,9 @@ SEC: s.80(1), BNS :: Where the death of a woman is caused by any burns or bodily
 - "Dowry" has the meaning in s.2 of the Dowry Prohibition Act, 1961.
 - Presumption as to dowry death: s.118 of the Bharatiya Sakshya Adhiniyam, 2023 (s.113B Evidence Act).
 
-CASE: Kans Raj v State of Punjab (2000) :: "Soon before" is a relative term; there must be a proximate and live link between the cruelty for dowry and the death. It does not mean immediately before.
+CASE: Kans Raj v State of Punjab (2000) :: Facts: A young wife died of unnatural causes within seven years of marriage. Her family said that she had been harassed for dowry, and the defence argued that the cruelty was not "soon before" her death. || Issue: What does "soon before her death" mean in dowry death cases? || Held: "Soon before" is a relative term; there must be a proximate and live link between the cruelty for dowry and the death. It does not mean immediately before. || Significance: Now s.80 BNS.
 
-CASE: Satbir Singh v State of Haryana (2021) :: The Supreme Court held "soon before" should not be read as "immediately before"; there must be a proximate and live link. Courts should first record the ingredients of s.304B before invoking the presumption under s.113B.
+CASE: Satbir Singh v State of Haryana (2021) :: Facts: A young wife died of burns within a year of marriage after dowry demands, and her husband and mother-in-law were convicted of dowry death. || Issue: How should "soon before" and the presumption of dowry death be applied? || Held: "Soon before" should not be read as "immediately before"; there must be a proximate and live link. Courts should first record the ingredients of s.304B before invoking the presumption under s.113B. || Significance: A guide for trial courts in dowry death cases.
 
 ## 8.8 Rape: ss.63 and 64 BNS (ss.375, 376 IPC)
 SEC: s.63, BNS (definition, in brief) :: A man is said to commit rape if he (a) penetrates his penis, to any extent, into the vagina, mouth, urethra or anus of a woman or makes her do so with him or any other person; or (b) inserts, to any extent, any object or a part of the body, not being the penis, into the vagina, urethra or anus of a woman; or (c) manipulates any part of her body so as to cause penetration; or (d) applies his mouth to the vagina, anus or urethra of a woman; under any of seven circumstances: (i) against her will; (ii) without her consent; (iii) with her consent obtained by putting her or any person in whom she is interested in fear of death or hurt; (iv) with her consent, when he knows he is not her husband and she consents believing he is; (v) with her consent when, at the time, she is of unsound mind or intoxicated and unable to understand the nature and consequences; (vi) with or without her consent, when she is under eighteen years of age; (vii) when she is unable to communicate consent.
@@ -780,9 +780,9 @@ SEC: s.63, BNS (definition, in brief) :: A man is said to commit rape if he (a) 
 - Gang rape (s.70); death or persistent vegetative state (s.66); repeat offenders (s.71).
 - **Sexual intercourse by deceitful means** (s.69, new): sexual intercourse, not amounting to rape, by deceitful means or by making a promise to marry without any intention of fulfilling it; punishment up to ten years. "Deceitful means" includes false promise of employment or promotion, inducement, or marrying after suppressing identity.
 
-CASE: Tukaram v State of Maharashtra (1979) :: (the Mathura case) A young tribal girl was raped by two policemen in a police station. The Supreme Court acquitted them, holding that the absence of resistance and of injuries suggested consent. The decision caused national protest and led to the Criminal Law (Amendment) Act, 1983, which introduced custodial rape and a presumption of absence of consent in such cases.
+CASE: Tukaram v State of Maharashtra (1979) :: Facts: Mathura, a young tribal girl, was raped by two policemen in a police station in Maharashtra in 1972. || Issue: Was consent proved? || Held: The Supreme Court acquitted them, holding that the absence of resistance and of injuries suggested consent. || Significance: The decision caused national protest and led to the Criminal Law (Amendment) Act, 1983, which introduced custodial rape and a presumption of absence of consent in such cases.
 
-CASE: State of Punjab v Gurmit Singh (1996) :: The testimony of a rape victim does not require corroboration if it inspires confidence; courts must deal with such cases with sensitivity, and trials should be held in camera.
+CASE: State of Punjab v Gurmit Singh (1996) :: Facts: A sixteen-year-old girl was abducted on her way home after an examination and raped. The trial court acquitted the accused, doubting her testimony. || Issue: Does a rape victim's testimony need corroboration? || Held: No. The testimony of a rape victim does not require corroboration if it inspires confidence; courts must deal with such cases with sensitivity, and trials should be held in camera. The accused were convicted. || Significance: A landmark on sensitive trials of sexual offences.
 
 ## 8.9 Custodial rape
 Rape by a police officer within the limits of his police station or in his custody, by a public servant on a woman in his custody, by a member of the armed forces in an area of deployment, by management or staff of a jail, remand home, women's or children's institution, or hospital, is punished as aggravated rape under s.64(2). Under s.120 of the BSA (s.114A Evidence Act), where sexual intercourse is proved and the woman states she did not consent, the court presumes absence of consent in such prosecutions.
@@ -791,7 +791,7 @@ Rape by a police officer within the limits of his police station or in his custo
 Exception 2 to s.63: sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape.
 - s.67 punishes sexual intercourse by a husband with his wife during judicial separation or while living separately under a custom or usage, without her consent (two to seven years).
 
-CASE: Independent Thought v Union of India (2017) :: The Court read down Exception 2 to s.375 IPC, holding that intercourse with a wife between fifteen and eighteen is rape. The BNS now reflects this by fixing the age at eighteen.
+CASE: Independent Thought v Union of India (2017) :: Facts: An NGO challenged Exception 2 to s.375 IPC, which allowed a man to have sex with his wife if she was over fifteen, while the age of consent was eighteen. || Issue: Was the exception valid for wives between fifteen and eighteen? || Held: The Court read it down, holding that intercourse with a wife between fifteen and eighteen is rape. || Significance: The BNS now reflects this by fixing the age at eighteen.
 
 - Petitions challenging the marital rape exception for adult wives (from the split decision of the Delhi High Court in RIT Foundation v Union of India, 2022, and other cases) are pending before the Supreme Court.
 - Arguments against the exception: violates Arts. 14, 15 and 21 (bodily autonomy, sexual privacy), consent is not irrevocable on marriage, and most democracies have removed it. Arguments offered for it: protection of the institution of marriage, availability of other remedies (s.85 cruelty, Protection of Women from Domestic Violence Act, 2005), and difficulty of proof.
@@ -799,7 +799,7 @@ CASE: Independent Thought v Union of India (2017) :: The Court read down Excepti
 ## 8.11 Sexual harassment: s.75 BNS (s.354A IPC)
 A man committing physical contact and advances involving unwelcome and explicit sexual overtures; a demand or request for sexual favours; showing pornography against the will of a woman; or making sexually coloured remarks. Punishment up to three years (or one year for sexually coloured remarks) and fine.
 
-CASE: Vishaka v State of Rajasthan (1997) :: After the gang rape of Bhanwari Devi, a social worker, the Court framed guidelines on prevention of sexual harassment at the workplace, treating it as a violation of Arts. 14, 15, 19(1)(g) and 21. These were replaced by the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
+CASE: Vishaka v State of Rajasthan (1997) :: Facts: Bhanwari Devi, a social worker in Rajasthan who tried to stop a child marriage, was gang-raped. Women's groups filed a petition because there was no law on sexual harassment at the workplace. || Issue: Can the Court lay down binding guidelines in the absence of a law? || Held: Yes. The Court framed guidelines on prevention of sexual harassment at the workplace, treating it as a violation of Articles 14, 15, 19(1)(g) and 21. || Significance: Replaced by the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
 
 ## 8.12 Assault with intent to disrobe: s.76 BNS (s.354B IPC)
 Assault or use of criminal force on a woman, or abetting it, with intent to disrobe or compel her to be naked: three to seven years and fine.
@@ -815,9 +815,9 @@ SEC: s.86, BNS :: "Cruelty" means (a) any wilful conduct which is of such a natu
 - Punishment (s.85): up to three years and fine.
 - Cognizable and non-bailable, but compoundable in some States by amendment.
 
-CASE: Arnesh Kumar v State of Bihar (2014) :: To prevent misuse of s.498A, the Court directed that police should not automatically arrest; they must satisfy themselves of the need for arrest under the conditions now in s.35 BNSS (s.41 CrPC), record reasons, and magistrates must not authorise detention mechanically.
+CASE: Arnesh Kumar v State of Bihar (2014) :: Facts: A man accused by his wife of demanding dowry under s.498A IPC sought anticipatory bail, fearing arrest. || Issue: Should the police automatically arrest in such cases? || Held: No. To prevent misuse of s.498A, the police must satisfy themselves of the need for arrest under the conditions now in s.35 BNSS (s.41 CrPC) and record reasons, and magistrates must not authorise detention mechanically. || Significance: Applies to all offences punishable with up to seven years.
 
-CASE: Sushil Kumar Sharma v Union of India (2005) :: The Court upheld s.498A, noting that the mere possibility of misuse is not a ground to strike down a provision; it is for courts to guard against frivolous complaints.
+CASE: Sushil Kumar Sharma v Union of India (2005) :: Facts: A petition sought to have s.498A IPC declared unconstitutional because it was being misused. || Issue: Can a provision be struck down because it may be misused? || Held: No. The Court upheld s.498A; the mere possibility of misuse is not a ground to strike down a provision, and it is for courts to guard against frivolous complaints. || Significance: Section 498A is now s.85 BNS.
 
 ## 8.16 Remedies against obscene or indecent depiction of women
 - **Indecent Representation of Women (Prohibition) Act, 1986**: prohibits indecent representation of women in advertisements, publications, writings, paintings and figures.
@@ -825,17 +825,17 @@ CASE: Sushil Kumar Sharma v Union of India (2005) :: The Court upheld s.498A, no
 - **IT Act**: ss.67 and 67A (obscene and sexually explicit material), s.66E (privacy).
 - **Common law and civil remedies**: actions in tort for defamation and invasion of privacy; injunctions; and the right to privacy under Art. 21 (Puttaswamy).
 
-CASE: Aveek Sarkar v State of West Bengal (2014) :: A magazine published a photograph of Boris Becker with his fiancée, nude, to protest racism. The Court rejected the Hicklin test (tendency to deprave and corrupt those susceptible) and applied the "community standards" test, judging the work as a whole and in its context. Not obscene.
+CASE: Aveek Sarkar v State of West Bengal (2014) :: Facts: A magazine and a newspaper reproduced a photograph, first published in a German magazine, of the tennis player Boris Becker posing nude with his dark-skinned fiancée, as a protest against racism. A complaint of obscenity followed. || Issue: Was the photograph obscene? || Held: No. The Court rejected the Hicklin test (tendency to deprave and corrupt those susceptible) and applied the "community standards" test, judging the work as a whole and in its context. || Significance: The current test of obscenity (now s.294 BNS).
 
 TIP: For rape answers, structure: definition (four kinds of acts, seven circumstances), consent (Explanation 2), punishment and aggravated forms, marital rape exception (Independent Thought), and evidentiary rules (Gurmit Singh on corroboration; presumption in custodial cases).
 
 ## 8.17 Recent judgments (2025–26)
 
-CASE: Lokesh B.H. v State of Karnataka (2026) :: Cruelty by a 'husband' under s.85 BNS [498A IPC] also covers a man in a live-in relationship in the nature of marriage.
+CASE: Lokesh B.H. v State of Karnataka (2026) :: Facts: A woman in a live-in relationship alleged cruelty by her partner, who argued that he was not her "husband". || Issue: Does the offence of cruelty by a husband cover a live-in partner? || Held: Yes. Cruelty by a "husband" under s.85 BNS [498A IPC] also covers a man in a live-in relationship in the nature of marriage. || Significance: Extends s.85 BNS to relationships in the nature of marriage.
 
-CASE: Mahesh Chand v State of UP (2026) :: The presumption of dowry death under s.118 BSA [113B IEA] must be kept in mind even at the stage of granting bail.
+CASE: Mahesh Chand v State of UP (2026) :: Facts: An accused in a dowry death case was granted bail without reference to the statutory presumption. || Issue: Is the presumption of dowry death relevant at the bail stage? || Held: Yes. The presumption under s.118 BSA [113B IEA] must be kept in mind even at the stage of granting bail. || Significance: Affects bail in dowry death cases.
 
-CASE: State of UP v Anurudh (2026) :: In POCSO cases, determination of the victim's age is a matter for trial. The Court noted the misuse of POCSO in consensual adolescent relationships and suggested that Parliament consider a 'Romeo-Juliet' exception.
+CASE: State of UP v Anurudh (2026) :: Facts: In a POCSO case, a dispute arose about the victim's age, and the case appeared to arise from a consensual adolescent relationship. || Issue: How should age be decided, and what of consensual adolescent cases? || Held: Determination of the victim's age is a matter for trial. The Court noted the misuse of POCSO in consensual adolescent relationships and suggested that Parliament consider a "Romeo-Juliet" exception. || Significance: Signals a possible reform of POCSO.
 
 * s.85 BNS covers live-in relationships (Lokesh, 2026); dowry-death presumption applies at bail stage (Mahesh Chand, 2026).
 * Outraging modesty (s.74): the test is whether the act shocks the sense of decency of a woman (Rupan Deol Bajaj).
@@ -880,9 +880,9 @@ Essentials:
 - A person can commit theft of his own property if he takes it from someone who has lawful possession, such as a pledgee (Illustration (j)).
 - Aggravated forms: theft in a dwelling house or means of transport or place of worship (s.305), by a clerk or servant (s.306), after preparation for causing death or hurt (s.307).
 
-CASE: Pyare Lal Bhargava v State of Rajasthan (1963) :: A government official removed a file from his office, took it home, and returned it the next day after substituting some papers. Held: theft. Wrongful loss or gain need not be permanent; temporary dispossession with dishonest intention is enough.
+CASE: Pyare Lal Bhargava v State of Rajasthan (1963) :: Facts: A superintendent in a government office took a file home, gave it to another person who substituted some papers, and returned the file to the office the next day. || Issue: Was this theft, though the file was returned? || Held: Yes. Wrongful loss or gain need not be permanent; temporary dispossession with dishonest intention is enough. || Significance: Temporary taking can be theft.
 
-CASE: K.N. Mehra v State of Rajasthan (1957) :: A trainee air force cadet flew off in an aircraft without authority and landed in Pakistan. Held: theft. The intention to take dishonestly existed, even though he did not intend to deprive the owner permanently.
+CASE: K.N. Mehra v State of Rajasthan (1957) :: Facts: Two air force cadets in training flew off in a military aircraft without authority and landed in Pakistan. || Issue: Was this theft, though they did not intend to keep the aircraft permanently? || Held: Yes. The intention to take dishonestly existed, even though there was no intention to deprive the owner permanently. || Significance: Permanent deprivation is not required for theft.
 
 ## 9.2 Snatching: s.304 BNS (new)
 SEC: s.304(1), BNS :: Theft is snatching if, in order to commit theft, the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property.
@@ -893,7 +893,7 @@ SEC: s.318(1), BNS :: Whoever, by deceiving any person, fraudulently or dishones
 - Punishment: up to three years (s.318(2)); cheating with knowledge of causing wrongful loss to a person whose interest the offender is bound to protect, up to five years (s.318(3)); cheating and dishonestly inducing delivery of property (the old s.420 IPC), up to seven years and fine (s.318(4)).
 - **Cheating by personation**: s.319 (s.416 IPC).
 
-CASE: Hridaya Ranjan Prasad Verma v State of Bihar (2000) :: To constitute cheating, the intention to deceive must exist at the time of making the inducement. A mere failure to keep a promise later is a breach of contract, not cheating.
+CASE: Hridaya Ranjan Prasad Verma v State of Bihar (2000) :: Facts: After a land deal, the buyers did not pay the balance of the price, and the seller filed a complaint of cheating. || Issue: Is a failure to keep a promise cheating? || Held: No. To constitute cheating, the intention to deceive must exist at the time of making the inducement. A mere failure to keep a promise later is a breach of contract, not cheating. The proceedings were quashed. || Significance: Distinguishes cheating from breach of contract.
 
 ## 9.4 Extortion: s.308 BNS (ss.383 to 389 IPC)
 Intentionally putting any person in fear of any injury to that person or any other, and thereby dishonestly inducing the person so put in fear to deliver to any person any property, valuable security or anything signed or sealed that may be converted into a valuable security. Punishment: up to seven years and fine; higher for fear of death or grievous hurt, or accusation of offences.
@@ -926,7 +926,7 @@ SEC: s.316(1), BNS :: Whoever, being in any manner entrusted with property, or w
 - Entrustment is the essential ingredient.
 - Aggravated forms: by a carrier, wharfinger or warehouse-keeper; by a clerk or servant; by a public servant, banker, merchant or agent (s.316(5): life or up to ten years).
 
-CASE: R.K. Dalmia v Delhi Administration (1962) :: Directors who invested the funds of an insurance company in an unauthorised manner for their own benefit were held guilty of criminal breach of trust. "Property" includes funds; dominion over funds as directors amounts to entrustment.
+CASE: R.K. Dalmia v Delhi Administration (1962) :: Facts: Directors of an insurance company used its funds for unauthorised investments and transactions for their own benefit, causing loss to the company. || Issue: Was this criminal breach of trust? || Held: Yes. "Property" includes funds; dominion over funds as directors amounts to entrustment. They were held guilty. || Significance: A leading case on criminal breach of trust by directors.
 
 | Point | Criminal breach of trust | Cheating |
 |---|---|---|
@@ -942,7 +942,7 @@ Entering into or upon property in the possession of another with intent to commi
 - Forgery of valuable security, will, and similar documents (s.338): life or up to ten years.
 - Using a forged document as genuine (s.340).
 
-CASE: Mohammed Ibrahim v State of Bihar (2009) :: The accused executed sale deeds of land that did not belong to him. The Court held this was not "making a false document" because he did not claim to be someone else or that the deed was executed by someone else; executing a deed claiming property one does not own is not forgery (it may be cheating).
+CASE: Mohammed Ibrahim v State of Bihar (2009) :: Facts: The accused executed sale deeds selling land that did not belong to him. He was convicted of forgery and cheating. || Issue: Is executing a deed for property one does not own "making a false document"? || Held: No. He did not claim to be someone else or that the deed was executed by someone else; executing a deed claiming property one does not own is not forgery (it may be cheating). The forgery conviction was set aside. || Significance: Defines "making a false document" narrowly.
 
 TIP: The classic comparison questions are theft versus extortion, robbery versus dacoity, cheating versus criminal breach of trust, and criminal breach of trust versus criminal misappropriation. Prepare a two-column table for each.
 
@@ -993,9 +993,9 @@ Sections 161 to 165A of the IPC (gratification, obtaining valuable things withou
 - To consolidate and amend the law on prevention of corruption, widen the definition of public servant, make bribe-giving an offence, and provide for attachment of property.
 - Special Judges try offences (s.3); trials are to be completed within two years ordinarily (s.4(5)).
 
-CASE: Neeraj Dutta v State (Govt of NCT of Delhi) (2022) :: A Constitution Bench held that demand and acceptance of illegal gratification can be proved by circumstantial evidence where direct evidence of the complainant is not available (for example, if he turns hostile or dies).
+CASE: Neeraj Dutta v State (Govt of NCT of Delhi) (2022) :: Facts: In bribery prosecutions, the complainant often turns hostile or dies before giving evidence. A reference asked whether demand can still be proved. || Issue: Can demand and acceptance of a bribe be proved without the complainant's direct evidence? || Held: Yes. A Constitution Bench held that demand and acceptance of illegal gratification can be proved by circumstantial evidence where direct evidence of the complainant is not available. || Significance: Strengthens prosecution under the Prevention of Corruption Act.
 
-CASE: Sita Soren v Union of India (2024) :: A seven-judge bench overruled P.V. Narasimha Rao v State (1998) and held that members of Parliament and State legislatures do not enjoy immunity under Arts. 105 and 194 from prosecution for bribery in connection with a vote or speech in the House. The offence of bribery is complete on acceptance.
+CASE: Sita Soren v Union of India (2024) :: Facts: A member of the Jharkhand Legislative Assembly was accused of taking a bribe to vote for a candidate in a Rajya Sabha election. She claimed immunity under Article 194, relying on P.V. Narasimha Rao (1998). || Issue: Do legislators have immunity from prosecution for bribery connected with their vote or speech? || Held: No. A seven-judge bench overruled P.V. Narasimha Rao and held that members do not enjoy immunity under Articles 105 and 194 for bribery; the offence is complete on acceptance. || Significance: Closes a major gap in anti-corruption law.
 
 ## BNS offences by or relating to public servants (Chapter XII)
 | BNS section (IPC) | Offence |
@@ -1020,9 +1020,9 @@ TIP: Mention that ss.161 to 165A IPC were repealed in 1988 and that bribery is n
 
 ## 10.8 Recent judgments (2025–26)
 
-CASE: Centre for Public Interest Litigation v Union of India (2026) :: A two-judge bench gave a split verdict on the validity of s.17A of the Prevention of Corruption Act (prior approval before investigating public servants); the question goes to a larger bench.
+CASE: Centre for Public Interest Litigation v Union of India (2026) :: Facts: Section 17A of the Prevention of Corruption Act, inserted in 2018, requires prior approval before investigating a public servant for decisions taken in official functions. It was challenged. || Issue: Is s.17A valid? || Held: A two-judge bench gave a split verdict; the question goes to a larger bench. || Significance: Check the current position.
 
-CASE: State of Rajasthan v Dev Kant Meena (2026) :: Once sanction for prosecution is refused, the authority cannot review that decision under political pressure without fresh material.
+CASE: State of Rajasthan v Dev Kant Meena (2026) :: Facts: After refusing sanction to prosecute a public servant, the authority later reversed its decision. || Issue: Can sanction, once refused, be granted on review without new material? || Held: No. Once sanction for prosecution is refused, the authority cannot review that decision under political pressure without fresh material. || Significance: Protects the integrity of sanction decisions.
 
 * s.17A PC Act: split verdict (CPIL, 2026); refused sanction cannot be reviewed without fresh material.
 * Bribery offences are in the PC Act, 1988 (amended 2018): ss.7, 7A, 8, 11, 13; prior approval (s.17A) and sanction (s.19).
@@ -1057,9 +1057,9 @@ SEC: s.147, BNS :: Whoever wages war against the Government of India, or attempt
 - **Concealing** with intent to facilitate a design to wage war (s.150; s.123 IPC).
 - "War" is not limited to war in the international sense; it includes an organised attempt by force to overthrow the government or to compel it to change its policy. Numbers and arms are not decisive; the purpose and intention are.
 
-CASE: State (NCT of Delhi) v Navjot Sandhu (2005) :: The attack on Parliament in December 2001 was held to amount to waging war against the Government of India, since the object was to strike at the sovereign authority of the State and overawe the government.
+CASE: State (NCT of Delhi) v Navjot Sandhu (2005) :: Facts: Armed terrorists attacked Parliament House in December 2001, killing security personnel. Those who conspired in the attack were tried. || Issue: Did the attack amount to waging war against the Government of India? || Held: Yes. The object was to strike at the sovereign authority of the State and overawe the government, so it amounted to waging war. || Significance: Explains "waging war" (now s.147 BNS).
 
-CASE: Mohd. Ajmal Mohd. Amir Kasab v State of Maharashtra (2012) :: The November 2008 Mumbai terror attacks were held to be waging war against the Government of India; the death sentence was upheld.
+CASE: Mohd. Ajmal Mohd. Amir Kasab v State of Maharashtra (2012) :: Facts: In November 2008, ten armed terrorists from Pakistan attacked several places in Mumbai, killing over 160 people. Kasab was the only attacker captured alive. || Issue: Did the attacks amount to waging war, and was the death sentence justified? || Held: The attacks were held to be waging war against the Government of India, and the death sentence was upheld. || Significance: A leading case on waging war and the rarest of rare test.
 
 ## 11.2 Assaulting the President or Governor: s.151 BNS (s.124 IPC)
 Assaulting or wrongfully restraining, or attempting to do so, or overawing by criminal force, the President of India or the Governor of any State, with intent to induce or compel them to exercise or refrain from exercising any lawful power. Punishment: up to seven years and fine.
@@ -1068,9 +1068,9 @@ Assaulting or wrongfully restraining, or attempting to do so, or overawing by cr
 ### The IPC offence
 Section 124A IPC punished bringing or attempting to bring into hatred or contempt, or exciting or attempting to excite disaffection towards, the Government established by law in India, by words, signs or visible representation.
 
-CASE: Kedar Nath Singh v State of Bihar (1962) :: A Constitution Bench upheld s.124A but read it down: only words or acts which have a tendency or intention to create public disorder or incite violence are punishable. Strong criticism of the government, without incitement to violence, is protected by Art. 19(1)(a).
+CASE: Kedar Nath Singh v State of Bihar (1962) :: Facts: A political worker in Bihar was convicted of sedition for a speech attacking the government in strong language. He challenged s.124A IPC. || Issue: Is the offence of sedition consistent with free speech? || Held: A Constitution Bench upheld s.124A but read it down: only words or acts which have a tendency or intention to create public disorder or incite violence are punishable. Strong criticism of the government, without incitement to violence, is protected by Article 19(1)(a). || Significance: The limiting test for sedition.
 
-CASE: S.G. Vombatkere v Union of India (2022) :: The Supreme Court directed that s.124A be kept in abeyance while the government reconsidered it; no new FIRs should be registered and pending proceedings were to remain stayed.
+CASE: S.G. Vombatkere v Union of India (2022) :: Facts: A retired army officer and others challenged s.124A IPC as unconstitutional. The government said it was reconsidering the provision. || Issue: What should happen to sedition cases meanwhile? || Held: The Supreme Court directed that s.124A be kept in abeyance while the government reconsidered it; no new FIRs should be registered and pending proceedings were to remain stayed. || Significance: The BNS has no sedition offence, but s.152 BNS covers acts endangering sovereignty, unity and integrity.
 
 ### The BNS offence: s.152
 SEC: s.152, BNS :: Whoever, purposely or knowingly, by words, either spoken or written, or by signs, or by visible representation, or by electronic communication or by use of financial means, or otherwise, excites or attempts to excite, secession or armed rebellion or subversive activities, or encourages feelings of separatist activities or endangers sovereignty or unity and integrity of India; or indulges in or commits any such act shall be punished with imprisonment for life or with imprisonment which may extend to seven years and shall also be liable to fine. Explanation: comments expressing disapprobation of the measures, or administrative or other action of the Government with a view to obtain their alteration by lawful means without exciting or attempting to excite the activities referred to in this section do not constitute an offence.
@@ -1154,7 +1154,7 @@ Unlike civil law, truth alone is not a defence in criminal defamation: it must a
 ## 12.2 Punishment: s.356(2) BNS (s.500 IPC)
 Simple imprisonment for a term which may extend to two years, or fine, or both, or community service. Defamation is non-cognizable and compoundable; a court takes cognizance only on a complaint by the person aggrieved (s.222 BNSS; s.199 CrPC), except where a public servant is defamed in respect of public functions, when the Public Prosecutor may file a complaint with sanction.
 
-CASE: Subramanian Swamy v Union of India (2016) :: The Supreme Court upheld the constitutional validity of criminal defamation (ss.499, 500 IPC and s.199 CrPC). Reputation is an integral part of the right to life and dignity under Art. 21; "defamation" in Art. 19(2) includes criminal defamation; the restriction is reasonable and proportionate. Magistrates should be careful in issuing summons.
+CASE: Subramanian Swamy v Union of India (2016) :: Facts: Political leaders facing criminal defamation complaints challenged ss.499 and 500 IPC and s.199 CrPC as an unreasonable restriction on free speech. || Issue: Is criminal defamation constitutionally valid? || Held: Yes. Reputation is an integral part of the right to life and dignity under Article 21; "defamation" in Article 19(2) includes criminal defamation; the restriction is reasonable and proportionate. Magistrates should be careful in issuing summons. || Significance: Criminal defamation continues in s.356 BNS.
 
 ## 12.3 Printing or engraving matter known to be defamatory: s.356(3) BNS (s.501 IPC)
 Whoever prints or engraves any matter, knowing or having good reason to believe that such matter is defamatory of any person, shall be punished with simple imprisonment up to two years, or fine, or both.

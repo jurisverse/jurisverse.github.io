@@ -34,7 +34,7 @@
 | Parsi | Contract, monogamous | Parsi Marriage and Divorce Act, 1936 |
 | Secular | Civil contract | Special Marriage Act, 1954, open to all religions |
 
-CASE: Abdul Kadir v Salima (1886) :: Mahmood J of the Allahabad High Court described Muslim marriage as purely a civil contract, not a sacrament, and explained mahr as consideration for the contract. He also upheld the husband's right to restitution of conjugal rights subject to the wife's right to resist until prompt dower is paid.
+CASE: Abdul Kadir v Salima (1886) :: Facts: A Muslim husband sued for restitution of conjugal rights. The wife resisted on the ground that her prompt dower (mahr) had not been paid. || Issue: What is the nature of Muslim marriage and of mahr, and how do they affect restitution? || Held: Mahmood J of the Allahabad High Court described Muslim marriage as purely a civil contract, not a sacrament, and explained mahr as consideration for the contract. The husband's right to restitution was upheld, subject to the wife's right to resist until prompt dower is paid. || Significance: The classic description of Muslim marriage as a contract.
 
 ## 1.3 Types of family
 | Basis | Types |
@@ -51,9 +51,9 @@ Explanation: a legitimate or illegitimate child, both or one of whose parents ar
 - s.2(2): nothing in the Act applies to members of Scheduled Tribes unless the Central Government notifies otherwise.
 - So "Hindu" is defined broadly and partly negatively: it covers anyone not Muslim, Christian, Parsi or Jew, unless shown otherwise.
 
-CASE: Sastri Yagnapurushadji v Muldas Bhudardas Vaishya (1966) :: The Satsangis (Swaminarayan sect) claimed they were not Hindus and so not covered by a temple-entry law. The Supreme Court held they were Hindus. Hinduism is not a single creed but a way of life; acceptance of the Vedas as the highest authority, recognition that the means to salvation are diverse, and the realisation that the number of gods is large are its broad features.
+CASE: Sastri Yagnapurushadji v Muldas Bhudardas Vaishya (1966) :: Facts: A Bombay law threw Hindu temples open to all Hindus, including Harijans. The Satsangis (followers of the Swaminarayan sect) claimed they were not Hindus and so not covered by the temple-entry law. || Issue: Were the Satsangis Hindus? || Held: Yes. Hinduism is not a single creed but a way of life; acceptance of the Vedas as the highest authority, recognition that the means to salvation are diverse, and the realisation that the number of gods is large are its broad features. || Significance: The leading judicial description of Hinduism.
 
-CASE: Perumal Nadar v Ponnuswami (1971) :: A person may be converted to Hinduism without formal ceremony of purification if he or she bona fide intends to profess Hinduism and is accepted by the community. A Christian woman who married a Hindu and lived as a Hindu was held to be a Hindu.
+CASE: Perumal Nadar v Ponnuswami (1971) :: Facts: A Hindu man married a woman who had been an Indian Christian. Their daughter later claimed maintenance, and the father argued that the marriage was invalid because the mother was not a Hindu. || Issue: Can a person become a Hindu without a formal ceremony of conversion? || Held: Yes. A person may be converted to Hinduism without a formal ceremony of purification if he or she bona fide intends to profess Hinduism and is accepted by the community. The woman, who lived as a Hindu, was held to be a Hindu, and the marriage valid. || Significance: Conversion depends on genuine profession and acceptance.
 
 ### 1.4.1.1 Who is a Muslim?
 - A person who professes Islam, that is, believes in one God (Allah) and in Muhammad as His Prophet. No formal ceremony is required; a sincere declaration (kalima) suffices, and the courts do not enquire into the sincerity of belief unless conversion is a sham to evade law.
@@ -72,7 +72,7 @@ CASE: Perumal Nadar v Ponnuswami (1971) :: A person may be converted to Hinduism
 | **Commentaries and digests**: the Mitakshara (Vijnaneshwara's commentary on Yajnavalkya, 11th century), which governs most of India, and the Dayabhaga (Jimutavahana, 12th century), which governs Bengal and Assam | **Legislation**: the Hindu Marriage Act, 1955, Hindu Succession Act, 1956, Hindu Adoptions and Maintenance Act, 1956, Hindu Minority and Guardianship Act, 1956 |
 | **Custom**: valid if ancient, certain, reasonable, continuous, and not opposed to public policy or law | |
 
-CASE: Collector of Madura v Moottoo Ramalinga Sathupathy (1868) :: The Privy Council said that under the Hindu system, clear proof of usage will outweigh the written text of the law.
+CASE: Collector of Madura v Moottoo Ramalinga Sathupathy (1868) :: Facts: In the Madras Presidency, a widow adopted a son with the consent of her husband's kinsmen (sapindas), without her husband's authority. The validity of the adoption depended on whether local usage permitted it. || Issue: Can custom override the written texts of Hindu law? || Held: The Privy Council said that under the Hindu system, clear proof of usage will outweigh the written text of the law, and upheld the adoption. || Significance: Custom as a source of Hindu law.
 
 ### Muslim law
 - **Primary sources**: the **Quran** (word of God); the **Sunna** or **Hadith** (traditions of the Prophet: his sayings, acts and approvals); **Ijma** (consensus of jurists); **Qiyas** (analogical deduction).
@@ -117,17 +117,17 @@ MCQ: "Clear proof of usage will outweigh the written text of the law" was said i
 - **Special Marriage Act, 1954**: monogamy is a condition (s.4(a)).
 - **Uttarakhand Uniform Civil Code Act, 2024**: prohibits polygamy for all residents covered.
 
-CASE: Sarla Mudgal v Union of India (1995) :: Hindu husbands converted to Islam to marry a second time without dissolving the first marriage. The Supreme Court held that the first marriage, under the HMA, is not dissolved by conversion; the second marriage is void and the husband is guilty of bigamy under s.494 IPC.
+CASE: Sarla Mudgal v Union of India (1995) :: Facts: Several Hindu husbands converted to Islam in order to marry a second time without dissolving their first marriages. Their first wives and a women's organisation approached the Supreme Court. || Issue: Does conversion to Islam dissolve a Hindu marriage, and is the second marriage valid? || Held: No. The first marriage, under the HMA, is not dissolved by conversion; the second marriage is void and the husband is guilty of bigamy under s.494 IPC. || Significance: Prevents conversion being used to evade the bar on bigamy (now s.82 BNS).
 
-CASE: Lily Thomas v Union of India (2000) :: The Court reaffirmed Sarla Mudgal and held that conversion for the purpose of a second marriage is a fraud on the law; it does not violate the freedom of religion to prosecute such a husband for bigamy.
+CASE: Lily Thomas v Union of India (2000) :: Facts: Petitions sought review of Sarla Mudgal, arguing that prosecuting a converted husband for bigamy violated his freedom of religion. || Issue: Does prosecuting such a husband violate Article 25? || Held: No. The Court reaffirmed Sarla Mudgal and held that conversion for the purpose of a second marriage is a fraud on the law. || Significance: Confirms Sarla Mudgal.
 
 ## 2.2 Concubinage
 - Classical Hindu law recognised the concubine (avarudh stree) and gave her a right to maintenance from the estate of the man who kept her, if the relationship was continuous.
 - Modern law does not recognise concubinage, but protects women in **live-in relationships** in the nature of marriage.
 
-CASE: D. Velusamy v D. Patchaiammal (2010) :: A "relationship in the nature of marriage" under the Protection of Women from Domestic Violence Act, 2005 requires that the couple hold themselves out to society as akin to spouses, are of legal age to marry, are otherwise qualified to marry, and have voluntarily cohabited for a significant period. A "keep" maintained for sexual purposes or as a servant would not qualify.
+CASE: D. Velusamy v D. Patchaiammal (2010) :: Facts: A woman claimed maintenance from a man, saying they were married. He said he was already married to another woman, so she could not be his wife. || Issue: When is a relationship "in the nature of marriage" under the Domestic Violence Act? || Held: The couple must hold themselves out to society as akin to spouses, be of legal age to marry, be otherwise qualified to marry, and have voluntarily cohabited for a significant period. A "keep" maintained for sexual purposes or as a servant would not qualify. || Significance: The leading test for live-in relationships.
 
-CASE: Indra Sarma v V.K.V. Sarma (2013) :: A woman who knowingly lived with a married man could not claim that the relationship was "in the nature of marriage" under the DV Act; the Court listed guidelines (duration, shared household, pooling of resources, sexual relationship, children, socialisation in public, intention of the parties) and urged Parliament to protect such women.
+CASE: Indra Sarma v V.K.V. Sarma (2013) :: Facts: A woman lived for many years with a man she knew to be married, and after they separated she sought relief under the Domestic Violence Act. || Issue: Was the relationship "in the nature of marriage"? || Held: No. A woman who knowingly lived with a married man could not claim that the relationship was "in the nature of marriage". The Court listed guidelines (duration, shared household, pooling of resources, sexual relationship, children, socialisation in public, intention of the parties) and urged Parliament to protect such women. || Significance: Applies and refines Velusamy.
 
 ## 2.3 Child marriage
 - The **Child Marriage Restraint Act, 1929** (the Sarda Act) penalised child marriages but did not invalidate them.
@@ -139,9 +139,9 @@ CASE: Indra Sarma v V.K.V. Sarma (2013) :: A woman who knowingly lived with a ma
 - Under the HMA, a marriage below the minimum age (s.5(iii)) is neither void nor voidable but is punishable (s.18).
 - **Muslim law**: classical law allows marriage on attaining puberty (presumed at 15). Courts have differed on whether the PCMA overrides Muslim personal law; the question is pending before the Supreme Court.
 
-CASE: Independent Thought v Union of India (2017) :: Sexual intercourse with a wife below eighteen was held to be rape, reading down the marital rape exception. The Court noted the harm of child marriages and urged their prevention.
+CASE: Independent Thought v Union of India (2017) :: Facts: An NGO challenged the exception to rape that allowed a man to have sex with his wife if she was over fifteen, while the age of consent was eighteen. || Issue: Was the exception valid for wives under eighteen? || Held: Sexual intercourse with a wife below eighteen was held to be rape, reading down the marital rape exception. The Court noted the harm of child marriages and urged their prevention. || Significance: Aligns criminal law with child marriage law.
 
-CASE: Society for Enlightenment and Voluntary Action v Union of India (2024) :: The Supreme Court issued detailed guidelines for implementing the PCMA, including appointment of Child Marriage Prohibition Officers, special police units, community awareness and accountability of officials, and suggested that child betrothals be outlawed. It treated child marriage as a violation of the rights to free choice, autonomy and childhood.
+CASE: Society for Enlightenment and Voluntary Action v Union of India (2024) :: Facts: A public interest petition complained that the Prohibition of Child Marriage Act, 2006 was not being implemented, and that child marriages continued on a large scale. || Issue: What must the State do to enforce the law against child marriage? || Held: The Supreme Court issued detailed guidelines, including appointment of Child Marriage Prohibition Officers, special police units, community awareness and accountability of officials, and suggested that child betrothals be outlawed. It treated child marriage as a violation of the rights to free choice, autonomy and childhood. || Significance: The current guidelines on child marriage.
 
 ## 2.4 Sati
 - Sati is the burning or burying alive of a widow with the body of her deceased husband or relative.
@@ -246,7 +246,7 @@ TIP: Answer conversion questions in four parts (marriage, adoption, guardianship
 
 ## 3.5 Recent judgments (2025–26)
 
-CASE: Chinthada Anand v State of Andhra Pradesh (2026) :: A person who converts to Christianity loses Scheduled Caste status and cannot invoke the SC/ST (Prevention of Atrocities) Act.
+CASE: Chinthada Anand v State of Andhra Pradesh (2026) :: Facts: A person who had converted to Christianity invoked the SC/ST (Prevention of Atrocities) Act as a member of a Scheduled Caste. || Issue: Does a convert to Christianity keep Scheduled Caste status? || Held: No. A person who converts to Christianity loses Scheduled Caste status and cannot invoke the Act. || Significance: Shows a legal consequence of conversion.
 
 * Conversion to Christianity ends SC status (Chinthada Anand, 2026).
 * Conversion does not dissolve a Hindu marriage; the non-converting spouse may sue for divorce (s.13(1)(ii)).
@@ -288,9 +288,9 @@ Classical Hindu law did not allow divorce, but many communities (particularly am
 | **Zihar** | Husband | Husband compares wife to a woman within prohibited degrees; wife may seek judicial divorce unless he does penance |
 | **Lian** | Wife | Husband falsely accuses wife of adultery; wife may sue for divorce |
 
-CASE: Shamim Ara v State of Uttar Pradesh (2002) :: A mere plea in a written statement that talaq had been given earlier does not dissolve the marriage. Talaq must be pronounced, for a reasonable cause, and preceded by attempts at reconciliation by arbiters from both families.
+CASE: Shamim Ara v State of Uttar Pradesh (2002) :: Facts: A wife claimed maintenance. The husband said in his written statement, years later, that he had divorced her by talaq long before, but gave no proof of when or how it was pronounced. || Issue: Is a statement of past talaq in pleadings enough to dissolve the marriage? || Held: No. A mere plea in a written statement that talaq had been given earlier does not dissolve the marriage. Talaq must be pronounced, for a reasonable cause, and preceded by attempts at reconciliation by arbiters from both families. || Significance: Restricts arbitrary talaq.
 
-CASE: Shayara Bano v Union of India (2017) :: A Constitution Bench (3:2) set aside talaq-ul-biddat (instant triple talaq). Nariman J (with Lalit J) held it manifestly arbitrary and violative of Art. 14, as it allows a marriage to be broken whimsically without any attempt at reconciliation; Kurian Joseph J held it was against the Quran and so not part of Shariat protected by the 1937 Act.
+CASE: Shayara Bano v Union of India (2017) :: Facts: Shayara Bano was divorced by her husband by instant triple talaq after fifteen years of marriage, and challenged the practice. || Issue: Is talaq-ul-biddat valid? || Held: A Constitution Bench (3:2) set it aside. Nariman J (with Lalit J) held it manifestly arbitrary and violative of Article 14, as it allows a marriage to be broken whimsically without any attempt at reconciliation; Kurian Joseph J held it was against the Quran and so not part of Shariat protected by the 1937 Act. || Significance: Followed by the Muslim Women (Protection of Rights on Marriage) Act, 2019.
 
 SEC: Muslim Women (Protection of Rights on Marriage) Act, 2019 :: Any pronouncement of talaq by a Muslim husband upon his wife, by words spoken or written or in electronic form or in any other manner, which is talaq-e-biddat or any similar form having the effect of instantaneous and irrevocable divorce, is void and illegal (s.3). It is punishable with imprisonment up to three years and fine (s.4). The married Muslim woman is entitled to a subsistence allowance for herself and dependent children (s.5) and to custody of minor children (s.6). The offence is cognizable if information is given by the woman or her blood relatives, compoundable at her instance, and bail is granted only after hearing her (s.7).
 
@@ -306,9 +306,9 @@ SEC: s.2, DMMA, 1939 :: A Muslim woman may obtain a decree for dissolution on an
 
 - The **Law Commission's 71st Report (1978)** and **217th Report (2009)** recommended irretrievable breakdown as a ground; the Marriage Laws (Amendment) Bill, 2010 lapsed.
 
-CASE: Naveen Kohli v Neelu Kohli (2006) :: The spouses had lived apart for many years with bitter litigation. The Court said that where a marriage has broken down irretrievably, keeping it alive serves no purpose, and recommended that Parliament add irretrievable breakdown as a ground.
+CASE: Naveen Kohli v Neelu Kohli (2006) :: Facts: The spouses had lived apart for many years and had filed many criminal and civil cases against each other. The husband sought divorce. || Issue: Should a marriage that has completely broken down be kept alive? || Held: The Court granted divorce on the ground of cruelty and said that where a marriage has broken down irretrievably, keeping it alive serves no purpose. It recommended that Parliament add irretrievable breakdown as a ground. || Significance: The leading call for irretrievable breakdown as a ground.
 
-CASE: Shilpa Sailesh v Varun Sreenivasan (2023) :: A Constitution Bench held that the Supreme Court can dissolve a marriage on the ground of irretrievable breakdown in exercise of its power under Art. 142 to do complete justice, even if one spouse opposes, after considering factors such as the period of separation, attempts at reconciliation, and the economic and social position of the parties. It can also waive the six-month period under s.13B.
+CASE: Shilpa Sailesh v Varun Sreenivasan (2023) :: Facts: In a transfer petition between spouses seeking divorce, questions were referred to a Constitution Bench about the Supreme Court's powers to end a marriage. || Issue: Can the Supreme Court dissolve a marriage on the ground of irretrievable breakdown? || Held: Yes. The Supreme Court can do so under Article 142 to do complete justice, even if one spouse opposes, after considering factors such as the period of separation, attempts at reconciliation, and the economic and social position of the parties. It can also waive the six-month period under s.13B. || Significance: Only the Supreme Court has this power.
 
 ## 4.3 Nullity of marriage
 ### Hindu Marriage Act
@@ -324,7 +324,7 @@ SEC: s.5, HMA :: A marriage may be solemnised between any two Hindus if: (i) nei
 
 - Breach of the age condition (s.5(iii)) does not make the marriage void or voidable under the HMA; it is punishable under s.18 and governed by the PCMA.
 
-CASE: Yuvraj Digvijay Singh v Yuvrani Pratap Kumari (1970) :: Impotence means physical or mental incapacity to consummate the marriage. The burden is on the petitioner. On the facts, the husband failed to prove the wife's impotence, and the petition failed.
+CASE: Yuvraj Digvijay Singh v Yuvrani Pratap Kumari (1970) :: Facts: A husband sought annulment of his marriage, alleging that his wife was impotent and the marriage had never been consummated. || Issue: What is impotence, and who must prove it? || Held: Impotence means physical or mental incapacity to consummate the marriage. The burden is on the petitioner. On the facts, the husband failed to prove the wife's impotence, and the petition failed. || Significance: The leading case on impotence as a ground for nullity.
 
 ### Muslim law
 - **Batil (void)**: marriage with a woman within prohibited degrees by consanguinity, affinity or fosterage; marriage with another person's wife. No rights or obligations arise; children illegitimate.
@@ -345,11 +345,11 @@ SEC: s.9, HMA :: When either the husband or the wife has, without reasonable exc
 - Also s.22 SMA; s.32 Indian Divorce Act; available under Muslim law as a suit (Abdul Kadir v Salima).
 - Non-compliance with an RCR decree for one year is a ground for divorce for either party (s.13(1A)(ii)); the decree can be enforced by attachment of property (Order XXI Rule 32 CPC), not by physical compulsion.
 
-CASE: T. Sareetha v T. Venkata Subbaiah (1983) :: The Andhra Pradesh High Court (Choudary J) struck down s.9 as violating Arts. 14 and 21, holding that compelling a woman to have sexual relations against her will violates her privacy and dignity.
+CASE: T. Sareetha v T. Venkata Subbaiah (1983) :: Facts: A husband sought restitution of conjugal rights against his wife, a film actress who had been living separately. She challenged s.9 of the HMA. || Issue: Is restitution of conjugal rights constitutional? || Held: The Andhra Pradesh High Court (Choudary J) struck down s.9 as violating Articles 14 and 21, holding that compelling a woman to have sexual relations against her will violates her privacy and dignity. || Significance: Overruled in effect by Saroj Rani (1984).
 
-CASE: Harvinder Kaur v Harmander Singh Choudhry (1984) :: The Delhi High Court disagreed with Sareetha, holding that RCR aims at cohabitation and consortium, not merely sexual intercourse, and that introducing constitutional law into the home is like introducing a bull into a china shop.
+CASE: Harvinder Kaur v Harmander Singh Choudhry (1984) :: Facts: Restitution of conjugal rights was challenged before the Delhi High Court on the reasoning in Sareetha. || Issue: Is s.9 valid? || Held: The Delhi High Court disagreed with Sareetha, holding that restitution aims at cohabitation and consortium, not merely sexual intercourse, and that introducing constitutional law into the home is like introducing a bull into a china shop. || Significance: Followed by the Supreme Court in Saroj Rani.
 
-CASE: Saroj Rani v Sudarshan Kumar Chadha (1984) :: The Supreme Court upheld s.9, holding that it serves a social purpose as an aid to preventing break-up of marriage. A fresh challenge to s.9 based on the right to privacy (Puttaswamy) is pending before the Supreme Court.
+CASE: Saroj Rani v Sudarshan Kumar Chadha (1984) :: Facts: A wife obtained a decree for restitution of conjugal rights. When the husband did not comply, he later sought divorce on the ground that there had been no restitution for a year. The validity of s.9 was also raised. || Issue: Is s.9 constitutional? || Held: The Supreme Court upheld s.9, holding that it serves a social purpose as an aid to preventing the break-up of marriage. || Significance: A fresh challenge to s.9 based on the right to privacy (Puttaswamy) is pending before the Supreme Court.
 
 ## 4.6 Judicial separation
 SEC: s.10, HMA :: Either party may petition for judicial separation on any ground specified in s.13(1), and the wife also on any ground in s.13(2). Where a decree is passed, it is no longer obligatory for the petitioner to cohabit with the respondent; the court may rescind the decree if it considers it just and reasonable.
@@ -368,21 +368,21 @@ For the deserted spouse:
 
 - **Constructive desertion**: the spouse who stays at home drives the other out by conduct; the one who causes the separation is the deserter.
 
-CASE: Bipinchandra Jaisinghbhai Shah v Prabhavati (1957) :: The wife left for her parents' home and did not return despite the husband's attempts. The Supreme Court explained the essentials (factum and animus for the deserter; absence of consent and reasonable cause for the deserted). On the facts, the husband failed to prove animus deserendi throughout the statutory period, since he had not made sincere efforts to bring her back.
+CASE: Bipinchandra Jaisinghbhai Shah v Prabhavati (1957) :: Facts: While the husband was abroad, the wife became close to a friend of his. When he returned, she left for her parents' home and did not come back. He sought divorce for desertion. || Issue: What must be proved for desertion? || Held: The Supreme Court explained the essentials (factum and animus for the deserter; absence of consent and reasonable cause for the deserted). On the facts, the husband failed to prove animus deserendi throughout the statutory period, since he had not made sincere efforts to bring her back. || Significance: The leading case on desertion.
 
-CASE: Savitri Pandey v Prem Chandra Pandey (2002) :: Desertion means the intentional permanent forsaking and abandonment of one spouse by the other without consent and without reasonable cause; it is a total repudiation of marital obligations.
+CASE: Savitri Pandey v Prem Chandra Pandey (2002) :: Facts: A wife sought divorce on grounds including desertion; the couple had lived together only briefly. || Issue: What does desertion mean? || Held: Desertion means the intentional permanent forsaking and abandonment of one spouse by the other without consent and without reasonable cause; it is a total repudiation of marital obligations. It was not proved on the facts. || Significance: Restates the meaning of desertion.
 
 ## 4.8 Cruelty
 SEC: s.13(1)(ia), HMA :: The respondent has, after the solemnisation of the marriage, treated the petitioner with cruelty.
 - The Act does not define cruelty. It may be physical or mental. Before 1976, cruelty was only a ground for judicial separation, and the conduct had to cause reasonable apprehension of harm. Since 1976, it is a ground for divorce, without that qualification.
 
-CASE: N.G. Dastane v S. Dastane (1975) :: The standard of proof in matrimonial cases is preponderance of probabilities, not proof beyond reasonable doubt. Cruelty means conduct causing a reasonable apprehension in the petitioner's mind that it would be harmful or injurious to live with the respondent. On the facts, the wife's behaviour amounted to cruelty, but the husband had condoned it.
+CASE: N.G. Dastane v S. Dastane (1975) :: Facts: A husband sought annulment or divorce, alleging that his wife's abusive behaviour, threats and conduct amounted to cruelty. || Issue: What is the standard of proof and the test of cruelty? || Held: The standard of proof in matrimonial cases is preponderance of probabilities, not proof beyond reasonable doubt. Cruelty means conduct causing a reasonable apprehension in the petitioner's mind that it would be harmful or injurious to live with the respondent. On the facts, the wife's behaviour amounted to cruelty, but the husband had condoned it. || Significance: The foundation of the law of matrimonial cruelty.
 
-CASE: V. Bhagat v D. Bhagat (1994) :: Mental cruelty is conduct that inflicts such mental pain and suffering on the other spouse as would make it impossible to live together. Making false and baseless allegations of insanity and adultery against the spouse in pleadings is mental cruelty.
+CASE: V. Bhagat v D. Bhagat (1994) :: Facts: A husband sought divorce for adultery. In her written statement, the wife alleged that he was mentally ill and that his whole family was mentally abnormal. || Issue: Can allegations made in pleadings amount to cruelty? || Held: Yes. Mental cruelty is conduct that inflicts such mental pain and suffering on the other spouse as would make it impossible to live together. Making false and baseless allegations of insanity and adultery in pleadings is mental cruelty. || Significance: Pleadings themselves can be cruelty.
 
-CASE: Samar Ghosh v Jaya Ghosh (2007) :: The Court gave an illustrative list of instances of mental cruelty, including acute mental pain making living together impossible, sustained reprehensible conduct, unilateral refusal of sexual intercourse for a considerable period without justification, unilateral decision not to have children, and a long period of separation showing that the marriage has broken beyond repair.
+CASE: Samar Ghosh v Jaya Ghosh (2007) :: Facts: A husband sought divorce for mental cruelty, citing his wife's long-standing hostility and refusal to live with him as husband and wife. || Issue: What amounts to mental cruelty? || Held: The Court gave an illustrative list, including acute mental pain making living together impossible, sustained reprehensible conduct, unilateral refusal of sexual intercourse for a considerable period without justification, unilateral decision not to have children, and a long period of separation showing that the marriage has broken beyond repair. Divorce was granted. || Significance: The standard list of examples of mental cruelty.
 
-CASE: Narendra v K. Meena (2016) :: The wife's persistent effort to compel the husband to separate from his aged parents, and her repeated threats and an attempt to commit suicide, were held to amount to mental cruelty.
+CASE: Narendra v K. Meena (2016) :: Facts: A husband sought divorce, alleging that his wife repeatedly pressed him to leave his aged parents, threatened to commit suicide and once attempted it. || Issue: Was this mental cruelty? || Held: Yes. The wife's persistent effort to compel the husband to separate from his aged parents, and her threats and attempt to commit suicide, amounted to mental cruelty. || Significance: Often cited, and sometimes criticised, on the duty to live with parents.
 
 ## 4.9 Adultery
 - s.13(1)(i), HMA: the respondent has, after solemnisation of the marriage, had voluntary sexual intercourse with any person other than his or her spouse. Since 1976, a single act suffices; earlier, "living in adultery" was required.
@@ -410,9 +410,9 @@ Leprosy was removed as a ground by the Personal Laws (Amendment) Act, 2019.
 | Parsi Marriage and Divorce Act | s.32B | Living separately for one year or more |
 | Muslim law | Khula and mubarat | By agreement, without court, though courts adjudicate disputes |
 
-CASE: Sureshta Devi v Om Prakash (1991) :: Mutual consent must continue until the decree is passed; either party may withdraw consent before the second motion, and the court cannot pass a decree on the basis of the initial joint petition alone.
+CASE: Sureshta Devi v Om Prakash (1991) :: Facts: Spouses filed a joint petition for divorce by mutual consent. Before the second motion, the wife withdrew her consent, saying it had been obtained under pressure. || Issue: Can a party withdraw consent before the decree? || Held: Yes. Mutual consent must continue until the decree is passed; either party may withdraw consent before the second motion, and the court cannot pass a decree on the basis of the initial joint petition alone. || Significance: The leading case on withdrawal of consent under s.13B.
 
-CASE: Amardeep Singh v Harveen Kaur (2017) :: The six-month waiting period under s.13B(2) is directory, not mandatory. The court may waive it if the parties have been separated for more than eighteen months before the first motion, mediation and reconciliation efforts have failed, the parties have settled all issues, and the waiting period would only prolong their agony.
+CASE: Amardeep Singh v Harveen Kaur (2017) :: Facts: Spouses who had lived apart for years and settled all their disputes sought to have the six-month waiting period for mutual consent divorce waived. || Issue: Is the waiting period under s.13B(2) mandatory? || Held: No, it is directory. The court may waive it if the parties have been separated for more than eighteen months before the first motion, mediation and reconciliation efforts have failed, the parties have settled all issues, and the waiting period would only prolong their agony. || Significance: Family courts can now waive the waiting period.
 
 ## 4.12 Bars to matrimonial relief: s.23 HMA
 SEC: s.23(1), HMA :: In any proceeding under this Act, whether defended or not, if the court is satisfied that (a) any of the grounds for relief exists and the petitioner is not in any way taking advantage of his or her own wrong or disability; (b) where the ground is adultery, the petitioner has not been accessory to, connived at or condoned the act, and where the ground is cruelty, the petitioner has not condoned it; (bb) where divorce is sought by mutual consent, such consent has not been obtained by force, fraud or undue influence; (c) the petition is not presented or prosecuted in collusion with the respondent; (d) there has not been any unnecessary or improper delay; and (e) there is no other legal ground why relief should not be granted, then the court shall decree such relief accordingly.
@@ -433,13 +433,13 @@ TIP: Learn the HMA by structure: s.5 (conditions), s.9 (RCR), s.10 (JS), s.11 (v
 
 ## 4.13 Recent judgments (2025–26)
 
-CASE: Kishorekumar Kale v State (2026) :: A divorce decree obtained in the United States on a ground not recognised by the Hindu Marriage Act is not valid in India.
+CASE: Kishorekumar Kale v State (2026) :: Facts: A spouse relied on a divorce decree obtained in the United States on a ground not available under the Hindu Marriage Act. || Issue: Is such a foreign decree valid in India? || Held: No. A divorce decree obtained in the United States on a ground not recognised by the Hindu Marriage Act is not valid in India. || Significance: Follows Y. Narasimha Rao v Y. Venkata Lakshmi (1991).
 
-CASE: Sachin Arora v State (2026) :: Hotel records and call records may be summoned to prove adultery in matrimonial proceedings; the right to privacy does not bar relevant evidence.
+CASE: Sachin Arora v State (2026) :: Facts: In proceedings where adultery was alleged, a party sought hotel and call records, and the other side objected on privacy grounds. || Issue: Does the right to privacy bar such evidence? || Held: No. Hotel records and call records may be summoned to prove adultery in matrimonial proceedings; privacy does not bar relevant evidence. || Significance: Balances privacy with fair trial.
 
-CASE: Gopalakrishna Surapaneni v State (2026) :: Irretrievable breakdown is not a ground under the HMA; only the Supreme Court can dissolve such a marriage under Art. 142, which it did on the facts.
+CASE: Gopalakrishna Surapaneni v State (2026) :: Facts: A marriage had completely broken down, and a lower court was asked to dissolve it on that ground. || Issue: Can courts other than the Supreme Court grant divorce for irretrievable breakdown? || Held: No. Irretrievable breakdown is not a ground under the HMA; only the Supreme Court can dissolve such a marriage under Article 142, which it did on the facts. || Significance: Applies Shilpa Sailesh.
 
-CASE: Ann Saurabh Dutt v Saurabh Dutt (2026) :: A wife's wish to pursue her career is not cruelty.
+CASE: Ann Saurabh Dutt v Saurabh Dutt (2026) :: Facts: A husband sought divorce alleging cruelty because his wife insisted on pursuing her career. || Issue: Is a wife's wish to work cruelty? || Held: No. A wife's wish to pursue her career is not cruelty. || Significance: Reflects equality in marriage.
 
 * Foreign divorce on non-HMA ground invalid (Kale, 2026); irretrievable breakdown only under Art. 142.
 * Muslim divorce: talaq (ahsan, hasan; biddat void since Shayara Bano and the 2019 Act), tafweez, khula, mubarat; judicial divorce under DMMA, 1939, s.2.
@@ -482,9 +482,9 @@ SEC: s.144(1), Bharatiya Nagarik Suraksha Sanhita, 2023 :: If any person having 
 - The wife is not entitled if she is living in adultery, refuses without sufficient reason to live with her husband, or they are living separately by mutual consent (s.144(4)).
 - It is secular: it applies to all persons irrespective of religion.
 
-CASE: Chaturbhuj v Sita Bai (2008) :: The object of maintenance proceedings is not to punish a person for past neglect, but to prevent vagrancy and destitution of a deserted wife by providing her food, clothing and shelter by a speedy remedy.
+CASE: Chaturbhuj v Sita Bai (2008) :: Facts: A deserted wife claimed maintenance under s.125 CrPC. The husband argued that she was able to maintain herself because she earned something from labour. || Issue: Does some income by the wife bar maintenance? || Held: No. The object of maintenance proceedings is not to punish a person for past neglect, but to prevent vagrancy and destitution of a deserted wife by providing her food, clothing and shelter by a speedy remedy. "Unable to maintain herself" means unable to maintain herself in the way she lived with her husband. || Significance: Now s.144 BNSS.
 
-CASE: Mohd. Ahmed Khan v Shah Bano Begum (1985) :: A Constitution Bench held that s.125 CrPC applies to all, including Muslims, and a divorced Muslim wife unable to maintain herself is entitled to maintenance beyond the iddat period; the payment of mahr is not a sum payable on divorce that would exempt the husband. The Court also called for a Uniform Civil Code.
+CASE: Mohd. Ahmed Khan v Shah Bano Begum (1985) :: Facts: Shah Bano, an elderly woman, was divorced by her husband, a lawyer in Indore, after over forty years of marriage, and claimed maintenance under s.125 CrPC. He argued that under Muslim law his liability ended after the iddat period and payment of mahr. || Issue: Does s.125 apply to divorced Muslim wives? || Held: Yes. A Constitution Bench held that s.125 applies to all, and a divorced Muslim wife unable to maintain herself is entitled to maintenance beyond the iddat period; mahr is not a sum payable on divorce that would exempt the husband. || Significance: Led to the Muslim Women (Protection of Rights on Divorce) Act, 1986.
 
 ## 5.4 The Muslim Women (Protection of Rights on Divorce) Act, 1986
 Enacted after Shah Bano.
@@ -494,9 +494,9 @@ Enacted after Shah Bano.
 - s.4: if she cannot maintain herself after iddat, the magistrate may order her relatives who would inherit her property, or the State Wakf Board, to pay maintenance.
 - s.5: the parties may opt, by declaration, to be governed by s.125 CrPC.
 
-CASE: Danial Latifi v Union of India (2001) :: A Constitution Bench upheld the 1986 Act but interpreted it to protect women: the husband must make a reasonable and fair provision for the future of the divorced wife, including maintenance, within the iddat period. This provision is not limited to the iddat period and must cover her whole life until she remarries. So read, the Act does not violate Arts. 14, 15 and 21.
+CASE: Danial Latifi v Union of India (2001) :: Facts: The Muslim Women (Protection of Rights on Divorce) Act, 1986, passed after Shah Bano, appeared to limit a divorced Muslim woman's maintenance to the iddat period. It was challenged as discriminatory. || Issue: Is the 1986 Act valid? || Held: A Constitution Bench upheld the Act but interpreted it to protect women: the husband must make a reasonable and fair provision for the future of the divorced wife, including maintenance, within the iddat period. This provision is not limited to the iddat period and must cover her whole life until she remarries. So read, the Act does not violate Articles 14, 15 and 21. || Significance: Saved the Act by reading it in women's favour.
 
-CASE: Mohd. Abdul Samad v State of Telangana (2024) :: The Supreme Court held that a divorced Muslim woman can claim maintenance under s.125 CrPC (now s.144 BNSS); the 1986 Act does not exclude the secular remedy. The two remedies are parallel, and the 1986 Act is an additional, not substitute, remedy.
+CASE: Mohd. Abdul Samad v State of Telangana (2024) :: Facts: A divorced Muslim woman claimed maintenance under s.125 CrPC. The husband argued that only the 1986 Act applied to her. || Issue: Can a divorced Muslim woman claim under s.125 CrPC? || Held: Yes. The 1986 Act does not exclude the secular remedy; the two are parallel, and the 1986 Act is an additional, not substitute, remedy. || Significance: Now s.144 BNSS.
 
 ### Critical review of the 1986 Act
 - It was criticised as a legislative reversal of Shah Bano that left divorced Muslim women worse off than others.
@@ -528,19 +528,19 @@ CASE: Mohd. Abdul Samad v State of Telangana (2024) :: The Supreme Court held th
 | Indian Divorce Act | s.36 (wife) | s.37 (wife) |
 | Parsi Marriage and Divorce Act | s.39 (either spouse) | s.40 (either spouse) |
 
-CASE: Rajnesh v Neha (2020) :: To deal with overlapping claims under different laws and delays, the Supreme Court directed that both parties file affidavits of disclosure of assets and liabilities in all maintenance proceedings; maintenance is payable from the date of the application; an amount awarded under one law must be adjusted or set off in proceedings under another; and laid down criteria for determining the amount (status of parties, reasonable needs, income and property, standard of living, liabilities, employment and qualifications of the claimant).
+CASE: Rajnesh v Neha (2020) :: Facts: A wife's maintenance claim had been pending for years, and claims under different laws (s.125 CrPC, the HMA, the Domestic Violence Act) overlapped. || Issue: How should maintenance proceedings be streamlined? || Held: Both parties must file affidavits of disclosure of assets and liabilities in all maintenance proceedings; maintenance is payable from the date of the application; an amount awarded under one law must be adjusted or set off in proceedings under another; and the Court laid down criteria for the amount (status of parties, reasonable needs, income and property, standard of living, liabilities, employment and qualifications of the claimant). || Significance: The governing guidelines on maintenance.
 
 TIP: Make a clear comparison table of maintenance remedies: s.144 BNSS (secular, quick, all religions), HAMA ss.18 to 22 (Hindus, independent right), HMA ss.24 and 25 (ancillary, gender-neutral), and the 1986 Act for divorced Muslim women (with Danial Latifi and Abdul Samad).
 
 ## 5.5 Recent judgments (2025–26)
 
-CASE: Kanchana Rai v Geeta Sharma (2026) :: A widowed daughter-in-law is a 'dependant' entitled to maintenance under the Hindu Adoptions and Maintenance Act.
+CASE: Kanchana Rai v Geeta Sharma (2026) :: Facts: A widowed daughter-in-law claimed maintenance from her father-in-law's estate under the Hindu Adoptions and Maintenance Act. || Issue: Is she a "dependant"? || Held: Yes. A widowed daughter-in-law is a "dependant" entitled to maintenance under the Act. || Significance: Applies ss.19 and 21-22 HAMA.
 
-CASE: Sujata Kumari v Rahul Kumar (2026) :: A working mother's income does not halve the father's duty to maintain the child.
+CASE: Sujata Kumari v Rahul Kumar (2026) :: Facts: A father argued that his child's maintenance should be reduced because the mother was earning. || Issue: Does the mother's income reduce the father's duty? || Held: No. A working mother's income does not halve the father's duty to maintain the child. || Significance: Both parents remain responsible, but the father's duty is not reduced by half.
 
-CASE: Reji Baby v State (2026) :: Where a wife has validly waived maintenance in a settlement, she cannot revive the claim through Domestic Violence Act proceedings.
+CASE: Reji Baby v State (2026) :: Facts: A wife who had waived maintenance in a settlement later sought maintenance through Domestic Violence Act proceedings. || Issue: Can a validly waived claim be revived through the DV Act? || Held: No. Where a wife has validly waived maintenance in a settlement, she cannot revive the claim through DV Act proceedings. || Significance: Respects genuine settlements.
 
-CASE: D v N (2026) :: The Court directed the husband's employer to deduct maintenance directly from his salary.
+CASE: D v N (2026) :: Facts: A husband repeatedly failed to pay maintenance ordered by the court. || Issue: How can payment be enforced? || Held: The Court directed the husband's employer to deduct maintenance directly from his salary. || Significance: An effective enforcement method.
 
 * Widowed daughter-in-law is a dependant under HAMA (Kanchana Rai, 2026); mother's income does not halve father's duty.
 * s.144 BNSS (s.125 CrPC): secular remedy for wife (including divorced), children and parents; prevents vagrancy (Chaturbhuj).
@@ -572,19 +572,19 @@ MCQ: Divorced Muslim women can claim maintenance under s.125 CrPC, as held in ||
 ### Presumption of legitimacy
 SEC: s.116, Bharatiya Sakshya Adhiniyam, 2023 (s.112 Evidence Act) :: The fact that any person was born during the continuance of a valid marriage between his mother and any man, or within two hundred and eighty days after its dissolution, the mother remaining unmarried, shall be conclusive proof that he is the legitimate son of that man, unless it can be shown that the parties to the marriage had no access to each other at any time when he could have been begotten.
 
-CASE: Goutam Kundu v State of West Bengal (1993) :: Courts cannot order blood tests (or DNA tests) as a matter of course to settle paternity; a strong prima facie case of non-access is needed, and the presumption of legitimacy should not be lightly disturbed.
+CASE: Goutam Kundu v State of West Bengal (1993) :: Facts: In a maintenance case, a husband sought a blood test of the child to show that he was not the father, so that he would not have to pay. || Issue: Can a court order a blood test as a matter of course? || Held: No. Courts cannot order blood tests (or DNA tests) as a matter of course to settle paternity; a strong prima facie case of non-access is needed, and the presumption of legitimacy should not be lightly disturbed. || Significance: Protects children against routine paternity tests.
 
-CASE: Nandlal Wasudeo Badwaik v Lata Nandlal Badwaik (2014) :: Where a DNA test, which is scientifically accurate, shows that the husband is not the father, the DNA result will prevail over the presumption under s.112, since the presumption was enacted when such tests were not available.
+CASE: Nandlal Wasudeo Badwaik v Lata Nandlal Badwaik (2014) :: Facts: A husband denied paternity of a child born during the marriage, claiming he had no access to his wife. A DNA test showed he was not the father. || Issue: Does the DNA result override the presumption of legitimacy under s.112 of the Evidence Act? || Held: Yes. Where a scientifically accurate DNA test shows that the husband is not the father, the result prevails over the presumption, since the presumption was enacted when such tests were not available. || Significance: Read with Goutam Kundu on when tests may be ordered.
 
 ### Legitimacy of children of void and voidable marriages
 SEC: s.16, HMA :: Notwithstanding that a marriage is null and void under s.11, any child of such marriage who would have been legitimate if the marriage had been valid shall be legitimate; a child of a voidable marriage annulled under s.12 shall be deemed legitimate; but such a child shall not have any rights in the property of any person other than the parents.
 
-CASE: Revanasiddappa v Mallikarjun (2023) :: A three-judge bench held that children of void or voidable marriages, legitimate under s.16, are entitled to a share in their parent's property, including the share that would fall to the parent in coparcenary property on a notional partition immediately before the parent's death. They are not coparceners by birth in the Hindu joint family.
+CASE: Revanasiddappa v Mallikarjun (2023) :: Facts: Children born of a void marriage claimed a share in their father's property, including his share in ancestral coparcenary property. || Issue: What do children of void or voidable marriages inherit? || Held: A three-judge bench held that such children, legitimate under s.16, are entitled to a share in their parent's property, including the share that would fall to the parent in coparcenary property on a notional partition immediately before the parent's death. They are not coparceners by birth in the Hindu joint family. || Significance: Settles the rights of children of void marriages.
 
 ### Muslim law: acknowledgement of paternity
 Where paternity is uncertain, a Muslim father may acknowledge a child as his legitimate child (iqrar), if: the ages of the parties allow the relationship; the child is not known to be the offspring of another; the child is not the offspring of zina (adultery or fornication); the acknowledger intends to confer legitimacy, not merely sonship; and the child, if adult, does not repudiate it. Acknowledgement only raises a presumption of a lawful marriage; it cannot legitimise a child where the marriage is shown to be impossible.
 
-CASE: Habibur Rahman Chowdhury v Altaf Ali Chowdhury (1922) :: The Privy Council held that acknowledgement can only establish legitimacy where the paternity is uncertain; it cannot legitimise a child who is proved to be illegitimate.
+CASE: Habibur Rahman Chowdhury v Altaf Ali Chowdhury (1922) :: Facts: A Muslim's acknowledgement of a son was relied on to establish the son's legitimacy and right to inherit, though there was evidence that he was born outside a valid marriage. || Issue: Can acknowledgement legitimise a child proved to be illegitimate? || Held: No. The Privy Council held that acknowledgement can only establish legitimacy where paternity is uncertain; it cannot legitimise a child who is proved to be illegitimate. || Significance: The limits of acknowledgement in Muslim law.
 
 ## 6.2 Adoption
 ### Hindu Adoptions and Maintenance Act, 1956
@@ -604,7 +604,7 @@ CASE: Habibur Rahman Chowdhury v Altaf Ali Chowdhury (1922) :: The Privy Council
 - Since a 2021 amendment, the District Magistrate (not a court) issues adoption orders.
 - Single persons may adopt; a single male cannot adopt a girl child.
 
-CASE: Shabnam Hashmi v Union of India (2014) :: The Court held that the JJ Act is an enabling, secular law; any person, including a Muslim, may adopt under it irrespective of personal law. But the right to adopt is not a fundamental right under Art. 21, given diverse personal law beliefs.
+CASE: Shabnam Hashmi v Union of India (2014) :: Facts: A woman who had adopted a child under the Juvenile Justice Act sought a declaration that adoption is a fundamental right for all, regardless of personal law. || Issue: Can Muslims adopt under the JJ Act, and is adoption a fundamental right? || Held: The JJ Act is an enabling, secular law; any person, including a Muslim, may adopt under it irrespective of personal law. But the right to adopt is not a fundamental right under Article 21, given diverse personal law beliefs. || Significance: Opens secular adoption to all communities.
 
 - **Muslims, Christians, Parsis and Jews** have no law of adoption in their personal laws; they may take a child in guardianship under the Guardians and Wards Act, 1890, or adopt under the JJ Act.
 
@@ -613,9 +613,9 @@ CASE: Shabnam Hashmi v Union of India (2014) :: The Court held that the JJ Act i
 - **HMGA s.6(a)**: the custody of a minor who has not completed five years shall ordinarily be with the mother.
 - **Muslim law (hizanat)**: the mother is entitled to custody of a son until seven and a daughter until puberty (Hanafi law); after that, the father. The right is lost on remarriage to a stranger or immoral conduct. Courts now decide by the child's welfare.
 
-CASE: Gaurav Nagpal v Sumedha Nagpal (2009) :: In custody matters, the welfare of the child is the paramount and controlling consideration, overriding the legal rights of parents; the child's comfort, health, education, moral upbringing and intellectual development, and the child's own preferences if old enough, must be considered.
+CASE: Gaurav Nagpal v Sumedha Nagpal (2009) :: Facts: Estranged parents fought bitterly over custody of their young son, with the father taking him away from the mother. || Issue: What governs custody decisions? || Held: The welfare of the child is the paramount and controlling consideration, overriding the legal rights of parents; the child's comfort, health, education, moral upbringing and intellectual development, and the child's own preferences if old enough, must be considered. Custody was given to the mother. || Significance: The welfare principle in custody.
 
-CASE: Roxann Sharma v Arun Sharma (2015) :: The custody of a child below five should ordinarily be with the mother under s.6(a) HMGA; the father must show that the mother's custody would harm the child.
+CASE: Roxann Sharma v Arun Sharma (2015) :: Facts: A father obtained interim custody of a child under five from a lower court, and the mother appealed. || Issue: Who should ordinarily have custody of a child under five? || Held: The custody of a child below five should ordinarily be with the mother under s.6(a) of the Hindu Minority and Guardianship Act; the father must show that the mother's custody would harm the child. || Significance: The "tender years" presumption.
 
 - Maintenance of children: s.20 HAMA; s.144 BNSS; ancillary orders under s.26 HMA.
 - Education: Art. 21A (free and compulsory education for 6 to 14), Art. 51A(k), and the Right of Children to Free and Compulsory Education Act, 2009.
@@ -625,7 +625,7 @@ CASE: Roxann Sharma v Arun Sharma (2015) :: The custody of a child below five sh
 - **Kinds of guardians**: natural guardian (s.6), testamentary guardian appointed by will (s.9), guardian appointed or declared by court (under the Guardians and Wards Act), and de facto guardian (who cannot deal with the minor's property, s.11).
 SEC: s.6, HMGA :: The natural guardians of a Hindu minor, in respect of the minor's person and property (excluding his undivided interest in joint family property), are: (a) in the case of a boy or an unmarried girl, the father, and after him, the mother; provided that the custody of a minor who has not completed five years shall ordinarily be with the mother; (b) in the case of an illegitimate boy or unmarried girl, the mother, and after her, the father; (c) in the case of a married girl, the husband.
 
-CASE: Githa Hariharan v Reserve Bank of India (1999) :: The RBI refused to accept an application signed by the mother as guardian of her minor son. The Court held that the word "after" in s.6(a) does not mean "after the lifetime of the father" but "in the absence of the father", which includes his indifference or inability to look after the minor. So read, the provision does not discriminate against mothers, and the mother can act as natural guardian even during the father's lifetime.
+CASE: Githa Hariharan v Reserve Bank of India (1999) :: Facts: The RBI refused to accept an application for investment signed by the mother as guardian of her minor son, insisting that the father sign. || Issue: Can the mother be the natural guardian while the father is alive? || Held: Yes. The word "after" in s.6(a) does not mean "after the lifetime of the father" but "in the absence of the father", which includes his indifference or inability to look after the minor. So read, the provision does not discriminate against mothers. || Significance: Advances gender equality in guardianship.
 
 - **Powers of a natural guardian** (s.8): may do all acts necessary or reasonable for the benefit of the minor or the realisation, protection or benefit of the minor's estate; but cannot, without the court's permission, mortgage, charge, sell, gift, exchange or otherwise transfer immovable property, or lease it for more than five years or beyond one year after the minor attains majority. A transfer in breach is voidable at the instance of the minor.
 - **Welfare paramount** (s.13).
@@ -638,7 +638,7 @@ TIP: Guardianship and custody are separate: guardianship is about legal authorit
 
 ## 6.5 Recent judgments (2025–26)
 
-CASE: R. Rajendran v Kamar Nisha (2025) :: The presumption of legitimacy for a child born during a valid marriage (s.112 IEA, now s.116 BSA) is strong. A DNA test should be ordered only in cases of eminent necessity.
+CASE: R. Rajendran v Kamar Nisha (2025) :: Facts: A man sought a DNA test to show that he was not the father of a child born during his wife's valid marriage. || Issue: When should a DNA test be ordered? || Held: The presumption of legitimacy for a child born during a valid marriage (s.112 IEA, now s.116 BSA) is strong. A DNA test should be ordered only in cases of eminent necessity. || Significance: Follows Goutam Kundu.
 
 * DNA tests against presumption of legitimacy only on eminent necessity (R. Rajendran, 2025).
 * Birth during a valid marriage is conclusive proof of legitimacy (s.116 BSA), subject to non-access; DNA may prevail (Nandlal Badwaik).
@@ -687,7 +687,7 @@ Laws supporting working women: Maternity Benefit (Amendment) Act, 2017 (26 weeks
 - **Religious**: weakening of ritual prescriptions, inter-religious marriages under the SMA, conversion disputes.
 - **Legislative**: the Hindu Code Bills of 1955 to 1956, the Special Marriage Act, the Dowry Prohibition Act, the Domestic Violence Act, the Hindu Succession (Amendment) Act, 2005 making daughters coparceners (Vineeta Sharma v Rakesh Sharma, 2020), and the Muslim Women (Protection of Rights on Marriage) Act, 2019.
 
-CASE: Supriyo v Union of India (2023) :: A Constitution Bench held unanimously that there is no fundamental right to marry and that the Court cannot read the Special Marriage Act to include same-sex marriages; it is for Parliament to decide. It recognised that queer persons have the right to choose a partner and to cohabit, and the Union agreed to set up a committee to examine the rights and entitlements of queer couples.
+CASE: Supriyo v Union of India (2023) :: Facts: Same-sex couples and others asked the Supreme Court to recognise same-sex marriage, including by reading the Special Marriage Act in a gender-neutral way. || Issue: Is there a fundamental right to marry, and can the Court recognise same-sex marriage? || Held: A Constitution Bench held unanimously that there is no fundamental right to marry and that the Court cannot read the Special Marriage Act to include same-sex marriages; it is for Parliament to decide. Queer persons have the right to choose a partner and to cohabit, and the Union agreed to set up a committee to examine the rights and entitlements of queer couples. || Significance: Leaves recognition of same-sex unions to Parliament.
 
 ## 7.3 Processes of social change in India
 | Process | Meaning | Effect on family |
@@ -799,13 +799,13 @@ SEC: Art. 44 :: The State shall endeavour to secure for the citizens a uniform c
 - The compromise: a non-justiciable Directive Principle, using the word "endeavour".
 
 ### Judicial observations
-CASE: Mohd. Ahmed Khan v Shah Bano Begum (1985) :: The Court regretted that Art. 44 had remained a dead letter and said that a common civil code would help national integration by removing disparate loyalties to laws with conflicting ideologies.
+CASE: Mohd. Ahmed Khan v Shah Bano Begum (1985) :: Facts: In deciding Shah Bano's claim, the Court noted the conflicts between personal laws and the general law of maintenance. || Issue: What of the Directive Principle in Article 44? || Held: The Court regretted that Article 44 had remained a dead letter and said that a common civil code would help national integration by removing disparate loyalties to laws with conflicting ideologies. || Significance: The first major judicial call for a uniform civil code.
 
-CASE: Sarla Mudgal v Union of India (1995) :: The Court asked the government to take a fresh look at Art. 44, noting that the Hindu code reforms showed that personal law could be codified; but it did not and could not direct legislation.
+CASE: Sarla Mudgal v Union of India (1995) :: Facts: The case of Hindu husbands converting to Islam to remarry showed the problems caused by different personal laws. || Issue: Should the State enact a uniform civil code? || Held: The Court asked the government to take a fresh look at Article 44, noting that the Hindu code reforms showed that personal law could be codified; but it did not and could not direct legislation. || Significance: Part of the judicial call for a uniform civil code.
 
-CASE: John Vallamattom v Union of India (2003) :: Striking down s.118 of the Indian Succession Act (which restricted Christians from making charitable bequests), the Court regretted that Parliament had not yet enacted a uniform civil code.
+CASE: John Vallamattom v Union of India (2003) :: Facts: A Catholic priest challenged s.118 of the Indian Succession Act, which restricted Christians from making bequests for religious or charitable purposes unless the will was made well before death. || Issue: Was s.118 valid? || Held: No. It was struck down as discriminatory under Article 14. The Court regretted that Parliament had not yet enacted a uniform civil code. || Significance: Another judicial call for a uniform civil code.
 
-CASE: Jose Paulo Coutinho v Maria Luiza Valentina Pereira (2019) :: The Court cited Goa as a "shining example" of a uniform civil code applicable to all, irrespective of religion (subject to limited exceptions), and noted that no attempt had been made to frame a code for the whole country.
+CASE: Jose Paulo Coutinho v Maria Luiza Valentina Pereira (2019) :: Facts: A succession dispute within a Goan family raised the question of how the civil law in force in Goa applied to the family's property. || Issue: Which law governs succession for persons domiciled in Goa? || Held: The Court decided the dispute under the law in force in Goa, and cited Goa as a "shining example" of a uniform civil code applicable to all, irrespective of religion (subject to limited exceptions), and noted that no attempt had been made to frame a code for the whole country. || Significance: Goa as a model for Article 44.
 
 ### Meaning of "uniform"
 - A single code replacing all personal laws, or
