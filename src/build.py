@@ -28,6 +28,22 @@ def inline(s):
     s = re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", r'<a class="xl" href="\2" target="_blank" rel="noopener">\1</a>', s)
     return s
 
+CASE_LABELS = ("Facts", "Issue", "Issues", "Held", "Significance", "Now", "Read more")
+def case_body(txt):
+    """Plain text -> one paragraph. 'Facts: ... || Held: ...' -> labelled paragraphs."""
+    parts = [p.strip() for p in txt.split(" || ")]
+    if len(parts) == 1 and not any(parts[0].startswith(l + ": ") for l in CASE_LABELS):
+        return f"<p>{inline(parts[0])}</p>"
+    html_parts = []
+    for p in parts:
+        lab, sep, rest = p.partition(": ")
+        if sep and lab in CASE_LABELS:
+            cls = "cp rm" if lab == "Read more" else "cp"
+            html_parts.append(f'<p class="{cls}"><span class="cl">{lab}</span> {inline(rest)}</p>')
+        else:
+            html_parts.append(f"<p>{inline(p)}</p>")
+    return "".join(html_parts)
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60]
 
@@ -204,7 +220,7 @@ def render_body(lines, cases, unit):
             flush(); name, _, txt = s[6:].partition("::")
             name = name.strip(); cid = "c-" + slug(name)
             cases.append((name, unit, cid))
-            out.append(f'<aside class="box case" id="{cid}"><span class="tag">Case</span><b class="cn">{inline(name)}</b><p>{inline(txt.strip())}</p></aside>')
+            out.append(f'<aside class="box case" id="{cid}"><span class="tag">Case</span><b class="cn">{inline(name)}</b>{case_body(txt.strip())}</aside>')
         elif s.startswith("MAXIM: "):
             flush(); parts = [x.strip() for x in s[7:].split("::")]
             lat, tr, ex = (parts + ["", ""])[:3]

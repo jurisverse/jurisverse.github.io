@@ -32,6 +32,7 @@ for line in open('src/content/landmarks.sel.txt'):
         if (r['file'],r['unit']) in seen: continue
         seen.add((r['file'],r['unit']))
         links.append(f"[{r['book']}, Unit {r['unit']}](https://jurisverse.github.io/{r['file']}.html#{r['cid']})")
-    out.append(f"CASE: {names[0]} :: {text} Read more: {'; '.join(links)}.")
+    sep = " || " if " || " in text else " "
+    out.append(f"CASE: {names[0]} :: {text}{sep}Read more: {'; '.join(links)}.")
 open('src/content/landmarks.txt','w').write("\n".join(out)+"\n")
 print(n,"cases; missing:",missing)
