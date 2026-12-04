@@ -20,9 +20,9 @@
 - **Lord Lindley**: an association of many persons who contribute money or money's worth to a common stock and employ it in some trade or business, and who share the profit or loss.
 - Features: incorporated association; separate legal entity; perpetual succession; common seal (optional since 2015); limited liability (usually); transferability of shares; separate property; capacity to sue and be sued; separation of ownership and management.
 
-CASE: Salomon v A. Salomon and Co Ltd (1897) :: Salomon transferred his boot business to a company in which he held almost all shares and was a secured debenture holder. On liquidation, unsecured creditors argued that the company was a sham. The House of Lords held that the company was a separate person from Salomon; once validly incorporated, its debts are its own, and Salomon as secured creditor ranked ahead of unsecured creditors.
+CASE: Salomon v A. Salomon and Co Ltd (1897) :: Facts: Salomon transferred his boot business to a company in which he held almost all the shares (his family held the rest), and he took secured debentures for part of the price. When the company went into liquidation, unsecured creditors argued that the company was a sham. || Issue: Is a validly incorporated "one-man" company a separate person from its controller? || Held: Yes. The House of Lords held that the company was a separate person from Salomon; once validly incorporated, its debts are its own, and Salomon as secured creditor ranked ahead of unsecured creditors. || Significance: The foundation of corporate personality.
 
-CASE: Bacha F. Guzdar v Commissioner of Income Tax (1955) :: A shareholder is not a part-owner of the company's property; the company is a separate legal entity owning its assets. Dividend income in the hands of shareholders is not agricultural income even if the company earns from tea estates.
+CASE: Bacha F. Guzdar v Commissioner of Income Tax (1955) :: Facts: A shareholder in a tea company received dividends. Since the company's income was largely agricultural (and so exempt), she claimed that her dividend was also agricultural income. || Issue: Does a shareholder own the company's property or share its character of income? || Held: No. A shareholder is not a part-owner of the company's property; the company is a separate legal entity owning its assets. Dividend income in the shareholder's hands is not agricultural income. || Significance: Applies separate personality in tax.
 
 ## Theories of corporate personality
 | Theory | Proponent | Idea |
@@ -44,7 +44,7 @@ Courts disregard separate personality where:
 | Statutory provisions | Misdescription of name, fraudulent conduct of business (s.339), mis-statements in prospectus (s.34, s.35), reduction of members below minimum (s.3A) |
 | Group companies acting as one economic entity | State of UP v Renusagar Power Co (1988); DDA v Skipper Construction (1996) |
 
-CASE: Tata Engineering and Locomotive Co v State of Bihar (1965) :: A company, though composed of citizens, is not itself a citizen for the purpose of Art. 19; the veil cannot be lifted to let a company claim citizens' rights. (Shareholders may sue, as in R.C. Cooper and Bennett Coleman.)
+CASE: Tata Engineering and Locomotive Co v State of Bihar (1965) :: Facts: TELCO challenged a sales tax law under Article 19, arguing that since all its shareholders were Indian citizens, the corporate veil should be lifted to let it claim their rights. || Issue: Can a company claim fundamental rights available only to citizens? || Held: No. A company, though composed of citizens, is not itself a citizen for the purpose of Article 19; the veil cannot be lifted to let a company claim citizens' rights. || Significance: Shareholders may sue instead, as in R.C. Cooper and Bennett Coleman.
 
 ## Creation and extinction
 - **Creation**: incorporation by registration under the Companies Act (s.7), by special statute (LIC, SBI), or by Royal Charter (historic).
@@ -149,7 +149,7 @@ Clauses:
 - **Alteration** (s.13): by special resolution; change of registered office between States needs Central Government (Regional Director) approval; change of objects by special resolution with dissenting shareholders' exit option in companies that have raised money from the public and not used it.
 
 ### Doctrine of ultra vires
-CASE: Ashbury Railway Carriage and Iron Co v Riche (1875) :: The company's objects were to make and sell railway carriages; it contracted to finance construction of a railway in Belgium. The House of Lords held the contract ultra vires the memorandum and void; it could not be ratified even by all shareholders.
+CASE: Ashbury Railway Carriage and Iron Co v Riche (1875) :: Facts: The company's objects were to make and sell railway carriages and similar goods. It contracted to finance the construction of a railway in Belgium, and then repudiated the contract. || Issue: Was the contract binding on the company? || Held: No. The contract was ultra vires the memorandum and void; it could not be ratified even by all the shareholders. || Significance: The doctrine of ultra vires.
 
 - An ultra vires act is void and cannot be ratified; directors may be personally liable; an injunction can restrain it. The 2013 Act retains the objects clause but permits broad objects; acts ultra vires the articles (but intra vires the memorandum) can be ratified.
 
@@ -164,7 +164,7 @@ CASE: Ashbury Railway Carriage and Iron Co v Riche (1875) :: The company's objec
 - **Constructive notice**: every person dealing with a company is deemed to know the contents of its memorandum and articles, which are public documents (Ernest v Nicholls, 1857).
 - **Indoor management (Turquand rule)**: outsiders dealing in good faith are entitled to assume that internal procedural requirements have been complied with.
 
-CASE: Royal British Bank v Turquand (1856) :: The articles permitted directors to borrow on bonds if authorised by a resolution of the company. The directors issued a bond without such a resolution. The bank, which had no means of knowing about the internal resolution, could enforce the bond.
+CASE: Royal British Bank v Turquand (1856) :: Facts: A company's articles permitted directors to borrow on bonds if authorised by a resolution of the company. The directors issued a bond to a bank without such a resolution. || Issue: Could the bank enforce the bond? || Held: Yes. The bank, which had no means of knowing about the internal resolution, could assume that internal formalities had been complied with and enforce the bond. || Significance: The doctrine of indoor management.
 
 Exceptions: knowledge of the irregularity; suspicion of irregularity or negligence in not inquiring; forgery (Ruben v Great Fingall Consolidated, 1906); acts outside apparent authority.
 
@@ -180,7 +180,7 @@ Exceptions: knowledge of the irregularity; suspicion of irregularity or negligen
 - Persons who conceive, form and establish the company; named in the prospectus or annual return, or who have control over the company's affairs (s.2(69)).
 - **Fiduciary position**: must not make secret profits; must disclose interest.
 
-CASE: Erlanger v New Sombrero Phosphate Co (1878) :: Promoters bought an island and sold it to the company at a large profit without disclosure to an independent board. The House of Lords set aside the sale: promoters stand in a fiduciary position and must make full disclosure.
+CASE: Erlanger v New Sombrero Phosphate Co (1878) :: Facts: A syndicate headed by Erlanger bought a lease of a phosphate island and, as promoters, sold it to a company they formed, at a large profit, without disclosure to an independent board. || Issue: Could the company set aside the sale? || Held: Yes. The House of Lords set aside the sale: promoters stand in a fiduciary position and must make full disclosure. || Significance: The duties of promoters.
 
 - **Pre-incorporation contracts**: at common law not binding on the company (Kelner v Baxter, 1866); under the Specific Relief Act, 1963 (ss.15(h), 19(e)), a company may adopt and enforce such contracts after incorporation if warranted by its terms of incorporation.
 
@@ -264,7 +264,7 @@ Directors are described as agents of the company, trustees of its assets and pow
 - Managing director (s.2(54)), whole-time director, manager; appointment under s.196 and Schedule V.
 - Key managerial personnel (s.2(51), s.203): CEO or MD, company secretary, whole-time director, CFO; mandatory in listed and prescribed companies.
 
-CASE: Dale and Carrington Investment v P.K. Prathapan (2005) :: Directors, as fiduciaries, cannot issue additional shares to themselves to gain control without the knowledge of shareholders; such allotment was set aside as a breach of fiduciary duty.
+CASE: Dale and Carrington Investment v P.K. Prathapan (2005) :: Facts: The managing director of a company running a hospital in Kerala allotted additional shares to himself, without the knowledge of other shareholders, to gain control. || Issue: Was the allotment valid? || Held: No. Directors, as fiduciaries, cannot issue additional shares to themselves to gain control without the knowledge of shareholders; the allotment was set aside as a breach of fiduciary duty and as oppressive. || Significance: Directors' fiduciary duty in share issues.
 
 TIP: For directors, structure the answer as: position, appointment, qualifications and disqualifications (s.164), vacation (s.167), removal (s.169), powers (ss.179, 180), duties (s.166). Use Dale and Carrington for fiduciary duty.
 
@@ -368,7 +368,7 @@ MCQ: Unclaimed dividend for seven years is transferred to || the government trea
 - **Contracts by companies** (s.21): authentication by key managerial personnel or authorised officers.
 
 ## Protection of minority: rule in Foss v Harbottle and exceptions
-CASE: Foss v Harbottle (1843) :: Two shareholders sued directors for misapplying company property. Held: the proper plaintiff in an action for a wrong done to the company is the company itself; where the wrong can be ratified by the majority, the court will not interfere at the instance of a minority.
+CASE: Foss v Harbottle (1843) :: Facts: Two shareholders sued the directors of a company for misapplying its property in buying land from themselves at an inflated price. || Issue: Can minority shareholders sue for a wrong done to the company? || Held: No. The proper plaintiff in an action for a wrong done to the company is the company itself; where the wrong can be ratified by the majority, the court will not interfere at the instance of a minority. || Significance: The majority rule and its exceptions.
 
 Exceptions (where minority can sue): ultra vires or illegal acts; fraud on the minority; acts requiring a special majority passed by a simple majority; infringement of personal rights of members; oppression and mismanagement under statute.
 
@@ -379,17 +379,17 @@ Exceptions (where minority can sue): ultra vires or illegal acts; fraud on the m
 - **Central Government** may also apply (s.241(2)) where affairs are prejudicial to public interest.
 - **Class action** (s.245): members or depositors may sue the company and directors, auditors and experts for damages for fraudulent or wrongful acts.
 
-CASE: Shanti Prasad Jain v Kalinga Tubes Ltd (1965) :: To establish oppression, the conduct must be burdensome, harsh and wrongful, involving a lack of probity and fair dealing to members in the matter of their proprietary rights; mere lack of confidence between majority and minority is not oppression.
+CASE: Shanti Prasad Jain v Kalinga Tubes Ltd (1965) :: Facts: In a company controlled by three groups of shareholders, one group complained of oppression by the others and sought relief. || Issue: What is "oppression"? || Held: To establish oppression, the conduct must be burdensome, harsh and wrongful, involving a lack of probity and fair dealing towards members in the matter of their proprietary rights; mere lack of confidence between majority and minority is not oppression. || Significance: The standard test for oppression.
 
-CASE: Needle Industries (India) Ltd v Needle Industries Newey (India) Holding Ltd (1981) :: An issue of rights shares by directors with the object of converting a majority into a minority, though technically valid, was held to be oppressive; but the Court ordered the majority to purchase the minority's shares at fair value as a just remedy.
+CASE: Needle Industries (India) Ltd v Needle Industries Newey (India) Holding Ltd (1981) :: Facts: The Indian directors of a company whose majority was held by an English parent issued rights shares to themselves and their supporters, so as to turn the parent's majority into a minority. || Issue: Was the issue oppressive, and what is the remedy? || Held: The issue, though technically valid, was oppressive because of its object. But the Court ordered the majority to purchase the minority's shares at fair value as a just remedy. || Significance: Shows the court's broad remedial discretion.
 
-CASE: Tata Consultancy Services Ltd v Cyrus Investments Pvt Ltd (2021) :: The removal of Cyrus Mistry as executive chairman of Tata Sons was not oppressive or prejudicial. Removal of a director is not by itself oppression; the Tribunal must find that the affairs of the company as a whole are being conducted in an oppressive manner, and the remedy must address that, not reinstatement of an individual.
+CASE: Tata Consultancy Services Ltd v Cyrus Investments Pvt Ltd (2021) :: Facts: Cyrus Mistry was removed as executive chairman of Tata Sons in 2016. His family companies alleged oppression and mismanagement; the NCLAT ordered his reinstatement. || Issue: Was the removal oppressive? || Held: No. Removal of a director is not by itself oppression; the Tribunal must find that the affairs of the company as a whole are being conducted in an oppressive manner, and the remedy must address that, not reinstatement of an individual. The NCLAT's order was set aside. || Significance: The leading recent case on oppression.
 
 TIP: For oppression, give the grounds (s.241), eligibility (s.244), powers (s.242), and the test from Shanti Prasad Jain (lack of probity and fair dealing). Add TCS v Cyrus Investments as the leading recent case.
 
 ## Recent judgments (2025–26)
 
-CASE: Dr Bais Surgical and Medical Institute v State (2026) :: A person whose name is wrongly missing from the register of members may still be treated as a member for an oppression and mismanagement petition.
+CASE: Dr Bais Surgical and Medical Institute v State (2026) :: Facts: A person whose name was missing from a company's register of members filed an oppression and mismanagement petition. || Issue: Can he maintain the petition? || Held: Yes. A person whose name is wrongly missing from the register may still be treated as a member for such a petition. || Significance: Substance over form in standing.
 
 * Member not on register may still seek oppression relief (2026).
 * Debentures are loan capital; floating charge crystallises on default or winding up.
@@ -438,7 +438,7 @@ MCQ: Removal of a director was held not to be oppression by itself in || Shanti 
 - **Serious Fraud Investigation Office (SFIO)** (s.211, s.212): statutory body to investigate serious corporate frauds; power to arrest for offences under s.447.
 - Inspectors' powers: examine on oath, seize documents (s.217, s.220); consequences include prosecution, winding up petition and recovery.
 
-CASE: Barium Chemicals Ltd v Company Law Board (1966) :: The Board's opinion that there are circumstances suggesting fraud or mismanagement, justifying investigation, must be based on relevant facts; though subjective, it is open to judicial review if based on no material or irrelevant material.
+CASE: Barium Chemicals Ltd v Company Law Board (1966) :: Facts: The Company Law Board ordered an investigation into a company's affairs, stating that it was of the opinion that there were circumstances suggesting fraud or mismanagement. || Issue: Can such an opinion be reviewed? || Held: Yes. The opinion must be based on relevant facts; though subjective, it is open to judicial review if based on no material or irrelevant material. The order was quashed. || Significance: Limits on investigation powers.
 
 ## Reconstruction and amalgamation: ss.230 to 240
 - **Compromise or arrangement** with creditors or members (s.230): Tribunal-convened meetings; approval by a majority in number representing three-fourths in value; sanction by the Tribunal.
@@ -447,7 +447,7 @@ CASE: Barium Chemicals Ltd v Company Law Board (1966) :: The Board's opinion tha
 - **Cross-border mergers** (s.234) with RBI approval.
 - **Squeeze-out of minority** (s.236) by acquirers holding 90%.
 
-CASE: Miheer H. Mafatlal v Mafatlal Industries Ltd (1997) :: The Court's role in sanctioning a scheme is supervisory: it must see that statutory procedure was followed, the majority acted bona fide, the scheme is just and fair and not against public interest; it cannot sit in appeal over the commercial wisdom of the majority.
+CASE: Miheer H. Mafatlal v Mafatlal Industries Ltd (1997) :: Facts: A shareholder objected to a scheme of amalgamation between two Mafatlal group companies, approved by the required majority. || Issue: What is the court's role in sanctioning a scheme? || Held: The role is supervisory: the court must see that statutory procedure was followed, the majority acted bona fide, the scheme is just and fair and not against public interest; it cannot sit in appeal over the commercial wisdom of the majority. The scheme was sanctioned. || Significance: The leading case on schemes of arrangement.
 
 ## Defunct companies: striking off (ss.248 to 252)
 - The Registrar may strike off the name of a company that has failed to commence business within one year of incorporation, or is not carrying on business or operations for two financial years and has not applied for dormant status.
@@ -457,7 +457,7 @@ CASE: Miheer H. Mafatlal v Mafatlal Industries Ltd (1997) :: The Court's role in
 
 ## Recent judgments (2025–26)
 
-CASE: SEBI v Rajeev Vasant Sheth (2026) :: Once possession of unpublished price-sensitive information and trading are proved, the purpose or motive of the trade is irrelevant to insider trading liability.
+CASE: SEBI v Rajeev Vasant Sheth (2026) :: Facts: SEBI found that persons had traded while in possession of unpublished price-sensitive information, and they argued that their trades had other reasons. || Issue: Is motive relevant to insider trading? || Held: No. Once possession of unpublished price-sensitive information and trading are proved, the purpose or motive of the trade is irrelevant. || Significance: Strict liability for insider trading.
 
 * Insider trading: motive irrelevant once UPSI and trading proved (2026).
 * Private companies enjoy exemptions; conversion by altering articles (s.14).
@@ -497,7 +497,7 @@ MCQ: The court's limited role in sanctioning schemes was explained in || Barium 
 5. The Tribunal is of the opinion that it is just and equitable that the company be wound up.
 - Inability to pay debts was removed as a ground in 2016; insolvency is handled under the IBC.
 
-CASE: Hind Overseas Pvt Ltd v Raghunath Prasad Jhunjhunwalla (1976) :: Winding up on the just and equitable ground in a private company may be ordered where there is a deadlock or a complete breakdown of trust between members in a company that is in substance a partnership, but not merely because of disagreement or the majority's lawful exercise of power.
+CASE: Hind Overseas Pvt Ltd v Raghunath Prasad Jhunjhunwalla (1976) :: Facts: In a private company controlled by two family groups, one group sought winding up on the just and equitable ground because of disagreements. || Issue: When is winding up just and equitable? || Held: It may be ordered where there is a deadlock or a complete breakdown of trust in a company that is in substance a partnership, but not merely because of disagreement or the majority's lawful exercise of power. Winding up was refused. || Significance: Winding up as a last resort.
 
 ## Who may apply: s.272
 The company; contributories; the Registrar; a person authorised by the Central Government; the Central or State Government (for ground 2); and, for fraud-related grounds, the Registrar with government sanction.
@@ -521,7 +521,7 @@ A past member who ceased to be a member within one year before the commencement 
 - **Preferential payments** (s.327): government revenues, taxes and cesses due within twelve months, wages and salaries for four months (subject to limits), accrued holiday remuneration, ESI and PF contributions, compensation for death or disablement.
 - **Under the IBC** (s.53, waterfall): insolvency process costs; workmen's dues for 24 months and secured creditors who relinquished security; wages of other employees for 12 months; unsecured financial creditors; government dues for two years and unpaid secured creditors; other debts; preference shareholders; equity shareholders.
 
-CASE: Swiss Ribbons Pvt Ltd v Union of India (2019) :: The Supreme Court upheld the constitutional validity of the IBC, including the distinction between financial and operational creditors, noting that the Code is a beneficial legislation aimed at resolution and revival rather than liquidation.
+CASE: Swiss Ribbons Pvt Ltd v Union of India (2019) :: Facts: Several corporate debtors challenged the Insolvency and Bankruptcy Code, 2016, including the different treatment of financial and operational creditors. || Issue: Is the Code constitutional? || Held: Yes. The Supreme Court upheld the Code, including the distinction between financial and operational creditors, noting that it is beneficial legislation aimed at resolution and revival rather than liquidation. || Significance: The foundation of IBC jurisprudence.
 
 ## Unclaimed dividends
 Unpaid or unclaimed dividends and refunds in a company in liquidation are paid into the Company Liquidation Dividend and Undistributed Assets Account (s.352), and later to the Investor Education and Protection Fund.
@@ -533,11 +533,11 @@ TIP: In a winding-up answer, first explain that insolvency-based winding up move
 
 ## Recent judgments (2025–26)
 
-CASE: Kalyani Transco v Bhushan Power and Steel Ltd (2025) :: A three-judge bench upheld JSW Steel's resolution plan and set aside the earlier direction to liquidate the company, stressing that the IBC aims at revival.
+CASE: Kalyani Transco v Bhushan Power and Steel Ltd (2025) :: Facts: A resolution plan by JSW Steel for Bhushan Power and Steel had been implemented. In May 2025 a bench set it aside and ordered liquidation; that judgment was recalled and the appeals were reheard. || Issue: Should the approved resolution plan stand? || Held: A three-judge bench upheld JSW Steel's resolution plan and set aside the earlier direction to liquidate the company, stressing that the IBC aims at revival. || Significance: Finality of implemented resolution plans.
 
-CASE: Torrent Power Ltd v Ashish Rathi (2026) :: The commercial wisdom of the Committee of Creditors is paramount; the NCLT and NCLAT can review a resolution plan only on the grounds in ss.30(2) and 61(3).
+CASE: Torrent Power Ltd v Ashish Rathi (2026) :: Facts: A resolution plan approved by the Committee of Creditors was challenged before the tribunals on commercial grounds. || Issue: How far can the NCLT and NCLAT review the plan? || Held: The commercial wisdom of the Committee of Creditors is paramount; the tribunals can review a plan only on the grounds in ss.30(2) and 61(3). || Significance: Follows K. Sashidhar and Essar Steel.
 
-CASE: Tejas Shah v Mantri (2026) :: The s.14 moratorium protects only the corporate debtor, not its guarantors or directors.
+CASE: Tejas Shah v Mantri (2026) :: Facts: Guarantors and directors of a company in insolvency claimed the protection of the moratorium against proceedings. || Issue: Does the s.14 moratorium protect them? || Held: No. The moratorium protects only the corporate debtor, not its guarantors or directors. || Significance: Creditors can still pursue guarantors.
 
 * IBC favours revival (Bhushan Power, 2025); CoC commercial wisdom (Torrent Power, 2026).
 * Winding up by the Tribunal on non-insolvency grounds (s.271); insolvency under the IBC.

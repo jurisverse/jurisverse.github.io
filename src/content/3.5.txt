@@ -30,9 +30,9 @@
 ### 1.3.1 The primary rule: literal construction
 Words must be given their plain, ordinary and grammatical meaning. If the words are clear, they must be applied, whatever the consequences.
 
-CASE: Sussex Peerage Case (1844) :: Tindal CJ said that if the words of the statute are precise and unambiguous, no more is necessary than to expound those words in their natural and ordinary sense; the words themselves best declare the intention of the lawgiver.
+CASE: Sussex Peerage Case (1844) :: Facts: The son of the Duke of Sussex claimed his father's peerage. His parents had married abroad without the consent required by the Royal Marriages Act, 1772, and the question was whether the Act applied to a marriage contracted outside England. || Issue: How should a statute with clear words be interpreted? || Held: Tindal CJ said that if the words of the statute are precise and unambiguous, no more is necessary than to expound those words in their natural and ordinary sense; the words themselves best declare the intention of the lawgiver. The marriage was void and the claim failed. || Significance: The classic statement of the literal rule.
 
-CASE: Nelson Motis v Union of India (1992) :: Where the words of a statutory provision are clear and unambiguous, they must be given effect, and the court cannot add or subtract words on considerations of policy.
+CASE: Nelson Motis v Union of India (1992) :: Facts: A government servant challenged his suspension, arguing that the relevant service rule should be read in a way that its words did not support. || Issue: Can a court add or subtract words to a clear provision? || Held: No. Where the words of a statutory provision are clear and unambiguous, they must be given effect, and the court cannot add or subtract words on considerations of policy. || Significance: Applies the literal rule.
 
 ### 1.3.2 The other main principles
 | Rule | Content | Case |
@@ -42,9 +42,9 @@ CASE: Nelson Motis v Union of India (1992) :: Where the words of a statutory pro
 | Purposive construction | Interpret to give effect to the purpose of the legislation, especially in social welfare and modern statutes | Pepper v Hart (1993) allowed use of Hansard where the meaning is ambiguous; Indian courts use purposive interpretation frequently |
 | Harmonious construction | Reconcile conflicting provisions so that both are given effect | Venkataramana Devaru v State of Mysore (1958) |
 
-CASE: Tirath Singh v Bachittar Singh (1955) :: Under the Representation of the People Act, notice was to be given to "all parties" to an election petition. Literally, that included persons who were not parties to the specific allegation. The Court applied the golden rule and confined notice to those against whom allegations were made, to avoid an absurd result.
+CASE: Tirath Singh v Bachittar Singh (1955) :: Facts: Under the Representation of the People Act, notice of certain allegations in an election petition was to be given to "all parties". Read literally, that included persons against whom no allegation had been made. || Issue: Should the words be read literally? || Held: No. The Court applied the golden rule and confined notice to those against whom allegations were made, to avoid an absurd result. || Significance: The golden rule in Indian law.
 
-CASE: Smith v Hughes (1960) :: Prostitutes soliciting from balconies and windows were held to be soliciting "in a street", applying the mischief rule: the Street Offences Act aimed to clean up the streets so that people could walk without being molested.
+CASE: Smith v Hughes (1960) :: Facts: The Street Offences Act, 1959 made it an offence for a prostitute to solicit "in a street". Prostitutes solicited men passing in the street from balconies and windows of houses. || Issue: Were they soliciting "in a street"? || Held: Yes. Applying the mischief rule, the Act aimed to clean up the streets so that people could walk without being molested, and soliciting from a window reached people in the street. || Significance: The standard example of the mischief rule.
 
 ## 1.3.3 and 1.3.4 Reading words in context
 ### External aspect (external aids)
@@ -62,7 +62,7 @@ CASE: Smith v Hughes (1960) :: Prostitutes soliciting from balconies and windows
 - **Illustrations**: show how a provision applies; cannot curtail the section (Mahesh Chandra Sharma v Raj Kumari Sharma, 1996, on illustrations to the Evidence Act).
 - **Schedules**, **punctuation** (limited weight), **non obstante clauses** ("notwithstanding anything contained in"), and the rule that a statute must be read as a whole.
 
-CASE: Reserve Bank of India v Peerless General Finance and Investment Co (1987) :: Chinnappa Reddy J said interpretation must depend on the text and the context; text is the texture, context gives the colour. A statute is best interpreted when we know why it was enacted, and it must be read as a whole, chapter by chapter, section by section.
+CASE: Reserve Bank of India v Peerless General Finance and Investment Co (1987) :: Facts: Peerless, a large residuary non-banking company, challenged RBI directions regulating such companies' deposit schemes, arguing that its scheme fell outside the definition used. || Issue: How should the RBI directions and the statute be interpreted? || Held: Chinnappa Reddy J said interpretation must depend on the text and the context; text is the texture, context gives the colour. A statute is best interpreted when we know why it was enacted, and it must be read as a whole, chapter by chapter, section by section. The directions were upheld. || Significance: The leading statement on text and context.
 
 * Interpretation finds meaning; construction draws conclusions beyond the text.
 * The General Clauses Act supplies definitions and rules.
@@ -89,9 +89,9 @@ MCQ: A definition using the word "includes" is generally || exhaustive | *extens
 ## Beneficial construction
 - Social welfare and remedial statutes (labour, consumer, rent control, maternity benefit) are construed liberally to advance their object and benefit the class they protect, if the words permit.
 
-CASE: Workmen of American Express International Banking Corporation v Management (1985) :: The term "actually worked" under the Industrial Disputes Act (for computing continuous service) was read to include holidays and leave with wages, since a beneficial provision should receive a liberal construction in favour of workmen.
+CASE: Workmen of American Express International Banking Corporation v Management (1985) :: Facts: To qualify for retrenchment benefits, a workman needed to have "actually worked" for 240 days in a year. The employer excluded holidays and paid leave. || Issue: Do holidays and paid leave count as days "actually worked"? || Held: Yes. A beneficial provision should receive a liberal construction in favour of workmen, so holidays and leave with wages were included. || Significance: Beneficial construction of labour law.
 
-CASE: Municipal Corporation of Delhi v Female Workers (Muster Roll) (2000) :: Maternity benefits were extended to women employed on muster roll (daily wage) by the MCD, using Art. 39 and 42 and CEDAW, giving a beneficial interpretation to the Maternity Benefit Act.
+CASE: Municipal Corporation of Delhi v Female Workers (Muster Roll) (2000) :: Facts: Women employed by the Delhi municipal corporation on daily wages (muster roll) were denied maternity benefits because they were not regular employees. || Issue: Are they entitled to maternity benefit? || Held: Yes. Maternity benefits were extended to them, using Articles 39 and 42 and CEDAW to give a beneficial interpretation to the Maternity Benefit Act. || Significance: Beneficial interpretation informed by international law.
 
 ## 2.1 Restrictive construction
 ### 2.1.1 Consequences to be considered
@@ -104,22 +104,22 @@ The legislature does not intend to change the common law more than it expressly 
 - Presumption that mens rea is required unless excluded expressly or by necessary implication (**Sherras v De Rutzen, 1895**; **Nathulal v State of MP, 1966**).
 - Exclusion in public welfare and socio-economic offences (**State of Maharashtra v Mayer Hans George, 1965**).
 
-CASE: Srinivas Mall Bairoliya v King-Emperor (1947) :: The Privy Council held that offences under food control orders were not to be read as creating absolute liability for a master's servant's acts without knowledge, unless the statute clearly required it; mens rea is an essential ingredient unless excluded.
+CASE: Srinivas Mall Bairoliya v King-Emperor (1947) :: Facts: A master was convicted under food control orders because his servant had sold salt at prices above the controlled rate, without the master's knowledge. || Issue: Was the master liable without mens rea? || Held: No. The Privy Council held that offences under the control orders were not to be read as creating absolute liability for a servant's acts without knowledge, unless the statute clearly required it; mens rea is an essential ingredient unless excluded. || Significance: The presumption of mens rea in statutory offences.
 
 ## 2.2 Construction to prevent evasion or abuse
 ### 2.2.1 Construction to prevent evasion
 Courts interpret statutes to defeat devices for evading them; they look at the substance of a transaction, not its form.
 
-CASE: McDowell and Co v Commercial Tax Officer (1985) :: Chinnappa Reddy J said colourable devices cannot be part of tax planning; it is wrong to encourage the belief that it is honourable to avoid tax by dubious methods. (Later, **Union of India v Azadi Bachao Andolan, 2003**, and **Vodafone International Holdings v Union of India, 2012**, clarified that legitimate tax planning within the law is permissible; only sham and colourable devices are disregarded.)
+CASE: McDowell and Co v Commercial Tax Officer (1985) :: Facts: A liquor manufacturer arranged for buyers to pay excise duty directly to the government, so that the duty was not part of its sale price and escaped sales tax. || Issue: Is such an arrangement legitimate tax planning? || Held: No. Chinnappa Reddy J said colourable devices cannot be part of tax planning; it is wrong to encourage the belief that it is honourable to avoid tax by dubious methods. || Significance: Later, Union of India v Azadi Bachao Andolan (2003) and Vodafone International Holdings v Union of India (2012) clarified that legitimate tax planning within the law is permissible; only sham and colourable devices are disregarded.
 
 ### 2.2.2 Construction to prevent abuse of powers
 Statutory powers are construed so that they are exercised for the purpose for which they were conferred, reasonably and in good faith; a power conferred on an authority is not construed to permit arbitrary action (Arts. 14, 21).
 
 ## 2.3 Recent judgments (2025–26)
 
-CASE: Kamal Dev Prasad v Mahesh Forge (2025) :: The Employees' Compensation Act is beneficial legislation. The Schedule's percentages of disability are not rigid; compensation may reflect the actual loss of earning capacity (functional disability).
+CASE: Kamal Dev Prasad v Mahesh Forge (2025) :: Facts: An injured worker's compensation was calculated strictly by the percentage of disability in the Schedule to the Employees' Compensation Act, though his actual loss of earning capacity was greater. || Issue: Are the Schedule percentages rigid? || Held: No. The Act is beneficial legislation; the Schedule's percentages are not rigid, and compensation may reflect the actual loss of earning capacity (functional disability). || Significance: Beneficial construction in workers' compensation.
 
-CASE: Daivshala v Oriental Insurance Co (2025) :: An accident while commuting to or from work can arise 'out of and in the course of employment'. The Court read the Employees' Compensation Act consistently with s.51E of the ESI Act, treated as clarificatory.
+CASE: Daivshala v Oriental Insurance Co (2025) :: Facts: A worker died in an accident while travelling to work, and compensation was denied because the accident was outside the workplace. || Issue: Can an accident while commuting arise out of and in the course of employment? || Held: Yes. The Court read the Employees' Compensation Act consistently with s.51E of the ESI Act, treated as clarificatory. || Significance: Extends coverage to commuting accidents.
 
 * Beneficial construction of welfare laws: functional disability (2025); commuting accidents covered (2025).
 * Welfare legislation is construed beneficially (American Express workmen; MCD female workers).
@@ -153,7 +153,7 @@ MCQ: "Colourable devices cannot be part of tax planning" was said in || Azadi Ba
 ## 3.2 Judicial restraint
 Courts should not substitute their views for those of the legislature or executive, avoid deciding policy questions, presume constitutionality of laws, and decide cases on narrow grounds.
 
-CASE: Divisional Manager, Aravali Golf Course v Chander Hass (2008) :: The Court cautioned against judicial overreach, stating that judges must exercise restraint and not encroach on the legislative or executive domain; creating posts or directing policy is not the function of courts.
+CASE: Divisional Manager, Aravali Golf Course v Chander Hass (2008) :: Facts: Gardeners working at a golf course sought regularisation as tractor drivers, and the High Court directed the creation of posts for them. || Issue: Can courts direct the creation of posts? || Held: No. Judges must exercise restraint and not encroach on the legislative or executive domain; creating posts or directing policy is not the function of courts. || Significance: A leading statement of judicial restraint.
 
 ## 3.3 Judicial activism
 Courts expand rights and remedies through creative interpretation, especially of Art. 21, relax standing (PIL), read international law into domestic law, and fill legislative gaps by guidelines.
@@ -182,7 +182,7 @@ MCQ: Judicial restraint was emphasised in || Vishaka | *Aravali Golf Course v Ch
 ## 4.1 Presumption against ousting established jurisdiction
 - Exclusion of civil courts' jurisdiction is not readily inferred; it must be express or clearly implied (s.9 CPC: civil courts try all civil suits unless barred expressly or impliedly).
 
-CASE: Dhulabhai v State of Madhya Pradesh (1968) :: The Supreme Court laid down principles: where a statute gives finality to orders of special tribunals, civil courts' jurisdiction is excluded if there is an adequate remedy; but civil courts can still examine cases where the provisions of the Act have not been complied with or the tribunal has not acted in conformity with fundamental principles of judicial procedure; challenges to the vires of the Act lie in civil courts.
+CASE: Dhulabhai v State of Madhya Pradesh (1968) :: Facts: Traders paid sales tax under a law later held unconstitutional and filed civil suits for refunds. The State argued that the sales tax law barred civil suits. || Issue: When is the jurisdiction of civil courts excluded by a special statute? || Held: The Supreme Court laid down principles: where a statute gives finality to orders of special tribunals, civil courts' jurisdiction is excluded if there is an adequate remedy; but civil courts can still examine cases where the provisions of the Act have not been complied with or the tribunal has not acted in conformity with fundamental principles of judicial procedure; challenges to the vires of the Act lie in civil courts. The suits were maintainable. || Significance: The standard test for exclusion of civil court jurisdiction.
 
 - Jurisdiction of High Courts under Arts. 226 and 227 and of the Supreme Court under Art. 32 cannot be ousted by statute (L. Chandra Kumar, 1997).
 
@@ -192,16 +192,16 @@ Statutes are not construed to create new jurisdiction or enlarge existing jurisd
 ## 4.3 How far statutes affect the Crown (State)
 - English rule: the Crown is not bound by a statute unless named expressly or by necessary implication.
 
-CASE: Superintendent and Legal Remembrancer, State of West Bengal v Corporation of Calcutta (1967) :: A nine-judge bench overruled Director of Rationing v Corporation of Calcutta (1960) and held that the common law rule that the Crown is not bound by statute unless named was not part of Indian law; the State is bound by a statute unless it is exempted expressly or by necessary implication. The State's market was held liable to obtain a municipal licence.
+CASE: Superintendent and Legal Remembrancer, State of West Bengal v Corporation of Calcutta (1967) :: Facts: The State of West Bengal ran a market in Calcutta without taking a licence from the municipal corporation, claiming that the State is not bound by a statute unless named. || Issue: Does the common law rule that the Crown is not bound by statute apply in India? || Held: No. A nine-judge bench overruled Director of Rationing v Corporation of Calcutta (1960) and held that the State is bound by a statute unless it is exempted expressly or by necessary implication. The State's market needed a licence. || Significance: The State is bound by its own laws.
 
 ## 4.4 Further presumptions
 ### 4.4.1 Territorial extent of legislation
 - Parliament may make laws for the whole or any part of India, and no law made by Parliament shall be invalid on the ground of extra-territorial operation (Art. 245(2)). State laws must have a territorial nexus.
 - Even Parliament's extra-territorial laws should have a nexus with India's interests.
 
-CASE: GVK Industries Ltd v Income Tax Officer (2011) :: A Constitution Bench held that Parliament may make laws for extra-territorial aspects or causes that have an impact on or nexus with India; laws for aspects having no nexus with India would be ultra vires.
+CASE: GVK Industries Ltd v Income Tax Officer (2011) :: Facts: A company paid a "success fee" to a non-resident adviser for arranging loans abroad, and the question of tax on it raised the extent of Parliament's power to legislate with extra-territorial effect. || Issue: Can Parliament make laws for matters outside India? || Held: A Constitution Bench held that Parliament may make laws for extra-territorial aspects or causes that have an impact on or nexus with India; laws for aspects having no nexus with India would be ultra vires. || Significance: The nexus test for extra-territorial legislation.
 
-CASE: State of Bombay v R.M.D. Chamarbaugwalla (1957) :: A Bombay tax on prize competitions run from Mysore through a newspaper circulated in Bombay was valid, because there was a sufficient territorial nexus: the competitions were conducted largely in Bombay.
+CASE: State of Bombay v R.M.D. Chamarbaugwalla (1957) :: Facts: A prize competition was run from Mysore through a newspaper circulated in Bombay, and Bombay taxed it. The organiser argued that Bombay had no power over a business run outside the State. || Issue: Did Bombay have territorial nexus to tax it? || Held: Yes. The tax was valid because there was a sufficient territorial nexus: the competitions were conducted largely in Bombay, through entries and payments from there. || Significance: The doctrine of territorial nexus.
 
 ### 4.4.2 How far statutes conferring rights affect foreigners
 Statutes conferring rights or imposing duties are presumed to apply to persons within the territory, including foreigners, but rights conferred on "citizens" (Arts. 15, 16, 19) do not extend to foreigners; laws are not presumed to regulate conduct of foreigners outside the territory.
@@ -209,7 +209,7 @@ Statutes conferring rights or imposing duties are presumed to apply to persons w
 ### 4.4.3 Presumption against violation of international law
 Courts interpret domestic law, as far as possible, consistently with international law and treaty obligations (Art. 51(c)).
 
-CASE: Gramophone Co of India v Birendra Bahadur Pandey (1984) :: Rules of international law are incorporated into national law and considered part of it unless in conflict with an Act of Parliament; national courts should construe statutes so as to avoid conflict with international law. The Copyright Act was read consistently with transit rights of land-locked Nepal.
+CASE: Gramophone Co of India v Birendra Bahadur Pandey (1984) :: Facts: Records of Indian music made in Singapore were imported through Calcutta in transit to Nepal. The Gramophone Company sought their seizure by customs as infringing copies. The importer relied on Nepal's transit rights under treaty and international law. || Issue: How does international law relate to Indian statutes? || Held: Rules of international law are incorporated into national law and considered part of it unless in conflict with an Act of Parliament; national courts should construe statutes so as to avoid conflict with international law. The Copyright Act was read consistently with the transit rights of land-locked Nepal. || Significance: The leading Indian case on incorporation of international law.
 
 * Exclusion of civil courts' jurisdiction must be express or clearly implied (Dhulabhai).
 * Writ jurisdiction cannot be ousted (L. Chandra Kumar).
@@ -244,9 +244,9 @@ If the words are capable of two meanings, the court prefers the one that avoids 
 - **Penal statutes** cannot be retrospective to create offences or enhance punishment (Art. 20(1)); beneficial changes may apply.
 - **Taxing statutes** can be retrospective if Parliament so provides, subject to Art. 14 reasonableness.
 
-CASE: Hitendra Vishnu Thakur v State of Maharashtra (1994) :: The Court summarised: a statute dealing with substantive rights is prima facie prospective unless made retrospective expressly or by necessary implication; procedural law is generally retrospective unless it affects substantive rights; a right of appeal is a substantive right.
+CASE: Hitendra Vishnu Thakur v State of Maharashtra (1994) :: Facts: An amendment to TADA extended the time for completing investigation, and the question was whether it applied to pending cases. || Issue: When is a statute retrospective? || Held: The Court summarised: a statute dealing with substantive rights is prima facie prospective unless made retrospective expressly or by necessary implication; procedural law is generally retrospective unless it affects substantive rights; a right of appeal is a substantive right. || Significance: The standard summary on retrospectivity.
 
-CASE: Vineeta Sharma v Rakesh Sharma (2020) :: The 2005 amendment to s.6 of the Hindu Succession Act conferring coparcenary rights on daughters is retroactive: a daughter is a coparcener by birth, and her rights do not depend on her father being alive on 9 September 2005.
+CASE: Vineeta Sharma v Rakesh Sharma (2020) :: Facts: Daughters claimed coparcenary rights under the 2005 amendment to s.6 of the Hindu Succession Act, though their fathers had died before 9 September 2005. || Issue: Is the amendment prospective, retrospective or retroactive? || Held: It is retroactive: a daughter is a coparcener by birth, and her rights do not depend on her father being alive on 9 September 2005. || Significance: Explains "retroactive" as distinct from retrospective.
 
 ## 5.2 Exceptional construction
 ### 5.2.1 Modification of language to meet the intention
@@ -258,15 +258,15 @@ Historically, English courts extended statutes to cases within their "equity" (s
 ### 5.2.4 Strict construction of penal laws
 Penal statutes are construed strictly: if two reasonable constructions are possible, the one favouring the accused is adopted (rule of lenity); no one can be punished unless clearly within the words.
 
-CASE: Tolaram Relumal v State of Bombay (1954) :: The Court held that a penal statute must be strictly construed; where a provision admits of two interpretations, the court must lean towards the one exempting the subject from penalty. Receiving "pugree" (premium) for a lease not yet granted was not within the offence as worded.
+CASE: Tolaram Relumal v State of Bombay (1954) :: Facts: The accused received "pugree" (a premium) on the promise of granting a lease, but no lease was ever granted. He was prosecuted under a rent control law that punished receiving a premium "for the grant" of a lease. || Issue: Did the act fall within the offence? || Held: No. A penal statute must be strictly construed; where a provision admits of two interpretations, the court must lean towards the one exempting the subject from penalty. || Significance: Strict construction of penal statutes.
 
 ### 5.2.5 Statutes encroaching on rights or imposing burdens (taxing statutes)
 - Taxing statutes are strictly construed: there is no equity about tax, no presumption as to tax, nothing is to be read in or implied (Rowlatt J, Cape Brandy Syndicate v IRC, 1921).
 - Exemption notifications: in case of ambiguity, the benefit goes to the revenue, and the burden of proving entitlement is on the assessee.
 
-CASE: Commissioner of Customs v Dilip Kumar and Co (2018) :: A Constitution Bench held that an exemption notification must be interpreted strictly; the burden is on the assessee to show that his case comes within its terms; in case of ambiguity, the benefit must go to the State. It overruled Sun Export Corporation (1997) on this point.
+CASE: Commissioner of Customs v Dilip Kumar and Co (2018) :: Facts: An importer claimed the benefit of an ambiguous customs exemption notification, relying on Sun Export Corporation (1997), which had held that ambiguity in an exemption should be resolved in favour of the assessee. || Issue: How is an ambiguous exemption notification to be read? || Held: A Constitution Bench held that an exemption notification must be interpreted strictly; the burden is on the assessee to show that his case comes within its terms; in case of ambiguity, the benefit must go to the State. Sun Export was overruled on this point. || Significance: The current rule on exemptions.
 
-CASE: Commissioner of Income Tax v Vatika Township (2014) :: A Constitution Bench held that a legislation imposing a new burden or liability (here, a surcharge on block assessments) is presumed to be prospective, and the principle of fairness requires that tax obligations are not imposed retrospectively unless clearly intended.
+CASE: Commissioner of Income Tax v Vatika Township (2014) :: Facts: A proviso imposing a surcharge on block assessments was added later, and the revenue sought to apply it to earlier searches. || Issue: Is a provision imposing a new tax burden retrospective? || Held: No. A Constitution Bench held that legislation imposing a new burden or liability is presumed to be prospective, and fairness requires that tax obligations are not imposed retrospectively unless clearly intended. || Significance: The presumption against retrospective tax burdens.
 
 * Courts prefer just and reasonable meanings; no advantage from one's own wrong.
 * Substantive laws prospective, procedural retrospective (Hitendra Vishnu Thakur); 2005 HSA amendment retroactive (Vineeta Sharma).
@@ -292,7 +292,7 @@ MCQ: Strict construction of penal statutes was applied in || Vatika Township | *
 ## 6.1 Usage and contemporanea expositio
 *Contemporanea expositio est optima et fortissima in lege*: a contemporaneous exposition is the best and strongest in law. Long usage and contemporaneous official interpretation of an old statute may be relied upon where the words are ambiguous, but cannot override clear words.
 
-CASE: Desh Bandhu Gupta and Co v Delhi Stock Exchange Association (1979) :: The Court relied on the contemporaneous understanding of a notification by the authorities and those affected to interpret it, holding that contemporanea expositio is a useful aid for old statutes and documents.
+CASE: Desh Bandhu Gupta and Co v Delhi Stock Exchange Association (1979) :: Facts: The meaning of an old government notification affecting the stock exchange was disputed. || Issue: Can the way a document was understood at the time be used to interpret it? || Held: Yes. The Court relied on the contemporaneous understanding of the notification by the authorities and those affected, holding that contemporanea expositio is a useful aid for old statutes and documents. || Significance: An external aid to interpretation.
 
 ## 6.2 Construction imposed by statute
 Where a statute (or the General Clauses Act) prescribes how words are to be understood (definitions, deeming provisions, interpretation clauses), that construction must be followed. **Deeming fictions** must be carried to their logical conclusion but only for the purpose for which they are created (East End Dwellings Co v Finsbury Borough Council, 1952; State of Bombay v Pandurang Vinayak, 1953).
@@ -307,9 +307,9 @@ A change of language in an amending or later statute, or within the same statute
 ### Noscitur a sociis (a word is known by the company it keeps)
 Where two or more words susceptible of analogous meaning are coupled together, they take their colour from each other.
 
-CASE: State of Bombay v Hospital Mazdoor Sabha (1960) :: Applying (and limiting) noscitur a sociis, the Court held that a hospital run by the government was an "industry" under the IDA; the associated words in the definition did not restrict "undertaking" to trade and business in a narrow sense. The maxim is only an aid where meaning is doubtful.
+CASE: State of Bombay v Hospital Mazdoor Sabha (1960) :: Facts: Employees of a government hospital in Bombay were retrenched, and their union claimed retrenchment compensation under the Industrial Disputes Act. The State argued that a hospital is not an "industry". || Issue: Is a government hospital an "industry", and how far does noscitur a sociis limit the definition? || Held: Yes. The associated words in the definition did not restrict "undertaking" to trade and business in a narrow sense; noscitur a sociis is only an aid where meaning is doubtful. || Significance: Limits the use of associated words.
 
-CASE: Rainbow Steels Ltd v Commissioner of Sales Tax (1981) :: The word "old" in "old, discarded, unserviceable or obsolete machinery" was read in the light of its associated words to mean machinery that had become useless for its original purpose, not merely second-hand.
+CASE: Rainbow Steels Ltd v Commissioner of Sales Tax (1981) :: Facts: A sales tax provision exempted sales of "old, discarded, unserviceable or obsolete machinery". A company argued that second-hand machinery in working order was "old". || Issue: What does "old" mean here? || Held: Read with its associated words, "old" meant machinery that had become useless for its original purpose, not merely second-hand. || Significance: An example of noscitur a sociis.
 
 ### Expressio unius est exclusio alterius
 The express mention of one thing implies the exclusion of another. It is an aid only, and must be applied with caution, since the mention may be for abundant caution.
@@ -318,9 +318,9 @@ The express mention of one thing implies the exclusion of another. It is an aid 
 Where general words follow specific words of a distinct category (genus), the general words are limited to things of the same class.
 Conditions: (1) the specific words form a distinct genus or category; (2) the general words follow the specific ones; (3) the statute shows no different intention.
 
-CASE: Amar Chandra Chakraborty v Collector of Excise (1972) :: The Court explained the conditions for applying ejusdem generis: the statute contains an enumeration of specific words; the subjects of enumeration constitute a class or category; that class is not exhausted by the enumeration; the general term follows the enumeration; and there is no indication of a different legislative intent.
+CASE: Amar Chandra Chakraborty v Collector of Excise (1972) :: Facts: An excise licence was cancelled under a power to cancel "for any cause" listed with specific causes, and the licensee argued that the general words were limited by the specific ones. || Issue: When does the ejusdem generis rule apply? || Held: The Court explained the conditions: the statute contains an enumeration of specific words; the subjects of enumeration constitute a class or category; that class is not exhausted by the enumeration; the general term follows the enumeration; and there is no indication of a different legislative intent. || Significance: The standard conditions for ejusdem generis.
 
-CASE: Siddeshwari Cotton Mills v Union of India (1989) :: Processes like "bleaching, mercerising, dyeing, printing, water-proofing, rubberising, shrink-proofing, organdie processing" share the character of bringing about a lasting change in fabric; "any other process" was read ejusdem generis to exclude calendering, which produced only a temporary effect.
+CASE: Siddeshwari Cotton Mills v Union of India (1989) :: Facts: Excise duty was levied on "processed" fabric, defined by a list of processes ending with "any other process". The revenue argued that calendering, which only gave a temporary finish, was such a process. || Issue: Did "any other process" include calendering? || Held: No. The listed processes shared the character of bringing about a lasting change in the fabric, so "any other process" was read ejusdem generis to exclude calendering. || Significance: An example of ejusdem generis.
 
 ## 6.7 Meaning of particular expressions
 - **"Shall" and "may"**: "shall" is ordinarily mandatory and "may" directory, but context decides (Unit 7).
@@ -358,9 +358,9 @@ MCQ: The conditions for applying ejusdem generis were stated in || Rainbow Steel
 - A **directory** provision requires substantial compliance; non-compliance does not invalidate the act, though it may attract other consequences.
 - Tests: the language ("shall", negative words, "only"), the scheme and object of the statute, the consequence of non-compliance (whether specified), whether it affects public duties or private rights, and the inconvenience or injustice of treating it as mandatory.
 
-CASE: State of Uttar Pradesh v Manbodhan Lal Srivastava (1957) :: Art. 320(3)(c), requiring consultation with the Public Service Commission before disciplinary action, was held directory: failure to consult did not invalidate the dismissal, because the Constitution did not provide the consequence and the provision was not meant to confer a right on the civil servant.
+CASE: State of Uttar Pradesh v Manbodhan Lal Srivastava (1957) :: Facts: A government servant was dismissed without consultation with the Public Service Commission as required by Article 320(3)(c). || Issue: Is the consultation requirement mandatory? || Held: No. It was held directory: failure to consult did not invalidate the dismissal, because the Constitution did not provide the consequence and the provision was not meant to confer a right on the civil servant. || Significance: Mandatory and directory provisions.
 
-CASE: May George v Special Tahsildar (2010) :: The Court summarised that the question whether a provision is mandatory or directory depends on the intent of the legislature, not the language alone; the court must consider the whole scope and object of the statute, the consequences, and whether penalty is provided for non-compliance.
+CASE: May George v Special Tahsildar (2010) :: Facts: In a land acquisition, a required notice was said not to have been served, and the landowner argued that the acquisition was void. || Issue: How is a provision held mandatory or directory? || Held: It depends on the intent of the legislature, not the language alone; the court must consider the whole scope and object of the statute, the consequences, and whether a penalty is provided for non-compliance. || Significance: A summary of the mandatory/directory test.
 
 - "Shall" may be read as "may" and vice versa: **Bachahan Devi v Nagar Nigam, Gorakhpur (2008)**.
 - Provisions relating to time limits for public officers are usually directory; those conferring rights or imposing conditions on private persons (for example, notice under s.80 CPC) may be mandatory.
@@ -372,7 +372,7 @@ CASE: May George v Special Tahsildar (2010) :: The Court summarised that the que
 ## 7.3 Impossibility of compliance
 *Lex non cogit ad impossibilia*: the law does not compel the impossible. *Impotentia excusat legem*: inability excuses the law. Where compliance with a mandatory requirement is impossible without the party's fault, non-compliance may be excused.
 
-CASE: Raj Kumar Dey v Tarapada Dey (1987) :: Where the last day for filing fell on a day when the office was closed, the act done on the next working day was valid, applying lex non cogit ad impossibilia.
+CASE: Raj Kumar Dey v Tarapada Dey (1987) :: Facts: The last day for filing a document fell on a day when the office was closed, and it was filed on the next working day. || Issue: Was the filing in time? || Held: Yes. The act done on the next working day was valid, applying lex non cogit ad impossibilia (the law does not compel the impossible). || Significance: Use of maxims in interpretation.
 
 ## 7.4 Waiver
 *Quilibet potest renunciare juri pro se introducto*: everyone may renounce a right introduced for his own benefit. A party may waive a statutory requirement enacted for his own benefit, but not one enacted for public policy or public benefit. Fundamental Rights cannot be waived (Basheshar Nath, 1959).
@@ -380,7 +380,7 @@ CASE: Raj Kumar Dey v Tarapada Dey (1987) :: Where the last day for filing fell 
 ## 7.5 Public and private remedies
 - Where a statute creates a right and also provides a specific remedy, the remedy is generally exclusive.
 
-CASE: Premier Automobiles Ltd v Kamlekar Shantaram Wadke (1976) :: Where an industrial dispute relates to the enforcement of a right or obligation created only under the Industrial Disputes Act, the remedy is only under that Act; the civil court's jurisdiction is excluded. If the right exists under general law, the party may choose either remedy.
+CASE: Premier Automobiles Ltd v Kamlekar Shantaram Wadke (1976) :: Facts: Workmen filed a civil suit challenging a settlement on an incentive scheme reached by the company with a union. || Issue: Does a civil court have jurisdiction over industrial disputes? || Held: Where the dispute relates to the enforcement of a right or obligation created only under the Industrial Disputes Act, the remedy is only under that Act and the civil court's jurisdiction is excluded. If the right exists under general law, the party may choose either remedy. || Significance: The leading case on civil courts and industrial disputes.
 
 - Breach of a statutory duty may give rise to a private civil action for damages if the statute was intended to protect a limited class and does not provide an adequate remedy (the tort of breach of statutory duty).
 
@@ -416,10 +416,10 @@ MCQ: "The law does not compel the impossible" is || quilibet potest renunciare |
 - **Overruling** by a larger bench.
 - **Reading down** or confining the precedent to its facts.
 
-CASE: A.R. Antulay v R.S. Nayak (1988) :: A seven-judge bench recalled earlier directions of a five-judge bench (1984) transferring Antulay's trial to the High Court, holding them per incuriam and violative of his rights under Arts. 14 and 21 (since the statute required trial by a Special Judge), and that the Court could correct its own errors to prevent injustice, even after finality.
+CASE: A.R. Antulay v R.S. Nayak (1988) :: Facts: In 1984 a five-judge bench transferred the corruption trial of A.R. Antulay, a former Chief Minister of Maharashtra, to the High Court, though the statute required trial by a Special Judge. He challenged that direction. || Issue: Can the Supreme Court correct its own earlier direction after it has become final? || Held: A seven-judge bench recalled the earlier directions as per incuriam and violative of his rights under Articles 14 and 21, holding that the Court can correct its own errors to prevent injustice, even after finality. || Significance: The Court's power to correct its own mistakes.
 
 ## 8.3 Supreme Court's authority to overrule its own decisions
-CASE: Bengal Immunity Co v State of Bihar (1955) :: The Supreme Court held that Art. 141 does not bind the Supreme Court itself; it can depart from its previous decisions if convinced they are erroneous and injurious to public welfare, though it should do so cautiously.
+CASE: Bengal Immunity Co v State of Bihar (1955) :: Facts: A company challenged Bihar's sales tax on inter-State sales, which had been upheld in an earlier Supreme Court decision (United Motors, 1953). || Issue: Is the Supreme Court bound by its own previous decisions? || Held: No. Article 141 does not bind the Supreme Court itself; it can depart from previous decisions if convinced they are erroneous and injurious to public welfare, though it should do so cautiously. United Motors was overruled. || Significance: The Supreme Court can overrule itself.
 
 ## 8.4 Advisory jurisdiction and precedent
 - Opinions under Art. 143 are not binding on the President, but are of high persuasive authority and generally followed.
@@ -427,7 +427,7 @@ CASE: Bengal Immunity Co v State of Bihar (1955) :: The Supreme Court held that 
 - The 2025 Presidential Reference (assent to Bills) overruled, in effect, the April 2025 two-judge bench decision on timelines, showing that advisory opinions can reshape precedent.
 
 ## 8.5 Prospective overruling in India
-CASE: I.C. Golak Nath v State of Punjab (1967) :: The Court applied the American doctrine of prospective overruling: earlier amendments were valid, but the new rule (Parliament cannot abridge Fundamental Rights) would apply only in future. Limitations: it applies only to constitutional matters, can be applied only by the Supreme Court, and its scope is at the discretion of the Court.
+CASE: I.C. Golak Nath v State of Punjab (1967) :: Facts: The Golak Nath family challenged constitutional amendments protecting land reform laws. Striking down all earlier amendments would have unsettled years of land reform. || Issue: How could the Court change the law without upsetting past transactions? || Held: The Court applied the American doctrine of prospective overruling: earlier amendments were valid, but the new rule would apply only in future. Limitations: it applies only to constitutional matters, can be applied only by the Supreme Court, and its scope is at the Court's discretion. || Significance: Introduced prospective overruling in India.
 
 - Later used in other contexts (for example, **Ashok Kumar Gupta v State of UP, 1997**; **Somaiya Organics v State of UP, 2001**), and the Court has applied it to statutory interpretation as well.
 
@@ -437,9 +437,9 @@ CASE: I.C. Golak Nath v State of Punjab (1967) :: The Court applied the American
 
 ## 8.7 Recent judgments (2025–26)
 
-CASE: Rohan Vijay Nahar v State of Maharashtra (2025) :: Courts bound by Art. 141 must follow the law declared by the Supreme Court; judicial discipline is part of the rule of law.
+CASE: Rohan Vijay Nahar v State of Maharashtra (2025) :: Facts: A High Court departed from a binding Supreme Court precedent. || Issue: Are lower courts bound to follow it? || Held: Yes. Courts bound by Article 141 must follow the law declared by the Supreme Court; judicial discipline is part of the rule of law. || Significance: Stare decisis in the hierarchy of courts.
 
-CASE: Rejanish K.V. v K. Deepa (2025) :: A larger bench overruled Dheeraj Mor (2020) on eligibility of in-service judges for direct recruitment, showing how a larger bench corrects precedent.
+CASE: Rejanish K.V. v K. Deepa (2025) :: Facts: Serving judicial officers sought to compete for direct recruitment as District Judges, which Dheeraj Mor (2020) had barred. || Issue: Should Dheeraj Mor be overruled? || Held: Yes. A larger bench overruled Dheeraj Mor on the eligibility of in-service judges for direct recruitment. || Significance: Shows how a larger bench corrects precedent.
 
 * Judicial discipline under Art. 141 (Rohan Vijay Nahar, 2025).
 * Art. 141 binds all courts; larger benches bind smaller ones (Dawoodi Bohra).
@@ -482,7 +482,7 @@ Strict construction of taxing and penal statutes (Unit 5) is an example of judic
 - **Express repeal**: s.6 of the General Clauses Act preserves rights, liabilities, penalties and proceedings under a repealed Act unless a different intention appears.
 - **Implied repeal**: not favoured; arises only where two provisions are so inconsistent that both cannot stand together (*leges posteriores priores contrarias abrogant*). A general later law does not repeal a special earlier law (*generalia specialibus non derogant*).
 
-CASE: Municipal Council, Palai v T.J. Joseph (1963) :: There is a presumption against implied repeal; it can be inferred only where the provisions of the later enactment are so inconsistent with or repugnant to the earlier one that the two cannot stand together.
+CASE: Municipal Council, Palai v T.J. Joseph (1963) :: Facts: A later law dealing with bus stands was said to have impliedly repealed an earlier municipal law on the same subject. || Issue: When is a later law taken to repeal an earlier one by implication? || Held: There is a presumption against implied repeal; it can be inferred only where the provisions of the later enactment are so inconsistent with or repugnant to the earlier one that the two cannot stand together. || Significance: The standard test for implied repeal.
 
 ### Codifying, consolidating and amending statutes
 - **Codifying statute**: states the whole law on a subject (statute and case law); interpreted by its own language, without first referring to the earlier law, unless the language is ambiguous: **Bank of England v Vagliano Brothers (1891)**.
@@ -494,7 +494,7 @@ Interpretation is guided by constitutional values (equality, liberty, dignity, s
 
 ## 9.7 Recent judgments (2025–26)
 
-CASE: State of UP v Jai Bir Singh (2026) :: A nine-judge bench held that pending disputes under the repealed Industrial Disputes Act remain governed by the Bangalore Water Supply test, while the definition of 'industry' in s.2(p) of the Industrial Relations Code must be read on its own terms. A repealing Code does not carry the old judicial gloss with it.
+CASE: State of UP v Jai Bir Singh (2026) :: Facts: The Industrial Disputes Act was repealed by the Industrial Relations Code, 2020, which has its own definition of "industry". A nine-judge reference on the Bangalore Water Supply test was pending. || Issue: How does a repealing Code affect judicial interpretations of the old law? || Held: Pending disputes under the repealed Act remain governed by the Bangalore Water Supply test, while the definition in s.2(p) of the Industrial Relations Code must be read on its own terms. A repealing Code does not carry the old judicial gloss with it. || Significance: Interpretation after codification.
 
 * New Codes read on their own terms (Jai Bir Singh, 2026).
 * Interpretive rules are judge-made aids.
@@ -522,7 +522,7 @@ MCQ: A codifying statute is to be interpreted || by first examining the prior la
 - A constitution is the supreme law, framed in broad terms, meant to last for ages and to be adapted to various crises (Marshall CJ, McCulloch v Maryland, 1819: "it is a constitution we are expounding").
 - It must be interpreted liberally and generously, not narrowly and pedantically.
 
-CASE: The Queen v Burah (1878) :: The Privy Council held that the Indian legislature, when acting within the limits of its powers, has plenary powers of legislation as large and of the same nature as those of the British Parliament; it is not a mere delegate. Its powers must be ascertained by looking at the terms of the instrument creating it, and if what was done is within the powers expressly conferred, courts cannot enlarge or restrict them by inferences. The case also upheld conditional legislation (leaving the date and area of application to the executive).
+CASE: The Queen v Burah (1878) :: Facts: An Indian legislature passed an Act removing the Garo Hills from the jurisdiction of the ordinary courts and allowing the Lieutenant-Governor to extend it to other areas. Burah, convicted under the new system, argued that the legislature had exceeded its delegated powers. || Issue: Was the Indian legislature a mere delegate of the British Parliament, and could it leave application of the law to the executive? || Held: The Privy Council held that the Indian legislature, acting within its powers, has plenary powers of legislation as large as those of the British Parliament; it is not a mere delegate. Courts cannot enlarge or restrict its powers by inference. The case also upheld conditional legislation (leaving the date and area of application to the executive). || Significance: The foundation of conditional legislation.
 
 ## 10.2 Literal interpretation
 Clear words of the Constitution are given effect (A.K. Gopalan, 1950, adopted a literal reading of Art. 21 which was later abandoned in Maneka Gandhi, 1978).
@@ -530,7 +530,7 @@ Clear words of the Constitution are given effect (A.K. Gopalan, 1950, adopted a 
 ## 10.3 Harmonious construction
 Provisions of the Constitution are read together so that each is given effect.
 
-CASE: Venkataramana Devaru v State of Mysore (1958) :: Art. 25(2)(b) (throwing open Hindu religious institutions to all classes) and Art. 26(b) (right of a religious denomination to manage its own affairs in matters of religion) were harmonised: the temple had to be opened to all Hindus, but the denomination could exclude the public from certain special ceremonies.
+CASE: Venkataramana Devaru v State of Mysore (1958) :: Facts: A temple belonging to the Gowda Saraswath Brahmin denomination resisted a law throwing open Hindu temples to all classes of Hindus, relying on its right under Article 26(b) to manage its own religious affairs. || Issue: How are Articles 25(2)(b) and 26(b) to be reconciled? || Held: They were harmonised: the temple had to be opened to all Hindus, but the denomination could exclude the public from certain special ceremonies. || Significance: The leading example of harmonious construction.
 
 ## 10.4 Reference to Constituent Assembly debates
 Initially, courts were reluctant (A.K. Gopalan, 1950: debates are not admissible to construe the Constitution, though they show the background). Later, debates were used extensively as aids to understand the purpose of provisions (Kesavananda, 1973; S.R. Bommai, 1994; Puttaswamy, 2017; Supreme Court AoR Association, 2015).
@@ -538,7 +538,7 @@ Initially, courts were reluctant (A.K. Gopalan, 1950: debates are not admissible
 ## 10.5 Pith and substance
 To decide whether a law falls within a legislative entry, the court examines its true nature and character (pith and substance); incidental encroachment on another list does not invalidate it.
 
-CASE: Prafulla Kumar Mukherjee v Bank of Commerce, Khulna (1947) :: A Bengal money-lenders law was in pith and substance a law on money-lending (a provincial subject) and valid, although it incidentally affected promissory notes (a federal subject).
+CASE: Prafulla Kumar Mukherjee v Bank of Commerce, Khulna (1947) :: Facts: The Bengal Money-lenders Act, 1940 limited the amounts recoverable on loans, including those on promissory notes, a federal subject. A lender argued that the provincial law was invalid. || Issue: Was the law within the provincial legislature's competence? || Held: Yes. The law was in pith and substance a law on money-lending (a provincial subject) and valid, although it incidentally affected promissory notes. || Significance: The leading case on pith and substance.
 
 ## 10.6 Occupied field
 When Parliament has enacted a law on a Concurrent List matter intending to occupy the whole field, a State law on the same field is void to the extent of repugnancy. Even without direct conflict, a State law is invalid if Parliament intended to cover the entire field.
@@ -546,7 +546,7 @@ When Parliament has enacted a law on a Concurrent List matter intending to occup
 ## 10.7 Residuary power
 - Art. 248 and Entry 97 of List I vest residuary power in Parliament.
 
-CASE: Union of India v H.S. Dhillon (1971) :: By majority, the Court held that a wealth tax on the capital value of assets including agricultural land was within Parliament's competence, either under Entry 86 or the residuary Entry 97 of List I, since the tax was not on agricultural land as such; the residuary power should not be read narrowly.
+CASE: Union of India v H.S. Dhillon (1971) :: Facts: The Finance Act, 1969 amended the Wealth Tax Act to include the capital value of agricultural land in net wealth. A landholder argued that only States could tax agricultural land. || Issue: Did Parliament have power to levy the tax? || Held: By majority, yes. The tax on the capital value of assets including agricultural land was within Parliament's competence, either under Entry 86 or the residuary Entry 97 of List I, since it was not a tax on agricultural land as such; the residuary power should not be read narrowly. || Significance: The scope of Parliament's residuary power.
 
 ## 10.8 Repugnancy
 Under Art. 254, a Union law on a Concurrent List subject prevails over an inconsistent State law; a State law reserved for and assented to by the President prevails in that State, subject to later Union law (Zaverbhai Amaidas v State of Bombay, 1954; M. Karunanidhi v Union of India, 1979).

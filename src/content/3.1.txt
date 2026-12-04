@@ -35,7 +35,7 @@ Charles Reich ("The New Property", 1964) argued that government benefits (licenc
 
 - "Attached to the earth" (s.3, TPA) means rooted in the earth (trees, shrubs), imbedded in the earth (walls, buildings), or attached to what is so imbedded for the permanent beneficial enjoyment of that to which it is attached.
 
-CASE: Shantabai v State of Bombay (1958) :: A right to enter land and cut and take away trees (other than standing timber) is a benefit arising out of land and therefore immovable property; but where the contract is to cut trees as standing timber soon, it is movable.
+CASE: Shantabai v State of Bombay (1958) :: Facts: A proprietor gave the petitioner, by an unregistered document, the right to enter a forest and cut and take away trees and bamboo for some years. After the abolition of proprietary rights, the State stopped her, and she claimed that her property had been taken. || Issue: Is a right to cut and take trees movable or immovable property? || Held: A right to enter land and cut and take away trees (other than standing timber) is a benefit arising out of land and therefore immovable property, which needed a registered document. Where the contract is to cut trees as standing timber soon, it is movable. || Significance: The test for movable and immovable property in trees.
 
 ## Private and public property
 - **Private property**: owned by individuals, companies, associations.
@@ -53,11 +53,11 @@ CASE: Shantabai v State of Bombay (1958) :: A right to enter land and cut and ta
 - **Possession**: physical control (corpus) plus intention to exclude others (animus possidendi). Possession is prima facie evidence of ownership; a possessor has a good title against everyone except the true owner.
 - **Finder of lost goods**: has a title good against everyone except the true owner.
 
-CASE: Armory v Delamirie (1722) :: A chimney sweep's boy found a jewel and gave it to a goldsmith's apprentice for valuation; the goldsmith kept the stones. Held: the finder had a title good against all but the true owner and could recover the value.
+CASE: Armory v Delamirie (1722) :: Facts: A chimney sweep's boy found a jewel and took it to a goldsmith's shop for valuation. The apprentice removed the stones, and the goldsmith refused to return them. || Issue: Does a finder have rights in what he finds? || Held: Yes. The finder had a title good against all but the true owner and could recover the value of the jewel, assessed at the highest value since the stones were not produced. || Significance: Possession gives title against all but the true owner.
 
 - Indian law: a finder is subject to the responsibility of a bailee (s.71, Contract Act); adverse possession for 12 years extinguishes the owner's title (s.27 and Art. 65, Limitation Act, 1963).
 
-CASE: Ravinder Kaur Grewal v Manjit Kaur (2019) :: A three-judge bench held that a person who has perfected title by adverse possession can sue to protect his possession or for declaration of title, not merely use adverse possession as a shield.
+CASE: Ravinder Kaur Grewal v Manjit Kaur (2019) :: Facts: A person who had been in long adverse possession of land sued to declare his title and protect his possession, and the question was whether such a suit lies. || Issue: Can adverse possession be used to sue, or only as a defence? || Held: A three-judge bench held that a person who has perfected title by adverse possession can sue to protect his possession or for declaration of title, not merely use adverse possession as a shield. || Significance: Settles a long-standing conflict on adverse possession.
 
 ## Social functions of property
 - Provides security and independence; incentive for work and investment; basis of credit; means of social status.
@@ -140,7 +140,7 @@ Where a person fraudulently or erroneously represents that he is authorised to t
 SEC: s.52, TPA :: During the pendency in any court of a suit or proceeding which is not collusive and in which any right to immovable property is directly and specifically in question, the property cannot be transferred or otherwise dealt with by any party so as to affect the rights of any other party under any decree or order which may be made, except under the authority of the court.
 - The transfer is not void, but the transferee is bound by the result of the litigation.
 
-CASE: Bellamy v Sabine (1857) :: The doctrine of lis pendens is based on the necessity that neither party to litigation may alienate the property in dispute so as to affect his opponent; otherwise no suit could be brought to a successful end.
+CASE: Bellamy v Sabine (1857) :: Facts: Property that was the subject of a pending suit was sold by a party to the suit to a third person. || Issue: Does the purchaser take free of the outcome of the suit? || Held: No. The doctrine of lis pendens is based on the necessity that neither party to litigation may alienate the property in dispute so as to affect his opponent; otherwise no suit could be brought to a successful end. || Significance: The basis of s.52 of the Transfer of Property Act.
 
 ## Fraudulent transfer: s.53
 A transfer made with intent to defeat or delay the creditors of the transferor is voidable at the option of any creditor so defeated or delayed (subject to rights of a transferee in good faith for consideration); a gratuitous transfer with intent to defraud a subsequent transferee is voidable by him.
@@ -153,7 +153,7 @@ SEC: s.53A, TPA :: Where any person contracts to transfer for consideration any 
 ## Sale: ss.54 to 57
 SEC: s.54, TPA :: "Sale" is a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised. Such transfer, in the case of tangible immovable property of the value of one hundred rupees and upwards, or of a reversion or other intangible thing, can be made only by a registered instrument. For tangible immovable property of less than one hundred rupees, transfer may be by registered instrument or by delivery of the property. A contract for the sale of immovable property is a contract that a sale shall take place on terms settled between the parties; it does not, of itself, create any interest in or charge on such property.
 
-CASE: Suraj Lamp and Industries v State of Haryana (2011) :: Transfers of immovable property through sale agreements, general powers of attorney and wills (SA/GPA/Will) do not convey title. Immovable property can be legally transferred only by a registered deed of conveyance.
+CASE: Suraj Lamp and Industries v State of Haryana (2011) :: Facts: To avoid stamp duty and registration charges, property in Haryana and elsewhere was being "sold" through a sale agreement, a general power of attorney and a will (SA/GPA/Will), without a registered sale deed. || Issue: Do such transactions transfer title? || Held: No. Transfers through SA/GPA/Will do not convey title. Immovable property can be legally transferred only by a registered deed of conveyance. || Significance: Ended "GPA sales" as a mode of transfer.
 
 ### Rights and liabilities of seller and buyer: s.55
 | Seller (before completion) | Buyer |
@@ -171,9 +171,9 @@ TIP: Section 53A (part performance) and s.52 (lis pendens) are favourite problem
 
 ## Recent judgments (2025–26)
 
-CASE: Ramesh Chand v Suresh Chand (2025) :: An agreement to sell, a GPA, an affidavit and a receipt do not transfer title; only a registered sale deed does (s.54). Section 53A can be used only by a transferee in possession, as a shield and not a sword.
+CASE: Ramesh Chand v Suresh Chand (2025) :: Facts: A father executed an agreement to sell, a general power of attorney, an affidavit and a receipt in favour of one son, who claimed ownership. Another son sued for a share. || Issue: Do these documents transfer title, and can s.53A be used to claim ownership? || Held: No. Only a registered sale deed transfers title (s.54). Section 53A (part performance) can be used only by a transferee in possession, as a shield and not a sword. || Significance: Applies Suraj Lamp.
 
-CASE: Mehnoor Fatima v Vishveshka Infrastructure (2025) :: Registration does not create title where the seller had none; land that had vested in the State could not be sold.
+CASE: Mehnoor Fatima v Vishveshka Infrastructure (2025) :: Facts: Land that had vested in the State was later sold by private persons, and the buyer relied on registration of the sale deed. || Issue: Does registration create title? || Held: No. Registration does not create title where the seller had none; land that had vested in the State could not be sold. || Significance: Nemo dat quod non habet.
 
 * Only a registered sale deed transfers title; s.53A needs possession (Ramesh Chand, 2025).
 * Transfer is an act inter vivos by a living person (s.5); s.6 lists non-transferable interests.
@@ -215,14 +215,14 @@ SEC: s.58(a), TPA :: A mortgage is the transfer of an interest in specific immov
 | (g) Anomalous mortgage | Any mortgage not falling within the above, or a combination | As per the terms |
 
 ### Mortgage by conditional sale v sale with condition to repurchase
-CASE: Chunchun Jha v Ebadat Ali (1955) :: Whether a transaction is a mortgage by conditional sale or an out-and-out sale with a condition of repurchase depends on the intention of the parties as gathered from the document itself. If the condition for reconveyance is in a separate document, it cannot be a mortgage (proviso to s.58(c)). Indicators of a mortgage: a debtor-creditor relationship, price far below value, and continued possession by the transferor.
+CASE: Chunchun Jha v Ebadat Ali (1955) :: Facts: A transaction described as a sale contained, in the same document, a condition that the property would be returned if the price was repaid within a time. The question was whether it was a sale or a mortgage. || Issue: How is a mortgage by conditional sale distinguished from a sale with a condition of repurchase? || Held: It depends on the intention of the parties as gathered from the document itself. If the condition for reconveyance is in a separate document, it cannot be a mortgage (proviso to s.58(c)). Indicators of a mortgage are a debtor-creditor relationship, a price far below value, and continued possession by the transferor. On the facts, it was a mortgage. || Significance: The leading test.
 
-CASE: Tamboli Ramanlal Motilal v Ghanchi Chimanlal Keshavlal (1993) :: The real intention, not the form, decides; where the consideration was close to market value and there was no debtor-creditor relationship, the transaction was a sale with an option to repurchase.
+CASE: Tamboli Ramanlal Motilal v Ghanchi Chimanlal Keshavlal (1993) :: Facts: A transfer of property was later claimed by the transferor to be a mortgage by conditional sale, so that he could redeem it. || Issue: Was it a sale with an option to repurchase or a mortgage? || Held: The real intention, not the form, decides; where the consideration was close to market value and there was no debtor-creditor relationship, the transaction was a sale with an option to repurchase. || Significance: Applies Chunchun Jha.
 
 ## Registration and formalities: s.59
 Where the principal money secured is one hundred rupees or upwards, a mortgage other than a mortgage by deposit of title deeds can be effected only by a registered instrument signed by the mortgagor and attested by at least two witnesses. Below one hundred rupees, it may be by registered instrument or (except a simple mortgage) by delivery.
 
-CASE: K.J. Nathan v S.V. Maruthi Rao (1965) :: A mortgage by deposit of title deeds does not require writing or registration; if the parties reduce the bargain into a document that is itself the contract, it must be registered; a mere memorandum recording a past deposit need not be.
+CASE: K.J. Nathan v S.V. Maruthi Rao (1965) :: Facts: A borrower deposited title deeds with a lender to secure a loan. A document recording the deposit was unregistered, and its admissibility was challenged. || Issue: Does a mortgage by deposit of title deeds need writing or registration? || Held: No. Such a mortgage does not require writing or registration. If the parties reduce the bargain into a document that is itself the contract, it must be registered; a mere memorandum recording a past deposit need not be. || Significance: Equitable mortgage under s.58(f).
 
 - The debt may be proved even if the mortgage is invalid for want of registration, so the creditor can sue on the personal covenant.
 
@@ -232,9 +232,9 @@ SEC: s.60, TPA :: At any time after the principal money has become due, the mort
 - **Due and payable**: the right arises when the money becomes "due", even if not yet "payable"; the mortgagee cannot refuse merely because the date has not arrived if the contract allows earlier payment.
 - **Clog on redemption**: any provision that prevents or unreasonably restricts redemption is void. "Once a mortgage, always a mortgage, and nothing but a mortgage."
 
-CASE: Seth Ganga Dhar v Shankar Lal (1958) :: A stipulation that the mortgagor would not redeem for 85 years was not, by itself, a clog; a long term is not void unless it is unconscionable or the mortgagee obtains an unfair advantage. On the facts it was valid.
+CASE: Seth Ganga Dhar v Shankar Lal (1958) :: Facts: A mortgage contained a term that the mortgagor would not redeem the property for 85 years. The mortgagor sought to redeem earlier. || Issue: Was the long term a clog on the equity of redemption? || Held: Not by itself; a long term is not void unless it is unconscionable or the mortgagee obtains an unfair advantage. On the facts it was valid. || Significance: The test for clogs on redemption.
 
-CASE: Pomal Kanji Govindji v Vrajlal Karsandas Purohit (1989) :: A usufructuary mortgage for 99 years, at an inadequate rate, with an option to redeem only at the end, was a clog on redemption and void as unconscionable; the right of redemption cannot be fettered.
+CASE: Pomal Kanji Govindji v Vrajlal Karsandas Purohit (1989) :: Facts: A usufructuary mortgage was for 99 years, at an inadequate amount, and allowed redemption only at the end of the term. || Issue: Was this a clog on redemption? || Held: Yes. It was void as unconscionable; the right of redemption cannot be fettered. || Significance: Contrast Seth Ganga Dhar.
 
 - **Partial redemption**: not allowed, except where the mortgagee has acquired part of the mortgagor's interest (s.60, last para).
 - **Accession** (s.63): accessions to the property during the mortgage go with the property on redemption, subject to payment of their cost where acquired at the mortgagee's expense and separable.
@@ -329,7 +329,7 @@ SEC: s.105, TPA :: A lease of immovable property is a transfer of a right to enj
 | Possession | Exclusive possession usually | No exclusive possession |
 | Revocation | Only as per lease and law | Revocable, with exceptions |
 
-CASE: Associated Hotels of India Ltd v R.N. Kapoor (1959) :: The test of whether a document creates a lease or licence is the intention of the parties, as gathered from the substance of the document, not its form; exclusive possession is an important but not conclusive indicator. The arrangement for running a shop in a hotel was held a lease.
+CASE: Associated Hotels of India Ltd v R.N. Kapoor (1959) :: Facts: Rooms in a Delhi hotel were given to the respondent under a written document to run a hairdressing saloon. When a dispute arose, the question was whether he was a tenant protected by rent law or merely a licensee. || Issue: How is a lease distinguished from a licence? || Held: The test is the intention of the parties, as gathered from the substance of the document, not its form; exclusive possession is an important but not conclusive indicator. The arrangement was held to be a lease. || Significance: The leading test for lease and licence.
 
 - **Duration in absence of contract** (s.106): lease for agricultural or manufacturing purposes is from year to year, terminable by six months' notice; lease for other purposes is month to month, terminable by fifteen days' notice (as amended in 2003).
 - **Registration** (s.107): a lease from year to year, or for a term exceeding one year, or reserving a yearly rent, can be made only by a registered instrument.
@@ -351,14 +351,14 @@ SEC: s.122, TPA :: "Gift" is the transfer of certain existing movable or immovab
 - **Universal donee** (s.128): a donee of the whole of the donor's property is personally liable for the donor's debts at the time of the gift to the extent of the property.
 - **Exceptions** (s.129): donationes mortis causa and gifts under Muslim law (hiba, which needs declaration, acceptance and delivery of possession, but not registration) are not governed by this chapter.
 
-CASE: Renikuntla Rajamma v K. Sarwanamma (2014) :: A gift deed reserving to the donor the right to enjoy the property during her lifetime is valid; delivery of possession is not essential under s.123 where the registered deed transfers ownership.
+CASE: Renikuntla Rajamma v K. Sarwanamma (2014) :: Facts: A woman executed a registered gift deed of her property but reserved to herself the right to enjoy it during her lifetime. The gift was challenged because possession was not delivered. || Issue: Is the gift valid without delivery of possession? || Held: Yes. A gift deed reserving to the donor the right to enjoy the property during her lifetime is valid; delivery of possession is not essential under s.123 where the registered deed transfers ownership. || Significance: Gifts with reservation of life interest.
 
 
 TIP: For leases, always distinguish lease from licence (Associated Hotels) and cite ss.106, 107, 108 and 111. For gifts, the three essentials are transfer of existing property, voluntarily without consideration, and acceptance during the donor's lifetime.
 
 ## Recent judgments (2025–26)
 
-CASE: Urmila Dixit v Sunil Sharan Dixit (2025) :: Under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, a gift deed made on the implied condition of care can be cancelled if the donee fails to look after the senior citizen. The Act must be read purposively.
+CASE: Urmila Dixit v Sunil Sharan Dixit (2025) :: Facts: An elderly mother gifted property to her son, expecting him to look after her. He did not, and she sought to cancel the gift under the senior citizens law. || Issue: Can such a gift be cancelled? || Held: Yes. Under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, a gift deed made on the implied condition of care can be cancelled if the donee fails to look after the senior citizen; the Act must be read purposively. || Significance: Protects senior citizens who transfer property to relatives.
 
 * Gift to child can be cancelled for failure to care for senior citizen (Urmila Dixit, 2025).
 * Actionable claims are transferred by written instrument (s.130), subject to equities.
@@ -412,7 +412,7 @@ Other kinds: positive and negative; affirmative and prohibitory; customary (s.18
 | Prescription: peaceable and open enjoyment, as an easement and as of right, without interruption, for 20 years (30 years against the government) | s.15 |
 | Custom: local customary easements | s.18 |
 
-CASE: Hero Vinoth v Seshammal (2006) :: An easement of necessity arises only where the dominant heritage cannot be used at all without it; mere convenience is not enough. Once the necessity ends (for example, an alternative access is acquired), the easement of necessity ends (s.41).
+CASE: Hero Vinoth v Seshammal (2006) :: Facts: A landowner claimed a right of way over a neighbour's land as an easement of necessity, though he had another, less convenient, access. || Issue: When does an easement of necessity exist? || Held: Only where the dominant heritage cannot be used at all without it; mere convenience is not enough. Once the necessity ends (for example, an alternative access is acquired), the easement of necessity ends (s.41). || Significance: Distinguishes necessity from convenience.
 
 ## Extinction of easements (ss.37 to 51)
 - Dissolution of the right of the servient owner (s.37).
@@ -491,7 +491,7 @@ No document required by s.17 or by the TPA to be registered shall affect any imm
 - Land revenue laws provide for record of rights (pattas, adangals, pahanis, khatauni) maintained by revenue officials. In Andhra Pradesh, the **AP Rights in Land and Pattadar Pass Books Act, 1971** provides for record of rights and pass books; Telangana enacted the **Bhu Bharathi (Record of Rights in Land) Act, 2025**, replacing its 2020 Act.
 - Revenue records are not documents of title; entries raise a presumption for fiscal purposes, but title is decided by civil courts.
 
-CASE: Suraj Bhan v Financial Commissioner (2007) :: Entries in revenue records do not confer or extinguish title; mutation is only for fiscal purposes (collection of land revenue). Title is decided by competent civil courts.
+CASE: Suraj Bhan v Financial Commissioner (2007) :: Facts: Parties disputed title to land on the basis of entries in the revenue records (mutation). || Issue: Do revenue entries decide title? || Held: No. Entries in revenue records do not confer or extinguish title; mutation is only for fiscal purposes (collection of land revenue). Title is decided by competent civil courts. || Significance: A frequently cited rule on mutation.
 
 - The Digital India Land Records Modernization Programme (DILRMP) aims at conclusive titling; the Unique Land Parcel Identification Number (ULPIN) is being rolled out.
 
@@ -520,13 +520,13 @@ Every instrument mentioned in Schedule I (or the State schedule) executed in Ind
 - Once an instrument is admitted in evidence, its admission cannot be questioned later on the ground of insufficient stamping (s.36).
 - **Adjudication** of proper stamp duty by the Collector (s.31).
 
-CASE: In re: Interplay between Arbitration Agreements under the Arbitration and Conciliation Act, 1996 and the Indian Stamp Act, 1899 (2023) :: A seven-judge bench held that non-stamping or insufficient stamping does not render an agreement void or unenforceable; it is a curable defect affecting admissibility. Courts at the referral stage under the Arbitration Act need not decide stamping; the arbitral tribunal can. It overruled N.N. Global Mercantile (2023) on this point.
+CASE: In re: Interplay between Arbitration Agreements under the Arbitration and Conciliation Act, 1996 and the Indian Stamp Act, 1899 (2023) :: Facts: An earlier five-judge bench (N.N. Global, 2023) held that an unstamped agreement containing an arbitration clause was not enforceable. The question was referred to seven judges. || Issue: What is the effect of non-stamping on an agreement and its arbitration clause? || Held: Non-stamping or insufficient stamping does not render an agreement void or unenforceable; it is a curable defect affecting admissibility. Courts at the referral stage need not decide stamping; the arbitral tribunal can. N.N. Global was overruled on this point. || Significance: Stamp duty defects are curable.
 
 TIP: Remember the pairing: s.17 and s.49 of the Registration Act (what must be registered and the effect of not registering), and s.33 and s.35 of the Stamp Act (impounding and inadmissibility).
 
 ## Recent judgments (2025–26)
 
-CASE: K. Ramalingam v State (2026) :: A gift of temple inam land was void, and registration of documents dealing with such prohibited land is barred (s.22-A, Registration Act as applicable in the State).
+CASE: K. Ramalingam v State (2026) :: Facts: Temple inam land was gifted by a private document, and registration of documents dealing with it was refused. || Issue: Was the gift valid and registrable? || Held: No. A gift of temple inam land was void, and registration of documents dealing with such prohibited land is barred under s.22-A of the Registration Act as applicable in the State. || Significance: Registration of prohibited properties.
 
 * Registration barred for prohibited properties (K. Ramalingam, 2026).
 * s.17 Registration Act: compulsory registration of gifts, transfers of ₹100 and above, long leases, and s.53A contracts (since 2001).

@@ -70,9 +70,9 @@ MCQ: Which ILO convention on freedom of association has India NOT ratified? || N
 ## Right to form unions
 Art. 19(1)(c) guarantees the right to form associations or unions, subject to reasonable restrictions (Art. 19(4)).
 
-CASE: All India Bank Employees' Association v National Industrial Tribunal (1962) :: The right to form unions does not carry with it a fundamental right to strike, to bargain collectively, or to achieve every object of the union.
+CASE: All India Bank Employees' Association v National Industrial Tribunal (1962) :: Facts: A bank employees' union challenged a law restricting what an industrial tribunal could compel banks to disclose in a wage dispute, arguing that it made the union's right to bargain ineffective. || Issue: Does the right to form unions include rights to strike and to bargain collectively? || Held: No. The right to form unions does not carry with it a fundamental right to strike, to bargain collectively, or to achieve every object of the union. || Significance: The narrow reading of Article 19(1)(c).
 
-CASE: B.R. Singh v Union of India (1989) :: The right to strike is not a fundamental right, but it is a legal right recognised by labour statutes, subject to restrictions; it is an important weapon of collective bargaining.
+CASE: B.R. Singh v Union of India (1989) :: Facts: Employees who went on strike faced action, and the question of whether there is a right to strike arose. || Issue: Is the right to strike a fundamental right? || Held: No, but it is a legal right recognised by labour statutes, subject to restrictions; it is an important weapon of collective bargaining. || Significance: Distinguishes fundamental and statutory rights to strike.
 
 ## 2.3 Registration, rights, liabilities, amalgamation and dissolution
 ### Under the Trade Unions Act, 1926
@@ -130,7 +130,7 @@ MCQ: The right to strike was held not to be a fundamental right but a legal righ
 ## 3.1 Concept
 Collective bargaining is the process of negotiation between employers and organised workers (through unions) to determine wages and conditions of employment, and the settlement of disputes through agreements. ILO Convention No. 98 encourages voluntary negotiation.
 
-CASE: Karnal Leather Karamchari Sangathan v Liberty Footwear Co (1989) :: The Court described collective bargaining as a technique by which disputes about conditions of employment are resolved amicably by agreement rather than by coercion; the Industrial Disputes Act promotes it as the preferred method of industrial peace.
+CASE: Karnal Leather Karamchari Sangathan v Liberty Footwear Co (1989) :: Facts: A workers' union raised a dispute about the status and rights of workers engaged through contractors in a footwear company. || Issue: What is the role of collective bargaining under the Industrial Disputes Act? || Held: Collective bargaining is a technique by which disputes about conditions of employment are resolved amicably by agreement rather than by coercion; the Industrial Disputes Act promotes it as the preferred method of industrial peace. || Significance: A leading statement on collective bargaining.
 
 ## 3.2 Conditions precedent, merits and demerits
 - **Preconditions**: strong, representative unions; recognition of unions by employers; good faith on both sides; willingness to compromise; a legal framework supporting agreements.
@@ -161,7 +161,7 @@ Charter of demands, negotiation, settlement (bipartite), or failure leading to c
 - **Duration** (s.19): as agreed, or six months if not specified, and continues until terminated by two months' notice.
 - **Under the IR Code**: similar rules on settlements and their binding effect; a settlement remains in force for the period agreed (or as the Code provides where none is agreed) and continues until terminated by notice.
 
-CASE: ITC Ltd Workers' Welfare Association v Management of ITC Ltd (2002) :: A settlement arrived at in the course of conciliation proceedings, with a recognised majority union, is binding on all workers, including members of a minority union that did not sign it, unless shown to be unfair or arrived at by fraud or mala fides.
+CASE: ITC Ltd Workers' Welfare Association v Management of ITC Ltd (2002) :: Facts: ITC reached a settlement on wages with the majority union during conciliation. A minority union, which had not signed, challenged the settlement. || Issue: Does a settlement with the majority union bind all workers? || Held: Yes. A settlement arrived at in conciliation with a recognised majority union binds all workers, including members of a minority union that did not sign it, unless shown to be unfair or arrived at by fraud or mala fides. || Significance: Section 18(3) settlements bind everyone.
 
 ## 3.6 Reforms
 - Statutory recognition of unions (now in the IR Code), compulsory bargaining in good faith, and promoting industry-wide bargaining.
@@ -207,11 +207,11 @@ Lay-off, strike, lockout, retrenchment, closure and transfer of undertakings (Un
 
 ## 4.3 The conceptual conundrum: industry, industrial dispute, workman
 ### Industry
-CASE: Bangalore Water Supply and Sewerage Board v A. Rajappa (1978) :: A seven-judge bench (Krishna Iyer J) laid down the "triple test": where there is (1) systematic activity, (2) organised by co-operation between employer and employee, (3) for the production or distribution of goods and services calculated to satisfy human wants and wishes, prima facie there is an industry. Profit motive and capital are irrelevant. Hospitals, educational institutions, clubs and professions with organised activity can be industries. Only sovereign functions strictly understood are excluded.
+CASE: Bangalore Water Supply and Sewerage Board v A. Rajappa (1978) :: Facts: Employees of the Bangalore Water Supply and Sewerage Board claimed benefits under the Industrial Disputes Act. The Board argued that, as a statutory body supplying water, it was not an "industry". || Issue: What is an "industry"? || Held: A seven-judge bench (Krishna Iyer J) laid down the "triple test": where there is (1) systematic activity, (2) organised by co-operation between employer and employee, (3) for the production or distribution of goods and services calculated to satisfy human wants and wishes, prima facie there is an industry. Profit motive and capital are irrelevant. Hospitals, educational institutions, clubs and professions with organised activity can be industries; only sovereign functions strictly understood are excluded. || Significance: The widest reading of "industry"; see Jai Bir Singh (2026).
 
 - The correctness of Bangalore Water Supply was referred to a larger bench in **State of UP v Jai Bir Singh (2005)**. The reference was decided in 2026 (see below).
 
-CASE: State of UP v Jai Bir Singh (2026) :: A nine-judge bench answered the 2005 reference. Disputes pending under the repealed Industrial Disputes Act continue to be governed by the Bangalore Water Supply triple test. The definition of 'industry' in s.2(p) of the Industrial Relations Code, 2020 must be applied on its own terms. A lead opinion reformulated the test for the future without overruling Bangalore Water Supply; the other judges saw no need to do so.
+CASE: State of UP v Jai Bir Singh (2026) :: Facts: In 2005 a bench doubted the correctness of Bangalore Water Supply and referred it to a larger bench. The Industrial Relations Code, 2020 has since replaced the Industrial Disputes Act with its own definition. || Issue: Is the triple test still good law? || Held: A nine-judge bench answered the reference. Disputes pending under the repealed Industrial Disputes Act continue to be governed by the triple test. The definition of "industry" in s.2(p) of the Industrial Relations Code, 2020 must be applied on its own terms. A lead opinion reformulated the test for the future without overruling Bangalore Water Supply; the other judges saw no need to do so. || Significance: The current position on "industry".
 
 NOTE: Current law. Bangalore Water Supply still governs pending ID Act disputes; for new disputes, apply the IR Code definition and its exclusions (charitable, sovereign, domestic).
 - **IR Code definition**: "industry" means any systematic activity carried on by co-operation between an employer and workers for production, supply or distribution of goods or services with a view to satisfy human wants (whether or not with capital or profit motive), but excludes institutions owned or managed by organisations wholly or substantially engaged in charitable, social or philanthropic service, sovereign functions (defence, research, atomic energy, space), domestic service, and other activities notified.
@@ -220,13 +220,13 @@ NOTE: Current law. Bangalore Water Supply still governs pending ID Act disputes;
 - Any dispute or difference between employers and employers, employers and workmen, or workmen and workmen, connected with employment or non-employment, terms of employment or conditions of labour of any person (s.2(k) IDA).
 - An individual dispute becomes an industrial dispute if espoused by a union or substantial number of workmen; but dismissal, discharge, retrenchment or termination of an individual workman is deemed an industrial dispute (s.2A, 1965).
 
-CASE: Workmen of Dimakuchi Tea Estate v Management of Dimakuchi Tea Estate (1958) :: "Any person" in the definition of industrial dispute must be read in the context: the workmen raising the dispute must have a direct and substantial interest in the employment of that person. A dispute about a member of the staff (a doctor) who was not a workman was not an industrial dispute.
+CASE: Workmen of Dimakuchi Tea Estate v Management of Dimakuchi Tea Estate (1958) :: Facts: The workmen of a tea estate raised a dispute about the dismissal of an assistant medical officer, who was not himself a "workman". || Issue: Can workmen raise a dispute about a non-workman? || Held: "Any person" in the definition of industrial dispute must be read in context: the workmen raising the dispute must have a direct and substantial interest in the employment of that person. A dispute about a member of the staff (a doctor) who was not a workman was not an industrial dispute. || Significance: Limits the scope of "industrial dispute".
 
 ### Workman
 - Any person employed in an industry to do manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward (s.2(s) IDA), excluding persons employed mainly in managerial or administrative capacity, and supervisory staff drawing above a wage ceiling.
 - **IR Code** defines "worker" on similar lines, raising the wage ceiling for supervisory staff (₹18,000 per month or as notified), and also includes working journalists and sales promotion employees.
 
-CASE: H.R. Adyanthaya v Sandoz (India) Ltd (1994) :: A Constitution Bench held that medical representatives were not "workmen" under the IDA as it then stood, since their work was not manual, clerical, technical or supervisory; the dominant nature of the work decides.
+CASE: H.R. Adyanthaya v Sandoz (India) Ltd (1994) :: Facts: Medical representatives of a pharmaceutical company claimed to be "workmen" under the Industrial Disputes Act, so that they could raise disputes. || Issue: Are medical representatives workmen? || Held: No. A Constitution Bench held that they were not "workmen" under the Act as it then stood, since their work was not manual, clerical, technical or supervisory; the dominant nature of the work decides. || Significance: Sales promotion staff are now covered by special law.
 
 ## 4.4 Unfair labour practices
 - Introduced in 1982 (Fifth Schedule, IDA; ss.25T, 25U): practices by employers (interfering with union formation, victimisation, discharge for union activities, refusal to bargain collectively, recruiting strike-breakers) and by workers and unions (coercion, illegal strikes, go-slow, gherao, violence).
@@ -277,16 +277,16 @@ Essentials of a fair inquiry:
 8. A reasoned finding based on evidence.
 9. Proportionate punishment.
 
-CASE: Delhi Cloth and General Mills v Ludh Budh Singh (1972) :: If the employer does not hold an inquiry, or the inquiry is defective, the employer may justify the action by leading evidence before the tribunal; the tribunal then decides on that evidence. The employer must seek this opportunity at the appropriate stage.
+CASE: Delhi Cloth and General Mills v Ludh Budh Singh (1972) :: Facts: A workman was dismissed after a defective domestic inquiry, and the employer sought to justify the dismissal before the tribunal. || Issue: Can the employer prove misconduct before the tribunal if the inquiry is defective? || Held: Yes. If the employer does not hold an inquiry, or the inquiry is defective, it may justify the action by leading evidence before the tribunal, which then decides on that evidence. The employer must seek this opportunity at the appropriate stage. || Significance: The employer's right to lead evidence before the tribunal.
 
-CASE: Workmen of Firestone Tyre and Rubber Co v Management (1973) :: Explaining s.11A IDA (1971), the Court held that the tribunal now has power to reappraise the evidence, decide whether misconduct is proved, and interfere with the punishment if it is disproportionate, substituting a lesser punishment.
+CASE: Workmen of Firestone Tyre and Rubber Co v Management (1973) :: Facts: After s.11A was added to the Industrial Disputes Act in 1971, employers argued that tribunals still could not interfere with punishment if the domestic inquiry was proper. || Issue: What powers does s.11A give the tribunal? || Held: The tribunal now has power to reappraise the evidence, decide whether misconduct is proved, and interfere with the punishment if it is disproportionate, substituting a lesser punishment. || Significance: Expanded the tribunal's control over discipline.
 
 ## 5.2.4 Prior permission and post-facto approval: s.33 IDA
 - During the pendency of conciliation or adjudication proceedings, the employer shall not, in regard to any matter connected with the dispute, alter conditions of service to the prejudice of workmen, or discharge or punish them for misconduct connected with the dispute, without the **express permission** of the authority (s.33(1)).
 - For matters not connected with the dispute, the employer may discharge or dismiss for misconduct, but must pay one month's wages and apply for **approval** of the action (s.33(2)(b)).
 - Protected workmen (union office-bearers) need express permission (s.33(3)).
 
-CASE: Jaipur Zila Sahakari Bhoomi Vikas Bank v Ram Gopal Sharma (2002) :: A Constitution Bench held that if the employer dismisses a workman under s.33(2)(b) without paying one month's wages or without applying for approval, or approval is refused, the dismissal is void ab initio, and the workman is deemed to continue in service.
+CASE: Jaipur Zila Sahakari Bhoomi Vikas Bank v Ram Gopal Sharma (2002) :: Facts: A bank dismissed a workman during the pendency of an industrial dispute without obtaining the tribunal's approval as required by s.33(2)(b). || Issue: What is the effect of not complying with s.33(2)(b)? || Held: A Constitution Bench held that if the employer dismisses a workman without paying one month's wages or without applying for approval, or approval is refused, the dismissal is void ab initio, and the workman is deemed to continue in service. || Significance: Strict protection during pending disputes.
 
 - Under the IR Code, a corresponding provision bars changes in conditions of service and discharge or punishment during pending proceedings without permission or approval, on similar lines.
 
@@ -324,7 +324,7 @@ MCQ: The tribunal's power to modify punishment was introduced by || s.33 | *s.11
 - Until certified, model standing orders apply (s.12A).
 - Interpretation disputes may be referred to the Labour Court (s.13A).
 
-CASE: Western India Match Co v Workmen (1973) :: Certified standing orders have statutory force and are binding on employer and workmen; a contract of employment inconsistent with them to the workman's detriment is not valid.
+CASE: Western India Match Co v Workmen (1973) :: Facts: A workman's appointment letter contained terms on probation and service that were less favourable than the company's certified standing orders. || Issue: Do certified standing orders override an inconsistent contract? || Held: Yes. Certified standing orders have statutory force and are binding on employer and workmen; a contract of employment inconsistent with them to the workman's detriment is not valid. || Significance: Standing orders as statutory conditions of service.
 
 ## Under the IR Code (Chapter IV)
 - Applies to industrial establishments with **300 or more workers** (raised from 100), though a State may lower the threshold.
@@ -386,7 +386,7 @@ MCQ: Certified standing orders have || no legal force | *statutory force | only 
 - **Illegal strikes and lockouts** (s.24) and penalties (ss.26 to 28).
 - **IR Code**: the notice requirements (60 days' notice; no strike within 14 days of notice; none during conciliation and seven days after; none during tribunal or arbitration proceedings and 60 days after) now apply to **all industrial establishments**, not only public utility services. Concerted casual leave by 50% or more workers is a strike.
 
-CASE: Crompton Greaves Ltd v Workmen (1978) :: Where a strike is legal and justified, workers are entitled to wages for the strike period. A strike may be illegal but justified or legal but unjustified; wages depend on both legality and justification.
+CASE: Crompton Greaves Ltd v Workmen (1978) :: Facts: Workmen went on strike, and the question was whether they were entitled to wages for the strike period. || Issue: When are strikers entitled to wages? || Held: Where a strike is legal and justified, workers are entitled to wages for the strike period. A strike may be illegal but justified, or legal but unjustified; wages depend on both legality and justification. || Significance: The test for wages during strikes.
 
 ## Lay-off, retrenchment and closure
 | Concept | Meaning | IDA protection |
@@ -397,7 +397,7 @@ CASE: Crompton Greaves Ltd v Workmen (1978) :: Where a strike is legal and justi
 
 - **Chapter VB** (ss.25K to 25S): in establishments with **100 or more** workmen, prior permission of the government needed for lay-off, retrenchment and closure.
 
-CASE: Excel Wear v Union of India (1978) :: The original s.25O (requiring permission for closure without reasons or appeal) was struck down as unreasonable restriction on the right to carry on business, which includes the right to close it. It was later re-enacted with safeguards and upheld in **Orissa Textile and Steel Ltd v State of Orissa (2002)**.
+CASE: Excel Wear v Union of India (1978) :: Facts: Section 25O of the Industrial Disputes Act required employers to obtain government permission to close an undertaking, without requiring reasons for refusal or providing an appeal. Employers challenged it. || Issue: Was s.25O a reasonable restriction on the right to carry on business? || Held: No. It was struck down as an unreasonable restriction on the right to carry on business, which includes the right to close it. || Significance: It was later re-enacted with safeguards and upheld in Orissa Textile and Steel Ltd v State of Orissa (2002).
 
 ### Under the IR Code
 - Lay-off compensation and retrenchment compensation on similar lines (15 days' average pay for every completed year).
@@ -409,7 +409,7 @@ TIP: Present the IDA and IR Code positions side by side, especially for strikes 
 
 ## Recent judgments (2025–26)
 
-CASE: Premium Transmission Pvt Ltd v State of Maharashtra (2026) :: A prior written demand to the employer is not a precondition for a reference. The government may refer an apprehended industrial dispute.
+CASE: Premium Transmission Pvt Ltd v State of Maharashtra (2026) :: Facts: The government referred an industrial dispute for adjudication though the workmen had not first made a written demand to the employer. || Issue: Is a prior written demand necessary for a reference? || Held: No. A prior written demand to the employer is not a precondition for a reference, and the government may refer an apprehended industrial dispute. || Significance: Widens the power of reference.
 
 * No prior demand needed for reference; apprehended disputes may be referred (Premium Transmission, 2026).
 * Machinery: conciliation, labour courts, tribunals, national tribunals; IR Code abolishes labour courts.

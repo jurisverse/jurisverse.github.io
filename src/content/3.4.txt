@@ -26,7 +26,7 @@
   - Dualism: two separate systems; international law applies domestically only when incorporated.
   - **India**: Art. 51(c) directs the State to foster respect for international law and treaty obligations. Treaties need legislation if they affect rights of citizens or require changes in law (Art. 253; Maganbhai Ishwarbhai Patel, 1969). Customary international law is part of Indian law unless inconsistent with domestic law (Gramophone Co v Birendra Bahadur Pandey, 1984), and courts read Indian law consistently with international conventions where there is no conflict (Vishaka, 1997).
 
-CASE: Jolly George Varghese v Bank of Cochin (1980) :: Art. 11 of the ICCPR (no imprisonment for inability to fulfil a contractual obligation) did not, without legislation, override s.51 of the CPC; but the Court read s.51 in the light of the Covenant and Art. 21 to require proof of wilful default before civil imprisonment.
+CASE: Jolly George Varghese v Bank of Cochin (1980) :: Facts: In execution of a money decree in favour of a bank, warrants were issued for the arrest and civil imprisonment of the judgment-debtors, without any finding that they had the means to pay. || Issue: Can a judgment-debtor be imprisoned merely for not paying, and what is the effect of Article 11 of the ICCPR? || Held: Article 11 (no imprisonment for inability to fulfil a contractual obligation) did not, without legislation, override s.51 of the CPC; but the Court read s.51 in the light of the Covenant and Article 21 to require proof of wilful default (ability to pay and refusal) before civil imprisonment. || Significance: The leading case on how treaties shape Indian law.
 
 ## 1.2 Evolution of the State as a subject
 The modern State system dates from the **Peace of Westphalia (1648)**, which recognised territorial sovereignty and equality of States. Over time, new subjects were added: international organisations (Reparation for Injuries, 1949), individuals (human rights, international criminal law), and to some extent multinational corporations and NGOs.
@@ -49,9 +49,9 @@ The State is the permanent legal person; the government is its agent at any give
 - **Conditional** and **collective** recognition.
 - **Recognition of governments**: some States follow the **Estrada doctrine** (1930), declining to pronounce on recognition of governments and simply maintaining or withdrawing diplomatic relations.
 
-CASE: Tinoco Arbitration (Great Britain v Costa Rica) (1923) :: Chief Justice Taft held that the unconstitutional Tinoco government of Costa Rica, being in effective control, was the government of the State; non-recognition by Britain did not prevent it from binding Costa Rica. Recognition is evidence of, but not decisive for, the existence of a government.
+CASE: Tinoco Arbitration (Great Britain v Costa Rica) (1923) :: Facts: Federico Tinoco seized power in Costa Rica in 1917 and ruled for about two years. Britain did not recognise his government. After his fall, the new government repudiated contracts and debts made by Tinoco with British companies, and Britain claimed on their behalf. || Issue: Did the unrecognised Tinoco government bind Costa Rica? || Held: Chief Justice Taft, as arbitrator, held that the Tinoco government, being in effective control, was the government of the State, and non-recognition by Britain did not prevent it from binding Costa Rica. Recognition is evidence of, but not decisive for, the existence of a government. (On the facts the particular transactions were not upheld.) || Significance: Effective control as the test of a government.
 
-CASE: Luther v Sagor (1921) :: English courts gave effect to a Soviet decree nationalising timber after the UK recognised the Soviet government de facto; recognition is retroactive to the date the government came into effective control.
+CASE: Luther v Sagor (1921) :: Facts: Timber belonging to a company in Russia was nationalised by a Soviet decree and later sold to Sagor, who brought it to England. The original owners claimed it. Britain had meanwhile recognised the Soviet government de facto. || Issue: Would English courts give effect to the Soviet decree? || Held: Yes. Once the UK recognised the Soviet government, English courts gave effect to its decree, and recognition is retroactive to the date the government came into effective control. || Significance: The effect of recognition in municipal courts.
 
 ## 1.6 State succession
 Succession occurs when one State replaces another in responsibility for a territory: by decolonisation, merger, dissolution, separation or cession.
@@ -59,7 +59,7 @@ Succession occurs when one State replaces another in responsibility for a territ
 - **Property, archives and debts**: the Vienna Convention of 1983 (not in force).
 - **Indian practice**: the Indian Independence (International Arrangements) Order, 1947 provided that India continued the international rights and obligations of British India; Pakistan was treated as a new State.
 
-CASE: State of Saurashtra v Memon Haji Ismail Haji (1959) :: After Junagadh's accession to India, the new sovereign was not bound by the acts of the previous ruler unless it recognised them; acts of State during transition are not cognisable by municipal courts.
+CASE: State of Saurashtra v Memon Haji Ismail Haji (1959) :: Facts: After Junagadh's accession to India, the new administration resumed property that the former Nawab had granted. The grantee sued. || Issue: Is the new sovereign bound by the acts of the old? || Held: No. The new sovereign was not bound by the acts of the previous ruler unless it recognised them; acts of State during the transition are not cognisable by municipal courts. || Significance: State succession and acts of State.
 
 * International law binds States and other subjects; Austin's objection is answered by practice and Hart's analysis.
 * India: treaties need legislation where they affect rights; custom is part of Indian law unless inconsistent (Gramophone).
@@ -92,9 +92,9 @@ SEC: Art. 38(1), Statute of the International Court of Justice :: The Court shal
 1. **State practice** (the material element): general, consistent and uniform practice of States (acts, statements, legislation, judicial decisions, treaties). It need not be universal; specially affected States' practice is important.
 2. **Opinio juris** (the psychological element): the belief that the practice is required by law (*opinio juris sive necessitatis*), not mere usage or courtesy.
 
-CASE: North Sea Continental Shelf cases (Germany v Denmark; Germany v Netherlands) (1969) :: The ICJ held that the equidistance principle in Art. 6 of the 1958 Continental Shelf Convention had not become customary law binding on Germany (a non-party). For a treaty rule to become custom, there must be extensive and virtually uniform State practice, including of specially affected States, and opinio juris.
+CASE: North Sea Continental Shelf cases (Germany v Denmark; Germany v Netherlands) (1969) :: Facts: Germany, Denmark and the Netherlands disputed how to divide the continental shelf of the North Sea. Denmark and the Netherlands relied on the equidistance principle in Article 6 of the 1958 Continental Shelf Convention, which Germany had not ratified. || Issue: Had the equidistance principle become customary law binding on Germany? || Held: No. For a treaty rule to become custom, there must be extensive and virtually uniform State practice, including of specially affected States, and opinio juris. The boundaries were to be agreed in accordance with equitable principles. || Significance: The leading case on the formation of custom.
 
-CASE: The S.S. Lotus (France v Turkey) (1927) :: Restrictions on the independence of States cannot be presumed; States may exercise jurisdiction unless prohibited by a rule of international law. Abstention from prosecution was not shown to be based on a sense of legal duty, so no customary rule was established.
+CASE: The S.S. Lotus (France v Turkey) (1927) :: Facts: A French steamer, the Lotus, collided on the high seas with a Turkish ship, which sank, killing eight Turkish nationals. When the Lotus reached Constantinople, Turkey prosecuted the French officer on watch. France argued that only the flag State had jurisdiction. || Issue: Did Turkey need a permissive rule of international law to exercise jurisdiction? || Held: No. Restrictions on the independence of States cannot be presumed; States may exercise jurisdiction unless prohibited by a rule of international law. Abstention from prosecution in the past was not shown to be based on a sense of legal duty, so no customary rule was established. || Significance: The "Lotus principle"; the rule on collisions was later changed by treaty.
 
 ### Types of custom
 - **General (universal) custom**, binding on all States.
@@ -172,22 +172,22 @@ MCQ: A treaty conflicting with a peremptory norm is void under || Art. 26 VCLT |
 ## 3.2 International law-creating acts
 Unilateral declarations can bind a State if made publicly with intent to be bound.
 
-CASE: Nuclear Tests cases (Australia v France; New Zealand v France) (1974) :: Public statements by French authorities that France would stop atmospheric nuclear tests were held to create a binding legal obligation, as they were made publicly and with intent to be bound.
+CASE: Nuclear Tests cases (Australia v France; New Zealand v France) (1974) :: Facts: Australia and New Zealand sued France over its atmospheric nuclear tests in the South Pacific. During the case, French authorities publicly announced that France would stop atmospheric tests. || Issue: Did the French statements create a legal obligation? || Held: Yes. Public statements made with intent to be bound create a binding legal obligation; since the claims' object had been achieved, the cases no longer had any object. || Significance: Unilateral declarations as a source of obligation.
 
 ## 3.3 Resolutions of the General Assembly
 - Under the UN Charter (Arts. 10 to 14), GA resolutions are recommendations, not binding (except on internal matters such as budget and admission).
 - But they may: (1) declare existing custom; (2) crystallise emerging custom; (3) provide evidence of opinio juris; (4) be the starting point for treaties.
 - Examples: Universal Declaration of Human Rights (1948); Declaration on Granting Independence to Colonial Countries and Peoples (1960, Res. 1514); Declaration on Principles of International Law concerning Friendly Relations (1970, Res. 2625); Permanent Sovereignty over Natural Resources (1962, Res. 1803).
 
-CASE: Military and Paramilitary Activities in and against Nicaragua (Nicaragua v USA) (1986) :: The ICJ held that opinio juris may be deduced from the attitude of States towards GA resolutions such as Res. 2625; consent to such resolutions may be an acceptance of the validity of the rules declared. The prohibition of the use of force and the principle of non-intervention are part of customary international law.
+CASE: Military and Paramilitary Activities in and against Nicaragua (Nicaragua v USA) (1986) :: Facts: Nicaragua sued the United States for supporting the contra rebels, mining Nicaraguan harbours and attacking its ports. The US argued that its acts were collective self-defence. || Issue: Did the US violate international law, and what is the customary law on force? || Held: The US violated customary international law. Opinio juris may be deduced from the attitude of States towards General Assembly resolutions such as Resolution 2625; consent to such resolutions may be acceptance of the rules declared. The prohibition of the use of force and the principle of non-intervention are part of customary international law. || Significance: The leading case on the use of force and custom.
 
-CASE: Legality of the Threat or Use of Nuclear Weapons (Advisory Opinion) (1996) :: The Court noted that GA resolutions, even if not binding, may have normative value and provide evidence for establishing a rule or the emergence of opinio juris, looking at their content and the conditions of their adoption.
+CASE: Legality of the Threat or Use of Nuclear Weapons (Advisory Opinion) (1996) :: Facts: The UN General Assembly asked the ICJ whether the threat or use of nuclear weapons is permitted under international law in any circumstance. || Issue: What is the status of nuclear weapons, and of General Assembly resolutions, in international law? || Held: The Court noted that General Assembly resolutions, even if not binding, may have normative value and provide evidence for establishing a rule or the emergence of opinio juris. It held that the threat or use of nuclear weapons would generally be contrary to the law of armed conflict, but could not conclude definitively for an extreme case of self-defence where a State's survival is at stake. || Significance: The value of General Assembly resolutions.
 
 ## 3.4 Status of specialised agencies
 - Specialised agencies (ILO, WHO, UNESCO, ICAO, IMO, ITU, WIPO, FAO) are autonomous organisations linked to the UN by agreements under Arts. 57 and 63 of the Charter.
 - They have international legal personality, adopt conventions and regulations (WHO's International Health Regulations, 2005; ICAO's standards), and may request advisory opinions from the ICJ with GA authorisation (Art. 96(2)).
 
-CASE: Reparation for Injuries Suffered in the Service of the United Nations (Advisory Opinion) (1949) :: After the assassination of UN mediator Count Bernadotte, the ICJ held that the UN has international legal personality and capacity to bring an international claim against a State to obtain reparation for damage caused to the UN and its agents.
+CASE: Reparation for Injuries Suffered in the Service of the United Nations (Advisory Opinion) (1949) :: Facts: Count Folke Bernadotte, the UN mediator in Palestine, was assassinated in Jerusalem in 1948. The UN General Assembly asked whether the UN could bring a claim for reparation. || Issue: Does the UN have international legal personality? || Held: Yes. The UN has international legal personality and capacity to bring an international claim against a State to obtain reparation for damage caused to the UN and its agents. || Significance: The foundation of the personality of international organisations.
 
 ## 3.5 Role of international NGOs
 - NGOs (International Committee of the Red Cross, Amnesty International, Human Rights Watch, Greenpeace) influence law-making through advocacy, expertise and monitoring.
@@ -228,7 +228,7 @@ MCQ: General Assembly resolutions are, as a rule, || binding on all members | *r
 - **Individual criminal responsibility**: Nuremberg and Tokyo tribunals (1945 to 1948); ICTY (1993) and ICTR (1994); International Criminal Court (Rome Statute, 1998; India not a party) for genocide, crimes against humanity, war crimes and aggression. The Nuremberg Tribunal said crimes against international law are committed by men, not abstract entities.
 - **Non-State communities and peoples**: right of self-determination (Common Art. 1 of the Covenants; GA Res. 1514). Indigenous peoples (UN Declaration on the Rights of Indigenous Peoples, 2007).
 
-CASE: Legal Consequences of the Separation of the Chagos Archipelago from Mauritius in 1965 (Advisory Opinion) (2019) :: The ICJ held that the right of self-determination is a customary norm with erga omnes character, that the decolonisation of Mauritius was not lawfully completed, and that the UK must end its administration of the Chagos Archipelago as rapidly as possible. (The UK and Mauritius concluded a treaty in 2025 transferring sovereignty over the Chagos to Mauritius.)
+CASE: Legal Consequences of the Separation of the Chagos Archipelago from Mauritius in 1965 (Advisory Opinion) (2019) :: Facts: In 1965, before granting independence to Mauritius, the UK detached the Chagos Archipelago, later leasing Diego Garcia to the US for a military base and removing its inhabitants. The UN General Assembly sought an advisory opinion. || Issue: Was the decolonisation of Mauritius lawfully completed? || Held: The right of self-determination is a customary norm with erga omnes character; the decolonisation of Mauritius was not lawfully completed, and the UK must end its administration of the Chagos Archipelago as rapidly as possible. || Significance: The UK and Mauritius concluded a treaty in 2025 transferring sovereignty over the Chagos to Mauritius.
 
 * Traditionally individuals were objects protected through diplomatic protection.
 * Danzig Railway Officials (1928): treaties can confer rights on individuals.
@@ -280,7 +280,7 @@ India ratified UNCLOS in 1995; domestic law is the **Territorial Waters, Contine
 - **Innocent passage**: passage is innocent so long as it is not prejudicial to the peace, good order or security of the coastal State (Art. 19), with a list of non-innocent activities.
 - **Dispute settlement**: International Tribunal for the Law of the Sea (Hamburg), ICJ, or arbitration (Annex VII).
 
-CASE: Enrica Lexie Incident (Italy v India) (2020) :: Two Italian marines on board the Enrica Lexie shot and killed two Indian fishermen off Kerala in 2012. An Annex VII arbitral tribunal held that India had jurisdiction and Italy had breached India's freedom of navigation rights, but the marines enjoyed functional immunity as State officials, so India could not prosecute them; India was entitled to compensation, which Italy paid.
+CASE: Enrica Lexie Incident (Italy v India) (2020) :: Facts: Two Italian marines on board the Italian tanker Enrica Lexie shot and killed two Indian fishermen off Kerala in 2012, believing them to be pirates. India sought to prosecute them; Italy claimed immunity, and the dispute went to an arbitral tribunal under Annex VII of UNCLOS. || Issue: Could India prosecute the marines? || Held: India had jurisdiction and Italy had breached India's freedom of navigation rights, but the marines enjoyed functional immunity as State officials, so India could not prosecute them. India was entitled to compensation, which Italy paid. || Significance: Functional immunity of State agents at sea.
 
 - **BBNJ Agreement (2023)**: the Agreement on marine Biological Diversity of Areas Beyond National Jurisdiction, adopted under UNCLOS, entered into force in January 2026 after reaching 60 ratifications.
 
@@ -331,7 +331,7 @@ MCQ: In the Enrica Lexie arbitration, the Italian marines were held to enjoy || 
 ## 7.2 Liability for hazards in space
 SEC: Liability Convention, 1972, Arts. II and III :: A launching State shall be absolutely liable to pay compensation for damage caused by its space object on the surface of the earth or to aircraft in flight. In the event of damage caused elsewhere than on the surface of the earth to a space object of one launching State, or to persons or property on board such a space object, by a space object of another launching State, the latter shall be liable only if the damage is due to its fault or the fault of persons for whom it is responsible.
 
-CASE: Cosmos 954 incident (Canada v USSR) (1978 to 1981) :: A Soviet nuclear-powered satellite crashed in northern Canada, scattering radioactive debris. Canada claimed compensation under the Liability Convention and general international law; the USSR paid CAD 3 million in settlement.
+CASE: Cosmos 954 incident (Canada v USSR) (1978 to 1981) :: Facts: A Soviet nuclear-powered satellite, Cosmos 954, crashed in northern Canada in 1978, scattering radioactive debris over a wide area. Canada carried out a costly clean-up. || Issue: Was the USSR liable for the damage? || Held: Canada claimed compensation under the Liability Convention and general international law; the matter was settled, with the USSR paying CAD 3 million. || Significance: The only major claim under the Space Liability Convention.
 
 ## 7.3 Transboundary pollution accidents
 | Incident | Legal response |
@@ -343,7 +343,7 @@ CASE: Cosmos 954 incident (Canada v USSR) (1978 to 1981) :: A Soviet nuclear-pow
 
 ## Recent judgments (2025–26)
 
-CASE: Obligations of States in respect of Climate Change (ICJ Advisory Opinion, 2025) :: The ICJ unanimously advised that States have binding obligations under the climate treaties and customary law, including the duty to prevent significant transboundary harm and to cooperate. These customary duties bind all States, even non-parties to the climate treaties, and their breach can engage State responsibility.
+CASE: Obligations of States in respect of Climate Change (ICJ Advisory Opinion, 2025) :: Facts: Led by Vanuatu and other small island States, the UN General Assembly asked the ICJ about States' obligations to protect the climate system and the consequences of breach. || Issue: What are States' legal obligations on climate change? || Held: The ICJ unanimously advised that States have binding obligations under the climate treaties and customary law, including the duty to prevent significant transboundary harm and to cooperate. These customary duties bind all States, even non-parties to the climate treaties, and their breach can engage State responsibility. || Significance: A landmark advisory opinion on climate change.
 
 * ICJ climate advisory opinion (2025): no-harm and cooperation duties bind all States.
 * Airspace is sovereign (Chicago Convention, Art. 1); outer space is free and not appropriable (Outer Space Treaty, Art. II).
@@ -393,7 +393,7 @@ TIP: Explain MFN and national treatment with one example each; they are the pill
 
 ## Recent judgments (2025–26)
 
-CASE: Authority for Advance Rulings v Tiger Global International II Holdings (2026) :: The Supreme Court held that a Tax Residency Certificate does not, by itself, secure treaty benefits. Where an arrangement lacks commercial substance, India may deny benefits under the India–Mauritius treaty and apply its general anti-avoidance rules.
+CASE: Authority for Advance Rulings v Tiger Global International II Holdings (2026) :: Facts: Investment entities based in Mauritius sold shares indirectly holding interests in an Indian business and claimed exemption from Indian capital gains tax under the India–Mauritius tax treaty, relying on Tax Residency Certificates. || Issue: Is a Tax Residency Certificate enough to secure treaty benefits? || Held: No. A Tax Residency Certificate does not by itself secure treaty benefits. Where an arrangement lacks commercial substance, India may deny benefits under the treaty and apply its general anti-avoidance rules. || Significance: Narrows Azadi Bachao Andolan in the GAAR era.
 
 * TRC not conclusive for treaty benefits (Tiger Global, 2026).
 * Bretton Woods (1944) created the IBRD and IMF; quota-weighted voting.
@@ -524,9 +524,9 @@ These follow the principle of *aut dedere aut judicare* (extradite or prosecute)
 - **s.113 BNS** (terrorist act) since 2024.
 - India has ratified the major sectoral conventions and supports the CCIT; it has relied on Art. 51 after cross-border attacks.
 
-CASE: Kartar Singh v State of Punjab (1994) :: The Supreme Court upheld the Terrorist and Disruptive Activities (Prevention) Act, 1987 as within Parliament's competence (defence of India), but stressed safeguards against misuse, including review committees and guidelines on confessions.
+CASE: Kartar Singh v State of Punjab (1994) :: Facts: The Terrorist and Disruptive Activities (Prevention) Act, 1987 (TADA), which allowed confessions to police officers in evidence and had other harsh provisions, was challenged as unconstitutional. || Issue: Was TADA valid? || Held: The Court upheld TADA as within Parliament's competence (defence of India), but stressed safeguards against misuse, including review committees and guidelines on recording confessions. || Significance: TADA was allowed to lapse in 1995.
 
-CASE: People's Union for Civil Liberties v Union of India (2004) :: The Court upheld the Prevention of Terrorism Act, 2002, holding that terrorism threatens the sovereignty and integrity of the nation and Parliament could legislate against it, subject to safeguards.
+CASE: People's Union for Civil Liberties v Union of India (2004) :: Facts: The Prevention of Terrorism Act, 2002 (POTA), passed after the 2001 Parliament attack, was challenged as unconstitutional and liable to misuse. || Issue: Was POTA valid? || Held: The Court upheld POTA, holding that terrorism threatens the sovereignty and integrity of the nation and Parliament could legislate against it, subject to safeguards. || Significance: POTA was repealed in 2004; the UAPA now governs terrorism.
 
 * No universally agreed definition; India proposed the CCIT (1996).
 * Sectoral conventions with aut dedere aut judicare.
