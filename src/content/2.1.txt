@@ -35,7 +35,7 @@ When sued, the indemnity holder is entitled to recover from the indemnifier:
 3. all sums he paid under a compromise of the suit, if the compromise was prudent or authorised.
 
 ### When does the indemnifier's liability begin?
-CASE: Gajanan Moreshwar Parelkar v Moreshwar Madan Mantri (1942) :: Chagla J of the Bombay High Court held that an indemnity is not necessarily given by repayment after payment. If the indemnified person has incurred an absolute liability, he can call on the indemnifier to save him from it, even before he has paid anything. Otherwise an indemnity would often be worthless.
+CASE: Gajanan Moreshwar Parelkar v Moreshwar Madan Mantri (1942) :: Facts: At the defendant's request, the plaintiff took on a liability to a third party under a mortgage, on the defendant's promise to indemnify him. Before he had actually paid anything, the plaintiff sued the defendant to be relieved of the liability. || Issue: Can an indemnity holder sue before he has paid? || Held: Chagla J of the Bombay High Court held that an indemnity is not necessarily given by repayment after payment. If the indemnified person has incurred an absolute liability, he can call on the indemnifier to save him from it, even before he has paid anything; otherwise an indemnity would often be worthless. || Significance: The leading Indian case on when an indemnity holder can sue.
 
 ## Contract of guarantee
 SEC: s.126 :: A contract of guarantee is a contract to perform the promise, or discharge the liability, of a third person in case of his default. The person who gives the guarantee is the surety; the person in respect of whose default it is given is the principal debtor; the person to whom it is given is the creditor. A guarantee may be oral or written.
@@ -62,16 +62,16 @@ SEC: s.127 :: Anything done, or any promise made, for the benefit of the princip
 - **Continuing guarantee** (s.129): extends to a series of transactions (for example, an overdraft limit). It may be revoked as to future transactions by notice (s.130), and is revoked by the surety's death as to future transactions unless the contract provides otherwise (s.131).
 - **Bank guarantees and performance guarantees**: independent contracts between the bank and the beneficiary.
 
-CASE: U.P. State Sugar Corporation v Sumac International Ltd (1997) :: A bank guarantee is an independent contract; the bank must honour it according to its terms, irrespective of disputes between the beneficiary and the party at whose instance it was given. Courts will restrain encashment only in cases of fraud of an egregious nature or irretrievable injustice.
+CASE: U.P. State Sugar Corporation v Sumac International Ltd (1997) :: Facts: A supplier had furnished bank guarantees in favour of a State corporation under a supply contract. When disputes arose, the corporation sought to encash the guarantees, and the supplier obtained an injunction against encashment. || Issue: When can a court restrain encashment of a bank guarantee? || Held: A bank guarantee is an independent contract; the bank must honour it according to its terms, irrespective of disputes between the beneficiary and the party at whose instance it was given. Courts will restrain encashment only in cases of fraud of an egregious nature or irretrievable injustice. The injunction was set aside. || Significance: The leading case on bank guarantees.
 
 ## Rights and liabilities of the surety
 ### Liability: s.128
 SEC: s.128 :: The liability of the surety is co-extensive with that of the principal debtor, unless it is otherwise provided by the contract.
 - The creditor need not first exhaust remedies against the principal debtor.
 
-CASE: Bank of Bihar v Damodar Prasad (1969) :: The Supreme Court held that the surety's liability is immediate; the creditor can sue the surety without first suing the principal debtor, unless the contract says otherwise. Requiring the creditor to pursue the debtor first would defeat the purpose of a guarantee.
+CASE: Bank of Bihar v Damodar Prasad (1969) :: Facts: A bank lent money to a borrower on the guarantee of a surety. When the loan was not repaid, the bank sued both, and the trial court directed that the bank should first proceed against the borrower and only then against the surety. || Issue: Must the creditor exhaust its remedies against the principal debtor first? || Held: No. The surety's liability is immediate; the creditor can sue the surety without first suing the principal debtor, unless the contract says otherwise. Requiring the creditor to pursue the debtor first would defeat the purpose of a guarantee. || Significance: The surety's liability is co-extensive and immediate (s.128).
 
-CASE: Lalit Kumar Jain v Union of India (2021) :: Approval of a resolution plan for a corporate debtor under the Insolvency and Bankruptcy Code does not automatically discharge a personal guarantor's liability; the guarantor's liability arises from an independent contract.
+CASE: Lalit Kumar Jain v Union of India (2021) :: Facts: The government brought into force provisions of the Insolvency and Bankruptcy Code allowing insolvency proceedings against personal guarantors of corporate debtors. Personal guarantors, many of them promoters, challenged this. || Issue: Does approval of a resolution plan for a company discharge its personal guarantors? || Held: No. Approval of a resolution plan does not automatically discharge a personal guarantor's liability; the guarantor's liability arises from an independent contract. The notification was upheld. || Significance: Creditors can pursue guarantors after the company's resolution.
 
 ### Rights of the surety
 | Against | Right | Section |
@@ -81,7 +81,7 @@ CASE: Lalit Kumar Jain v Union of India (2021) :: Approval of a resolution plan 
 | Principal debtor | Implied promise to indemnify the surety for sums rightfully paid | s.145 |
 | Co-sureties | Contribution: co-sureties for the same debt bear equal shares, or shares proportionate to the amounts guaranteed if for different sums | ss.146, 147 |
 
-CASE: Amrit Lal Goverdhan Lalan v State Bank of Travancore (1968) :: The creditor bank lost goods held as security through its own negligence. Under s.141, the surety was discharged to the extent of the value of the security lost.
+CASE: Amrit Lal Goverdhan Lalan v State Bank of Travancore (1968) :: Facts: A bank held goods pledged by a borrower as security, with a surety guaranteeing the loan. Through the bank's negligence, the goods were lost. The bank then sued the surety. || Issue: Is the surety discharged when the creditor loses the security? || Held: Yes. Under s.141 the surety was discharged to the extent of the value of the security lost. || Significance: The surety's right to benefit of securities.
 
 ### Discharge of the surety
 | Mode | Section |
@@ -132,7 +132,7 @@ Essentials:
 
 - Delivery to a servant is not bailment (the master retains possession). Keeping a coat on a hook in a restaurant without handing it to a servant may not be bailment (Ultzen v Nicols, 1894, held the restaurant liable because a waiter took the coat).
 
-CASE: State of Gujarat v Memon Mahomed Haji Hasam (1967) :: Vehicles seized by customs officers and kept in their custody deteriorated and were later ordered to be returned. The Supreme Court held that the State was a bailee and liable to return them or pay their value; bailment can arise without a contract, from the possession of goods belonging to another.
+CASE: State of Gujarat v Memon Mahomed Haji Hasam (1967) :: Facts: Customs officers seized vehicles on suspicion of smuggling and kept them in their custody. The vehicles deteriorated and some were sold. The seizure orders were later set aside and the vehicles ordered to be returned. || Issue: Was the State liable as a bailee though there was no contract? || Held: Yes. The State was a bailee and liable to return the vehicles or pay their value; bailment can arise without a contract, from the possession of goods belonging to another. || Significance: The State can be a bailee of seized goods.
 
 ## Kinds of bailment
 | Basis | Kinds |
@@ -157,7 +157,7 @@ CASE: State of Gujarat v Memon Mahomed Haji Hasam (1967) :: Vehicles seized by c
 | Return the goods without demand on expiry of time or accomplishment of purpose; liable for loss after default even without negligence | ss.160, 161 |
 | Deliver any increase or profit (accretion) from the goods | s.163 |
 
-CASE: Union of India v Amar Singh (1960) :: The railway, as bailee of goods, failed to show that it had taken reasonable care of goods lost in transit. The Supreme Court held it liable under ss.151 and 152.
+CASE: Union of India v Amar Singh (1960) :: Facts: Goods consigned by rail were lost in transit, and the railway could not explain how. The owner sued. || Issue: What standard of care does the railway owe as bailee? || Held: The railway had failed to show that it had taken reasonable care of the goods, and was liable under ss.151 and 152 of the Contract Act. || Significance: The bailee must prove reasonable care.
 
 ## Rights of the bailee
 - **Particular lien** (s.170): where the bailee has rendered services involving labour or skill in respect of the goods, he may retain them until paid for those services.
@@ -180,7 +180,7 @@ SEC: s.172 :: The bailment of goods as security for payment of a debt or perform
 - **Extraordinary expenses** incurred for preservation (s.175).
 - On default by the pawnor: sue on the debt and retain the goods as collateral, or **sell the goods after giving reasonable notice** of sale (s.176). He may recover any deficiency from the pawnor and must pay any surplus to him.
 
-CASE: Lallan Prasad v Rahmat Ali (1967) :: A pawnee who could not return the pledged goods (having disposed of them without notice) could not sue for the debt. A pawnee suing for the debt must be in a position to return the goods on payment.
+CASE: Lallan Prasad v Rahmat Ali (1967) :: Facts: A pawnee lent money on the pledge of goods. When the loan was not repaid, he sued the pawnor for the debt, but he had already disposed of the goods without giving notice. || Issue: Can a pawnee sue for the debt when he cannot return the goods? || Held: No. A pawnee suing for the debt must be in a position to return the goods on payment. || Significance: The pawnee's rights under s.176.
 
 ### Rights and duties of the pawnor
 - Right to redeem at any time before actual sale, on paying the debt and expenses (s.177).
@@ -194,7 +194,7 @@ CASE: Lallan Prasad v Rahmat Ali (1967) :: A pawnee who could not return the ple
 | Person with a limited interest | s.179 | Valid to the extent of that interest |
 | Co-owner in sole possession, seller or buyer in possession after sale | Sale of Goods Act, ss.28, 30 | Valid if good faith |
 
-CASE: Morvi Mercantile Bank v Union of India (1965) :: Railway receipts are documents of title to goods; a pledge of the railway receipt is a pledge of the goods, and the pledgee can sue the railway for their loss.
+CASE: Morvi Mercantile Bank v Union of India (1965) :: Facts: A bank advanced money against railway receipts for goods consigned by rail. The goods were lost, and the bank, as pledgee of the receipts, sued the railway. || Issue: Is a pledge of a railway receipt a pledge of the goods? || Held: Yes. Railway receipts are documents of title to goods; a pledge of the receipt is a pledge of the goods, and the pledgee can sue the railway for their loss. || Significance: Pledge by documents of title.
 
 | Point | Bailment | Pledge |
 |---|---|---|
@@ -240,7 +240,7 @@ SEC: s.182 :: An "agent" is a person employed to do any act for another, or to r
 | Remuneration | Commission | Wages or salary |
 | Liability of employer | For acts within authority | For torts in the course of employment |
 
-CASE: Lakshminarayan Ram Gopal and Son v Government of Hyderabad (1954) :: The distinction between an agent and a servant was explained: an agent is subject to the principal's directions but not to his control as to the manner of doing the work; a servant acts under the direct control and supervision of the master.
+CASE: Lakshminarayan Ram Gopal and Son v Government of Hyderabad (1954) :: Facts: In a tax dispute, the question was whether a firm that managed the business of a company was acting as its agent or as its servant. || Issue: What distinguishes an agent from a servant? || Held: An agent is subject to the principal's directions but not to his control as to the manner of doing the work; a servant acts under the direct control and supervision of the master. || Significance: The standard distinction between agent and servant.
 
 ## Creation of agency
 1. **Express agreement**: oral or written, for example a power of attorney.
@@ -248,7 +248,7 @@ CASE: Lakshminarayan Ram Gopal and Son v Government of Hyderabad (1954) :: The d
 3. **Agency of necessity** (s.189): an agent has authority, in an emergency, to do all acts to protect his principal from loss as would be done by a person of ordinary prudence in his own case under similar circumstances.
 4. **Ratification** (ss.196 to 200): where acts are done by one person on behalf of another without his knowledge or authority, the latter may ratify or disown them. Ratification relates back to the date of the act.
 
-CASE: Great Northern Railway Co v Swaffield (1874) :: A horse sent by rail was not collected at the destination. The railway paid for its stabling. Held: the railway was an agent of necessity and could recover the charges from the owner.
+CASE: Great Northern Railway Co v Swaffield (1874) :: Facts: A horse sent by rail was not collected at the destination station. The railway, having no place to keep it, paid a stable-keeper for its stabling and then claimed the charges from the owner. || Issue: Could the railway recover the cost? || Held: Yes. The railway acted as an agent of necessity and could recover the charges from the owner. || Significance: Agency of necessity (s.189).
 
 ### Conditions for valid ratification
 - The act must have been done on behalf of the principal (Keighley, Maxsted and Co v Durant, 1901: an undisclosed principal cannot ratify).
@@ -294,7 +294,7 @@ Where the agent contracts without disclosing that he is an agent, the principal 
 SEC: s.201 :: An agency is terminated by the principal revoking his authority; by the agent renouncing the business of the agency; by the business of the agency being completed; by either the principal or agent dying or becoming of unsound mind; or by the principal being adjudicated an insolvent.
 - **Irrevocable agency**: where the agent has himself an interest in the property forming the subject-matter of the agency, the agency cannot, in the absence of an express contract, be terminated to the prejudice of that interest (s.202), for example where an agent is authorised to sell goods and pay himself out of the proceeds a debt owed to him.
 
-CASE: Syed Abdul Khader v Rami Reddy (1979) :: The Supreme Court held that where an agency is created for securing a benefit to the agent (agency coupled with interest), it cannot be revoked by the principal to the prejudice of the agent's interest, under s.202.
+CASE: Syed Abdul Khader v Rami Reddy (1979) :: Facts: A principal gave an agent authority to sell property, and the agent had an interest in the property arising from the arrangement. The principal then tried to revoke the authority. || Issue: Can the principal revoke an agency coupled with interest? || Held: No. Where an agency is created to secure a benefit to the agent, it cannot be revoked by the principal to the prejudice of the agent's interest, under s.202. || Significance: The rule on irrevocable agency.
 
 - Revocation after partial exercise of authority is not effective as to acts already done (s.204); compensation is payable for revocation without sufficient cause before the end of a fixed period (s.205); reasonable notice is required (s.206).
 - Termination takes effect, as regards the agent, when it becomes known to him, and as regards third persons, when it becomes known to them (s.208).
@@ -303,7 +303,7 @@ TIP: In a question on creation of agency, list all five modes (express, implied,
 
 ## Recent judgments (2025–26)
 
-CASE: Ramesh Chand v Suresh Chand (2025) :: A General Power of Attorney only creates an agency; it does not transfer title. A GPA without an interest of the agent is revocable and ends on the principal's death.
+CASE: Ramesh Chand v Suresh Chand (2025) :: Facts: A father executed a general power of attorney, an agreement to sell and a will in favour of one son. After the father's death, the other children claimed a share of the property. || Issue: Does a GPA transfer title to the property? || Held: No. A general power of attorney only creates an agency; it does not transfer title. A GPA without an interest of the agent is revocable and ends on the principal's death. || Significance: Follows Suraj Lamp on GPA sales.
 
 * A GPA creates agency, not title (Ramesh Chand, 2025).
 * Agent defined in s.182; no consideration needed (s.185).
@@ -367,13 +367,13 @@ Essentials: two parties; goods; transfer of general property; price in money; al
 | Condition implied by trade usage | 16(3) | |
 | Sale by sample | 17 | Bulk corresponds with sample; reasonable opportunity to compare; free from latent defects not apparent on examination |
 
-CASE: Rowland v Divall (1923) :: A buyer used a car for four months before discovering that the seller had no title (it was stolen). Held: the buyer could recover the full price; there was a total failure of consideration for breach of the condition as to title.
+CASE: Rowland v Divall (1923) :: Facts: A buyer bought a car and used it for four months before discovering that the seller had no title because it had been stolen, and the car was taken back by the true owner. || Issue: Could the buyer recover the full price despite his use of the car? || Held: Yes. There was a total failure of consideration for breach of the condition as to title, so the buyer recovered the full price. || Significance: The implied condition as to title (s.14 Sale of Goods Act).
 
-CASE: Varley v Whipp (1900) :: A second-hand reaping machine described as "new the previous year and only used to cut 50 acres" turned out to be old and much used. Held: breach of the condition that goods correspond with description.
+CASE: Varley v Whipp (1900) :: Facts: A buyer agreed to buy, without seeing it, a second-hand reaping machine described as "new the previous year and only used to cut 50 acres". It turned out to be very old and much used. || Issue: Was there a breach of condition? || Held: Yes. It was a sale by description and the goods did not correspond with the description. || Significance: Sale by description (s.15).
 
-CASE: Priest v Last (1903) :: A hot water bottle bought from a chemist burst and injured the buyer's wife. Held: the purpose was obvious from the nature of the goods, so the condition as to fitness for purpose was implied.
+CASE: Priest v Last (1903) :: Facts: A man bought a hot water bottle from a chemist, asking whether it would stand boiling water. It burst and injured his wife. || Issue: Was there an implied condition of fitness for purpose, though the purpose was not stated in detail? || Held: Yes. The purpose was obvious from the nature of the goods, so the condition as to fitness for purpose was implied. || Significance: Fitness for purpose (s.16(1)).
 
-CASE: Grant v Australian Knitting Mills (1936) :: Woollen underwear containing excess sulphite caused dermatitis. Held: breach of the condition of merchantable quality and fitness; the defect was not discoverable by reasonable examination.
+CASE: Grant v Australian Knitting Mills (1936) :: Facts: Dr Grant bought woollen underwear that contained excess sulphite. He developed severe dermatitis. || Issue: Were the conditions of merchantable quality and fitness broken? || Held: Yes. The defect was not discoverable by reasonable examination, so both conditions were broken, and the manufacturer was also liable in negligence. || Significance: Merchantable quality (s.16(2)).
 
 ## Caveat emptor
 SEC: s.16 (opening words) :: Subject to the provisions of this Act and of any other law for the time being in force, there is no implied warranty or condition as to the quality or fitness for any particular purpose of goods supplied under a contract of sale.
@@ -470,7 +470,7 @@ Essentials:
 ## Test of partnership: s.6
 In determining whether a group of persons is a firm, regard must be had to the real relation between the parties, as shown by all relevant facts taken together. Sharing of profits or gross returns is not by itself conclusive. Receipt of a share of profits by a lender, a servant or agent as remuneration, a widow or child of a deceased partner, or a seller of goodwill does not by itself make the recipient a partner.
 
-CASE: Cox v Hickman (1860) :: Creditors of a business who took over its management and shared profits were held not to be partners; the true test is whether the business was carried on on their behalf, that is, mutual agency.
+CASE: Cox v Hickman (1860) :: Facts: A business in difficulty was handed over to trustees for its creditors, who carried it on and divided the profits among the creditors. When the business incurred new debts, a supplier argued that the creditors were partners and liable. || Issue: Does sharing of profits make a person a partner? || Held: No. The creditors were not partners; the true test is whether the business was carried on on their behalf, that is, mutual agency. || Significance: The mutual agency test (s.6 Partnership Act).
 
 ## Partnership and other associations
 | Point | Partnership | Company | Hindu Undivided Family business | Co-ownership |
@@ -488,7 +488,7 @@ A **limited liability partnership** under the LLP Act, 2008 is a body corporate 
 - Registration is not compulsory, but a firm may be registered by sending a statement to the Registrar of Firms (s.58); entry in the Register of Firms (s.59).
 SEC: s.69 :: (1) No suit to enforce a right arising from a contract or conferred by the Act shall be instituted by a partner against the firm or any other partner unless the firm is registered and the person suing is shown as a partner. (2) No suit to enforce a right arising from a contract shall be instituted on behalf of a firm against any third party unless the firm is registered and the persons suing are shown as partners. (3) These apply also to claims of set-off and other proceedings, but do not affect the right to sue for dissolution, for accounts of a dissolved firm, or to realise the property of a dissolved firm, nor suits for sums up to one hundred rupees, nor the powers of an official assignee.
 
-CASE: Jagdish Chander Gupta v Kajaria Traders (India) Ltd (1964) :: An application under the Arbitration Act by a partner of an unregistered firm was held barred by s.69(3), because the words "other proceeding" are to be given their plain meaning and include such applications.
+CASE: Jagdish Chander Gupta v Kajaria Traders (India) Ltd (1964) :: Facts: A partner of an unregistered firm applied to the court under the Arbitration Act to appoint an arbitrator in a dispute with a third party. || Issue: Is such an application barred by s.69(3) of the Partnership Act? || Held: Yes. The words "other proceeding" are to be given their plain meaning and include such applications, so the application was barred. || Significance: The consequences of non-registration.
 
 - Third parties can sue an unregistered firm; non-registration affects only the firm's and partners' rights to sue.
 
@@ -605,7 +605,7 @@ SEC: s.6 :: A cheque is a bill of exchange drawn on a specified banker and not e
 - s.118: until the contrary is proved, it is presumed that every instrument was made for consideration, on the date it bears, accepted within a reasonable time, transferred before maturity, endorsed in the order they appear, stamped, and that the holder is a holder in due course.
 - s.139: the holder of a cheque is presumed to have received it in discharge of a debt or other liability.
 
-CASE: Rangappa v Sri Mohan (2010) :: A three-judge bench held that the presumption under s.139 includes the existence of a legally enforceable debt or liability. It is rebuttable, and the accused may rebut it on a preponderance of probabilities, including by relying on the complainant's own materials.
+CASE: Rangappa v Sri Mohan (2010) :: Facts: A cheque given by the accused was dishonoured, and he was prosecuted under s.138. He claimed the cheque had been given as security and that there was no debt. || Issue: Does the presumption under s.139 include the existence of a debt, and how can it be rebutted? || Held: Yes. A three-judge bench held that the presumption includes the existence of a legally enforceable debt or liability. It is rebuttable, and the accused may rebut it on a preponderance of probabilities, including by relying on the complainant's own materials. || Significance: The leading case on s.139.
 
 ## Negotiation and endorsement
 - **Negotiation** (s.14): transfer to any person so as to constitute him the holder.
@@ -634,15 +634,15 @@ SEC: s.138 :: Where a cheque drawn by a person on an account maintained by him w
 - **Interim compensation** (s.143A, 2018): up to 20% of the cheque amount during trial; and on appeal, the appellate court may order deposit of at least 20% of the fine or compensation (s.148).
 - Offence is compoundable (s.147); summary trial (s.143).
 
-CASE: Bir Singh v Mukesh Kumar (2019) :: A person who signs a blank cheque and hands it to the payee is liable under s.138 if it is filled in later and dishonoured, unless he proves it was not issued in discharge of a debt; the presumption under s.139 applies.
+CASE: Bir Singh v Mukesh Kumar (2019) :: Facts: The accused signed a blank cheque and handed it to the payee, who filled in the details later. The cheque was dishonoured. || Issue: Is the drawer liable though he did not fill in the cheque? || Held: Yes. A person who signs a blank cheque and hands it to the payee is liable under s.138 if it is filled in later and dishonoured, unless he proves it was not issued in discharge of a debt; the presumption under s.139 applies. || Significance: Blank signed cheques attract s.138.
 
-CASE: In re Expeditious Trial of Cases under Section 138 of NI Act (2021) :: A Constitution Bench issued directions to reduce the huge pendency of cheque-dishonour cases: summary trials, one trial for multiple cheques arising from the same transaction within twelve months, issue of summons by email, and more courts.
+CASE: In re Expeditious Trial of Cases under Section 138 of NI Act (2021) :: Facts: Lakhs of cheque-dishonour cases were pending across India, clogging the criminal courts. The Supreme Court took up the matter on its own. || Issue: How can these cases be speeded up? || Held: A Constitution Bench issued directions: summary trials, one trial for multiple cheques arising from the same transaction within twelve months, issue of summons by email, and more courts. || Significance: The current procedural guidelines for s.138 cases.
 
 TIP: For s.138, list the ingredients in order: legally enforceable debt, cheque drawn on own account, presentation within validity, dishonour for insufficiency, notice within 30 days, failure to pay within 15 days, complaint within one month. Add s.139 presumption and Rangappa.
 
 ## Recent judgments (2025–26)
 
-CASE: Canara Bank v Kavita Chowdhary (2026) :: A collecting bank that delays presenting a cheque is liable for deficiency in service.
+CASE: Canara Bank v Kavita Chowdhary (2026) :: Facts: A customer complained that her bank had delayed presenting a cheque for clearance. || Issue: Is such delay a deficiency in service? || Held: Yes. A collecting bank that delays presenting a cheque is liable for deficiency in service. || Significance: The collecting bank's duty of care.
 
 * Collecting bank's delay is deficiency in service (2026).
 * Promissory note (s.4), bill of exchange (s.5) and cheque (s.6, including electronic cheques).

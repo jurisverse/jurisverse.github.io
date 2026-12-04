@@ -30,7 +30,7 @@ Administrative agencies combine rule-making, adjudication and enforcement. Deleg
 - **France**: the **Conseil d'Etat**, a body of administrators with judicial functions, heads a separate system of administrative courts (droit administratif) that hears complaints against the administration; it has developed principles protecting citizens, including liability without fault.
 - **England and India: tribunalisation**: specialised tribunals for tax, labour, rent, services and others. In India: Income Tax Appellate Tribunal (1941), Industrial Tribunals, Central Administrative Tribunal (1985, under Art. 323A), National Green Tribunal (2010), National Company Law Tribunal (2016). Art. 323B allows tribunals on other matters.
 
-CASE: Madras Bar Association v Union of India (2021) :: The Court struck down provisions of the Tribunals Reforms Ordinance, 2021 fixing a four-year tenure and a minimum age of 50 for members, reiterating that tribunals must be independent of the executive and that its earlier directions on tenure and appointments must be followed. (The Tribunals Reforms Act, 2021 re-enacted similar provisions. On 19 November 2025, in **Madras Bar Association v Union of India (2025)**, the Court struck down its key provisions on appointment, tenure and service conditions, including the minimum age of 50, as violating separation of powers and judicial independence; it held that Parliament cannot simply re-enact provisions struck down without curing the defect, and directed the Union to set up a National Tribunals Commission.)
+CASE: Madras Bar Association v Union of India (2021) :: Facts: The Tribunals Reforms Ordinance, 2021 fixed a four-year tenure and a minimum age of 50 for members of tribunals, contrary to the Court's earlier directions. The Madras Bar Association challenged it. || Issue: Could the executive override the Court's directions on tribunals? || Held: The Court struck down the provisions, reiterating that tribunals must be independent of the executive and that its earlier directions on tenure and appointments must be followed. || Significance: The Tribunals Reforms Act, 2021 re-enacted similar provisions; on 19 November 2025, in Madras Bar Association v Union of India (2025), the Court struck down its key provisions too and directed the Union to set up a National Tribunals Commission.
 
 ## 1.4 Relationship with constitutional law and public administration
 - Constitutional law deals with the structure and powers of the organs of the State; administrative law deals with the exercise of administrative powers within that structure and remedies against their abuse. In India, administrative law is largely a branch of constitutional law because judicial review rests on Arts. 14, 19, 21, 32 and 226.
@@ -40,9 +40,9 @@ CASE: Madras Bar Association v Union of India (2021) :: The Court struck down pr
 - Montesquieu (The Spirit of the Laws, 1748): liberty requires that legislative, executive and judicial powers be in separate hands.
 - India does not follow strict separation, but there is functional separation and a system of checks and balances.
 
-CASE: Ram Jawaya Kapur v State of Punjab (1955) :: The Indian Constitution has not recognised the doctrine of separation of powers in its absolute rigidity, but the functions of the different branches have been sufficiently differentiated, and one organ cannot assume functions that essentially belong to another.
+CASE: Ram Jawaya Kapur v State of Punjab (1955) :: Facts: The Punjab government took over the publishing of school textbooks by executive decision, without any law, and private publishers challenged it. || Issue: Does the Constitution follow a strict separation of powers? || Held: The Indian Constitution has not recognised the doctrine of separation of powers in its absolute rigidity, but the functions of the different branches have been sufficiently differentiated, and one organ cannot assume functions that essentially belong to another. The executive action was upheld. || Significance: The classic statement on separation of powers in India.
 
-CASE: Indira Nehru Gandhi v Raj Narain (1975) :: Separation of powers was treated as part of the basic structure; the legislature cannot decide an election dispute, which is a judicial function.
+CASE: Indira Nehru Gandhi v Raj Narain (1975) :: Facts: Through the 39th Amendment, Parliament itself validated Indira Gandhi's election after the High Court had set it aside, taking the dispute away from the courts. || Issue: Can the legislature decide an election dispute? || Held: No. Separation of powers was treated as part of the basic structure; deciding an election dispute is a judicial function, and the provision was struck down. || Significance: Separation of powers as a basic feature.
 
 ## 1.6 Rule of law
 - **Dicey** (1885): (1) supremacy of regular law as opposed to arbitrary power; (2) equality before the law, with officials subject to ordinary courts; (3) the constitution is the result of the ordinary law of the land (rights flow from judicial decisions).
@@ -65,7 +65,7 @@ TIP: For a question on rule of law, give Dicey's three meanings, the criticisms 
 
 ## 1.10 Recent judgments (2025–26)
 
-CASE: Madras Bar Association v Union of India (2025) :: The Court struck down provisions of the Tribunals Reforms Act, 2021 on tenure and qualifications as a legislative override of its earlier rulings and directed the creation of a National Tribunals Commission to secure tribunal independence.
+CASE: Madras Bar Association v Union of India (2025) :: Facts: The Tribunals Reforms Act, 2021 re-enacted the provisions on tenure, age and qualifications of tribunal members that the Court had struck down in 2021. || Issue: Was the Act valid? || Held: No. The Court struck down the key provisions as a legislative override of its earlier rulings and directed the creation of a National Tribunals Commission to secure tribunal independence. || Significance: The current law on tribunals.
 
 * Tribunals Reforms Act provisions struck down; National Tribunals Commission directed (MBA, 2025).
 * Welfare State led to vast administrative powers.
@@ -107,7 +107,7 @@ MCQ: The Indian Constitution does not recognise separation of powers in its abso
 - India's development administration relies heavily on district administration (Collector) and on implementing centrally sponsored schemes.
 - Problems: red tape, over-centralisation, frequent transfers, inadequate specialisation, political interference.
 
-CASE: T.S.R. Subramanian v Union of India (2013) :: The Court directed fixed minimum tenures for civil servants, Civil Services Boards to recommend transfers and postings, and that officers should act on written, not oral, instructions, to protect the civil service from political interference.
+CASE: T.S.R. Subramanian v Union of India (2013) :: Facts: A group of retired senior civil servants, including a former Cabinet Secretary, sought reforms to protect the civil service from political interference, such as frequent arbitrary transfers. || Issue: Can the Court direct measures to secure an independent civil service? || Held: Yes. The Court directed fixed minimum tenures for civil servants, Civil Services Boards to recommend transfers and postings, and that officers should act on written, not oral, instructions. || Significance: A key case on civil service independence.
 
 ## 2.5 Class character and structure
 Critics (including the first Administrative Reforms Commission) noted the elite, colonial origins of the services and a gap between officials and citizens. Reservation (Art. 16(4)) and wider recruitment have broadened representation; the Second Administrative Reforms Commission (2005 to 2009) recommended citizen-centric administration.
@@ -118,9 +118,9 @@ Critics (including the first Administrative Reforms Commission) noted the elite,
 - **Prosecution** under the **Prevention of Corruption Act, 1988** (amended 2018): s.7 (public servant taking undue advantage), s.8 (bribe-giving), s.13 (criminal misconduct: fraudulent misappropriation and illicit enrichment); prior approval for investigation of decisions in official functions (s.17A); sanction for prosecution (s.19).
 - Departmental proceedings and criminal prosecution can proceed simultaneously; acquittal does not automatically bar departmental action, since the standard of proof differs.
 
-CASE: Vineet Narain v Union of India (1998) :: In the Jain hawala case, the Court gave directions to insulate the CBI from executive interference, gave statutory status to the Central Vigilance Commission (later enacted as the CVC Act, 2003), and struck down the "single directive" requiring prior sanction for investigating senior officers.
+CASE: Vineet Narain v Union of India (1998) :: Facts: Diaries seized in a hawala (illegal money transfer) investigation named many senior politicians and officials, but the CBI did not investigate them properly. Journalists petitioned the Court. || Issue: How can investigating agencies be protected from executive interference? || Held: The Court gave directions to insulate the CBI from executive interference, gave statutory status to the Central Vigilance Commission (later enacted as the CVC Act, 2003), and struck down the "single directive" requiring prior sanction for investigating senior officers. || Significance: The Jain hawala case; a landmark on independent investigation.
 
-CASE: Subramanian Swamy v Director, CBI (2014) :: A Constitution Bench struck down s.6A of the Delhi Special Police Establishment Act, which required prior approval for investigation of officers of joint secretary rank and above, as violative of Art. 14 (classification on the basis of status had no rational nexus with the object).
+CASE: Subramanian Swamy v Director, CBI (2014) :: Facts: Section 6A of the Delhi Special Police Establishment Act required the CBI to obtain prior approval before investigating officers of joint secretary rank and above for corruption. It was challenged. || Issue: Was the protection for senior officers valid? || Held: No. A Constitution Bench struck down s.6A as violating Article 14; classification on the basis of status had no rational nexus with the object of investigating corruption. || Significance: A similar protection was later introduced as s.17A of the Prevention of Corruption Act (2018).
 
 TIP: Combine constitutional safeguards (Arts. 309 to 311), service rules, vigilance institutions (CVC, CBI, Lokpal) and the PC Act in any answer on accountability of the bureaucracy.
 
@@ -147,19 +147,19 @@ MCQ: Section 6A of the DSPE Act was struck down in || Vineet Narain | *Subramani
 Pressure on parliamentary time, technical subject-matter, need for flexibility and experiment, emergencies, and local conditions. Forms: rules, regulations, bye-laws, orders, notifications, schemes.
 
 ## 3.2 Constitutionality of delegated legislation
-CASE: In re Delhi Laws Act, 1912 (1951) :: A seven-judge bench, in an advisory opinion, held that the legislature may delegate subordinate legislative power, but cannot delegate essential legislative functions, namely the determination of legislative policy and its formulation as a binding rule of conduct. The power to extend laws with "restrictions and modifications" is valid if it does not change essential policy; the power to repeal existing laws was invalid.
+CASE: In re Delhi Laws Act, 1912 (1951) :: Facts: The President referred to the Supreme Court the validity of laws that allowed the executive to extend other laws to Delhi and other areas "with such restrictions and modifications" as it thought fit, and even to repeal existing laws. || Issue: What are the limits of delegated legislation? || Held: A seven-judge bench held that the legislature may delegate subordinate legislative power, but cannot delegate essential legislative functions, namely the determination of legislative policy and its formulation as a binding rule of conduct. The power to extend laws with modifications is valid if it does not change essential policy; the power to repeal existing laws was invalid. || Significance: The foundation of the law on delegated legislation.
 
 - **Excessive delegation**: a delegation is void if the statute provides no policy or guidelines.
 
-CASE: Harishankar Bagla v State of Madhya Pradesh (1954) :: Delegation under the Essential Supplies (Temporary Powers) Act, 1946 was upheld because the Act laid down policy (maintaining supplies and fair distribution).
+CASE: Harishankar Bagla v State of Madhya Pradesh (1954) :: Facts: The accused were prosecuted for transporting cotton cloth without a permit under an order made under the Essential Supplies (Temporary Powers) Act, 1946. They argued that the Act delegated legislative power excessively. || Issue: Was the delegation valid? || Held: Yes. The Act laid down the policy (maintaining supplies and securing fair distribution), so the delegation was valid. || Significance: Delegation is valid if the policy is laid down.
 
-CASE: Hamdard Dawakhana v Union of India (1960) :: A provision of the Drugs and Magic Remedies (Objectionable Advertisements) Act allowing the Government to add diseases to the list without any guidelines was struck down as excessive delegation.
+CASE: Hamdard Dawakhana v Union of India (1960) :: Facts: A provision of the Drugs and Magic Remedies (Objectionable Advertisements) Act allowed the Government to add diseases to the list for which advertisements were banned, without any guidelines. A medicine maker challenged it. || Issue: Was this excessive delegation? || Held: Yes. The provision was struck down as excessive delegation, because it gave the executive uncanalised power. || Significance: An example of invalid delegation.
 
 - **Conditional legislation**: the legislature makes the law but leaves it to the executive to decide when or where it comes into force (for example, a commencement notification). This is not delegation of legislative power.
 - **Power of inclusion and exclusion**: to extend or exclude an Act's application to areas, persons or goods; valid if guided (Edward Mills v State of Ajmer, 1955, adding employments to a schedule under the Minimum Wages Act).
 - **Power to modify statute (Henry VIII clause)**: a power to remove difficulties by modifying the Act. Valid only to the extent of giving effect to the Act, not altering its essential features.
 
-CASE: Lachmi Narain v Union of India (1976) :: A power to modify an Act given to the executive under a removal-of-difficulties or application clause cannot be used to change the essential features or the policy of the Act.
+CASE: Lachmi Narain v Union of India (1976) :: Facts: The Union extended a Bengal sales tax law to Delhi under a power to apply laws "with modifications", and through later notifications changed the period of notice required before changing tax rates. || Issue: Can such a power be used to alter the essential features of the Act? || Held: No. A power to modify an Act given to the executive cannot be used to change its essential features or policy; the notification was struck down. || Significance: Limits on "modification" powers.
 
 ## 3.3 Requirements for validity
 ### 3.3.1 Consultation and public participation
@@ -167,7 +167,7 @@ CASE: Lachmi Narain v Union of India (1976) :: A power to modify an Act given to
 - Mandatory consultation must be genuine; non-compliance may invalidate the rules. The Pre-Legislative Consultation Policy (2014) encourages publication of drafts for 30 days.
 
 ### 3.3.2 Publication
-CASE: Harla v State of Rajasthan (1951) :: A law (the Jaipur Opium Act) that was never published in any form was held not to be in force; natural justice requires that laws be promulgated so that people may know them before they are bound.
+CASE: Harla v State of Rajasthan (1951) :: Facts: The Council of Ministers of the former Jaipur State passed the Jaipur Opium Act in 1923, but it was never published. Harla was later prosecuted under it. || Issue: Is an unpublished law in force? || Held: No. Natural justice requires that laws be promulgated so that people may know them before they are bound; the Act was not in force. || Significance: Publication of delegated legislation.
 
 - Publication in the Official Gazette is ordinarily required (s.3(39), General Clauses Act defines "Official Gazette"); delegated legislation operates from the date of publication unless otherwise stated.
 
@@ -192,9 +192,9 @@ CASE: Harla v State of Rajasthan (1951) :: A law (the Jaipur Opium Act) that was
 - **Substantive ultra vires**: rules beyond the scope of the parent Act, or the parent Act unconstitutional, or rules violating Fundamental Rights, or rules unreasonable or arbitrary.
 - **Procedural ultra vires**: failure to follow mandatory procedure (consultation, publication).
 
-CASE: Indian Express Newspapers v Union of India (1985) :: Delegated legislation is subject to all grounds on which plenary legislation can be challenged (lack of competence, violation of Fundamental Rights) and additional grounds: not conforming to the parent statute, and manifest arbitrariness or unreasonableness.
+CASE: Indian Express Newspapers v Union of India (1985) :: Facts: Newspapers challenged government notifications imposing import duty on newsprint, made under delegated power. || Issue: On what grounds can delegated legislation be challenged? || Held: Delegated legislation is subject to all grounds on which plenary legislation can be challenged (lack of competence, violation of fundamental rights) and additional grounds: not conforming to the parent statute, and manifest arbitrariness or unreasonableness. || Significance: The standard grounds of review of delegated legislation.
 
-CASE: Kerala Samsthana Chethu Thozhilali Union v State of Kerala (2006) :: Rules framed under the Abkari Act prohibiting employment of women in liquor shops were held ultra vires, as the parent Act did not authorise discrimination on that ground.
+CASE: Kerala Samsthana Chethu Thozhilali Union v State of Kerala (2006) :: Facts: Rules framed under the Kerala Abkari Act prohibited the employment of women in shops selling toddy and arrack. A workers' union challenged them. || Issue: Were the rules within the power given by the Act? || Held: No. They were ultra vires, as the parent Act did not authorise discrimination on that ground. || Significance: Delegated legislation must stay within the parent Act.
 
 ## 3.7 Sub-delegation
 *Delegatus non potest delegare*: a delegate cannot further delegate unless the parent statute expressly or by necessary implication permits it. Sub-delegated legislation must comply with the conditions of the parent Act.
@@ -250,9 +250,9 @@ MCQ: Delegatus non potest delegare relates to || laying | *sub-delegation | cond
 - A quasi-judicial function involves a lis (dispute) between parties, determination of rights on evidence, and a duty to act judicially.
 - Earlier, natural justice applied only to quasi-judicial functions. Since **A.K. Kraipak v Union of India (1969)**, the distinction has been eroded: natural justice applies to administrative actions with civil consequences.
 
-CASE: A.K. Kraipak v Union of India (1969) :: A selection board for the Indian Forest Service included an officer who was himself a candidate. The Court held that the line between administrative and quasi-judicial power is thin; the aim of natural justice is to prevent miscarriage of justice and applies to administrative inquiries too. The selection was quashed for bias.
+CASE: A.K. Kraipak v Union of India (1969) :: Facts: A selection board for the Indian Forest Service in Jammu and Kashmir included the acting Chief Conservator of Forests, who was himself a candidate. He did not take part when his own name was considered, but sat while his rivals were assessed. || Issue: Does natural justice apply to an administrative selection, and was there bias? || Held: The line between administrative and quasi-judicial power is thin; natural justice aims to prevent miscarriage of justice and applies to administrative inquiries too. The selection was quashed for bias. || Significance: Extended natural justice to administrative action.
 
-CASE: State of Orissa v Dr (Miss) Binapani Dei (1967) :: An order changing a government servant's date of birth to retire her earlier, made without giving her a hearing, was quashed. Even an administrative order which involves civil consequences must be made consistently with natural justice.
+CASE: State of Orissa v Dr (Miss) Binapani Dei (1967) :: Facts: The State changed a government doctor's recorded date of birth, so that she would retire earlier, without giving her a hearing. || Issue: Must an administrative order affecting a person's rights follow natural justice? || Held: Yes. The order was quashed. Even an administrative order which involves civil consequences must be made consistently with natural justice. || Significance: An early landmark on natural justice in administration.
 
 ## 4.5 Right to hearing and rule against bias
 ### Audi alteram partem (hear the other side)
@@ -261,7 +261,7 @@ Elements: notice of the case to be met; opportunity to present one's case and ev
 - **Post-decisional hearing** may satisfy natural justice in urgent cases (Maneka Gandhi, 1978).
 - **Exceptions**: legislative action, emergencies, confidentiality and national security, academic evaluation, where hearing would be a useless formality (useless formality theory applied cautiously).
 
-CASE: Maneka Gandhi v Union of India (1978) :: The passport was impounded without a hearing. The Court held that natural justice applies, and an opportunity of a post-decisional hearing could cure the defect where an immediate action is needed.
+CASE: Maneka Gandhi v Union of India (1978) :: Facts: Maneka Gandhi's passport was impounded without a hearing. The government argued that a hearing would defeat the purpose of urgent action. || Issue: Does natural justice apply, and can a later hearing cure the defect? || Held: Natural justice applies, and an opportunity of a post-decisional hearing could cure the defect where immediate action is needed; the government's assurance of such a hearing was recorded. || Significance: The doctrine of post-decisional hearing.
 
 ### Nemo judex in causa sua (rule against bias)
 - **Pecuniary bias**: any financial interest, however small, disqualifies.
@@ -269,9 +269,9 @@ CASE: Maneka Gandhi v Union of India (1978) :: The passport was impounded withou
 - **Subject-matter or official bias**: prior involvement or prejudgment.
 - **Test**: real likelihood of bias or reasonable apprehension in the mind of a fair-minded observer.
 
-CASE: Manak Lal v Dr Prem Chand Singhvi (1957) :: A member of a bar council tribunal had earlier appeared for the complainant. The test is whether there is a reasonable ground for believing the person was likely to be biased; justice must not only be done but be seen to be done.
+CASE: Manak Lal v Dr Prem Chand Singhvi (1957) :: Facts: An advocate faced a misconduct inquiry by a tribunal whose chairman had earlier appeared as counsel for the complainant in a related case. || Issue: Was the tribunal vitiated by bias? || Held: The test is whether there is a reasonable ground for believing the person was likely to be biased; justice must not only be done but be seen to be done. (On the facts, the advocate had waived the objection.) || Significance: The reasonable apprehension test for bias.
 
-CASE: Ranjit Thakur v Union of India (1987) :: A court-martial that included an officer against whom the accused had complained was vitiated by bias; the test is the reasonable apprehension of the party, not whether the officer was actually biased.
+CASE: Ranjit Thakur v Union of India (1987) :: Facts: A soldier who had complained against his commanding officer was punished, and was then tried by a summary court martial in which that same officer sat. || Issue: Was the court martial vitiated by bias? || Held: Yes. The test is the reasonable apprehension of the party, not whether the officer was actually biased; the proceedings were quashed. The punishment was also held disproportionate. || Significance: Applies the bias rule to military justice.
 
 ## 4.6 Rules of evidence
 Tribunals are not bound by the Evidence Act but must base decisions on evidence. Standards of review:
@@ -280,7 +280,7 @@ Tribunals are not bound by the Evidence Act but must base decisions on evidence.
 - **Substantial evidence rule** (US): evidence a reasonable mind might accept as adequate.
 
 ## 4.7 Reasoned decisions
-CASE: S.N. Mukherjee v Union of India (1990) :: A Constitution Bench held that an administrative authority exercising quasi-judicial functions must record reasons, unless expressly or impliedly excluded, as reasons ensure fairness, enable judicial review and minimise arbitrariness. (The Court held that the confirming authority of a court-martial was exempted by the statute.)
+CASE: S.N. Mukherjee v Union of India (1990) :: Facts: An army officer was convicted by a court martial, and the confirming authority confirmed the findings without giving reasons. || Issue: Must administrative authorities give reasons? || Held: A Constitution Bench held that an authority exercising quasi-judicial functions must record reasons, unless expressly or impliedly excluded, as reasons ensure fairness, enable judicial review and minimise arbitrariness. The confirming authority of a court martial was exempted by the statute. || Significance: The leading case on the duty to give reasons.
 
 ## 4.8 Right to counsel
 Not a general right before tribunals and domestic inquiries; it depends on the rules. But where the opposite side is represented by a lawyer or a legally trained officer, or the matter is complex, denial may violate natural justice (Board of Trustees, Port of Bombay v Dilipkumar Nadkarni, 1983).
@@ -346,9 +346,9 @@ Lord Diplock in **Council of Civil Service Unions v Minister for the Civil Servi
 | 5.2.8 Political question | Issues of policy committed to the political branches (foreign affairs, economic policy) are generally not reviewed, though in India the doctrine is applied narrowly (Bommai reviewed Art. 356) |
 | 5.2.9 Legitimate expectation | A person may legitimately expect to be treated in a certain way because of a promise or a regular practice; he is entitled to a hearing or to fair treatment before the expectation is denied, unless overriding public interest requires otherwise |
 
-CASE: Food Corporation of India v Kamdhenu Cattle Feed Industries (1993) :: The doctrine of legitimate expectation is part of the principle of non-arbitrariness under Art. 14; a reasonable expectation must be given due weight, but can be outweighed by larger public interest.
+CASE: Food Corporation of India v Kamdhenu Cattle Feed Industries (1993) :: Facts: The FCI invited tenders for damaged foodgrains. Kamdhenu was the highest bidder, but the FCI rejected all bids and negotiated with all bidders to get a higher price. || Issue: Did the highest bidder have a legitimate expectation of acceptance? || Held: The doctrine of legitimate expectation is part of the principle of non-arbitrariness under Article 14; a reasonable expectation must be given due weight, but can be outweighed by larger public interest. The FCI's decision to get a better price was not arbitrary. || Significance: Places legitimate expectation within Article 14.
 
-CASE: Union of India v Hindustan Development Corporation (1993) :: Legitimate expectation is not a legal right by itself; it is a factor in deciding whether the action was fair and non-arbitrary.
+CASE: Union of India v Hindustan Development Corporation (1993) :: Facts: The Railways adopted a dual pricing policy in buying cast steel bogies, to break a suspected cartel among suppliers. Suppliers claimed a legitimate expectation of equal treatment. || Issue: Is legitimate expectation an enforceable right? || Held: Legitimate expectation is not a legal right by itself; it is a factor in deciding whether the action was fair and non-arbitrary. The policy was upheld. || Significance: Limits the doctrine of legitimate expectation.
 
 ### Wednesbury unreasonableness and proportionality
 - **Wednesbury** (Associated Provincial Picture Houses v Wednesbury Corporation, 1948): a decision is unreasonable if no reasonable authority could have come to it.
@@ -371,9 +371,9 @@ TIP: Use the GCHQ classification (illegality, irrationality, procedural impropri
 
 ## 5.4 Recent judgments (2025–26)
 
-CASE: Ex Sqn Ldr R. Sood v Union of India (2026) :: Where a criminal court has discharged an employee on the same facts, the employer cannot dismiss him on those very facts without independent material.
+CASE: Ex Sqn Ldr R. Sood v Union of India (2026) :: Facts: An employee was discharged by a criminal court, and the employer then dismissed him on the same facts. || Issue: Can the employer dismiss on the same facts without more? || Held: No. Where a criminal court has discharged an employee on the same facts, the employer cannot dismiss him on those very facts without independent material. || Significance: Links criminal outcomes with disciplinary action.
 
-CASE: Dinesh Kalway v Union of India (2026) :: Revising a tax settlement under a government scheme without hearing the person affected violates natural justice.
+CASE: Dinesh Kalway v Union of India (2026) :: Facts: A tax settlement under a government scheme was later revised by the authorities without hearing the person concerned. || Issue: Was natural justice required? || Held: Yes. Revising such a settlement without hearing the person affected violates natural justice. || Significance: Natural justice in tax administration.
 
 * Natural justice applied to tax settlement revision (Dinesh Kalway, 2026).
 * Alternative remedy is a rule of discretion (Whirlpool).
@@ -411,11 +411,11 @@ MCQ: Legitimate expectation was linked to Art. 14 non-arbitrariness in || Hindus
 ### Abuse of discretion
 - **6.3 Mala fides**: dishonest intention or improper motive, including use of power for a purpose other than that for which it was granted (colourable exercise).
 
-CASE: S. Pratap Singh v State of Punjab (1964) :: Disciplinary proceedings were initiated against a civil surgeon by the Chief Minister out of personal vendetta. The order was quashed as mala fide.
+CASE: S. Pratap Singh v State of Punjab (1964) :: Facts: Disciplinary proceedings were started against a civil surgeon, allegedly at the instance of the Chief Minister out of personal vendetta. || Issue: Was the action mala fide? || Held: Yes. The order was quashed as mala fide, since it was actuated by personal motives. || Significance: The leading case on mala fides in administrative action.
 
 - **6.5 Irrelevant considerations**: taking into account irrelevant matters, or ignoring relevant ones.
 
-CASE: Barium Chemicals Ltd v Company Law Board (1966) :: An order directing an investigation into a company's affairs was quashed because the circumstances relied on could not reasonably lead to the formation of the required opinion; even subjective satisfaction must be based on relevant material.
+CASE: Barium Chemicals Ltd v Company Law Board (1966) :: Facts: The Company Law Board ordered an investigation into a company's affairs under the Companies Act, on the ground that it was "of the opinion" that fraud or mismanagement existed. The company challenged the order. || Issue: Can a court review an order based on the authority's subjective opinion? || Held: Yes. The order was quashed because the circumstances relied on could not reasonably lead to the formation of the required opinion; even subjective satisfaction must be based on relevant material. || Significance: Subjective satisfaction is reviewable.
 
 - **Unreasonableness and arbitrariness**; **improper purpose**; **unauthorised delegation**.
 
@@ -427,7 +427,7 @@ CASE: Barium Chemicals Ltd v Company Law Board (1966) :: An order directing an i
 ## 6.7 Discretion to prosecute or withdraw prosecution
 - Under s.360 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (earlier s.321 CrPC), the Public Prosecutor may, with the consent of the court, withdraw from prosecution. The Prosecutor must apply his own mind in good faith for the administration of justice; the court must be satisfied that withdrawal is not an improper interference with justice. The BNSS adds that the victim must be given an opportunity to be heard before withdrawal is allowed.
 
-CASE: Sheonandan Paswan v State of Bihar (1987) :: A Constitution Bench held that the Public Prosecutor may withdraw from prosecution for broad public purposes such as public peace or where evidence is insufficient, but the court must ensure that the withdrawal is in good faith and not for an extraneous purpose.
+CASE: Sheonandan Paswan v State of Bihar (1987) :: Facts: A Public Prosecutor withdrew the prosecution of a former Chief Minister of Bihar in a bank fraud case, and the court allowed it. The withdrawal was challenged. || Issue: When can a prosecution be withdrawn? || Held: A Constitution Bench held that the Public Prosecutor may withdraw from prosecution for broad public purposes such as public peace or where evidence is insufficient, but the court must ensure that the withdrawal is in good faith and not for an extraneous purpose. (The withdrawal was upheld by majority.) || Significance: Limits on discretion to withdraw prosecutions.
 
 ## 6.8 Limiting, confining and structuring discretion
 - **Confining**: setting limits by statute or rules (fixing criteria and standards).
@@ -439,7 +439,7 @@ TIP: Divide discretion questions into two stages: control at the stage of grant 
 
 ## 6.9 Recent judgments (2025–26)
 
-CASE: State of Maharashtra v Reliance Industries Ltd (2026) :: The power to grant an exemption includes the power to withdraw it in the public interest. A beneficiary has no vested right, and promissory estoppel does not bar a withdrawal made for good reason.
+CASE: State of Maharashtra v Reliance Industries Ltd (2026) :: Facts: The State withdrew an exemption it had granted, and the beneficiary relied on promissory estoppel. || Issue: Can the State withdraw an exemption? || Held: Yes. The power to grant an exemption includes the power to withdraw it in the public interest; a beneficiary has no vested right, and promissory estoppel does not bar a withdrawal made for good reason. || Significance: Limits promissory estoppel against the State.
 
 * Power to grant exemption includes power to withdraw it (Reliance, 2026).
 * Discretion is necessary but must be confined, structured and checked (Davis).
@@ -483,9 +483,9 @@ SEC: Art. 299(1) :: All contracts made in the exercise of the executive power of
 ## 7.6 Government privilege in legal proceedings
 - Under the Bharatiya Sakshya Adhiniyam, 2023 (corresponding to ss.123 and 124 of the Evidence Act), no one may give evidence derived from unpublished official records relating to affairs of State without permission of the head of department, and a public officer cannot be compelled to disclose communications made in official confidence when public interest would suffer.
 
-CASE: State of Uttar Pradesh v Raj Narain (1975) :: The Blue Book on the Prime Minister's security arrangements was claimed privileged. The Court held that the court, not the government, decides finally whether a document relates to affairs of State and whether public interest requires non-disclosure; it may inspect the document. The people have a right to know about public acts.
+CASE: State of Uttar Pradesh v Raj Narain (1975) :: Facts: In his election petition against Indira Gandhi, Raj Narain sought production of the "Blue Book" containing rules on the Prime Minister's security arrangements. The government claimed privilege. || Issue: Who decides whether a document is privileged? || Held: The court, not the government, decides finally whether a document relates to affairs of State and whether public interest requires non-disclosure; it may inspect the document. The people have a right to know about public acts. || Significance: Limits State privilege over documents.
 
-CASE: S.P. Gupta v Union of India (1981) :: Correspondence between the Law Minister, the Chief Justice of India and Chief Justices on judges' transfers was ordered to be disclosed; disclosure is the rule and secrecy the exception, justified only where strictly required by public interest.
+CASE: S.P. Gupta v Union of India (1981) :: Facts: In the Judges' Transfer case, petitioners sought disclosure of correspondence between the Law Minister, the Chief Justice of India and Chief Justices about judges' transfers and appointments. The government claimed privilege. || Issue: Could the correspondence be kept secret? || Held: No. It was ordered to be disclosed; disclosure is the rule and secrecy the exception, justified only where strictly required by public interest. || Significance: The right to know and open government.
 
 ## 7.7 Right to information and open government
 - The right to know is part of Art. 19(1)(a) (Raj Narain; S.P. Gupta).
@@ -526,9 +526,9 @@ MCQ: Promissory estoppel against the government was applied in || Kasturilal | *
 - Art. 19(6) permits laws creating State monopolies in any trade or business, to the exclusion of citizens, completely or partially.
 - A monopoly does not license arbitrariness: the State and its corporations must act fairly and non-arbitrarily in their dealings (Art. 14).
 
-CASE: Ramana Dayaram Shetty v International Airport Authority of India (1979) :: The Authority invited tenders for a restaurant from "registered second-class hoteliers" but accepted a tender from a party without that qualification. The Court held that the State and its instrumentalities cannot act arbitrarily in granting largesse; they must follow standards they set, and the action was invalid under Art. 14.
+CASE: Ramana Dayaram Shetty v International Airport Authority of India (1979) :: Facts: The Airport Authority invited tenders for a restaurant from "registered second-class hoteliers" but accepted a tender from a party without that qualification. || Issue: Must public corporations follow the conditions they set when distributing largesse? || Held: Yes. The State and its instrumentalities cannot act arbitrarily in granting largesse; they must follow the standards they set, and the action was invalid under Article 14. (Relief was refused on the facts because of the petitioner's delay.) || Significance: The foundation of review of government contracts.
 
-CASE: Kasturi Lal Lakshmi Reddy v State of Jammu and Kashmir (1980) :: State action in awarding contracts or distributing resources must be informed by reason, be in public interest and not be arbitrary.
+CASE: Kasturi Lal Lakshmi Reddy v State of Jammu and Kashmir (1980) :: Facts: The Jammu and Kashmir government allotted a large quantity of resin to a private firm without public auction, on condition that it set up a factory in the State. A competitor challenged the allotment. || Issue: Must State contracts and distribution of resources always be by auction? || Held: No, but State action in awarding contracts or distributing resources must be informed by reason, be in the public interest and not be arbitrary. The allotment was upheld. || Significance: The standard test for government contracts.
 
 ## 8.2 Liability of public and private corporations and departmental undertakings
 | Form | Examples | Legal position |
@@ -582,7 +582,7 @@ MCQ: State monopoly in trade is permitted by || Art. 14 | *Art. 19(6) | Art. 39 
 - The **Commissions of Inquiry Act, 1952**: the appropriate government may appoint a commission to inquire into a definite matter of public importance (s.3), with powers of a civil court to summon witnesses and documents (s.4).
 - A commission's report is recommendatory, not binding; it is not a judgment.
 
-CASE: Ram Krishna Dalmia v Justice S.R. Tendolkar (1958) :: The appointment of a commission to inquire into the affairs of Dalmia companies was upheld; a commission's function is fact-finding and recommendation, so it does not offend Art. 14 merely because it relates to particular persons, provided there is a definite matter of public importance.
+CASE: Ram Krishna Dalmia v Justice S.R. Tendolkar (1958) :: Facts: The Central Government set up a commission of inquiry under the Commissions of Inquiry Act, 1952 into the affairs of the Dalmia group companies. || Issue: Is such a commission, aimed at particular persons, valid? || Held: Yes. A commission's function is fact-finding and recommendation, so it does not offend Article 14 merely because it relates to particular persons, provided there is a definite matter of public importance. || Significance: Commissions of inquiry as informal methods of investigation.
 
 ## 9.4 Ombudsman and Parliamentary Commissioner
 - The **Ombudsman** originated in Sweden (1809): an independent officer appointed by the legislature to investigate citizens' complaints of maladministration, with powers of inquiry and recommendation.
@@ -609,7 +609,7 @@ TIP: Compare the Lokpal with the Scandinavian ombudsman in a table (independence
 
 ## 9.8 Recent judgments (2025–26)
 
-CASE: Mumbai Port Authority v National Commission for Scheduled Castes (2026) :: The NCSC's role under Art. 338 is recommendatory; it cannot adjudicate service disputes or issue binding directions.
+CASE: Mumbai Port Authority v National Commission for Scheduled Castes (2026) :: Facts: The National Commission for Scheduled Castes issued directions in a service dispute to a public employer, which challenged them. || Issue: Can the NCSC issue binding directions? || Held: No. The NCSC's role under Article 338 is recommendatory; it cannot adjudicate service disputes or issue binding directions. || Significance: Limits the powers of constitutional commissions.
 
 * NCSC is recommendatory, not adjudicatory (2026).
 * Social action groups, media and public participation provide informal checks.

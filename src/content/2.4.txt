@@ -36,7 +36,7 @@
 - **Power structures**: Marxists see law as a tool of the ruling class; feminist jurisprudence shows how law has reflected patriarchy; Dr B.R. Ambedkar saw the Constitution as an instrument to break caste hierarchy.
 - **Just society**: theories of justice (Aristotle's distributive and corrective justice, utilitarianism, Rawls's justice as fairness, the Indian idea of dharma, Amartya Sen's *nyaya* and *niti*) guide law-making and judging.
 
-CASE: Indira Nehru Gandhi v Raj Narain (1975) :: An amendment placing a Prime Minister's election beyond judicial scrutiny was struck down; the case shows how jurisprudential concepts (rule of law, democracy, basic structure) restrain political power.
+CASE: Indira Nehru Gandhi v Raj Narain (1975) :: Facts: After the Allahabad High Court set aside Indira Gandhi's election for corrupt practices, Parliament passed the 39th Amendment placing a Prime Minister's election beyond judicial scrutiny. || Issue: Can Parliament put a particular election beyond the reach of law and courts? || Held: No. The amendment was struck down for violating the basic structure (free and fair elections, rule of law, judicial review). || Significance: Shows how jurisprudential concepts such as the rule of law and democracy restrain political power.
 
 * Jurisprudence studies the nature, sources, concepts and purposes of law.
 * It underlies reasoning in every branch of law and in constitutional adjudication.
@@ -219,9 +219,9 @@ Obligation derives from a source beyond human will: divine law, natural law (Aqu
 - **The State**: bound by Fundamental Rights and directed by Directive Principles (Art. 37: fundamental in governance).
 - **Locus standi**: who can enforce obligations; relaxed by PIL (S.P. Gupta, 1981).
 
-CASE: Randhir Singh v Union of India (1982) :: Drivers of the Delhi Police were paid less than drivers in other government departments doing the same work. The Court held that "equal pay for equal work", though a Directive Principle (Art. 39(d)), is a constitutional goal enforceable through Arts. 14 and 16. The State is obligated by Directive Principles when read with Fundamental Rights.
+CASE: Randhir Singh v Union of India (1982) :: Facts: Drivers of the Delhi Police were paid less than drivers in other government departments doing the same work. A driver petitioned the Court. || Issue: Can "equal pay for equal work", a Directive Principle, be enforced? || Held: Yes. Though a Directive Principle (Article 39(d)), equal pay for equal work is a constitutional goal enforceable through Articles 14 and 16, and the drivers were given the higher scale. || Significance: The State is obligated by Directive Principles when read with fundamental rights.
 
-CASE: I.C. Golak Nath v State of Punjab (1967) :: The majority held that Parliament itself is obligated by Fundamental Rights even when amending the Constitution, as an amendment is "law" under Art. 13. Though overruled on this point in Kesavananda, it raised the question whether the sovereign legislature can be bound.
+CASE: I.C. Golak Nath v State of Punjab (1967) :: Facts: The Golak Nath family challenged the 17th Amendment, which protected a land ceiling law that took away their land. || Issue: Is the sovereign Parliament bound by fundamental rights even when amending the Constitution? || Held: The majority held that Parliament is bound by fundamental rights even when amending, as an amendment is "law" under Article 13. || Significance: Overruled on this point in Kesavananda, but it raised the question whether the sovereign legislature can be bound.
 
 TIP: When asked "why is law obligatory?", compare at least four theories (sanction, social acceptance, consent, justice) and end with an Indian synthesis: constitutional supremacy grounded in popular sovereignty and justice, enforced by courts.
 
@@ -269,7 +269,7 @@ MCQ: The "general will" theory is associated with || Hobbes | Locke | *Rousseau 
 | **Goodhart** (material facts test) | The ratio is found by taking account of the facts treated by the judge as material, and his decision based on them; a later court must reach the same conclusion unless there is an additional or different material fact |
 | **Simpson** | Criticised Goodhart's test for ignoring the reasons judges give; a case may have more than one ratio; the ratio is the rule of law expressly or impliedly treated by the judge as necessary to reach the conclusion |
 
-CASE: Jacobs v London County Council (1950) :: The plaintiff tripped on a stone forecourt. The House of Lords decided against her on one ground; another ground was also discussed. Lord Simonds held that where a case is decided on two grounds, both are ratios and binding; a court cannot disregard one as obiter merely because the decision could rest on the other. Simpson used this to show that a case can have more than one ratio.
+CASE: Jacobs v London County Council (1950) :: Facts: A woman tripped on a stone in a forecourt next to a highway, owned by the council. The House of Lords decided against her. More than one ground for the decision was discussed. || Issue: Where a case is decided on two grounds, are both binding? || Held: Lord Simonds held that both are ratios and binding; a court cannot disregard one as obiter merely because the decision could rest on the other. || Significance: Simpson used this to show that a case can have more than one ratio.
 
 ### Llewellyn's factors
 Karl Llewellyn (The Common Law Tradition, 1960) listed "steadying factors" that make appellate judging predictable: law-conditioned officials, legal doctrine, known techniques, responsibility for justice, the tradition of one right answer, opinions of the court, a known bench, group decision, and judicial security and honesty. He also catalogued the many techniques by which courts expand or narrow precedents.
@@ -283,9 +283,9 @@ TIP: Apply the methods to a familiar case: Donoghue v Stevenson's ratio by Goodh
 
 ## 6.3 Recent judgments (2025–26)
 
-CASE: Rohan Vijay Nahar v State of Maharashtra (2025) :: Judicial discipline under Art. 141 requires High Courts and lower courts to follow binding Supreme Court precedent, not to depart from it.
+CASE: Rohan Vijay Nahar v State of Maharashtra (2025) :: Facts: A High Court departed from a binding Supreme Court precedent. || Issue: Can lower courts depart from Supreme Court precedent? || Held: No. Judicial discipline under Article 141 requires High Courts and lower courts to follow binding Supreme Court precedent. || Significance: Restates the hierarchy of precedent.
 
-CASE: Pooja Ramesh Singh v J&K Bank (2026) :: The Supreme Court set aside tribunal orders that relied on non-existent, AI-generated precedents, warning that judges and lawyers must verify every authority they cite.
+CASE: Pooja Ramesh Singh v J&K Bank (2026) :: Facts: Tribunal orders relied on judgments that turned out not to exist, apparently generated by an AI tool. || Issue: What is the effect of relying on non-existent precedents? || Held: The Supreme Court set aside the orders, warning that judges and lawyers must verify every authority they cite. || Significance: An important warning about AI in legal research.
 
 * Binding precedent and judicial discipline (Rohan Vijay Nahar, 2025); AI-fabricated precedents rejected (2026).
 * Authority comes from legislation, precedent and custom; Art. 141 makes Supreme Court law binding.
@@ -329,7 +329,7 @@ MCQ: Law declared by the Supreme Court binds all courts under || Art. 136 | *Art
 - In India, the doctrine of arbitrariness under Art. 14 (Royappa, 1974; Shayara Bano, 2017) embodies a requirement of rationality in legislation.
 
 ## 7.4 The basic structure doctrine
-CASE: Kesavananda Bharati v State of Kerala (1973) :: Parliament may amend any part of the Constitution but cannot alter its basic structure. Any amendment destroying the basic structure is not a valid law. This is a uniquely Indian answer: the limit comes from the Constitution's own identity, neither from external morality nor from an unlimited sovereign.
+CASE: Kesavananda Bharati v State of Kerala (1973) :: Facts: The head of a Kerala mutt challenged land reform laws and the amendments passed to protect them. Thirteen judges considered whether Parliament's amending power had limits. || Issue: Is the legislature's power to change the Constitution unlimited? || Held: Parliament may amend any part of the Constitution but cannot alter its basic structure; an amendment destroying the basic structure is not a valid law. || Significance: A uniquely Indian answer to the limits of sovereignty: the limit comes from the Constitution's own identity, neither from external morality nor from an unlimited sovereign.
 
 ## 7.5 Reasonableness
 | Case | Principle |
@@ -345,9 +345,9 @@ TIP: In "limits on legislative authority", present the four views as columns (po
 
 ## 7.6 Recent judgments (2025–26)
 
-CASE: Madras Bar Association v Union of India (2025) :: The legislature cannot simply re-enact provisions that the Court has struck down without removing the basis of the judgment; such a law is an impermissible legislative override.
+CASE: Madras Bar Association v Union of India (2025) :: Facts: Parliament re-enacted provisions on tribunals that the Court had struck down earlier, without removing the defects identified. || Issue: Can the legislature simply override a judgment by re-enacting the same law? || Held: No. The legislature cannot re-enact provisions struck down without removing the basis of the judgment; such a law is an impermissible legislative override. || Significance: Illustrates limits on legislative authority.
 
-CASE: Ashwini Kumar Upadhyay v Union of India (2026) :: Creating new offences is a legislative function. The Court declined to frame a hate-speech offence by judicial direction.
+CASE: Ashwini Kumar Upadhyay v Union of India (2026) :: Facts: A petitioner asked the Supreme Court to direct the creation of a specific offence of hate speech. || Issue: Can the Court create a new offence? || Held: No. Creating new offences is a legislative function, and the Court declined to frame a hate-speech offence by judicial direction. || Significance: Separation of powers in criminal law.
 
 * No legislative override of judgments (MBA, 2025); courts do not create offences (2026).
 * Positivists (Austin, Kelsen) see no limits on the sovereign; but repromulgation of ordinances is a fraud on the Constitution (D.C. Wadhwa; Krishna Kumar Singh).
