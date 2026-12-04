@@ -34,9 +34,9 @@ The Committee on Fair Wages (1948) described three levels:
 
 The **need-based minimum wage** was set by the 15th Indian Labour Conference (1957). It assumes a family of three consumption units, 2,700 calories per unit, 72 yards of cloth per family per year, rent for minimum housing, and 20% extra for fuel, lighting and other items.
 
-CASE: Express Newspapers (Private) Ltd v Union of India (1958) :: The Supreme Court explained the three concepts of minimum, fair and living wage. It held that the capacity of an industry to pay is relevant to fair wages but not to the minimum wage, which every employer must pay.
+CASE: Express Newspapers (Private) Ltd v Union of India (1958) :: Facts: The Working Journalists Act, 1955 set up a wage board, which fixed wages for working journalists. Newspaper owners challenged the Act and the board's decision as unreasonable and beyond their capacity to pay. || Issue: What are minimum, fair and living wages, and is capacity to pay relevant? || Held: The Court explained the three concepts of minimum, fair and living wage. The capacity of an industry to pay is relevant to fair wages but not to the minimum wage, which every employer must pay. The board's decision was set aside for not considering capacity to pay. || Significance: The classic analysis of wage concepts.
 
-CASE: Workmen v Reptakos Brett and Co Ltd (1992) :: The Court added a sixth component to the 1957 norms. A further 25% of the minimum wage covers children's education, medical needs, recreation, festivals, old-age provision and marriage.
+CASE: Workmen v Reptakos Brett and Co Ltd (1992) :: Facts: In a wage revision dispute between a company and its workmen, the question arose of how the minimum wage should be fixed. || Issue: What components make up the minimum wage? || Held: The Court added a sixth component to the 1957 Indian Labour Conference norms: a further 25% of the minimum wage covering children's education, medical needs, recreation, festivals, old-age provision and marriage. || Significance: The norms now reflected in the Code on Wages.
 
 ## 1.3 Components of wages
 - Basic wage, dearness allowance (DA), house rent allowance, other allowances, and overtime.
@@ -100,9 +100,9 @@ NOTE: Current law. The OSH Code, 2020 now governs health, safety and welfare in 
 - **Employees' State Insurance**: social insurance for sickness, maternity, disablement and death, funded by contributions (Unit 6).
 
 ## 2.3 Hazardous and inherently dangerous industries
-CASE: M.C. Mehta v Union of India (Oleum Gas Leak) (1987) :: An enterprise engaged in a hazardous or inherently dangerous activity is under an absolute and non-delegable duty to ensure no harm results. It is absolutely liable for any harm, with none of the exceptions allowed under Rylands v Fletcher. Compensation must be related to the magnitude and capacity of the enterprise.
+CASE: M.C. Mehta v Union of India (Oleum Gas Leak) (1987) :: Facts: Oleum gas leaked from a unit of Shriram Foods and Fertilisers in Delhi in December 1985, affecting workers and residents. || Issue: What is the liability of an enterprise carrying on a hazardous activity? || Held: Such an enterprise is under an absolute and non-delegable duty to ensure no harm results. It is absolutely liable for any harm, with none of the exceptions allowed under Rylands v Fletcher, and compensation must be related to the magnitude and capacity of the enterprise. || Significance: The rule of absolute liability, central to industrial safety.
 
-CASE: Consumer Education and Research Centre v Union of India (1995) :: Asbestos industry workers were held to have a fundamental right to health and medical care under Art. 21, read with Arts. 39(e), 41 and 43. The Court directed periodic medical check-ups, maintenance of health records for 40 years and compensation for occupational disease.
+CASE: Consumer Education and Research Centre v Union of India (1995) :: Facts: A consumer research group petitioned the Court about the health hazards faced by workers in asbestos industries, many of whom developed asbestosis. || Issue: Do workers have a fundamental right to health? || Held: Yes. Asbestos industry workers have a fundamental right to health and medical care under Article 21, read with Articles 39(e), 41 and 43. The Court directed periodic medical check-ups, maintenance of health records for 40 years and compensation for occupational disease. || Significance: Right to health at work.
 
 - Environmental protection laws apply alongside these: the Environment (Protection) Act 1986, the Public Liability Insurance Act 1991 and the National Green Tribunal Act 2010.
 
@@ -145,14 +145,14 @@ NOTE: Current law. The OSH Code (Chapter XI) now covers inter-State migrant work
 ### Equal remuneration
 - Equal pay for equal work is a constitutional goal (Arts. 14, 16, 39(d)).
 
-CASE: Randhir Singh v Union of India (1982) :: Equal pay for equal work was held to be a constitutional goal capable of enforcement through Arts. 14 and 16, read with Art. 39(d). Drivers in the Delhi Police doing the same work as other drivers were entitled to the same pay.
+CASE: Randhir Singh v Union of India (1982) :: Facts: Drivers in the Delhi Police were paid less than drivers in other government departments doing the same work. || Issue: Is "equal pay for equal work" enforceable? || Held: Yes. It is a constitutional goal capable of enforcement through Articles 14 and 16, read with Article 39(d), and the drivers were entitled to the same pay. || Significance: The foundation of equal pay jurisprudence.
 
-CASE: Mackinnon Mackenzie and Co Ltd v Audrey D'Costa (1987) :: Lady stenographers paid less than male stenographers doing the same work were held entitled to equal remuneration under the Equal Remuneration Act, 1976. A settlement could not override the statute, and paying less to an all-women category was itself discrimination.
+CASE: Mackinnon Mackenzie and Co Ltd v Audrey D'Costa (1987) :: Facts: Women stenographers in a company were paid less than male stenographers doing the same work. The company relied on a settlement with the union and argued the categories were different. || Issue: Were the women entitled to equal remuneration? || Held: Yes. They were entitled to equal remuneration under the Equal Remuneration Act, 1976. A settlement could not override the statute, and paying less to an all-women category was itself discrimination. || Significance: Equal pay between men and women.
 
 ### Maternity benefit
 - Maternity Benefit Act, 1961: 26 weeks of paid leave (since the 2017 amendment) for the first two children, 12 weeks for the third child onwards, 12 weeks for adopting and commissioning mothers, a crèche where there are 50 or more employees, work from home by agreement, and protection against dismissal during leave.
 
-CASE: B. Shah v Presiding Officer, Labour Court, Coimbatore (1977) :: Maternity benefit for "the period of her actual absence" was to be computed for all days, including Sundays, so that the woman received full wages for the whole period, consistent with the beneficial purpose of the Act.
+CASE: B. Shah v Presiding Officer, Labour Court, Coimbatore (1977) :: Facts: A woman worker on a plantation was paid maternity benefit for her period of absence, excluding Sundays, on the ground that she would not have been paid for Sundays anyway. || Issue: How is maternity benefit for "the period of her actual absence" calculated? || Held: It must be computed for all days, including Sundays, so that the woman receives full wages for the whole period, consistent with the beneficial purpose of the Act. || Significance: Beneficial construction of maternity law.
 
 - **Protective provisions** in factories, plantations and mines covered restrictions on night work, on lifting weights and on dangerous operations.
 
@@ -161,7 +161,7 @@ NOTE: Current law. The Code on Wages (s.3) prohibits discrimination on the groun
 ## 3.7 Employment of young persons
 - The Child Labour (Prohibition and Regulation) Act, 1986, amended in 2016, prohibits employing children below 14 in any occupation. The exceptions are helping the family in a family enterprise outside school hours, and child artists. Adolescents aged 14 to 18 may not be employed in hazardous occupations and processes. Art. 24 prohibits child labour in factories, mines and hazardous employment; Art. 21A guarantees education.
 
-CASE: M.C. Mehta v State of Tamil Nadu (Child Labour) (1996) :: Concerning children in the Sivakasi match and fireworks industry, the Court directed that offending employers pay ₹20,000 per child into a Child Labour Rehabilitation-cum-Welfare Fund. The State was to provide employment to an adult family member or contribute ₹5,000, and the children were to be given education.
+CASE: M.C. Mehta v State of Tamil Nadu (Child Labour) (1996) :: Facts: Large numbers of children were employed in the hazardous match and fireworks industry at Sivakasi, Tamil Nadu. A public interest petition sought action. || Issue: What should be done for children in hazardous employment? || Held: Offending employers were to pay ₹20,000 per child into a Child Labour Rehabilitation-cum-Welfare Fund; the State was to provide employment to an adult family member or contribute ₹5,000; and the children were to be educated. || Significance: The leading case on child labour.
 
 * Welfare comes from employers, agreements and statute.
 * Inter-State migrant workers are now covered by the OSH Code; there were Supreme Court directions during COVID.
@@ -191,7 +191,7 @@ Tribal workers face land alienation, forced migration, debt bondage and exploita
 - Beedi rolling is largely home-based and done by women, through contractors ("gharkhata" system), which makes the employer-employee relationship hard to prove.
 - The Beedi and Cigar Workers (Conditions of Employment) Act, 1966 regulated industrial premises, contract labour and home-based work, and deemed contractors' workers to be employees of the principal employer.
 
-CASE: Mangalore Ganesh Beedi Works v Union of India (1974) :: The Supreme Court upheld the Beedi and Cigar Workers Act, 1966, including provisions treating the principal employer as liable for home workers, as reasonable restrictions in the interest of the general public.
+CASE: Mangalore Ganesh Beedi Works v Union of India (1974) :: Facts: Beedi manufacturers challenged the Beedi and Cigar Workers Act, 1966, which regulated working conditions and made the principal employer liable for home workers engaged through contractors. || Issue: Was the Act a reasonable restriction on trade? || Held: Yes. The Act, including the provisions treating the principal employer as liable for home workers, was upheld as reasonable restrictions in the interest of the general public. || Significance: Protects home-based workers.
 
 NOTE: Current law. The Beedi and Cigar Workers Act is now subsumed in the OSH Code. The beedi welfare cess was subsumed into GST in 2017.
 
@@ -203,11 +203,11 @@ NOTE: Current law. The Beedi and Cigar Workers Act is now subsumed in the OSH Co
 ## 4.4 Bonded labour
 - Art. 23 prohibits begar and forced labour. The Bonded Labour System (Abolition) Act, 1976 extinguishes bonded debts, frees bonded labourers, and requires Vigilance Committees and rehabilitation.
 
-CASE: People's Union for Democratic Rights v Union of India (Asiad workers) (1982) :: Paying less than the minimum wage is "forced labour" under Art. 23, because economic compulsion forces the worker to accept it. Art. 23 is enforceable against private persons as well.
+CASE: People's Union for Democratic Rights v Union of India (Asiad workers) (1982) :: Facts: Workers employed through contractors on construction projects for the 1982 Asian Games in Delhi were paid less than the minimum wage. || Issue: Is paying less than the minimum wage forced labour? || Held: Yes. Paying less than the minimum wage is "forced labour" under Article 23, because economic compulsion forces the worker to accept it. Article 23 is enforceable against private persons as well. || Significance: Widened Article 23.
 
-CASE: Bandhua Mukti Morcha v Union of India (1984) :: In a PIL on bonded labourers in stone quarries near Delhi, the Court held that the State must identify, release and rehabilitate bonded labourers. It appointed commissioners and gave directions on rehabilitation, minimum wages and welfare.
+CASE: Bandhua Mukti Morcha v Union of India (1984) :: Facts: An organisation wrote to the Court about bonded labourers held in stone quarries near Delhi in inhuman conditions. || Issue: What must the State do for bonded labourers? || Held: The State must identify, release and rehabilitate bonded labourers. The Court appointed commissioners and gave directions on rehabilitation, minimum wages and welfare. || Significance: The leading case on bonded labour.
 
-CASE: Neerja Chaudhary v State of Madhya Pradesh (1984) :: Release of bonded labourers without rehabilitation was held to violate Art. 21. The State must rehabilitate freed bonded labourers so they do not slip back into bondage.
+CASE: Neerja Chaudhary v State of Madhya Pradesh (1984) :: Facts: A journalist brought to the Court's notice that bonded labourers who had been freed were left without rehabilitation and were drifting back into bondage. || Issue: Is release without rehabilitation enough? || Held: No. Release of bonded labourers without rehabilitation violates Article 21; the State must rehabilitate freed bonded labourers so they do not slip back into bondage. || Significance: Rehabilitation is part of the right.
 
 - The Central Sector Scheme for Rehabilitation of Bonded Labourers (2016, revised 2021) provides cash assistance to released labourers.
 
@@ -244,11 +244,11 @@ MCQ: The Beedi and Cigar Workers Act, 1966 was upheld in || Express Newspapers |
 - Advisory Boards and a Central Advisory Board coordinate.
 - Claims (s.20): an authority hears claims for less than minimum wages and may award compensation up to ten times the shortfall.
 
-CASE: Bijay Cotton Mills Ltd v State of Ajmer (1955) :: The Minimum Wages Act was upheld as a reasonable restriction on the freedom of trade under Art. 19(6). Employers who cannot pay a minimum wage have no right to carry on business, because the Act is meant to prevent exploitation.
+CASE: Bijay Cotton Mills Ltd v State of Ajmer (1955) :: Facts: A textile mill challenged the Minimum Wages Act, 1948 as an unreasonable restriction on its freedom of trade, arguing that it could not afford the wages fixed. || Issue: Is the Minimum Wages Act valid? || Held: Yes. The Act was upheld as a reasonable restriction under Article 19(6). Employers who cannot pay a minimum wage have no right to carry on business, because the Act is meant to prevent exploitation. || Significance: Minimum wages are non-negotiable.
 
-CASE: U. Unichoyi v State of Kerala (1962) :: A minimum wage notification was upheld. The Court held that the minimum wage is the lowest wage to be paid regardless of the employer's capacity, and that the Act's procedure for fixation was not arbitrary.
+CASE: U. Unichoyi v State of Kerala (1962) :: Facts: Cashew factory owners in Kerala challenged a notification fixing minimum wages in their industry. || Issue: Was the notification valid, and does the employer's capacity matter? || Held: The notification was upheld. The minimum wage is the lowest wage to be paid regardless of the employer's capacity, and the Act's procedure for fixation was not arbitrary. || Significance: Follows Bijay Cotton Mills.
 
-CASE: Sanjit Roy v State of Rajasthan (1983) :: Workers on famine relief works could not be paid less than the minimum wage. An exemption law permitting this violated Art. 23.
+CASE: Sanjit Roy v State of Rajasthan (1983) :: Facts: Workers on famine relief works in Rajasthan were paid less than the minimum wage, under a State law exempting such works from labour laws. || Issue: Can famine relief workers be paid below the minimum wage? || Held: No. The exemption law violated Article 23, and they could not be paid less than the minimum wage. || Significance: No exception for relief works.
 
 ## 5.2 Payment of Wages Act, 1936
 - Responsibility for payment (s.3), wage periods not exceeding one month (s.4), and time of payment (s.5): by the 7th or 10th day of the following month, depending on the size of the establishment; on termination, within two working days.
@@ -263,15 +263,15 @@ CASE: Sanjit Roy v State of Rajasthan (1983) :: Workers on famine relief works c
 - **Exemptions** (s.32): LIC, the Reserve Bank, departmental undertakings, hospitals, educational and non-profit institutions, among others.
 - **2007 amendment**: raised the eligibility ceiling to ₹10,000 and the calculation ceiling to ₹3,500. The 2015 amendment raised these to ₹21,000 and ₹7,000 respectively.
 
-CASE: Jalan Trading Co (P) Ltd v Mill Mazdoor Sabha (1967) :: The Supreme Court upheld most of the Payment of Bonus Act, including the minimum bonus, but struck down s.33 (application to pending disputes in certain cases) and parts of ss.34 and 37 as discriminatory or as excessive delegation.
+CASE: Jalan Trading Co (P) Ltd v Mill Mazdoor Sabha (1967) :: Facts: Employers challenged the Payment of Bonus Act, 1965, including its minimum bonus and its application to pending disputes. || Issue: Was the Act valid? || Held: Most of the Act was upheld, including the minimum bonus, but s.33 (application to pending disputes in certain cases) and parts of ss.34 and 37 were struck down as discriminatory or as excessive delegation. || Significance: The constitutional basis of statutory bonus.
 
-CASE: Muir Mills Co Ltd v Suti Mills Mazdoor Union (1955) :: Bonus was held to be neither a gift nor deferred wages. It is a claim to share in profits to bridge the gap between actual wages and a living wage, where the industry has made sufficient profits.
+CASE: Muir Mills Co Ltd v Suti Mills Mazdoor Union (1955) :: Facts: Workers of a textile mill claimed a bonus for a year in which the mill had made little profit. || Issue: What is the nature of bonus? || Held: Bonus is neither a gift nor deferred wages. It is a claim to share in profits to bridge the gap between actual wages and a living wage, where the industry has made sufficient profits. On the facts no bonus was due. || Significance: The pre-statutory theory of bonus.
 
 NOTE: Current law. The Code on Wages, 2019 replaces all three Acts. It covers all employees, with no scheduled-employment limit. It sets a national floor wage (s.9), fixation and revision of minimum wages at intervals normally not exceeding five years (s.8), timely payment (s.17), deductions capped at 50% (s.18), bonus at 8.33% to 20% with eligibility as notified (ss.26 to 30), and gender equality in wages (s.3). Claims go to authorities under s.45, and inspector-cum-facilitators replace inspectors.
 
 ## 5.4 Recent judgments (2025–26)
 
-CASE: State of West Bengal v Confederation of State Government Employees (2026) :: Dearness allowance is an enforceable legal right of employees once the rules provide for it.
+CASE: State of West Bengal v Confederation of State Government Employees (2026) :: Facts: State government employees claimed arrears of dearness allowance under the applicable rules. || Issue: Is dearness allowance an enforceable right? || Held: Yes. Dearness allowance is an enforceable legal right of employees once the rules provide for it. || Significance: DA is not a matter of grace.
 
 * DA is an enforceable right (2026).
 * Minimum Wages Act: committee and notification methods; valid regardless of capacity (Bijay Cotton Mills; Unichoyi; Sanjit Roy).
@@ -308,20 +308,20 @@ ILO Convention 102 (1952) lists nine branches: medical care, sickness, unemploym
 - **Doctrine of notional extension**: the course of employment extends beyond the actual work to a reasonable period and area before and after work, such as entering and leaving the premises or using the employer's transport.
 - **Added peril**: if the worker adds a risk not reasonably incidental to the employment, the injury does not arise out of the employment.
 
-CASE: Saurashtra Salt Manufacturing Co v Bai Valu Raja (1958) :: Workers crossing a creek by public ferry to reach the salt works drowned when the boat capsized. The Court held this was not in the course of employment: the ferry was a public route open to all, and the notional extension did not cover the journey on a public road or ferry.
+CASE: Saurashtra Salt Manufacturing Co v Bai Valu Raja (1958) :: Facts: Workers crossing a creek by public ferry to reach the salt works drowned when the boat capsized. Their families claimed compensation. || Issue: Did the accident arise in the course of employment? || Held: No. The ferry was a public route open to all, and the notional extension of the workplace did not cover the journey on a public road or ferry. || Significance: The limits of the notional extension doctrine.
 
-CASE: General Manager, B.E.S.T. Undertaking v Agnes (1964) :: A bus driver was killed while travelling in a BEST bus to go home after duty. Since drivers were permitted to travel free and the bus was the employer's vehicle, the notional extension covered the journey and the death arose out of and in the course of employment.
+CASE: General Manager, B.E.S.T. Undertaking v Agnes (1964) :: Facts: A bus driver employed by the BEST undertaking was killed in an accident while travelling home after duty in a BEST bus, which drivers were allowed to use free. || Issue: Did the death arise out of and in the course of employment? || Held: Yes. Since drivers were permitted to travel free and the bus was the employer's vehicle, the notional extension covered the journey. || Significance: Contrast Saurashtra Salt.
 
-CASE: Mackinnon Mackenzie and Co (P) Ltd v Ibrahim Mahommed Issak (1969) :: A seaman disappeared from a ship at sea and was presumed drowned. Compensation was refused because the claimants had not shown that the accident arose out of employment. There must be a causal connection, which may be proved by reasonable inference, not by conjecture.
+CASE: Mackinnon Mackenzie and Co (P) Ltd v Ibrahim Mahommed Issak (1969) :: Facts: A seaman disappeared from a ship at sea and was presumed drowned. His family claimed compensation. || Issue: Must a causal connection with employment be proved? || Held: Yes. Compensation was refused because the claimants had not shown that the accident arose out of employment; the connection may be proved by reasonable inference, not by conjecture. || Significance: Burden of proof in compensation claims.
 
-CASE: Regional Director, ESI Corporation v Francis De Costa (1993) :: An employee injured on a public road about a kilometre from the factory while going to work was held not to have suffered an employment injury, because the injury occurred before he reached the premises. (Note that the Code on Social Security now deems accidents while commuting between residence and workplace to arise out of and in the course of employment, subject to conditions.)
+CASE: Regional Director, ESI Corporation v Francis De Costa (1993) :: Facts: An employee was injured in an accident on a public road about a kilometre from the factory while on his way to work. || Issue: Was this an "employment injury"? || Held: No. The injury occurred before he reached the premises, so it was not an employment injury. || Significance: The Code on Social Security now deems accidents while commuting between residence and workplace to arise out of and in the course of employment, subject to conditions.
 
 ### 6.2.3 Total and partial disablement
 - **Permanent total disablement**: incapacity for all work the worker was capable of at the time of the accident; Part I of Schedule I lists injuries deemed to cause it.
 - **Permanent partial disablement**: reduces earning capacity in every employment; Part II of Schedule I gives percentages of loss.
 - **Temporary disablement**: total or partial; half-monthly payments.
 
-CASE: Pratap Narain Singh Deo v Srinivas Sabata (1976) :: A carpenter whose left arm was amputated above the elbow was held to have suffered permanent total disablement, because he could no longer do the work of a carpenter that he was capable of at the time of the accident. The employer's failure to pay promptly also attracted a penalty and interest under s.4A.
+CASE: Pratap Narain Singh Deo v Srinivas Sabata (1976) :: Facts: A carpenter's left arm was amputated above the elbow after an accident at work. The employer paid late and disputed the extent of disablement. || Issue: Was this permanent total disablement? || Held: Yes. He could no longer do the work of a carpenter that he was capable of at the time of the accident. The employer's failure to pay promptly also attracted a penalty and interest under s.4A. || Significance: Disablement is judged by the work the worker can do.
 
 ### 6.2.4 Quantum and distribution
 - **Death**: 50% of monthly wages × the relevant age factor (Schedule IV), subject to the statutory minimum, plus funeral expenses.
@@ -345,17 +345,17 @@ CASE: Pratap Narain Singh Deo v Srinivas Sabata (1976) :: A carpenter whose left
 ### ESI Court and appeal
 - The ESI Court (s.74) decides disputes about coverage, contributions, benefits and recovery. An appeal lies to the High Court on a **substantial question of law** (s.82).
 
-CASE: Royal Talkies, Hyderabad v Employees' State Insurance Corporation (1978) :: Workers employed by contractors in a cinema canteen and cycle stand were held to be "employees" of the cinema under the ESI Act. The work was incidental or preliminary to, or connected with, the principal employer's work, and the definition of employee is wide.
+CASE: Royal Talkies, Hyderabad v Employees' State Insurance Corporation (1978) :: Facts: A cinema hall engaged contractors to run its canteen and cycle stand. The ESI Corporation treated the contractors' workers as employees of the cinema. || Issue: Were they "employees" of the cinema under the ESI Act? || Held: Yes. The work was incidental or preliminary to, or connected with, the principal employer's work, and the definition of employee is wide. || Significance: Wide coverage of the ESI Act.
 
 NOTE: Current law. The Code on Social Security, 2020 now contains employees' compensation (Chapter VII) and ESI (Chapter IV). ESI can be extended to establishments with fewer than ten employees voluntarily and to hazardous occupations compulsorily. Accidents while commuting between home and workplace are deemed to arise out of and in the course of employment (s.74, subject to conditions).
 
 ## 6.4 Recent judgments (2025–26)
 
-CASE: Hamsaanandini Nanduri v Union of India (2026) :: Limiting maternity benefit for adoptive mothers to children below three months (s.60(4), Code on Social Security) violates Arts. 14 and 21. The Court also urged the Union to provide paternity leave.
+CASE: Hamsaanandini Nanduri v Union of India (2026) :: Facts: The Code on Social Security limited maternity benefit for adoptive mothers to those adopting children below three months. An adoptive mother challenged it. || Issue: Was the age limit valid? || Held: No. Limiting the benefit to children below three months (s.60(4)) violates Articles 14 and 21. The Court also urged the Union to provide paternity leave. || Significance: Extends maternity benefit to adoptive mothers.
 
-CASE: Kamal Dev Prasad v Mahesh Forge (2025) :: Compensation under the Employees' Compensation Act may depart from the Schedule to reflect functional disability.
+CASE: Kamal Dev Prasad v Mahesh Forge (2025) :: Facts: A worker's compensation was fixed strictly according to the Schedule's percentage for his injury, though his actual earning capacity was more seriously affected. || Issue: Must compensation follow the Schedule rigidly? || Held: No. Compensation under the Employees' Compensation Act may depart from the Schedule to reflect functional disability. || Significance: Beneficial construction.
 
-CASE: Daivshala v Oriental Insurance Co (2025) :: Accidents while commuting to work can be employment injuries under the Employees' Compensation Act.
+CASE: Daivshala v Oriental Insurance Co (2025) :: Facts: A worker died in an accident while commuting to work. || Issue: Can such an accident be an employment injury? || Held: Yes. Accidents while commuting to work can be employment injuries under the Employees' Compensation Act. || Significance: Aligns compensation law with the ESI Act.
 
 * Adoptive maternity age limit struck down (Hamsaanandini, 2026); commuting accidents covered (2025).
 * Social security covers social insurance and social assistance (ILO Convention 102).
@@ -387,12 +387,12 @@ MCQ: A carpenter who lost his arm was held to suffer permanent total disablement
   - **EDLI Scheme 1976**: deposit-linked insurance.
 - Damages for delay (s.14B), interest (s.7Q), and inquiry into amounts due (s.7A).
 
-CASE: Regional Provident Fund Commissioner (II), West Bengal v Vivekananda Vidyamandir (2019) :: Allowances paid uniformly to all employees, not linked to any incentive for extra work, were held to be part of "basic wages" for computing PF contributions. Splitting wages into allowances to reduce PF liability was not allowed.
+CASE: Regional Provident Fund Commissioner (II), West Bengal v Vivekananda Vidyamandir (2019) :: Facts: Several establishments split their employees' pay into a small "basic wage" and various allowances, paying provident fund contributions only on the basic wage. || Issue: Are uniformly paid allowances part of "basic wages"? || Held: Yes. Allowances paid uniformly to all employees, not linked to any incentive for extra work, are part of basic wages for PF contributions. Splitting wages into allowances to reduce PF liability is not allowed. || Significance: Major impact on PF compliance.
 
 ### 7.1.1 Changing rules on EPF and pension
 - In 2014 the wage ceiling was raised to ₹15,000 and pension was capped on that ceiling, with a window for existing members to opt for higher pension.
 
-CASE: Employees' Provident Fund Organisation v Sunil Kumar B (2022) :: A three-judge bench upheld the 2014 amendment to the Employees' Pension Scheme. It struck down the requirement that members contribute 1.16% of salary above ₹15,000, and gave eligible members who had not exercised the option a further window to opt for pension on actual salary.
+CASE: Employees' Provident Fund Organisation v Sunil Kumar B (2022) :: Facts: A 2014 amendment to the Employees' Pension Scheme capped pensionable salary and required members opting for pension on higher salary to contribute extra. Several High Courts struck it down. || Issue: Was the amendment valid? || Held: A three-judge bench upheld the amendment, but struck down the requirement that members contribute 1.16% of salary above ₹15,000, and gave eligible members a further window to opt for pension on actual salary. || Significance: The "higher pension" case.
 
 - Recent changes include higher pension implementation, auto-settlement of claims, UAN-based portability and partial withdrawal relaxations.
 
@@ -402,15 +402,15 @@ CASE: Employees' Provident Fund Organisation v Sunil Kumar B (2022) :: A three-j
 - **Determination** (s.4(2)): 15 days' wages for every completed year of service (or part over six months), with a month counted as 26 days. Seasonal establishments pay 7 days per season. The ceiling is ₹20 lakh (raised in 2018).
 - **Forfeiture** (s.4(6)): to the extent of damage, for wilful omission or negligence causing loss to the employer's property; wholly or partly for riotous or disorderly conduct, violence, or an offence involving moral turpitude in the course of employment.
 
-CASE: Union Bank of India v C.G. Ajay Babu (2018) :: Forfeiture of gratuity on the ground of an "offence involving moral turpitude" requires that the conduct constitute an offence under law. Dismissal for misconduct alone does not justify forfeiture; it is not for the employer to decide whether an offence was committed.
+CASE: Union Bank of India v C.G. Ajay Babu (2018) :: Facts: A bank employee was dismissed for misconduct, and the bank forfeited his gratuity on the ground of moral turpitude, though no criminal case had been established. || Issue: When can gratuity be forfeited for moral turpitude? || Held: Only if the conduct constitutes an offence under law. Dismissal for misconduct alone does not justify forfeiture; it is not for the employer to decide whether an offence was committed. || Significance: Protects gratuity against arbitrary forfeiture.
 
-CASE: Ahmedabad Private Primary Teachers' Association v Administrative Officer (2004) :: Teachers were held not to be "employees" under the Act as it then stood. Parliament then amended the definition in 2009 with retrospective effect from 3 April 1997 to include teachers, and the amendment was later upheld by the Supreme Court (*Independent Schools' Federation of India v Union of India*, 2022).
+CASE: Ahmedabad Private Primary Teachers' Association v Administrative Officer (2004) :: Facts: Teachers in private schools claimed gratuity under the Payment of Gratuity Act. || Issue: Were teachers "employees" under the Act? || Held: No, under the definition as it then stood. || Significance: Parliament amended the definition in 2009 with retrospective effect from 3 April 1997 to include teachers, and the amendment was later upheld (Independent Schools' Federation of India v Union of India, 2022).
 
 NOTE: Current law. The Code on Social Security, 2020 now contains EPF (Chapter III) and gratuity (Chapter V). Gratuity is payable to **fixed-term employees** on a pro rata basis after one year of service, and to working journalists after three years. The definition of "wages" follows the 50% rule of the Code on Wages, which may raise PF and gratuity liability where allowances were inflated.
 
 ## 7.3 Recent judgments (2025–26)
 
-CASE: N. Manoharan v Union of India (2026) :: The Payment of Gratuity Act does not apply to holders of civil posts governed by the CCS (Pension) Rules.
+CASE: N. Manoharan v Union of India (2026) :: Facts: A government servant governed by the CCS (Pension) Rules claimed gratuity under the Payment of Gratuity Act. || Issue: Does the Act apply to him? || Held: No. The Act does not apply to holders of civil posts governed by the CCS (Pension) Rules. || Significance: Separate gratuity regimes.
 
 * Gratuity Act does not cover civil posts under CCS (Pension) Rules (2026).
 * EPF: 12% plus 12%; EPS 1995 (8.33% of the employer share); EDLI; uniform allowances count as basic wages (Vivekananda Vidyamandir).
@@ -441,12 +441,12 @@ Contract workers face lower wages for the same work, no job security, denial of 
 - **Welfare** (ss.16 to 19): canteens, rest rooms, drinking water, latrines and first aid. If the contractor fails to provide these or to pay wages, the **principal employer is liable** (ss.20 and 21).
 - **Abolition** (s.10): the appropriate government may prohibit contract labour in any process, operation or work, after consulting the Advisory Board and considering whether the work is incidental to or necessary for the industry, perennial, ordinarily done by regular workers, and sufficient to employ a considerable number of whole-time workers.
 
-CASE: Standard Vacuum Refining Co of India Ltd v Workmen (1960) :: Before the Act, the Supreme Court upheld an industrial tribunal's direction to abolish contract labour for cleaning and maintenance in a refinery, because the work was perennial, necessary and ordinarily done by regular workmen elsewhere. These criteria were later incorporated into s.10.
+CASE: Standard Vacuum Refining Co of India Ltd v Workmen (1960) :: Facts: A refinery used contract labour for cleaning and maintenance work. The union sought abolition of the contract system. || Issue: Could an industrial tribunal direct abolition of contract labour? || Held: Yes. Before the Contract Labour Act, the Supreme Court upheld the tribunal's direction, because the work was perennial, necessary and ordinarily done by regular workmen elsewhere. || Significance: These criteria were later incorporated into s.10 of the Contract Labour Act.
 
 ### The abolition and absorption controversy
-CASE: Air India Statutory Corporation v United Labour Union (1997) :: A three-judge bench held that once contract labour is abolished under s.10, the contract workers automatically become employees of the principal employer and are entitled to absorption, reading the Act with Arts. 38, 39 and 43.
+CASE: Air India Statutory Corporation v United Labour Union (1997) :: Facts: After contract labour was prohibited in certain work at Air India, the contract workers sought absorption as regular employees. || Issue: Are they automatically absorbed? || Held: A three-judge bench held that once contract labour is abolished under s.10, the contract workers automatically become employees of the principal employer and are entitled to absorption, reading the Act with Articles 38, 39 and 43. || Significance: Overruled prospectively in SAIL (2001).
 
-CASE: Steel Authority of India Ltd v National Union Waterfront Workers (2001) :: A Constitution Bench overruled Air India prospectively. Neither s.10 nor any other provision provides for automatic absorption on abolition. Where the contract is found to be sham or camouflage, the workers are in fact employees of the principal employer, which an industrial adjudicator can determine. On abolition, the principal employer should give preference to the former contract workers in regular employment.
+CASE: Steel Authority of India Ltd v National Union Waterfront Workers (2001) :: Facts: Contract workers at SAIL units claimed absorption after contract labour was prohibited, relying on Air India. || Issue: Does abolition of contract labour lead to automatic absorption? || Held: No. A Constitution Bench overruled Air India prospectively. Where the contract is found to be sham or camouflage, the workers are in fact employees of the principal employer, which an industrial adjudicator can determine. On abolition, the principal employer should give preference to the former contract workers in regular employment. || Significance: The current law on contract labour.
 
 ## 8.3 Proposed amendments and their impact
 NOTE: Current law. The OSH Code (Chapter XI) now regulates contract labour. A single licence is issued for a contractor operating in several States, and the threshold is 50 contract workers. Contract labour is prohibited in **core activities** (s.57), except where the work is normally done through contractors, is not full-time, or arises from a sudden increase in work. The principal employer remains liable for wages and welfare. Critics say the higher threshold and the exceptions dilute protection; supporters say it brings clarity and ease of compliance.
@@ -487,7 +487,7 @@ NOTE: Current law. The Code on Social Security, 2020 (Chapter IX) subsumes the 2
 
 ## 9.4 Recent judgments (2025–26)
 
-CASE: R. Iyyappan v Union of India (2026) :: Long-serving daily-wage workers of ISRO were directed to be regularised; indefinite temporary engagement for permanent work is unfair.
+CASE: R. Iyyappan v Union of India (2026) :: Facts: Daily-wage workers had worked for ISRO for many years in work of a permanent nature, without being regularised. || Issue: Were they entitled to regularisation? || Held: Yes. They were directed to be regularised; indefinite temporary engagement for permanent work is unfair. || Significance: Limits long-term casual engagement.
 
 * Long-serving daily wagers regularised (R. Iyyappan, 2026).
 * The unorganised sector is defined by NCEUS; identification and unionisation are difficult; SEWA offers a model.

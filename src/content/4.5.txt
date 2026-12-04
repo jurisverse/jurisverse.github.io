@@ -29,23 +29,23 @@
 - Amendments to protect land reform: 1st (1951: Arts. 31A, 31B, Ninth Schedule), 4th (1955: adequacy of compensation not justiciable), 17th (1964), 25th (1971: "amount" instead of "compensation"; Art. 31C).
 - **44th Amendment (1978)**: deleted Art. 19(1)(f) and Art. 31, and inserted **Art. 300A**: "No person shall be deprived of his property save by authority of law." Property became a constitutional right, not a fundamental right. Arts. 30(1A) and 31A (second proviso) still require compensation in specific cases.
 
-CASE: State of Bihar v Maharajadhiraja Sir Kameshwar Singh (1952) :: The Supreme Court upheld most of the Bihar Land Reforms Act, 1950 (abolishing zamindaris), holding that abolition of zamindari was a public purpose. It struck down provisions on arrears of rent and compensation computation that amounted to confiscation without a public purpose.
+CASE: State of Bihar v Maharajadhiraja Sir Kameshwar Singh (1952) :: Facts: Zamindars, led by the Maharaja of Darbhanga, challenged the Bihar Land Reforms Act, 1950, which abolished zamindaris and vested their estates in the State. || Issue: Was the abolition of zamindari valid? || Held: The Court upheld most of the Act, holding that abolition of zamindari was a public purpose. It struck down provisions on arrears of rent and on computing compensation that amounted to confiscation without a public purpose. || Significance: The first major land reform case.
 
-CASE: Jilubhai Nanbhai Khachar v State of Gujarat (1995) :: After the 44th Amendment, the right to property under Art. 300A is not a basic feature of the Constitution. A law depriving a person of property need not provide compensation equal to market value, but should not be illusory.
+CASE: Jilubhai Nanbhai Khachar v State of Gujarat (1995) :: Facts: A Gujarat law vested mines and minerals in certain lands in the State without paying compensation to the landholders. || Issue: Is the right to property a basic feature, and must compensation be paid? || Held: After the 44th Amendment, the right to property under Article 300A is not a basic feature. A law depriving a person of property need not provide compensation equal to market value, but should not be illusory. || Significance: Later qualified by K.T. Plantation.
 
-CASE: K.T. Plantation Pvt Ltd v State of Karnataka (2011) :: A Constitution Bench held that Art. 300A requires a law that is just, fair and reasonable, and that a public purpose is a precondition for deprivation. A claim for compensation is inbuilt in Art. 300A, though the amount is a matter for the legislature and can be tested under Art. 14.
+CASE: K.T. Plantation Pvt Ltd v State of Karnataka (2011) :: Facts: Karnataka passed a law acquiring the Roerich and Devika Rani Roerich Estate near Bangalore, paying compensation far below market value. A company that had bought part of the estate challenged it. || Issue: What does Article 300A require? || Held: A Constitution Bench held that Article 300A requires a law that is just, fair and reasonable, and that a public purpose is a precondition for deprivation. A claim for compensation is inbuilt in Article 300A, though the amount is a matter for the legislature and can be tested under Article 14. The law was upheld. || Significance: The leading case on Article 300A.
 
-CASE: Kolkata Municipal Corporation v Bimal Kumar Shah (2024) :: The Court identified seven sub-rights inherent in Art. 300A: the right to notice, to be heard, to a reasoned decision, the duty to acquire only for public purpose, the right of restitution or fair compensation, the right to an efficient and expeditious process, and the right to conclusion of proceedings. Acquisition without following these steps is invalid even if compensation is provided.
+CASE: Kolkata Municipal Corporation v Bimal Kumar Shah (2024) :: Facts: The Kolkata Municipal Corporation acquired private land under a provision of its Act that laid down no procedure for acquisition. || Issue: What procedure must an acquisition follow? || Held: The Court identified seven sub-rights inherent in Article 300A: notice, hearing, a reasoned decision, acquisition only for public purpose, restitution or fair compensation, an efficient and expeditious process, and conclusion of proceedings. Acquisition without following these steps is invalid even if compensation is provided. || Significance: Procedural content of Article 300A.
 
-CASE: Vidya Devi v State of Himachal Pradesh (2020) :: The State had taken a widow's land for a road in 1967 without acquisition or compensation. The Court held that the State cannot claim adverse possession against its own citizens; the right to property is a human right and a constitutional right under Art. 300A. It directed compensation with interest.
+CASE: Vidya Devi v State of Himachal Pradesh (2020) :: Facts: In 1967 the State took a widow's land for a road without acquisition proceedings or compensation. She was unlettered and approached the courts decades later. || Issue: Can the State rely on delay or adverse possession? || Held: No. The State cannot claim adverse possession against its own citizens; the right to property is a human right and a constitutional right under Article 300A. Compensation with interest was directed. || Significance: The State must follow due process.
 
-CASE: Property Owners Association v State of Maharashtra (2024) :: A nine-judge bench (by majority) held that not every privately owned resource is a "material resource of the community" under Art. 39(b). Whether it is depends on factors such as its nature, scarcity, impact on community well-being and concentration in private hands. It rejected the wider view expressed by Justice Krishna Iyer in *State of Karnataka v Ranganatha Reddy* (1977) and followed in *Sanjeev Coke* (1983).
+CASE: Property Owners Association v State of Maharashtra (2024) :: Facts: A Maharashtra law allowed the State to acquire old cessed buildings in Mumbai, claiming to give effect to Article 39(b). Owners challenged it. || Issue: Is every private resource a "material resource of the community"? || Held: A nine-judge bench (by majority) held that not every privately owned resource qualifies. Whether it does depends on its nature, scarcity, impact on community well-being and concentration in private hands. It rejected the wider view of Justice Krishna Iyer in State of Karnataka v Ranganatha Reddy (1977), followed in Sanjeev Coke (1983). || Significance: Narrows the State's power over private property.
 
 ## 1.4 Recent judgments (2025–26)
 
-CASE: Mehnoor Fatima v Vishveshka Infrastructure (2025) :: Registration of a sale deed does not confer title where the land had vested in the State and the seller had no title.
+CASE: Mehnoor Fatima v Vishveshka Infrastructure (2025) :: Facts: Land that had vested in the State was later sold by private persons, and the buyer relied on the registered sale deed. || Issue: Does registration confer title? || Held: No. Registration of a sale deed does not confer title where the land had vested in the State and the seller had no title. || Significance: Title cannot come from a seller who had none.
 
-CASE: Pawan Garg v State (2026) :: Entries in municipal records are for tax purposes and do not confer title.
+CASE: Pawan Garg v State (2026) :: Facts: A party relied on entries in municipal records to claim title to property. || Issue: Do municipal records prove title? || Held: No. Entries in municipal records are for tax purposes and do not confer title. || Significance: Follows the rule on revenue entries.
 
 * Revenue or municipal entries and registration do not create title (2025-26).
 * Ownership: State, private and community; revenue records are not conclusive title.
@@ -79,7 +79,7 @@ MCQ: The State cannot claim adverse possession against its citizen, as held in |
 - Companies Act, 2013: unclaimed dividends go to the Investor Education and Protection Fund; property of a dissolved company vests in the government as bona vacantia.
 - Andhra Pradesh has a State law on escheats and bona vacantia that sets out procedure: notice by the Collector, inquiry, publication inviting claims, and taking possession.
 
-CASE: Pierce Leslie and Co Ltd v Miss Violet Ouchterlony Wapshare (1969) :: The Supreme Court held that the government takes property by escheat or as bona vacantia only where there is no other owner. The government is not a successor by escheat when the property is effectively disposed of by will or vests in another person, and the State cannot take property under Art. 296 while there is a rightful claimant.
+CASE: Pierce Leslie and Co Ltd v Miss Violet Ouchterlony Wapshare (1969) :: Facts: In a dispute over property left by a deceased person, the State claimed it by escheat while other parties claimed rights in it. || Issue: When does property pass to the State by escheat? || Held: The government takes property by escheat or as bona vacantia only where there is no other owner. It is not a successor by escheat when the property is effectively disposed of by will or vests in another person, and the State cannot take property under Article 296 while there is a rightful claimant. || Significance: The leading case on escheat.
 
 * Escheat (no heirs) and bona vacantia (no owner); Art. 296.
 * Section 29 HSA: escheat subject to liabilities; Companies Act provisions; State procedure.
@@ -116,7 +116,7 @@ MCQ: Property accruing by escheat, lapse or bona vacantia vests in the State und
   - in Telangana, the **Jagirs (Abolition) Regulation, 1358 Fasli** (1949) and the Atiyat Enquiries Act.
 - Constitutional protection: Art. 31A (1st Amendment) saved laws for acquisition of estates from challenge under Arts. 14 and 19; Art. 31B and the Ninth Schedule shielded listed laws.
 
-CASE: I.R. Coelho v State of Tamil Nadu (2007) :: A nine-judge bench held that laws added to the Ninth Schedule after 24 April 1973 (the date of Kesavananda) are open to challenge if they abrogate or abridge rights forming part of the basic structure. Ninth Schedule protection is not a blanket immunity.
+CASE: I.R. Coelho v State of Tamil Nadu (2007) :: Facts: A land reform law struck down by the courts was placed in the Ninth Schedule to save it, and the question of immunity of Ninth Schedule laws went to nine judges. || Issue: Are land reform laws in the Ninth Schedule immune from review? || Held: Laws added to the Ninth Schedule after 24 April 1973 are open to challenge if they abrogate or abridge rights forming part of the basic structure. Ninth Schedule protection is not a blanket immunity. || Significance: Affects all later land reform laws.
 
 ### Results
 - Intermediaries were largely abolished by the mid-1950s. However, many zamindars retained large "home farms" (khud-kasht or sir land); tenancy and ceiling reforms were less successful because of poor land records, benami transfers and weak enforcement.
@@ -153,7 +153,7 @@ MCQ: Ninth Schedule laws added after 24 April 1973 are subject to basic structur
 - **Return of unutilised land** (s.101): land unused for five years is returned to the owner or the land bank.
 - **Section 24** (lapse): an 1894 Act acquisition lapsed if the award was made five years or more before 2014, and possession had not been taken or compensation not paid.
 
-CASE: Indore Development Authority v Manoharlal (2020) :: A Constitution Bench overruled *Pune Municipal Corporation v Harakchand Misirimal Solanki* (2014). Under s.24(2), proceedings lapse only if both possession has not been taken and compensation has not been paid; "or" is to be read as "nor". Compensation is "paid" if it has been tendered, even if not deposited in court. The period of interim stay orders is excluded.
+CASE: Indore Development Authority v Manoharlal (2020) :: Facts: Under s.24(2) of the 2013 land acquisition Act, older acquisitions "lapse" if possession was not taken "or" compensation not paid. Pune Municipal Corporation (2014) had read this broadly, and many acquisitions were being declared lapsed. || Issue: When does an old acquisition lapse? || Held: A Constitution Bench overruled Pune Municipal Corporation. Proceedings lapse only if both possession has not been taken and compensation has not been paid; "or" is read as "nor". Compensation is "paid" if tendered, even if not deposited in court, and periods of interim stay are excluded. || Significance: The current law on lapse.
 
 ## 4.3 State variations
 - Several States, including Andhra Pradesh, have amended the Act in its application to them to exempt specified categories of projects (such as infrastructure, industrial corridors and housing for the poor) from SIA and the consent requirements, or have adopted direct purchase and land pooling.
@@ -162,7 +162,7 @@ CASE: Indore Development Authority v Manoharlal (2020) :: A Constitution Bench o
 
 ## 4.4 Recent judgments (2025–26)
 
-CASE: NHAI v Tarsem Singh (review, 2026) :: Solatium and interest are payable for National Highways acquisitions where claims were pending on or after 28 March 2008; amounts already paid are not to be recovered.
+CASE: NHAI v Tarsem Singh (review, 2026) :: Facts: Land acquired under the National Highways Act did not attract solatium and interest, unlike acquisitions under the general law. In 2019 the Court held them payable, and NHAI sought review. || Issue: To which acquisitions does the 2019 ruling apply? || Held: Solatium and interest are payable for National Highways acquisitions where claims were pending on or after 28 March 2008; amounts already paid are not to be recovered. || Significance: Equal compensation for highway acquisitions.
 
 * Solatium and interest for NH acquisitions (Tarsem Singh review, 2026).
 * The 1894 Act was replaced by the 2013 Act (from 1 January 2014).
@@ -219,12 +219,12 @@ MCQ: The notified date under the AP Ceiling Act, 1973 is || 1 January 1973 | *1 
 - Enacted by Parliament under Art. 252 (on resolution of States). It fixed ceilings on vacant land in urban agglomerations (500 to 2,000 square metres depending on the category of city). Excess vacant land vested in the State on payment of nominal compensation, for distribution for housing of the poor.
 - Exemptions (s.20) for hardship or public interest, which became a source of discretion and corruption.
 
-CASE: Bhim Singhji v Union of India (1981) :: A Constitution Bench upheld the validity of the Act, except s.27(1) (which restricted transfer of any urban property within the ceiling, including buildings), which was struck down as unreasonable.
+CASE: Bhim Singhji v Union of India (1981) :: Facts: Landowners challenged the Urban Land (Ceiling and Regulation) Act, 1976, which fixed a ceiling on vacant urban land and restricted transfers. || Issue: Was the Act valid? || Held: A Constitution Bench upheld the Act, except s.27(1), which restricted transfer of any urban property within the ceiling, including buildings, and was struck down as unreasonable. || Significance: The Act was later repealed (1999).
 
 ## 6.2 Repeal
 - The **Urban Land (Ceiling and Regulation) Repeal Act, 1999**: in States that adopted it (Andhra Pradesh adopted it in 2008), proceedings pending were abated, and land vested in the State but not taken into actual possession reverts to the owner.
 
-CASE: State of Uttar Pradesh v Hari Ram (2013) :: The "deemed vesting" of surplus land under s.10(3) of the 1976 Act does not mean actual possession. Unless the State had taken de facto possession (peaceful surrender or forcible dispossession after notice under s.10(5) and s.10(6)), the owner benefits from the Repeal Act and the land does not stay with the State.
+CASE: State of Uttar Pradesh v Hari Ram (2013) :: Facts: After the Urban Land Ceiling Act was repealed in 1999, the State claimed land declared surplus, arguing that it had already vested in the State. || Issue: Did "deemed vesting" mean the State had taken possession? || Held: No. "Deemed vesting" under s.10(3) does not mean actual possession. Unless the State had taken de facto possession (peaceful surrender or forcible dispossession after notice), the owner benefits from the Repeal Act. || Significance: Protects owners after repeal.
 
 ## 6.3 Agricultural land ceiling
 - Continues under State laws (Unit 5). Issues include weak implementation, large areas declared surplus but not distributed, litigation, and calls to relax ceilings to allow consolidation and corporate farming.
@@ -263,7 +263,7 @@ MCQ: Section 27(1) of the Urban Land Ceiling Act was struck down in || Hari Ram 
 - **AP Buildings (Lease, Rent and Eviction) Control Act, 1960**: fair rent fixed by the Rent Controller; eviction only on specified grounds (s.10): wilful default in paying rent, sub-letting without consent, conduct causing nuisance or damage, use for other purposes, bona fide requirement of the landlord, and demolition and reconstruction.
 - Rent Controller, Appellate Authority and revision to the High Court.
 
-CASE: Satyawati Sharma v Union of India (2008) :: The Supreme Court struck down the distinction in s.14(1)(e) of the Delhi Rent Control Act, which allowed eviction for the landlord's bona fide requirement only of residential premises. It held the classification between residential and non-residential premises for this ground arbitrary and violative of Art. 14 in present conditions, extending the ground to non-residential premises.
+CASE: Satyawati Sharma v Union of India (2008) :: Facts: Under the Delhi Rent Control Act, a landlord could evict a tenant for his own bona fide need only from residential premises, not from shops. A landlord who needed his shop challenged the distinction. || Issue: Was the distinction valid? || Held: No. The classification between residential and non-residential premises for this ground was arbitrary and violated Article 14 in present conditions, so the ground was extended to non-residential premises. || Significance: A classification valid once can become arbitrary with time.
 
 - **Model Tenancy Act, 2021** (circulated by the Centre for adoption by States): written agreements, a Rent Authority, a Rent Court and Rent Tribunal, a security deposit capped at two months' rent for residential premises, market-driven rent, and quick eviction for holding over.
 
@@ -296,7 +296,7 @@ MCQ: The residential/non-residential distinction for bona fide requirement was s
 - Special Deputy Collectors and Agent to the Government decide cases and may restore land to the transferor or his heirs, or assign it to other tribals.
 - The **AP Scheduled Areas Ryotwari Settlement Regulation, 1970** dealt with settlement of lands in the agency areas.
 
-CASE: Samatha v State of Andhra Pradesh (1997) :: The State had leased tribal lands in the Scheduled Area of Visakhapatnam to private mining companies. A three-judge bench held that "person" in the 1959 Regulation includes the government, so transfer by lease of government land in Scheduled Areas to non-tribals (including private companies) is void. Mining in such areas could be done only by the State or tribal cooperatives, and 20% of profits should go to tribal development.
+CASE: Samatha v State of Andhra Pradesh (1997) :: Facts: The Andhra Pradesh government leased tribal lands in the Scheduled Area of Visakhapatnam to private mining companies. || Issue: Can government land in Scheduled Areas be leased to non-tribals? || Held: No. A three-judge bench held that "person" in the 1959 Regulation includes the government, so transfer by lease of government land in Scheduled Areas to non-tribals (including private companies) is void. Mining there could be done only by the State or tribal cooperatives, and 20% of profits should go to tribal development. || Significance: A landmark for tribal land rights in Andhra Pradesh.
 
 - Subsequent cases have read Samatha narrowly in parts; the Supreme Court in *Orissa Mining Corporation v Ministry of Environment and Forests* (2013, Niyamgiri) required the consent of Gram Sabhas under PESA and the Forest Rights Act for mining in tribal areas.
 
@@ -305,9 +305,9 @@ CASE: Samatha v State of Andhra Pradesh (1997) :: The State had leased tribal la
 
 ## 8.4 Recent judgments (2025–26)
 
-CASE: State of Andhra Pradesh v D. Venugopal (AP HC Full Bench, 2026) :: Interpreting s.3(5) of the AP Assigned Lands (Prohibition of Transfers) Act, 1977, the majority held that a landless poor person who bought assigned land in good faith and for value before the Act acquires full title, including the right to sell. Ravi Cheemalapati J agreed that the purchase is protected, but held that the land does not lose its character as assigned land.
+CASE: State of Andhra Pradesh v D. Venugopal (AP HC Full Bench, 2026) :: Facts: Persons who had bought assigned land before the Andhra Pradesh Assigned Lands (Prohibition of Transfers) Act, 1977 came into force claimed full title to it. || Issue: What rights does such a purchaser have under s.3(5)? || Held: The majority held that a landless poor person who bought assigned land in good faith and for value before the Act acquires full title, including the right to sell. Ravi Cheemalapati J agreed that the purchase is protected, but held that the land does not lose its character as assigned land. || Significance: An important Andhra Pradesh ruling on assigned lands.
 
-CASE: M. Appa Rao v State of Andhra Pradesh (AP HC, 2026) :: The High Court criticised revenue officials for delaying relief to an elderly ex-serviceman and ordered removal of his assigned land from the prohibited properties list, noting that genuine ex-servicemen assignees may alienate after ten years.
+CASE: M. Appa Rao v State of Andhra Pradesh (AP HC, 2026) :: Facts: An elderly ex-serviceman's assigned land remained on the prohibited properties list for years, and revenue officials delayed acting on his request to remove it. || Issue: Was he entitled to relief? || Held: The High Court criticised the delay and ordered removal of his land from the prohibited properties list, noting that genuine ex-servicemen assignees may alienate after ten years. || Significance: Relief for ex-servicemen assignees.
 
 * Pre-1977 bona fide purchasers of assigned land get full title (AP HC Full Bench, 2026).
 * Fifth Schedule para 5(2), PESA 1996 and Forest Rights Act 2006.
@@ -336,7 +336,7 @@ MCQ: Under the AP HC Full Bench ruling in D. Venugopal (2026), a landless poor p
 - **Special Courts** (s.7) with powers of civil and criminal courts, and **Special Tribunals** (s.7A). The burden of proof is on the alleged land grabber (s.10).
 - Applied to urban agglomerations and municipalities, later extended.
 
-CASE: Konda Lakshmana Bapuji v Government of Andhra Pradesh (2002) :: The Supreme Court held that to be a "land grabber", the person must have occupied the land without lawful entitlement with the requisite intention (mens rea) of illegally taking possession. Mere occupation by a person who claims title bona fide is not land grabbing. The Special Court can decide title as part of determining whether land grabbing has occurred.
+CASE: Konda Lakshmana Bapuji v Government of Andhra Pradesh (2002) :: Facts: A freedom fighter who had been in possession of land in Hyderabad was proceeded against as a "land grabber" before the Special Court under the Andhra Pradesh Land Grabbing (Prohibition) Act. || Issue: Who is a "land grabber"? || Held: The person must have occupied the land without lawful entitlement with the intention (mens rea) of illegally taking possession. Mere occupation by a person who claims title bona fide is not land grabbing. The Special Court can decide title as part of determining whether land grabbing occurred. || Significance: The leading case on the AP Land Grabbing Act.
 
 ## 9.2 New law
 NOTE: Current law. The **AP Land Grabbing (Prohibition) Bill, 2024** was introduced in the Assembly on 14 November 2024 and passed later that month, to repeal and replace the 1982 Act. It was modelled on the Gujarat Land Grabbing (Prohibition) Act, 2020. It extends to the whole State (rural areas included), provides special courts with civil court powers, much higher punishment (the Bill proposed imprisonment up to 14 years and a fine up to the market value of the land), and aims at disposal within six months. Check the notified Act's final section numbers before citing them in an exam. Telangana repealed the 1982 Act in 2016.
@@ -363,7 +363,7 @@ MCQ: Mens rea was held necessary for being a "land grabber" in || Samatha | *Kon
 - **Section 2**: no State Government or authority shall, without the prior approval of the Central Government, (i) de-reserve a reserved forest, (ii) use forest land for non-forest purposes, (iii) assign forest land by lease to a private person or corporation, or (iv) clear naturally grown trees for reafforestation.
 - **Compensatory afforestation** is required (the CAMPA Act, 2016 manages the fund) together with payment of the net present value.
 
-CASE: T.N. Godavarman Thirumulpad v Union of India (1996) :: In a continuing mandamus, the Supreme Court held that "forest" in the 1980 Act must be understood in its dictionary sense, covering all statutorily recognised forests and any area recorded as forest in government records, irrespective of ownership. Non-forest activities in such areas need central approval.
+CASE: T.N. Godavarman Thirumulpad v Union of India (1996) :: Facts: A petition against illegal felling of timber in the Nilgiris became a continuing proceeding on forests across India. || Issue: What is "forest" under the Forest (Conservation) Act, 1980? || Held: "Forest" must be understood in its dictionary sense, covering all statutorily recognised forests and any area recorded as forest in government records, irrespective of ownership. Non-forest activities in such areas need central approval. || Significance: The basis of forest law today.
 
 ## 10.3 The 2023 amendment
 - The **Forest (Conservation) Amendment Act, 2023** renamed the Act the **Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980**. It applies to land notified as forest under the Indian Forest Act or other law, or recorded as forest in government records on or after 25 October 1980. It exempts land within 100 km of international borders for strategic linear projects, security infrastructure, roadside amenities and some others, and allows zoos, safaris and eco-tourism in forests.
@@ -375,9 +375,9 @@ CASE: T.N. Godavarman Thirumulpad v Union of India (1996) :: In a continuing man
 
 ## 10.5 Recent judgments (2025–26)
 
-CASE: T.N. Godavarman Thirumulpad v Union of India (2025) :: Land shown as forest in government records is forest land.
+CASE: T.N. Godavarman Thirumulpad v Union of India (2025) :: Facts: In the continuing forest case, land recorded as forest was claimed as non-forest. || Issue: Is such land forest land? || Held: Yes. Land shown as forest in government records is forest land. || Significance: Reaffirms the 1996 definition.
 
-CASE: State of Karnataka v Gandhi Jeevan Collective Farming Society (2026) :: Forest land given for farming must be restored; it cannot be used for agriculture.
+CASE: State of Karnataka v Gandhi Jeevan Collective Farming Society (2026) :: Facts: Forest land had been given to a society and was being used for agriculture. || Issue: Can forest land be used for farming this way? || Held: No. Forest land given for farming must be restored; it cannot be used for agriculture. || Significance: Strict enforcement of forest law.
 
 * Recorded forest land is forest; no agricultural use (2025-26).
 * The Indian Forest Act 1927 (reserved, protected, village forests); the AP Forest Act 1967.

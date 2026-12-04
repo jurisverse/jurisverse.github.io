@@ -22,15 +22,15 @@
 - **Incidents**: community of interest and unity of possession; no coparcener can claim a definite share until partition; the interest fluctuates with births and deaths; devolution was by survivorship (now modified by s.6 HSA); the right to demand partition; the right to restrain unauthorised acts.
 - Since the **Hindu Succession (Amendment) Act, 2005**, a daughter is a coparcener by birth in her own right, with the same rights and liabilities as a son (s.6).
 
-CASE: Vineeta Sharma v Rakesh Sharma (2020) :: A three-judge bench held that a daughter is a coparcener by birth, and her rights under the amended s.6 do not depend on her father being alive on 9 September 2005. It overruled Prakash v Phulavati (2016) and Danamma v Amar (2018) on this point. A partition is recognised only if it is registered or decreed before 20 December 2004, or proved by public documents.
+CASE: Vineeta Sharma v Rakesh Sharma (2020) :: Facts: A daughter claimed a share as coparcener in her father's family property under the 2005 amendment to s.6 of the Hindu Succession Act. Her father had died before 9 September 2005, and earlier rulings (Prakash v Phulavati) had denied rights in such cases. || Issue: Must the father be alive on 9 September 2005 for the daughter to be a coparcener? || Held: No. A three-judge bench held that a daughter is a coparcener by birth, and her rights do not depend on her father being alive on that date. Prakash v Phulavati (2016) and Danamma v Amar (2018) were overruled on this point. A partition is recognised only if registered or decreed before 20 December 2004, or proved by public documents. || Significance: Equal coparcenary rights for daughters.
 
 ## 1.2 Separate and coparcenary property
 - **Coparcenary (ancestral) property**: property inherited by a Hindu from his father, father's father or father's father's father; property acquired with the aid of joint family funds; property thrown into the common stock (blending); and property obtained on partition (vis-à-vis the sons).
 - **Separate property**: self-acquisitions, gifts from strangers, property inherited from collaterals or from females, the share on partition (for a sole surviving coparcener), and gains of learning.
 
-CASE: Commissioner of Wealth Tax v Chander Sen (1986) :: Property inherited by a son from his father under s.8 of the Hindu Succession Act is his separate property and not HUF property in his hands vis-à-vis his own sons, because s.8 makes the son take as a Class I heir in his individual capacity.
+CASE: Commissioner of Wealth Tax v Chander Sen (1986) :: Facts: A son inherited his father's property under s.8 of the Hindu Succession Act. For wealth tax, the question was whether it was HUF property in his hands, shared with his own sons. || Issue: Is property inherited under s.8 joint family property in the son's hands? || Held: No. Property inherited by a son from his father under s.8 is his separate property and not HUF property vis-à-vis his own sons, because s.8 makes the son take as a Class I heir in his individual capacity. || Significance: The leading case on the effect of s.8.
 
-CASE: Arshnoor Singh v Harpal Kaur (2019) :: Property inherited from a paternal ancestor before 1956 (when the HSA came into force) is ancestral property in which the descendants acquire an interest by birth. Inheritance after 1956 under s.8 is separate property.
+CASE: Arshnoor Singh v Harpal Kaur (2019) :: Facts: A grandson challenged a sale of property by his father, claiming that it was ancestral property inherited before 1956, in which he had an interest by birth. || Issue: When is inherited property ancestral? || Held: Property inherited from a paternal ancestor before 1956 (when the Hindu Succession Act came into force) is ancestral property in which descendants acquire an interest by birth. Inheritance after 1956 under s.8 is separate property. The sale was set aside. || Significance: The 1956 dividing line.
 
 ## 1.3 Dayabhaga coparcenary
 - A son acquires no right by birth; the father is the absolute owner of ancestral property during his lifetime. A coparcenary arises only on the father's death, among the heirs (sons, and in some cases widow or daughter).
@@ -53,17 +53,17 @@ CASE: Arshnoor Singh v Harpal Kaur (2019) :: Property inherited from a paternal 
 ## 1.5 Alienation of property
 - Joint family property may be alienated by the Karta for: (1) **legal necessity**, (2) **benefit of the estate**, or (3) **indispensable duties** (shraddha, marriage).
 
-CASE: Hunoomanpersaud Panday v Mussumat Babooee Munraj Koonweree (1856) :: The Privy Council held that a manager's power to charge an estate is limited to cases of need or benefit to the estate. A lender is not required to see to the application of the money, but must show that he made a bona fide inquiry and was reasonably satisfied that the necessity existed.
+CASE: Hunoomanpersaud Panday v Mussumat Babooee Munraj Koonweree (1856) :: Facts: A mother, managing a family estate for her minor son, mortgaged it for a loan. The lender later sought to enforce the mortgage against the estate. || Issue: When can a manager bind the estate, and what must a lender show? || Held: The Privy Council held that a manager's power to charge the estate is limited to cases of need or benefit to the estate. A lender is not required to see to the application of the money, but must show that he made a bona fide inquiry and was reasonably satisfied that the necessity existed. || Significance: The foundation of the Karta's power of alienation.
 
 - A coparcener's undivided interest: sale is permitted in Madras, Bombay and Madhya Pradesh, but not in Bengal-influenced or North Indian schools; gift of an undivided interest is void without the consent of the others. A coparcener can dispose of his interest by will (s.30 HSA).
 
-CASE: Sunil Kumar v Ram Prakash (2003) :: A coparcener cannot sue for an injunction to restrain the Karta from alienating joint family property, because the Karta has the power to alienate for legal necessity. The remedy is to challenge the alienation after it is made.
+CASE: Sunil Kumar v Ram Prakash (2003) :: Facts: A coparcener sued to restrain the Karta of his joint family from selling joint family property. || Issue: Can a coparcener obtain an injunction against the Karta's alienation? || Held: No. The Karta has power to alienate for legal necessity, so a coparcener cannot sue for an injunction. The remedy is to challenge the alienation after it is made. || Significance: Protects the Karta's managerial power.
 
 ## 1.6 Debts: pious obligation and antecedent debt
 - **Pious obligation**: under Mitakshara, a son was under a pious duty to pay his father's debts (not tainted by illegality or immorality, avyavaharika) out of his share of joint property.
 - **Antecedent debt**: the father may sell or mortgage joint property, including his sons' interest, to discharge an antecedent debt, that is, a debt prior in time and independent of the transaction.
 
-CASE: Brij Narain v Mangla Prasad (1923) :: The Privy Council laid down five propositions. The Karta cannot alienate except for necessity. If the father is the manager, he can alienate for the payment of antecedent debt. "Antecedent debt" means antecedent in fact as well as time, truly independent of and not part of the transaction impeached. A mortgage by the father to secure an antecedent debt is valid. If the father is not the manager, the mortgage binds his own interest only.
+CASE: Brij Narain v Mangla Prasad (1923) :: Facts: A Hindu father mortgaged joint family property, and his sons challenged the mortgage as not binding on them. || Issue: When are sons bound by the father's alienation for debt? || Held: The Privy Council laid down five propositions: the Karta cannot alienate except for necessity; if the father is the manager, he can alienate for payment of an antecedent debt; "antecedent debt" means antecedent in fact as well as time, truly independent of and not part of the transaction impeached; a mortgage by the father to secure an antecedent debt is valid; if the father is not the manager, the mortgage binds his own interest only. || Significance: The doctrine of pious obligation and antecedent debt.
 
 - **2005 amendment** (s.6(4)): the doctrine of pious obligation is abolished for debts contracted after 9 September 2005; earlier debts are still recoverable.
 
@@ -72,11 +72,11 @@ CASE: Brij Narain v Mangla Prasad (1923) :: The Privy Council laid down five pro
 - Who may demand partition: every adult coparcener (including daughters after 2005). A minor may sue through a next friend if it is for his benefit.
 - Shares on partition: father and each son equally; the wife and mother were given shares under the old law in some schools; under s.6(3) HSA, a daughter gets the same share as a son.
 
-CASE: Raghavamma v Chenchamma (1964) :: Severance of status takes place by an unequivocal declaration by a coparcener of his intention to separate, communicated to the other members. Division by metes and bounds is not necessary for severance of status.
+CASE: Raghavamma v Chenchamma (1964) :: Facts: A coparcener declared his intention to separate from the joint family, and the question was whether the family had divided in status, though no division of property had taken place. || Issue: How does severance of status take place? || Held: Severance of status takes place by an unequivocal declaration by a coparcener of his intention to separate, communicated to the other members. Division by metes and bounds is not necessary. || Significance: Partition by declaration.
 
 - **Reunion**: after partition, members may reunite by agreement. Only the persons who were parties to the partition can reunite (a father with his sons, brothers, or a paternal uncle and nephew). It requires a clear intention to reunite in estate and interest.
 
-CASE: Bhagwan Dayal v Mst Reoti Devi (1962) :: Reunion must be proved by clear evidence of an agreement, express or implied, to reunite in estate and interest; mere living together or joint enjoyment is not enough.
+CASE: Bhagwan Dayal v Mst Reoti Devi (1962) :: Facts: After a partition, family members were said to have reunited, because they lived together and enjoyed property jointly. || Issue: How is reunion proved? || Held: Reunion must be proved by clear evidence of an agreement, express or implied, to reunite in estate and interest; mere living together or joint enjoyment is not enough. || Significance: The strict test for reunion.
 
 * A coparcenary of four generations holds property by birth; daughters are coparceners since 2005 (Vineeta Sharma).
 * Property inherited under s.8 is separate (Chander Sen); pre-1956 inheritance is ancestral (Arshnoor Singh).
@@ -143,19 +143,19 @@ MCQ: Under the Hindu Gains of Learning Act, gains of learning acquired with fami
 - Before 2005, a male's coparcenary interest passed by survivorship, but if he left a female Class I heir, it passed by succession, determined by a **notional partition** just before death.
 - After 2005, on a coparcener's death, his interest passes by testamentary or intestate succession, not survivorship. A daughter takes the same share as a son, and the notional partition rule applies.
 
-CASE: Gurupad Khandappa Magdum v Hirabai Khandappa Magdum (1978) :: In computing the share of a widow under the proviso to old s.6, the notional partition must be treated as real. The widow gets her share on the notional partition plus her share as a Class I heir in the deceased's notional share.
+CASE: Gurupad Khandappa Magdum v Hirabai Khandappa Magdum (1978) :: Facts: A coparcener died after 1956, leaving his widow, who claimed her share in the family property under the proviso to the old s.6 of the Hindu Succession Act. || Issue: How is her share computed? || Held: The notional partition must be treated as real. The widow gets her share on the notional partition plus her share as a Class I heir in the deceased's notional share. || Significance: The leading case on the notional partition.
 
-CASE: Uttam v Saubhag Singh (2016) :: Where a coparcener's interest devolved under the proviso to old s.6 (read with s.8) because he left a female Class I heir, the property ceased to be joint family property in the hands of the heirs, who take as tenants-in-common.
+CASE: Uttam v Saubhag Singh (2016) :: Facts: A grandson sued for partition, claiming that property devolved on his father and uncles after his grandfather's death remained joint family property. || Issue: Does property that devolved under the proviso to old s.6 and s.8 remain joint family property? || Held: No. Where a coparcener's interest devolved under the proviso (because he left a female Class I heir), the property ceased to be joint family property in the hands of the heirs, who take as tenants-in-common. || Significance: Follows Chander Sen.
 
 ## 3.4 Succession to a female dying intestate (ss.14 to 16)
 - **Section 14(1)**: property possessed by a female Hindu, however acquired, is held by her as **full owner**, not as a limited owner. Section 14(2) excludes property acquired under a gift, will, instrument, decree or award that prescribes a restricted estate.
 
-CASE: V. Tulasamma v Sesha Reddy (1977) :: Property given to a widow in lieu of her pre-existing right to maintenance is covered by s.14(1) and becomes her absolute property, even if the instrument gives her a limited estate. Section 14(2) applies only where the instrument creates a new right, not where it recognises a pre-existing one.
+CASE: V. Tulasamma v Sesha Reddy (1977) :: Facts: A widow was given property under a compromise in lieu of her claim to maintenance, with only a life interest. Her husband's relatives later claimed the property after she sold it. || Issue: Did she hold the property absolutely under s.14(1) or only a limited estate under s.14(2)? || Held: Property given in lieu of a pre-existing right to maintenance is covered by s.14(1) and becomes her absolute property, even if the instrument gives a limited estate. Section 14(2) applies only where the instrument creates a new right. || Significance: The leading case on women's property under s.14.
 
 - **Section 15(1) order**: (a) sons, daughters (and children of predeceased ones) and husband; (b) heirs of the husband; (c) mother and father; (d) heirs of the father; (e) heirs of the mother.
 - **Section 15(2) exceptions**: property inherited from her father or mother goes, if she has no son or daughter, to the heirs of her father. Property inherited from her husband or father-in-law goes, if she has no son or daughter, to the heirs of her husband.
 
-CASE: Omprakash v Radhacharan (2009) :: A widow who had been thrown out of her matrimonial home after her husband's death acquired self-earned property and died intestate without issue. Under s.15(1)(b), her property went to her husband's heirs, not to her mother's family. The Court applied the statute despite sympathy, noting it was for Parliament to amend.
+CASE: Omprakash v Radhacharan (2009) :: Facts: A widow, thrown out of her matrimonial home after her husband's death, built up her own property and died intestate without children. Both her mother's family and her husband's family claimed it. || Issue: Who inherits her self-acquired property? || Held: Under s.15(1)(b), her property went to her husband's heirs, not to her mother's family. The Court applied the statute despite sympathy, noting it was for Parliament to amend. || Significance: Highlights the need to reform s.15.
 
 ## 3.5 Disqualifications
 - **Murderer** (s.25): a person who commits murder or abets it is disqualified from inheriting from the victim.
@@ -172,9 +172,9 @@ CASE: Omprakash v Radhacharan (2009) :: A widow who had been thrown out of her m
 
 ## 3.8 Recent judgments (2025–26)
 
-CASE: Mahinder v Puran Singh (2026) :: The preferential right of co-heirs to acquire a share under s.22 of the Hindu Succession Act applies to inherited agricultural land too.
+CASE: Mahinder v Puran Singh (2026) :: Facts: A co-heir sought to exercise the preferential right under s.22 of the Hindu Succession Act to buy another heir's share in inherited agricultural land. || Issue: Does s.22 apply to agricultural land? || Held: Yes. The preferential right applies to inherited agricultural land too. || Significance: Keeps family land within the family.
 
-CASE: Darubai v Kamalabai (2026) :: Property inherited by a son under s.8 of the Hindu Succession Act is his individual property, not coparcenary property, in the hands of his own heirs.
+CASE: Darubai v Kamalabai (2026) :: Facts: Heirs of a son who had inherited property under s.8 claimed it as coparcenary property. || Issue: What is the character of such property? || Held: Property inherited by a son under s.8 is his individual property, not coparcenary property, in the hands of his own heirs. || Significance: Follows Chander Sen.
 
 * s.22 HSA applies to agricultural land (Mahinder, 2026); s.8 inheritance is individual property.
 * Class I heirs take simultaneously; then Class II, agnates, cognates (ss.8 to 13).
@@ -225,9 +225,9 @@ MCQ: Pension was held to be property and not a bounty in || Umesh Kumar Nagpal |
 ## 5.1 Present position
 - Separate property regime: each spouse owns what is in his or her name. On divorce, the wife gets maintenance and permanent alimony (s.25 HMA; s.37 Special Marriage Act), Stridhana (s.27 HMA), and rights to reside in the shared household under the Protection of Women from Domestic Violence Act, 2005 (s.17).
 
-CASE: Satish Chander Ahuja v Sneha Ahuja (2020) :: A three-judge bench overruled S.R. Batra v Taruna Batra (2007) and held that a "shared household" under s.2(s) of the Domestic Violence Act includes a household where the woman lived in a domestic relationship, even if it belongs to the in-laws and the husband has no right in it. The wife's right of residence is not dependent on ownership.
+CASE: Satish Chander Ahuja v Sneha Ahuja (2020) :: Facts: A father-in-law sought to evict his daughter-in-law from his house, in which she had lived with her husband. Under S.R. Batra (2007), she would have had no right of residence. || Issue: Is the in-laws' house a "shared household"? || Held: Yes. A three-judge bench overruled S.R. Batra and held that a "shared household" includes a household where the woman lived in a domestic relationship, even if it belongs to the in-laws and the husband has no right in it. Her right of residence does not depend on ownership. || Significance: Strengthens women's residence rights.
 
-CASE: Rajnesh v Neha (2020) :: The Supreme Court laid down guidelines for maintenance: mandatory affidavits of disclosure of assets and liabilities, criteria for quantum, overlapping jurisdictions, and the date from which maintenance is payable (date of application).
+CASE: Rajnesh v Neha (2020) :: Facts: A wife's maintenance claim had been pending for years, and claims under several laws overlapped. || Issue: How should maintenance cases be handled? || Held: The Supreme Court laid down guidelines: mandatory affidavits of disclosure of assets and liabilities, criteria for quantum, rules on overlapping jurisdictions, and maintenance payable from the date of application. || Significance: The governing guidelines on maintenance.
 
 - **Goa** follows a community of property regime under the Portuguese Civil Code (continued in the Goa Civil Code): property acquired by either spouse after marriage is held jointly and divided equally on divorce.
 
@@ -355,7 +355,7 @@ MCQ: A Muslim can bequeath, without the heirs' consent, up to || one-half | *one
 - **No lineal descendants**: the father takes; if no father, the mother, brothers and sisters equally; and so on.
 - Sons and daughters take equally.
 
-CASE: Mary Roy v State of Kerala (1986) :: The Travancore Christian Succession Act, 1916, which gave a daughter only a quarter of a son's share or ₹5,000, whichever was less, was held to have been superseded by the Indian Succession Act, 1925 when Part B States laws were replaced in 1951. Christian daughters in the former Travancore area were therefore entitled to equal shares.
+CASE: Mary Roy v State of Kerala (1986) :: Facts: Mary Roy, a Syrian Christian woman from the former Travancore area, challenged the Travancore Christian Succession Act, 1916, which gave a daughter only a quarter of a son's share or ₹5,000, whichever was less. || Issue: Was the Travancore Act still in force? || Held: No. It had been superseded by the Indian Succession Act, 1925 when Part B States laws were replaced in 1951, so Christian daughters in the former Travancore area were entitled to equal shares. || Significance: A landmark for Christian women's inheritance.
 
 ### Parsis (ss.50 to 56)
 - Since the 1991 amendment, sons and daughters take equal shares; the widow or widower takes a share equal to a child's share; parents take half a child's share each where the deceased leaves children.
@@ -383,12 +383,12 @@ MCQ: Equal shares for Christian daughters in former Travancore were recognised i
 - **Execution of unprivileged wills** (s.63): signed by the testator (or by someone in his presence and by his direction), and attested by two or more witnesses who saw him sign or received his acknowledgment. Privileged wills (soldiers, airmen and mariners on actual service) may be oral or informal (s.65 and s.66).
 - **Proof**: the propounder must prove due execution and remove suspicious circumstances; at least one attesting witness must be examined (s.68 of the Evidence Act, now s.67 of the Bharatiya Sakshya Adhiniyam).
 
-CASE: H. Venkatachala Iyengar v B.N. Thimmajamma (1959) :: The propounder must prove that the testator signed the will, was of sound mind and understood its contents. Where there are suspicious circumstances (such as the propounder taking a prominent part in execution, unnatural dispositions, or a shaky signature), the propounder must remove them to the satisfaction of the court.
+CASE: H. Venkatachala Iyengar v B.N. Thimmajamma (1959) :: Facts: A will was propounded under which the propounder took a major benefit, and he had taken a prominent part in its execution. Its genuineness was challenged. || Issue: How is a will proved, especially where there are suspicious circumstances? || Held: The propounder must prove that the testator signed the will, was of sound mind and understood its contents. Where there are suspicious circumstances (such as the propounder taking a prominent part in execution, unnatural dispositions, or a shaky signature), the propounder must remove them to the court's satisfaction. || Significance: The leading case on proof of wills.
 
 ## 9.2 Interpretation and revocation
 - The court must ascertain the testator's intention from the words used, read as a whole, placing itself in the testator's position (the "armchair rule"). Sections 74 to 111 contain detailed rules.
 
-CASE: Navneet Lal v Gokul (1976) :: The Court laid down principles for construing wills: the intention is to be gathered primarily from the language; the court may look at surrounding circumstances; a later clause prevails over an earlier inconsistent clause; and effect must be given to every disposition as far as possible.
+CASE: Navneet Lal v Gokul (1976) :: Facts: The meaning of a will was disputed between the testator's relatives because some of its clauses appeared inconsistent. || Issue: How should a will be construed? || Held: The intention is to be gathered primarily from the language; the court may look at surrounding circumstances; a later clause prevails over an earlier inconsistent clause; and effect must be given to every disposition as far as possible. || Significance: Principles of construction of wills.
 
 - **Revocation** (s.70): by marriage (except for Hindus and some others), by another will or codicil, by a written declaration executed like a will, or by burning, tearing or destroying the will with intention to revoke. A will is always revocable (s.62).
 
@@ -397,7 +397,7 @@ CASE: Navneet Lal v Gokul (1976) :: The Court laid down principles for construin
 - **Conditional bequests**: a condition precedent that is impossible or illegal makes the bequest void (s.126); a condition subsequent that is invalid is ignored.
 - **Void bequests**: to a person not in existence at the testator's death, subject to a prior bequest (s.113); one that violates the rule against perpetuity (s.114); a bequest void for uncertainty (s.89).
 
-CASE: John Vallamattom v Union of India (2003) :: Section 118 of the Indian Succession Act, which restricted Christians with a nephew or niece from bequeathing property for religious or charitable purposes, was struck down as violating Art. 14, being arbitrary and discriminatory against Christians.
+CASE: John Vallamattom v Union of India (2003) :: Facts: A Catholic priest challenged s.118 of the Indian Succession Act, which restricted Christians who had a nephew or niece from bequeathing property for religious or charitable purposes. || Issue: Was s.118 valid? || Held: No. It was struck down as violating Article 14, being arbitrary and discriminatory against Christians. || Significance: Removes a disability on Christian testators.
 
 ## 9.4 Legacies
 - **Specific legacy**: a particular thing, distinguished from the rest of the estate (s.142).
@@ -423,11 +423,11 @@ NOTE: Current law. Section 213 was omitted by the Repealing and Amending Act, 20
 
 ## 9.8 Recent judgments (2025–26)
 
-CASE: Ramesh Chand v Suresh Chand (2025) :: A will must be proved under s.63 of the Indian Succession Act and s.68 of the Evidence Act. Unexplained exclusion of natural heirs is a suspicious circumstance that the propounder must remove.
+CASE: Ramesh Chand v Suresh Chand (2025) :: Facts: A son relied on his father's will that excluded the other children, and the will was challenged. || Issue: How is such a will proved? || Held: A will must be proved under s.63 of the Indian Succession Act and s.68 of the Evidence Act (now s.67 BSA). Unexplained exclusion of natural heirs is a suspicious circumstance that the propounder must remove. || Significance: Applies Venkatachala Iyengar.
 
-CASE: Parvathi Nairthi v Laxmi Nairthy (2026) :: A will that excludes natural heirs is not invalid for that reason alone, if it is duly proved and free of suspicion.
+CASE: Parvathi Nairthi v Laxmi Nairthy (2026) :: Facts: A will excluding natural heirs was challenged on that ground alone. || Issue: Is exclusion of natural heirs enough to invalidate a will? || Held: No. A will that excludes natural heirs is not invalid for that reason alone, if it is duly proved and free of suspicion. || Significance: Testamentary freedom.
 
-CASE: Dhiraj Dutta v Anirban Sen (2026) :: An application to revoke probate is governed by Art. 137 of the Limitation Act (three years).
+CASE: Dhiraj Dutta v Anirban Sen (2026) :: Facts: An application was filed to revoke a probate long after it had been granted. || Issue: What limitation applies? || Held: An application to revoke probate is governed by Article 137 of the Limitation Act (three years). || Significance: Limitation for revocation of probate.
 
 * Proof of wills and suspicious circumstances (2025-26); revocation of probate within three years (Art. 137).
 * Wills require capacity and due execution (s.59, s.63); suspicious circumstances must be removed (Venkatachala Iyengar).

@@ -33,21 +33,21 @@
 
 - **Art. 246A** (2016): Parliament and State legislatures have concurrent power to make laws on GST; Parliament has exclusive power over inter-State supplies.
 
-CASE: Union of India v Mohit Minerals Pvt Ltd (2022) :: The recommendations of the GST Council under Art. 279A have only persuasive value. They are the product of collaborative federalism, and Parliament and the States are not bound by them. Integrated GST on ocean freight under reverse charge on importers was struck down.
+CASE: Union of India v Mohit Minerals Pvt Ltd (2022) :: Facts: On the GST Council's recommendation, the government levied integrated GST, under a reverse charge, on importers for the ocean freight paid by foreign sellers to foreign shipping lines. Importers challenged the levy. || Issue: Are GST Council recommendations binding, and was the levy valid? || Held: The recommendations under Article 279A have only persuasive value; they are the product of collaborative federalism, and Parliament and the States are not bound by them. The levy on ocean freight was struck down. || Significance: Explains fiscal federalism under GST.
 
-CASE: Mineral Area Development Authority v Steel Authority of India (2024) :: A nine-judge bench (8:1) held that royalty on minerals is not a tax. States have legislative competence under Entry 49 of List II to tax mineral-bearing lands, and Parliament's law under Entry 54 of List I (MMDR Act) does not limit that power. It overruled India Cement v State of Tamil Nadu (1989) to the extent it held royalty to be a tax.
+CASE: Mineral Area Development Authority v Steel Authority of India (2024) :: Facts: States and local bodies levied taxes and cesses on mining land. Mining companies argued that, after India Cement (1989) held royalty to be a tax, Parliament's mining law left no room for State taxes. The question went to nine judges. || Issue: Is royalty a tax, and can States tax mineral-bearing land? || Held: By 8:1, royalty on minerals is not a tax. States have legislative competence under Entry 49 of List II to tax mineral-bearing lands, and Parliament's law under Entry 54 of List I (MMDR Act) does not limit that power. India Cement was overruled to that extent. || Significance: A major shift of taxing power to mineral-rich States.
 
 ## 1.2 Tax and fee
 - **Tax**: a compulsory exaction for public purposes, without any reference to special benefit to the payer.
 - **Fee**: a charge for a special service rendered to individuals, with an element of quid pro quo (correspondence between the levy and the service), though not mathematical equivalence.
 
-CASE: Commissioner, Hindu Religious Endowments, Madras v Sri Lakshmindra Thirtha Swamiar of Sri Shirur Mutt (1954) :: The Court distinguished tax and fee: a tax is imposed for public purposes without reference to special benefit; a fee is a charge for special services rendered to a class, and its proceeds must go towards those services. A levy on religious institutions to meet general administration was held to be a tax in the guise of a fee, beyond the State's power as framed.
+CASE: Commissioner, Hindu Religious Endowments, Madras v Sri Lakshmindra Thirtha Swamiar of Sri Shirur Mutt (1954) :: Facts: A Madras law required religious institutions to pay an annual contribution to meet the costs of the department that supervised them. The head of the Shirur Mutt challenged it. || Issue: Was the levy a fee or a tax? || Held: A tax is imposed for public purposes without reference to special benefit; a fee is a charge for special services rendered to a class, and its proceeds must go towards those services. The levy, used for general administration, was a tax in the guise of a fee, beyond the State's power as framed. || Significance: The classic distinction between tax and fee (also an essential religious practices case).
 
 ## 1.3 Capital receipt and revenue receipt
 - **Revenue receipts** are taxable unless exempt; **capital receipts** are generally not taxable unless specifically made taxable (for example, capital gains).
 - Tests: whether the receipt is for the loss of a source of income (capital) or in the course of business (revenue); fixed versus circulating capital; the nature of the asset in the recipient's hands.
 
-CASE: Kettlewell Bullen and Co Ltd v Commissioner of Income Tax (1964) :: Compensation received for termination of a managing agency was held to be a capital receipt, because it was paid for the loss of an enduring source of income, the structure of the assessee's profit-making apparatus, and not in the ordinary course of business.
+CASE: Kettlewell Bullen and Co Ltd v Commissioner of Income Tax (1964) :: Facts: A firm acting as managing agents of a company gave up the managing agency and received compensation for its termination. The revenue treated the compensation as income. || Issue: Was the compensation a capital or a revenue receipt? || Held: It was a capital receipt, because it was paid for the loss of an enduring source of income, the structure of the assessee's profit-making apparatus, and not in the ordinary course of business. || Significance: The capital/revenue distinction.
 
 * Art. 265: no tax without authority of law; distribution of taxing powers through the Lists and Arts. 268 to 289.
 * GST: Art. 246A (concurrent), Art. 269A (IGST), Art. 279A (GST Council, recommendations persuasive: Mohit Minerals).
@@ -78,7 +78,7 @@ MCQ: The tax/fee distinction was laid down in || Kettlewell Bullen | *Commission
 - **Income** (s.2(24)): an inclusive definition covering profits, dividends, voluntary contributions to trusts, perquisites, capital gains, winnings from lotteries and so on. The courts have held "income" is to be given its widest meaning.
 - **Agricultural income** (s.2(1A)): rent or revenue from land in India used for agricultural purposes, income from agriculture or from processes to make produce marketable, and income from farm buildings. It is exempt from Union income tax (s.10(1)), because taxation of agricultural income is a State subject (Entry 46, List II).
 
-CASE: Commissioner of Income Tax v Raja Benoy Kumar Sahas Roy (1957) :: "Agriculture" requires basic operations on the land, such as tilling, sowing and planting, involving human skill and labour, followed by subsequent operations. Income from forest trees of spontaneous growth, where no basic operations were performed, was held not to be agricultural income.
+CASE: Commissioner of Income Tax v Raja Benoy Kumar Sahas Roy (1957) :: Facts: A landholder earned income from selling trees from a forest of spontaneous growth on his land, and claimed that it was agricultural income, exempt from income tax. || Issue: What is "agriculture"? || Held: Agriculture requires basic operations on the land, such as tilling, sowing and planting, involving human skill and labour, followed by subsequent operations. Income from forest trees of spontaneous growth, with no basic operations, was not agricultural income. || Significance: The leading test of agricultural income.
 
 - **Previous year** (s.3): the financial year immediately preceding the assessment year. Income of the previous year is assessed in the assessment year.
 - **Assessee** (s.2(7)): a person by whom tax or any other sum is payable, including deemed assessees and assessees in default.
@@ -92,7 +92,7 @@ NOTE: Current law. Under the Income-tax Act, 2025, "previous year" and "assessme
 - **Scope of total income** (s.5): a resident is taxed on worldwide income; an RNOR on income received or accruing in India and income from a business controlled or profession set up in India; a non-resident only on income received, accruing or deemed to accrue in India (s.9).
 - A company is resident if it is Indian or its **place of effective management** is in India.
 
-CASE: Vodafone International Holdings BV v Union of India (2012) :: The transfer of shares of a Cayman Islands company between two non-residents, which indirectly transferred control of an Indian company, was held not taxable in India under s.9 as it then stood. Parliament then amended s.9 retrospectively in 2012 (Explanation 5, indirect transfers). The Taxation Laws (Amendment) Act, 2021 withdrew the retrospective demands for transfers before 28 May 2012.
+CASE: Vodafone International Holdings BV v Union of India (2012) :: Facts: Vodafone, a non-resident, bought from Hutchison, another non-resident, the shares of a Cayman Islands company which indirectly controlled an Indian telecom company. The tax department demanded capital gains tax from Vodafone. || Issue: Was the transfer taxable in India? || Held: No. The transfer of shares between two non-residents, which only indirectly transferred control of an Indian company, was not taxable under s.9 as it then stood. || Significance: Parliament then amended s.9 retrospectively in 2012 (indirect transfers); the Taxation Laws (Amendment) Act, 2021 withdrew the retrospective demands for transfers before 28 May 2012.
 
 ## 2.4 Statutory exemptions (ss.10 to 13A)
 - Agricultural income; share of profit from a firm; certain allowances; gratuity and leave encashment within limits; scholarships; income of local authorities, educational and medical institutions, and charitable trusts (ss.11 to 13, subject to conditions); income of political parties (s.13A, subject to accounts and audit).
@@ -113,7 +113,7 @@ CASE: Vodafone International Holdings BV v Union of India (2012) :: The transfer
 - **Return of income** (s.139): due dates; belated and revised returns; updated return (s.139(8A)).
 - **Kinds of assessment**: summary processing (s.143(1)); scrutiny assessment (s.143(3)); **faceless assessment** (s.144B, since 2020); best judgment assessment (s.144); income escaping assessment and reassessment (ss.147 to 151, overhauled in 2021); search assessment (s.153A, later replaced by block assessment provisions).
 
-CASE: Union of India v Ashish Agarwal (2022) :: Around 90,000 reassessment notices issued under the old s.148 after 1 April 2021 (when the new regime took effect) were treated as show-cause notices under the new s.148A, to be dealt with under the new procedure. The Court used Art. 142 to balance the revenue's interest with the taxpayers' rights.
+CASE: Union of India v Ashish Agarwal (2022) :: Facts: After a new reassessment regime took effect on 1 April 2021, the department issued about 90,000 reassessment notices under the old s.148. High Courts quashed them. || Issue: What should happen to these notices? || Held: The Supreme Court treated them as show-cause notices under the new s.148A, to be dealt with under the new procedure, using Article 142 to balance the revenue's interest with taxpayers' rights. || Significance: Shaped reassessment litigation.
 
 ## 2.8 Collection and recovery
 - Tax is collected by deduction at source (TDS, ss.192 to 206), collection at source (TCS, s.206C), advance tax (ss.207 to 219), and self-assessment tax (s.140A).
@@ -123,13 +123,13 @@ CASE: Union of India v Ashish Agarwal (2022) :: Around 90,000 reassessment notic
 - **Bilateral relief** (s.90) under a Double Taxation Avoidance Agreement (DTAA): the assessee may choose the treaty or the Act, whichever is more beneficial.
 - **Unilateral relief** (s.91) where there is no treaty.
 
-CASE: Union of India v Azadi Bachao Andolan (2003) :: The CBDT circular accepting Mauritius tax residency certificates as sufficient proof of residence under the India-Mauritius DTAA was upheld. Treaty shopping was not illegal in itself, and legitimate tax planning within the law is permissible. (The treaty was amended in 2016 to give India source-based taxation of capital gains on shares, and a principal purpose test was proposed later.)
+CASE: Union of India v Azadi Bachao Andolan (2003) :: Facts: A CBDT circular said a Mauritius tax residency certificate was sufficient proof of residence for treaty benefits, so that investors routing money through Mauritius paid no Indian capital gains tax. A public interest group challenged it as permitting treaty shopping. || Issue: Was the circular valid? || Held: Yes. Treaty shopping was not illegal in itself, and legitimate tax planning within the law is permissible. || Significance: The treaty was amended in 2016 to give India source-based taxation of capital gains on shares; see Tiger Global (2026).
 
 ## 2.10 Recent judgments (2025–26)
 
-CASE: Authority for Advance Rulings v Tiger Global International II Holdings (2026) :: Gains of Mauritius entities from selling shares of Flipkart Singapore, which derived its value from India, were held taxable in India. A Tax Residency Certificate is not conclusive; treaty benefits can be denied where the structure lacks commercial substance, and GAAR may apply.
+CASE: Authority for Advance Rulings v Tiger Global International II Holdings (2026) :: Facts: Mauritius entities sold shares of Flipkart Singapore, which derived its value from India, and claimed exemption from Indian capital gains tax under the India–Mauritius treaty. || Issue: Were the gains taxable in India? || Held: Yes. A Tax Residency Certificate is not conclusive; treaty benefits can be denied where the structure lacks commercial substance, and GAAR may apply. || Significance: Narrows Azadi Bachao Andolan.
 
-CASE: MEPCO Industries Ltd v CIT (2026) :: Whether a subsidy is capital or revenue depends on its purpose. An electricity tariff subsidy to support running operations is a revenue receipt.
+CASE: MEPCO Industries Ltd v CIT (2026) :: Facts: A company received a subsidy on electricity tariff and claimed it was a capital receipt. || Issue: Was the subsidy capital or revenue? || Held: It depends on its purpose. An electricity tariff subsidy to support running operations is a revenue receipt. || Significance: Applies the purpose test to subsidies.
 
 * TRC not conclusive; treaty shopping denied (Tiger Global, 2026); purpose test for subsidies (MEPCO, 2026).
 * The Income-tax Act 2025, in force from 1 April 2026, introduced the tax year.
@@ -170,7 +170,7 @@ MCQ: In Tiger Global (2026), the Supreme Court held that a Tax Residency Certifi
 - **Appeal to the High Court** (s.260A) on a substantial question of law; **appeal to the Supreme Court** (s.261).
 - **Revision** by the Commissioner: s.263 (orders erroneous and prejudicial to the revenue) and s.264 (on the assessee's application or suo motu, in favour of the assessee).
 
-CASE: Malabar Industrial Co Ltd v Commissioner of Income Tax (2000) :: Under s.263, the Commissioner may revise an order only if it is both erroneous and prejudicial to the interests of the revenue. Where the officer adopts one of two possible views and the Commissioner disagrees, the order cannot be treated as erroneous unless the view taken is unsustainable in law.
+CASE: Malabar Industrial Co Ltd v Commissioner of Income Tax (2000) :: Facts: The Commissioner used his revisional power under s.263 to set aside an assessment order that he considered wrong and harmful to the revenue. || Issue: When can the Commissioner revise an order under s.263? || Held: Only if it is both erroneous and prejudicial to the interests of the revenue. Where the officer adopts one of two possible views and the Commissioner disagrees, the order cannot be treated as erroneous unless the view taken is unsustainable in law. || Significance: The standard test under s.263.
 
 ## 3.4 Penalties, offences and prosecution (ss.270 to 280)
 - **Penalty for under-reporting and misreporting income** (s.270A, from 2017): 50% of the tax on under-reported income, and 200% for misreporting (such as misrepresentation or suppression of facts). Immunity is possible under s.270AA if tax is paid and no appeal is filed.
@@ -238,9 +238,9 @@ MCQ: Wealth tax was abolished with effect from assessment year || 2010-11 | *201
 - Problems: cascading (tax on tax), multiple rates and laws, no input credit across Centre and State taxes, inter-State barriers.
 
 ## 5.3 Key cases on sale
-CASE: State of Madras v Gannon Dunkerley and Co (Madras) Ltd (1958) :: A building contract was held to be an indivisible works contract, not a "sale of goods" within Entry 48 of List II (now Entry 54), so the State could not tax the value of materials used. This led to the **46th Amendment (1982)**, which inserted Art. 366(29A) defining "tax on the sale or purchase of goods" to include works contracts, hire purchase, delivery of goods on hire, and supply of food in restaurants (deemed sales).
+CASE: State of Madras v Gannon Dunkerley and Co (Madras) Ltd (1958) :: Facts: Madras levied sales tax on a building contractor on the value of materials used in construction works. || Issue: Is a building contract a "sale of goods" that the State can tax? || Held: No. A building contract is an indivisible works contract, not a sale of goods within Entry 48 of List II, so the State could not tax the value of materials used. || Significance: This led to the 46th Amendment (1982), inserting Article 366(29A) on "deemed sales", including works contracts.
 
-CASE: Bharat Sanchar Nigam Ltd v Union of India (2006) :: Mobile phone service was held to be a service, not a sale of goods; the electromagnetic waves were not goods. The Court applied the dominant nature test to composite transactions other than those covered by Art. 366(29A).
+CASE: Bharat Sanchar Nigam Ltd v Union of India (2006) :: Facts: States levied sales tax on mobile phone services, treating SIM cards and the service as a sale of goods. || Issue: Is a mobile phone service a sale of goods? || Held: No. It is a service; the electromagnetic waves are not goods. The Court applied the dominant nature test to composite transactions other than those covered by Article 366(29A). || Significance: The boundary between sales tax and service tax.
 
 * Direct taxes are not shifted; indirect taxes are passed on.
 * The pre-GST structure split indirect taxes between Union and States, causing cascading.
@@ -270,7 +270,7 @@ MCQ: The 46th Amendment, which created deemed sales, followed || BSNL | *State o
 - **Section 6: liability to tax**: every dealer is liable to pay tax on all inter-State sales. Section 6(2) exempts subsequent sales by transfer of documents during movement, with prescribed certificates (E-I and E-II).
 - **Section 6A: burden of proof in stock transfers**: a dealer claiming that a movement of goods was a stock transfer to his own branch or agent, not a sale, must prove it by furnishing Form F.
 
-CASE: Tata Iron and Steel Co Ltd v S.R. Sarkar (1960) :: Clauses (a) and (b) of s.3 were held to be mutually exclusive. A sale that occasions the movement of goods falls under clause (a); a later sale effected by transfer of documents of title during the movement falls under clause (b). Under s.9, the tax is collected by the State from which the movement of goods commences.
+CASE: Tata Iron and Steel Co Ltd v S.R. Sarkar (1960) :: Facts: TISCO sold steel which moved from its works in Bihar to buyers in other States, and two States claimed to tax the sales under the Central Sales Tax Act. || Issue: How are inter-State sales classified, and which State collects the tax? || Held: Clauses (a) and (b) of s.3 are mutually exclusive. A sale that occasions the movement of goods falls under clause (a); a later sale effected by transfer of documents of title during the movement falls under clause (b). Under s.9, the tax is collected by the State from which the movement of goods commences. || Significance: The leading case on inter-State sales.
 
 ## 6.4 Registration of dealers (s.7)
 - A dealer liable to tax must register; a dealer may also voluntarily register. The certificate of registration specifies the classes of goods that may be purchased at the concessional rate against Form C.
@@ -338,7 +338,7 @@ MCQ: The APGST Act, 1957 was replaced by || the AP GST Act, 2017 | *the AP VAT A
 - **GST 2.0 (from 22 September 2025)**: rates were rationalised from four slabs (5%, 12%, 18%, 28%) into two main slabs of 5% and 18%, with a special 40% rate on select luxury and sin goods.
 - **Goods and Services Tax Appellate Tribunal (GSTAT)** began functioning from late 2025, providing a long-awaited second appellate forum.
 
-CASE: Chief Commissioner of Central Goods and Services Tax v Safari Retreats Pvt Ltd (2024) :: The Court held that the expression "plant or machinery" in s.17(5)(d) of the CGST Act (which blocks input tax credit for construction of immovable property on one's own account) must be read with a functionality test. A building, such as a shopping mall let out on rent, may qualify as a "plant" depending on its function in the business, allowing input tax credit. Parliament then amended s.17(5)(d) retrospectively in 2025 to replace "plant or machinery" with "plant and machinery", which overrides the ruling.
+CASE: Chief Commissioner of Central Goods and Services Tax v Safari Retreats Pvt Ltd (2024) :: Facts: A company built a shopping mall in Odisha to let out on rent and claimed input tax credit on goods and services used in its construction. Section 17(5)(d) of the CGST Act blocks credit for constructing immovable property, except "plant or machinery". || Issue: Could a mall be "plant"? || Held: "Plant or machinery" must be read with a functionality test; a building such as a mall let out on rent may qualify as "plant" depending on its function in the business, allowing input tax credit. || Significance: Parliament amended s.17(5)(d) retrospectively in 2025 to "plant and machinery", overriding the ruling.
 
 ## 8.3 Problems and prospects
 - **Problems**: complexity of compliance, especially for small businesses; frequent changes in rates and rules; disputes on classification; delays in refunds; litigation over input tax credit; and fiscal federalism concerns about loss of State autonomy and the end of compensation (which ran until 2022, with the cess continued to repay borrowings).
@@ -346,9 +346,9 @@ CASE: Chief Commissioner of Central Goods and Services Tax v Safari Retreats Pvt
 
 ## 8.4 Recent judgments (2025–26)
 
-CASE: Radhika Agarwal v Union of India (2025) :: Safeguards of criminal procedure on arrest apply to arrests under the GST and Customs laws; officers must have reasons to believe and must follow arrest safeguards.
+CASE: Radhika Agarwal v Union of India (2025) :: Facts: Petitions challenged the arrest powers of GST and Customs officers and the way they were exercised. || Issue: Do criminal procedure safeguards apply to such arrests? || Held: Yes. Safeguards of criminal procedure on arrest apply to arrests under the GST and Customs laws; officers must have reasons to believe and must follow arrest safeguards. || Significance: Brings tax arrests in line with criminal law.
 
-CASE: Union of India v Sunil Biyani (2026) :: The grounds of arrest under s.69 of the CGST Act must be communicated to the person arrested.
+CASE: Union of India v Sunil Biyani (2026) :: Facts: A person arrested under the CGST Act was not told the grounds of his arrest. || Issue: Must the grounds be communicated? || Held: Yes. The grounds of arrest under s.69 of the CGST Act must be communicated to the person arrested. || Significance: Applies the written-grounds rule to GST arrests.
 
 * Arrest safeguards apply under GST (Radhika Agarwal, 2025; Sunil Biyani, 2026).
 * VAT: multi-stage tax with input credit, introduced by States in 2005.

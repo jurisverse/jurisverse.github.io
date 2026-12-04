@@ -114,7 +114,7 @@ MCQ: Compulsory licences under TRIPS are governed by || Art. 27 | *Art. 31 | Art
 - Copyright is the exclusive right to do or authorise acts in respect of a work: reproduction, issue of copies, performance or communication to the public, making a film or sound recording, translation and adaptation.
 - It subsists in **original** literary, dramatic, musical and artistic works, cinematograph films and sound recordings (s.13).
 
-CASE: Eastern Book Company v D.B. Modak (2008) :: The Supreme Court adopted the "modicum of creativity" standard (between "sweat of the brow" and the high creativity standard of Feist). Copy-edited judgments in SCC were not original merely because of the labour involved, but the editors' headnotes, footnotes and paragraph numbering, which involved skill and judgment, were protected.
+CASE: Eastern Book Company v D.B. Modak (2008) :: Facts: Eastern Book Company publishes Supreme Court Cases (SCC), in which judgments are copy-edited and given headnotes and paragraph numbers. The defendants released software containing judgments copied from SCC, including its editorial changes. || Issue: Is there copyright in copy-edited judgments? || Held: The Court adopted the "modicum of creativity" standard (between "sweat of the brow" and the high creativity standard of Feist). The copy-edited judgments were not original merely because of the labour involved, but the headnotes, footnotes and paragraph numbering, which involved skill and judgment, were protected. || Significance: The Indian test of originality.
 
 ## 3.3 and 3.4 Kinds of works
 - **Literary work** includes computer programs, tables, compilations and databases (s.2(o)). **Dramatic work** covers recitation, choreography and entertainment in dumb show, but not films (s.2(h)). **Musical work** is the music itself, excluding words or action (s.2(p)). **Artistic work** includes paintings, sculptures, drawings, photographs, architecture and works of artistic craftsmanship (s.2(c)).
@@ -129,7 +129,7 @@ CASE: Eastern Book Company v D.B. Modak (2008) :: The Supreme Court adopted the 
   - government works and works of public undertakings.
 - The 2012 proviso: these exceptions do not affect the author's right in a literary or musical work included in a film.
 
-CASE: Indian Performing Right Society Ltd v Eastern Indian Motion Pictures Association (1977) :: A film producer who commissions a composer or lyricist for valuable consideration becomes the first owner of copyright in the music and lyrics incorporated in the film, unless there is a contract to the contrary. (The 2012 amendment now gives authors of underlying works an inalienable right to equal royalties for uses other than exhibition of the film in a cinema hall.)
+CASE: Indian Performing Right Society Ltd v Eastern Indian Motion Pictures Association (1977) :: Facts: IPRS, a society of composers and lyricists, claimed fees for the public performance of music in films shown in cinemas. Film producers argued that they owned the copyright in the music. || Issue: Who owns copyright in music commissioned for a film? || Held: A film producer who commissions a composer or lyricist for valuable consideration becomes the first owner of copyright in the music and lyrics incorporated in the film, unless there is a contract to the contrary. || Significance: The 2012 amendment now gives authors of underlying works an inalienable right to equal royalties for uses other than exhibition of the film in a cinema hall.
 
 ## 3.6 Assignment (ss.18 and 19)
 - Assignment must be in writing and signed by the assignor; it must identify the work, rights, duration and territory. If duration is not stated, it is deemed to be five years; if territory is not stated, India.
@@ -139,34 +139,34 @@ CASE: Indian Performing Right Society Ltd v Eastern Indian Motion Pictures Assoc
 ## 3.7 Author's special rights (moral rights, s.57)
 - The right of **paternity** (to claim authorship) and of **integrity** (to restrain or claim damages for distortion, mutilation or modification prejudicial to honour or reputation). These rights are independent of copyright and survive assignment.
 
-CASE: Amar Nath Sehgal v Union of India (2005) :: A bronze mural by the sculptor Amar Nath Sehgal, commissioned for Vigyan Bhavan, was pulled down and stored in a damaged state. The Delhi High Court held that s.57 protected the author's moral right of integrity even after the copyright was vested in the government, and awarded damages. The court said the rights of the artist in the work are separate from the ownership of the physical object.
+CASE: Amar Nath Sehgal v Union of India (2005) :: Facts: A bronze mural by the sculptor Amar Nath Sehgal, commissioned for Vigyan Bhavan in Delhi, was pulled down and stored in a damaged state, without consulting him. || Issue: Did the removal violate the author's moral rights? || Held: Yes. The Delhi High Court held that s.57 protected the author's moral right of integrity even after copyright had vested in the government, and awarded damages. The rights of the artist in the work are separate from ownership of the physical object. || Significance: The leading case on moral rights.
 
 ## 3.8 to 3.10 Infringement
 - **Notion** (s.51): doing without licence any act exclusively reserved to the owner, or permitting a place to be used for public communication for profit, knowing it infringes; or selling, distributing or importing infringing copies.
 - **Criteria**: copying (direct or indirect, conscious or subconscious), substantial similarity of expression (not idea), and the impression of an average viewer or reader.
 
-CASE: R.G. Anand v Delux Films (1978) :: The playwright of "Hum Hindustani" alleged that the film "New Delhi" infringed his play. The Court held there is no copyright in an idea or theme, only in its expression. The test is whether a viewer, after seeing both, gets an unmistakable impression that one is a copy of the other. Where the same idea is developed differently, there is no infringement. The film was found to be different in treatment.
+CASE: R.G. Anand v Delux Films (1978) :: Facts: The playwright of "Hum Hindustani" alleged that the film "New Delhi" infringed his play, since both dealt with provincialism and inter-regional marriage. || Issue: Is there copyright in an idea, and what is the test of infringement? || Held: There is no copyright in an idea or theme, only in its expression. The test is whether a viewer, after seeing both, gets an unmistakable impression that one is a copy of the other. Where the same idea is developed differently, there is no infringement; the film was different in treatment. || Significance: The idea-expression dichotomy in India.
 
 - **Films of literary and dramatic works**: making a film of a work without licence infringes; but a film and a play on the same theme with different treatment do not (R.G. Anand).
 
 ## 3.11 Importation
 - Importing infringing copies into India, except one copy for private use, infringes (s.51(b)(iv)). Copyright owners can ask Customs to detain infringing imports (s.53).
 
-CASE: Penguin Books Ltd v India Book Distributors (1985) :: The Delhi High Court held that importing books, for which the plaintiff held exclusive Indian licence, for sale in India without the licence infringed copyright, because the "secondary infringement" of importation covers copies that would infringe if made in India.
+CASE: Penguin Books Ltd v India Book Distributors (1985) :: Facts: The plaintiff held the exclusive licence to sell certain books in India. The defendant imported copies of the books from abroad for sale in India without the licence. || Issue: Is such importation an infringement? || Held: Yes. The Delhi High Court held that importing such books for sale infringed copyright, because importation covers copies that would infringe if made in India. || Significance: Parallel imports of books.
 
 - After 2012, the question of parallel imports of genuine copies is debated (exhaustion of rights under s.14 "copies not being copies already in circulation").
 
 ## 3.12 Fair dealing (s.52)
 - Fair dealing for private or personal use including research; criticism or review; reporting current events; judicial proceedings; reproduction for educational instruction by teachers and pupils (s.52(1)(i)); performances in educational institutions; reproduction for persons with disabilities (s.52(1)(zb)); transient and incidental storage (s.52(1)(b) and (c)).
 
-CASE: The Chancellor, Masters and Scholars of the University of Oxford v Rameshwari Photocopy Services (2016) :: Publishers sued a photocopy shop at Delhi University for making course packs. A Division Bench of the Delhi High Court held that s.52(1)(i) (reproduction in the course of instruction) is not limited to classroom use and can cover course packs prepared for students, but remanded the matter for trial on facts. The publishers then withdrew the suit in 2017.
+CASE: The Chancellor, Masters and Scholars of the University of Oxford v Rameshwari Photocopy Services (2016) :: Facts: Publishers, including Oxford and Cambridge University Presses, sued a photocopy shop at Delhi University for making course packs from their books for students. || Issue: Is making course packs fair dealing for education? || Held: A Division Bench held that s.52(1)(i) (reproduction in the course of instruction) is not limited to classroom use and can cover course packs prepared for students, but remanded the matter for trial on facts. || Significance: The publishers withdrew the suit in 2017; a key case on educational use.
 
 ## 3.13 Video piracy
 - Offences (ss.63 to 63B), seizure (s.64), possession of plates (s.65), and circumvention of technological protection measures (s.65A) and rights management information (s.65B).
 - The Cinematograph (Amendment) Act, 2023 made unauthorised recording and exhibition of films offences, with fines up to 5% of the audited gross production cost.
 - **John Doe** and **dynamic injunctions** against unknown and rogue websites.
 
-CASE: UTV Software Communication Ltd v 1337x.to (2019) :: The Delhi High Court laid down tests for "flagrantly infringing online locations" and granted a **dynamic injunction**, allowing plaintiffs to extend blocking orders to mirror and redirect websites through the Joint Registrar without a fresh suit.
+CASE: UTV Software Communication Ltd v 1337x.to (2019) :: Facts: Film producers sued websites that hosted pirated films and kept reappearing under new domain names after being blocked. || Issue: How can courts deal with mirror and redirect websites? || Held: The Delhi High Court laid down tests for "flagrantly infringing online locations" and granted a dynamic injunction, allowing plaintiffs to extend blocking orders to mirror and redirect websites through the Joint Registrar without a fresh suit. || Significance: Introduced dynamic injunctions in India.
 
 ## 3.14 Aspects of copyright justice
 - Balancing access to knowledge (education, libraries, persons with disabilities: the Marrakesh Treaty 2013, which India was the first to ratify) with authors' rights; fair remuneration for creators (royalty rights after 2012); and community and traditional cultural expressions.
@@ -176,7 +176,7 @@ CASE: UTV Software Communication Ltd v 1337x.to (2019) :: The Delhi High Court l
 - In India, the Copyright Office registered an artwork ("SURYAST") naming an AI tool as co-author in 2020, then issued a withdrawal notice. The status of such registrations remains unsettled.
 - **Training on copyrighted works (inputs)**: whether copying works for training is reproduction, and whether it is covered by fair dealing or transient storage.
 
-CASE: ANI Media Pvt Ltd v OpenAI OpCo LLC (2026) :: ANI sued OpenAI in the Delhi High Court (November 2024), alleging that ChatGPT was trained on its news content without permission. On 24 July 2026, Justice Amit Bansal refused ANI's application for an interim injunction. The Court held that it had territorial jurisdiction although training took place abroad. At the prima facie stage, OpenAI's use of ANI's content for training was protected by the fair dealing exception, and ANI had shown no evidence that the model memorised or reproduced its articles. The suit continues on merits.
+CASE: ANI Media Pvt Ltd v OpenAI OpCo LLC (2026) :: Facts: ANI sued OpenAI in the Delhi High Court in November 2024, alleging that ChatGPT was trained on its news content without permission. || Issue: Should OpenAI be restrained pending trial? || Held: On 24 July 2026, Justice Amit Bansal refused ANI's application for an interim injunction. The Court held that it had territorial jurisdiction although training took place abroad. At the prima facie stage, OpenAI's use of ANI's content for training was protected by fair dealing, and ANI had shown no evidence that the model memorised or reproduced its articles. || Significance: The suit continues on merits; India's first major AI copyright ruling.
 
 - **DPIIT Working Paper (Part 1, 8 December 2025)**, "One Nation, One Licence, One Payment": proposes a hybrid model, a mandatory blanket licence for AI developers to train on all lawfully accessed works, combined with a statutory right to remuneration for rights-holders collected centrally. Part 2 is to address the copyright status of AI outputs. The proposal has been criticised as overriding the owner's exclusive rights under s.14 without an opt-out.
 
@@ -184,7 +184,7 @@ TIP: An AI question usually has two parts: inputs (training and fair dealing; ci
 
 ## 3.16 Recent judgments (2025–26)
 
-CASE: Sujoy Ghosh v State of Jharkhand (2026) :: A criminal complaint of copyright infringement against a film-maker was quashed because the film's screenplay existed before the complainant's script; there can be no copying of a work that came later.
+CASE: Sujoy Ghosh v State of Jharkhand (2026) :: Facts: A writer filed a criminal complaint alleging that a film-maker's film copied his script. || Issue: Could the complaint proceed? || Held: No. It was quashed because the film's screenplay existed before the complainant's script; there can be no copying of a work that came later. || Significance: Prior creation defeats a copying claim.
 
 * No infringement where the defendant's work predates the plaintiff's (Sujoy Ghosh, 2026).
 * Copyright protects original expression (modicum of creativity: Eastern Book Co).
@@ -225,7 +225,7 @@ MCQ: Moral rights of an artist were protected for a mural in || R.G. Anand | *Am
 - In India, courts grant equivalent relief by appointing a **Local Commissioner** ex parte (Order XXVI rule 9 and Order XXXIX CPC, with s.151) to visit premises, make inventories, seize and seal infringing goods. The Delhi and Bombay High Courts do this routinely in IP suits.
 - Related orders: **Mareva injunction** (freezing assets) and **John Doe (Ashok Kumar) orders** against unnamed defendants.
 
-CASE: Taj Television Ltd v Rajan Mandal (2003) :: The Delhi High Court granted India's first John Doe order, restraining unnamed cable operators from broadcasting the FIFA World Cup 2002 without a licence, and allowing the plaintiff to act against any infringer found doing so.
+CASE: Taj Television Ltd v Rajan Mandal (2003) :: Facts: Taj Television held the broadcasting rights to the 2002 FIFA World Cup in India, and many unidentified cable operators were broadcasting it without a licence. || Issue: Can an injunction be granted against unnamed infringers? || Held: Yes. The Delhi High Court granted India's first John Doe order, restraining unnamed cable operators from broadcasting without a licence and allowing the plaintiff to act against any infringer found doing so. || Significance: Introduced John Doe orders in India.
 
 ## 4.3 Criminal remedies and border measures
 - Offences under ss.63 to 70 (Unit 9); border measures (s.53 and the IPR (Imported Goods) Enforcement Rules, 2007).
@@ -265,14 +265,14 @@ MCQ: An Anton Piller order permits || freezing of assets | *ex parte entry, sear
 ## 5.5 Honest concurrent user (s.12)
 - The Registrar may register identical or similar marks for the same goods for different proprietors in case of honest concurrent use or other special circumstances, subject to conditions.
 
-CASE: London Rubber Co Ltd v Durex Products Inc (1963) :: The Supreme Court considered honest concurrent use. Factors include the honesty of the concurrent use, its extent (duration, area, volume), the degree of confusion likely, whether instances of confusion have been proved, and the relative inconvenience to the parties. The respondent's long, honest use of "Durex" justified concurrent registration.
+CASE: London Rubber Co Ltd v Durex Products Inc (1963) :: Facts: Two companies used the mark "Durex". One opposed the other's application to register it, and the applicant relied on long, honest concurrent use. || Issue: When is concurrent registration allowed? || Held: The Court considered the honesty of the concurrent use, its extent (duration, area, volume), the degree of likely confusion, whether instances of confusion were proved, and the relative inconvenience to the parties. The respondent's long, honest use justified concurrent registration. || Significance: The test for honest concurrent use.
 
 ## 5.6 Deceptive similarity
 - A mark is deceptively similar if it so nearly resembles another mark that it is likely to deceive or cause confusion (s.2(1)(h)). The test is that of an average person of ordinary intelligence and imperfect recollection, comparing the marks as a whole, including the idea of the mark and phonetic similarity.
 
-CASE: Amritdhara Pharmacy v Satyadeo Gupta (1962) :: "Lakshmandhara" was held deceptively similar to "Amritdhara" for medicinal preparations. An unwary purchaser of average intelligence and imperfect recollection would be deceived by the overall structural and phonetic similarity and the similar idea of the two names.
+CASE: Amritdhara Pharmacy v Satyadeo Gupta (1962) :: Facts: The owner of "Amritdhara", a well-known medicinal preparation, opposed registration of "Lakshmandhara" for a similar medicine. || Issue: Was "Lakshmandhara" deceptively similar? || Held: Yes. An unwary purchaser of average intelligence and imperfect recollection would be deceived by the overall structural and phonetic similarity and the similar idea of the two names. (Registration was nonetheless allowed for a limited area because of the respondent's long honest use.) || Significance: The test of the average purchaser.
 
-CASE: Cadila Health Care Ltd v Cadila Pharmaceuticals Ltd (2001) :: The Court laid down factors for deceptive similarity in passing off involving unregistered marks: the nature of the marks, the degree of resemblance, the nature of the goods, the similarity in character and performance, the class of purchasers, the mode of purchase and other circumstances. Stricter standards apply to medicines, because confusion can harm health.
+CASE: Cadila Health Care Ltd v Cadila Pharmaceuticals Ltd (2001) :: Facts: Two companies that had once been one group sold anti-malarial drugs under the names "Falcigo" and "Falcitab", and one sued the other for passing off. || Issue: How is deceptive similarity judged for unregistered marks, especially medicines? || Held: The Court laid down factors: the nature of the marks, the degree of resemblance, the nature of the goods, similarity in character and performance, the class of purchasers, the mode of purchase and other circumstances. Stricter standards apply to medicines, because confusion can harm health. || Significance: The leading test of deceptive similarity.
 
 ## 5.7 Passing off and infringement
 | Point | Infringement | Passing off |
@@ -282,15 +282,15 @@ CASE: Cadila Health Care Ltd v Cadila Pharmaceuticals Ltd (2001) :: The Court la
 | Proof of deception | Not necessary if the marks are identical; likelihood of confusion otherwise | Misrepresentation likely to deceive must be shown |
 | Added matter | Use of a different name or get-up does not avoid infringement if the essential features are copied | Added matter may avoid passing off |
 
-CASE: Kaviraj Pandit Durga Dutt Sharma v Navaratna Pharmaceutical Laboratories (1965) :: The Court explained the difference between infringement and passing off. In an infringement action, if the essential features of the registered mark are adopted, the fact that the get-up, packing and other writing show a different origin is immaterial. In passing off, these differences may be enough to avoid liability.
+CASE: Kaviraj Pandit Durga Dutt Sharma v Navaratna Pharmaceutical Laboratories (1965) :: Facts: The registered proprietor of a mark for Ayurvedic medicines sued a rival who used a similar mark, though with a different get-up and packaging. || Issue: How do infringement and passing off differ? || Held: In an infringement action, if the essential features of the registered mark are adopted, the fact that the get-up, packing and other writing show a different origin is immaterial. In passing off, these differences may be enough to avoid liability. || Significance: The leading distinction between the two actions.
 
 ## 5.8 Standards of proof in passing off
 - The **classical trinity** (*Reckitt and Colman Products Ltd v Borden Inc*, 1990, the "Jif Lemon" case): (1) goodwill attached to the goods or services; (2) misrepresentation by the defendant leading the public to believe the goods are the plaintiff's; and (3) damage, or likely damage, to the plaintiff.
 - **Trans-border reputation**:
 
-CASE: N.R. Dongre v Whirlpool Corporation (1996) :: Whirlpool, which had not sold washing machines in India under the mark for some time but whose reputation had spread through advertisements in journals circulating in India, obtained an injunction against the Indian registrant. Trans-border reputation was recognised.
+CASE: N.R. Dongre v Whirlpool Corporation (1996) :: Facts: Whirlpool had not sold washing machines in India under its mark for some time, but its reputation had spread through advertisements in journals circulating in India. An Indian firm registered "Whirlpool" for washing machines. || Issue: Can a foreign company protect its trans-border reputation? || Held: Yes. Whirlpool obtained an injunction against the Indian registrant; trans-border reputation was recognised. || Significance: Contrast the territoriality approach in Toyota v Prius.
 
-CASE: Toyota Jidosha Kabushiki Kaisha v Prius Auto Industries Ltd (2017) :: The Supreme Court applied the territoriality principle. A foreign trader must show goodwill and reputation in the Indian market at the time the defendant began use. Toyota failed to prove that "Prius" had sufficient goodwill in India in 2001, when the defendant adopted it, so the passing-off action failed.
+CASE: Toyota Jidosha Kabushiki Kaisha v Prius Auto Industries Ltd (2017) :: Facts: An Indian auto parts maker used the mark "Prius" from 2001. Toyota, which launched the Prius car in India only in 2010, sued for passing off. || Issue: Did Toyota have goodwill in "Prius" in India in 2001? || Held: No. Applying the territoriality principle, a foreign trader must show goodwill and reputation in the Indian market at the time the defendant began use, which Toyota failed to prove. The action failed. || Significance: The current approach to foreign reputation.
 
 * Rationale: protection of goodwill and of consumers.
 * Definition (s.2(1)(zb)); registration process; absolute (s.9) and relative (s.11) grounds.
@@ -325,7 +325,7 @@ MCQ: Passing off is saved by || s.29 | *s.27(2) | s.11 | s.12 || Trade Marks Act
 - Falsely representing a mark as registered (s.107).
 
 ## 6.3 Domain names
-CASE: Satyam Infoway Ltd v Sifynet Solutions Pvt Ltd (2004) :: Domain names were held to be entitled to protection as trade marks, as they serve to identify and distinguish the business of the owner. The plaintiff's "Sify" mark was protected against "siffynet" and similar domain names, through passing off.
+CASE: Satyam Infoway Ltd v Sifynet Solutions Pvt Ltd (2004) :: Facts: Satyam, which used "Sify" for its internet business, sued a company that registered domain names such as "siffynet". || Issue: Are domain names protected like trade marks? || Held: Yes. Domain names serve to identify and distinguish the owner's business, so they are protected; the plaintiff's "Sify" mark was protected through passing off. || Significance: The leading Indian case on domain names.
 
 * Civil remedies: injunction, damages or profits, delivery up; defences under ss.30 to 35.
 * Criminal remedies: ss.103 and 104.
@@ -354,11 +354,11 @@ MCQ: Domain names were protected as trade marks in || Toyota | *Satyam Infoway v
 - **Section 3** lists what are not inventions, including: frivolous inventions or those contrary to natural laws; inventions contrary to public order or morality, or harmful to health or the environment (s.3(b)); mere discovery of a scientific principle or of a living or non-living substance occurring in nature (s.3(c)); **mere discovery of a new form of a known substance which does not result in enhancement of its known efficacy** (s.3(d)); mere admixtures (s.3(e)); methods of agriculture (s.3(h)); methods of treatment (s.3(i)); plants and animals other than micro-organisms, and essentially biological processes (s.3(j)); mathematical or business methods and computer programs per se (s.3(k)); and traditional knowledge (s.3(p)).
 - **Section 4**: no patent for inventions relating to atomic energy (the Atomic Energy Act, 1962 it referred to has since been replaced by the SHANTI Act, 2025).
 
-CASE: Novartis AG v Union of India (2013) :: Novartis's patent application for the beta-crystalline form of imatinib mesylate (Glivec) was rejected under s.3(d). "Efficacy" for a medicine means therapeutic efficacy, and the new form had not been shown to have enhanced therapeutic efficacy over the known substance. Section 3(d) was held to be a valid safeguard against "evergreening".
+CASE: Novartis AG v Union of India (2013) :: Facts: Novartis applied for a patent on the beta-crystalline form of imatinib mesylate (Glivec), a cancer drug. The patent office rejected it under s.3(d), which bars patents on new forms of known substances without enhanced efficacy. || Issue: Did the new form show enhanced efficacy? || Held: No. "Efficacy" for a medicine means therapeutic efficacy, and the new form had not been shown to have enhanced therapeutic efficacy over the known substance. Section 3(d) is a valid safeguard against "evergreening". || Significance: Protects access to affordable medicines.
 
 - **Biotechnology**: micro-organisms are patentable (following *Diamond v Chakrabarty*, US Supreme Court, 1980, which allowed a patent on a genetically engineered bacterium), but plants, animals and essentially biological processes are not (s.3(j)).
 
-CASE: Monsanto Technology LLC v Nuziveedu Seeds Ltd (2019) :: The Delhi High Court Division Bench had held Monsanto's patent on a nucleic acid sequence (Bt cotton gene technology) invalid under s.3(j). The Supreme Court set this aside and restored the single judge's order, holding that the patent's validity could not be decided summarily on a counter-claim without trial, and remanded the matter.
+CASE: Monsanto Technology LLC v Nuziveedu Seeds Ltd (2019) :: Facts: Monsanto licensed its Bt cotton gene technology to Indian seed companies. In a dispute over licence fees, the Delhi High Court Division Bench held Monsanto's patent on a nucleic acid sequence invalid under s.3(j). || Issue: Could patent validity be decided summarily? || Held: The Supreme Court set aside the Division Bench and restored the single judge's order, holding that the patent's validity could not be decided summarily on a counter-claim without trial, and remanded the matter. || Significance: Validity disputes need full trial.
 
 ## 7.4 Obtaining a patent
 - **Application** by the true and first inventor or assignee (s.6), with a provisional or complete specification (s.9 and s.10). Publication after 18 months (s.11A).
@@ -378,7 +378,7 @@ CASE: Monsanto Technology LLC v Nuziveedu Seeds Ltd (2019) :: The Delhi High Cou
 - **Insufficient description**: the specification does not sufficiently and clearly describe the invention or the method of performing it.
 - Others: not an invention or excluded under s.3; failure to disclose information on foreign applications (s.8); non-disclosure or wrong mention of the source of biological material.
 
-CASE: Bishwanath Prasad Radhey Shyam v Hindustan Metal Industries (1979) :: The Supreme Court held that an invention must be new and useful, and must involve an inventive step that is not obvious to a person skilled in the art. A mere workshop improvement or a combination of known integers that produces no new result is not patentable. The patent for a process of making utensils was revoked.
+CASE: Bishwanath Prasad Radhey Shyam v Hindustan Metal Industries (1979) :: Facts: A patent was granted for a process of making utensils. A rival manufacturer sought revocation, arguing that it was not new. || Issue: What makes an invention patentable? || Held: An invention must be new and useful, and must involve an inventive step not obvious to a person skilled in the art. A mere workshop improvement or a combination of known integers producing no new result is not patentable. The patent was revoked. || Significance: The leading test of inventive step.
 
 ## 7.5 Rights and obligations of a patentee
 - **Rights**: exclusive rights under s.48, to assign and license (s.68: in writing and registered), to surrender (s.63) and to sue for infringement.
@@ -412,7 +412,7 @@ CASE: Bishwanath Prasad Radhey Shyam v Hindustan Metal Industries (1979) :: The 
 - After three years from grant, any person may apply on the grounds that: the reasonable requirements of the public are not satisfied; the invention is not available at a reasonably affordable price; or it is not worked in India.
 - Also by notification in national emergencies or for public non-commercial use (s.92), and for export to countries with insufficient manufacturing capacity (s.92A).
 
-CASE: Natco Pharma Ltd v Bayer Corporation (2012) :: In India's first compulsory licence, the Controller granted Natco a licence to make sorafenib tosylate (Bayer's "Nexavar", a kidney and liver cancer drug), on all three grounds under s.84. Bayer priced the drug at about ₹2.8 lakh a month; Natco was to sell at about ₹8,800 and pay 6% royalty. The decision was upheld by the IPAB (2013, which raised the royalty to 7%) and the Bombay High Court (2014), and the Supreme Court dismissed Bayer's special leave petition.
+CASE: Natco Pharma Ltd v Bayer Corporation (2012) :: Facts: Bayer priced its patented cancer drug sorafenib tosylate ("Nexavar") at about ₹2.8 lakh a month, and made it available to very few patients in India. Natco applied for a compulsory licence. || Issue: Should a compulsory licence be granted under s.84? || Held: The Controller granted India's first compulsory licence, on all three grounds under s.84. Natco was to sell at about ₹8,800 a month and pay 6% royalty. The decision was upheld by the IPAB (2013, which raised the royalty to 7%) and the Bombay High Court (2014), and the Supreme Court dismissed Bayer's special leave petition. || Significance: The leading case on compulsory licensing.
 
 ## 7.7 Infringement
 ### 7.7.1 Criteria
@@ -467,7 +467,7 @@ MCQ: An inventor must be a natural person, as held by the UK Supreme Court in ||
 - **Declaration of non-infringement** (s.105).
 
 ## 8.2 Speed and specialised courts
-CASE: Bajaj Auto Ltd v TVS Motor Co Ltd (2009) :: In a patent dispute over twin-spark plug technology, the Supreme Court directed that IP suits be heard on a day-to-day basis and disposed of expeditiously, preferably within four months from the filing of the written statement.
+CASE: Bajaj Auto Ltd v TVS Motor Co Ltd (2009) :: Facts: Bajaj sued TVS for infringing its patent on twin-spark plug technology for motorcycles, and the case dragged on in interim proceedings. || Issue: How should IP suits be handled? || Held: The Supreme Court directed that IP suits be heard on a day-to-day basis and disposed of expeditiously, preferably within four months from the filing of the written statement. || Significance: Speedy trial of IP suits.
 
 - IP divisions in the Delhi and Madras High Courts since the IPAB's abolition (Tribunals Reforms Act, 2021).
 
@@ -495,7 +495,7 @@ MCQ: Relief against groundless threats of infringement is provided by || s.104A 
 | Patents Act | No offence of infringement; offences include contravening secrecy provisions (s.118), falsification of entries (s.119), unauthorised claim of patent rights (s.120) | Fine or imprisonment as specified |
 | Designs Act | No criminal remedy; civil penalty for piracy (s.22) | |
 
-CASE: Knit Pro International v State of NCT of Delhi (2022) :: The Supreme Court held that the offence under s.63 of the Copyright Act, punishable with imprisonment up to three years, is cognizable and non-bailable under Part II of the First Schedule to the CrPC.
+CASE: Knit Pro International v State of NCT of Delhi (2022) :: Facts: A complaint was filed for copyright infringement, and the High Court treated the offence under s.63 of the Copyright Act as non-cognizable. || Issue: Is the offence cognizable? || Held: Yes. The offence under s.63, punishable with imprisonment up to three years, is cognizable and non-bailable under Part II of the First Schedule to the CrPC. || Significance: Police can register FIRs for copyright offences.
 
 - Police search and seizure powers: s.64 (Copyright Act) and s.115 (Trade Marks Act, after the Registrar's opinion).
 
@@ -522,7 +522,7 @@ MCQ: The offence under s.63 of the Copyright Act was held cognizable and non-bai
 - **Software** is protected as a literary work under the Copyright Act; patents only where there is a technical effect (s.3(k)).
 - **Intermediary liability**: s.79 of the IT Act gives safe harbour to intermediaries that observe due diligence; s.52(1)(c) of the Copyright Act protects transient storage for providing links unless the intermediary is aware of infringement. The IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 set takedown timelines.
 
-CASE: Myspace Inc v Super Cassettes Industries Ltd (2016) :: A Division Bench of the Delhi High Court held that an intermediary is liable only if it has actual knowledge (a specific notice from the right holder) of infringing content and fails to remove it within 36 hours. General awareness that the platform may host infringing content is not enough. Section 79 IT Act and the Copyright Act are to be read together.
+CASE: Myspace Inc v Super Cassettes Industries Ltd (2016) :: Facts: Super Cassettes (T-Series) sued Myspace, a social networking site, for hosting infringing copies of its music uploaded by users. || Issue: When is an intermediary liable for users' infringements? || Held: A Division Bench held that an intermediary is liable only if it has actual knowledge (a specific notice from the right holder) of infringing content and fails to remove it within 36 hours. General awareness is not enough. Section 79 of the IT Act and the Copyright Act are read together. || Significance: The safe harbour for intermediaries.
 
 - **Domain names** (Satyam Infoway, 2004), **databases**, **e-commerce** platforms (*Christian Louboutin SAS v Nakul Bajaj*, Delhi High Court, 2018: an e-commerce platform that actively participates in sales is not a mere intermediary).
 
@@ -534,9 +534,9 @@ CASE: Myspace Inc v Super Cassettes Industries Ltd (2016) :: A Division Bench of
 
 ## 10.3 Recent judgments (2025–26)
 
-CASE: Sadhguru Jagadish Vasudev v Igor Isakov (Delhi HC, 2025) :: The Delhi High Court restrained unauthorised use of a public figure's name, image, voice and likeness, including through AI tools, protecting personality rights.
+CASE: Sadhguru Jagadish Vasudev v Igor Isakov (Delhi HC, 2025) :: Facts: Unauthorised parties used a spiritual leader's name, image and voice, including through AI tools, for commercial content. || Issue: Are personality rights protected? || Held: Yes. The Delhi High Court restrained unauthorised use of a public figure's name, image, voice and likeness, including through AI tools. || Significance: Personality rights in the AI era.
 
-CASE: Vivek Anand Oberoi v Collector Bazar (Delhi HC, 2026) :: The Court ordered the takedown of AI-generated deepfakes misusing an actor's identity. Many similar orders followed for other celebrities in 2025–26.
+CASE: Vivek Anand Oberoi v Collector Bazar (Delhi HC, 2026) :: Facts: AI-generated deepfakes misusing an actor's identity were circulating online. || Issue: What relief is available? || Held: The Court ordered the takedown of the deepfakes. Many similar orders followed for other celebrities in 2025–26. || Significance: Courts act quickly against deepfakes.
 
 * Personality rights protected against AI deepfakes (Delhi HC, 2025–26).
 * Software: copyright and limited patents; intermediary safe harbour (s.79; Myspace); e-commerce platforms (Louboutin).
