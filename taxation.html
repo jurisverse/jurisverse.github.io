@@ -52,6 +52,7 @@ nav.toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);
 .bar{height:6px;background:var(--line);border-radius:3px;margin-top:6px;overflow:hidden}
 .bar b{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
 .find{display:block;width:100%;font:16px Inter,system-ui,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-bottom:12px}
+.sbtn{display:none;flex:none;font:600 14px Inter,system-ui,sans-serif;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:var(--ink);cursor:pointer}.sbtn[aria-expanded=true]{background:var(--sec);border-color:var(--c)}#hits .hn{display:block;color:var(--mute);font-size:13px;padding:2px 10px 6px}#hits a{display:block;padding:8px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.4}#hits a:hover,#hits a:focus{background:var(--surf)}#hits a small{color:var(--c);font-weight:600}#hits mark{background:var(--note);color:inherit;padding:0 1px;border-radius:2px}.hit{outline:3px solid var(--c);outline-offset:3px;border-radius:4px;transition:outline-color 1.5s}
 .find:focus{outline:2px solid var(--c);outline-offset:1px}
 #hits{font-size:14px;margin:0 0 12px}
 #hits a{display:block;padding:6px 10px;border-radius:6px;text-decoration:none;color:var(--ink)}
@@ -137,12 +138,12 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 #cases h2,#reading h2{margin-top:24px}
 #cases td:last-child{white-space:nowrap}
 .foot{color:var(--mute);font-size:14.5px;border-top:1px solid var(--line);padding-top:16px}
-@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:8px}nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);max-height:none;margin:0 -16px;padding:8px 16px;border-bottom:1px solid var(--line)}.toc ol{display:flex;gap:4px;overflow-x:auto}.toc li{flex:none}.toc a{display:block;padding:8px 12px;white-space:nowrap}.toc a span{margin-right:6px}.toc .find,.prog,#hits{display:none}}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:8px}nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);max-height:none;margin:0 -16px;padding:8px 16px;border-bottom:1px solid var(--line)}.toc ol{display:flex;gap:4px;overflow-x:auto}.toc li{flex:none}.toc a{display:block;padding:8px 12px;white-space:nowrap}.toc a span{margin-right:6px}.prog{display:none}nav.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.toc ol{flex:1 1 0;min-width:0}.sbtn{display:block}.sbox{display:none;flex:1 0 100%}.toc.searching .sbox{display:block}#hits{max-height:55vh;overflow:auto;border-bottom:1px solid var(--line)}}
 @media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.sp{flex-basis:46px}.sp .t{font-size:13px}}
 @media(max-width:600px){body{font-size:16.5px}table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-weight:600;color:var(--mute);font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sp,.bar b{transition:none}.sp:hover{transform:none}}
 @media print{.band,.toc,.quiz,.uf,.how{display:none}.wrap{display:block}}
-.disc{margin:18px 0 0;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;background:var(--surf);font-size:14px;line-height:1.5;color:var(--ink)}
+.disc{box-sizing:border-box;width:calc(min(1240px,100%) - 2*max(5vw,16px));margin:18px auto 0;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;background:var(--surf);font-size:14px;line-height:1.5;color:var(--ink)}
 </style>
 </head>
 <body>
@@ -168,8 +169,11 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <p class="how">The syllabus is framed around the Income-tax Act, 1961, the Wealth Tax Act, the Central Sales Tax Act and the A.P. General Sales Tax Act. The law has moved on, and each unit says where things now stand. The Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026, introducing a single "tax year" in place of "previous year" and "assessment year". Wealth tax was abolished from 2015-16. The A.P. General Sales Tax Act gave way to APVAT (2005) and then GST (2017). The CST Act survives only for petroleum products and alcoholic liquor. Section numbers in this book are those of the 1961 Act, which the syllabus uses and which still governs income up to 31 March 2026. Pull a unit off the shelf, or use the contents. Each unit ends with points to remember, past-paper style questions and a quick self-test. Tick a unit when you have revised it; ticks stay in this browser only.</p>
 <div class="wrap">
  <nav class="toc ui" aria-label="Contents">
-  <input class="find" id="find" type="search" placeholder="Search sections, cases, topics" aria-label="Search this book">
-  <div id="hits"></div>
+  <button class="sbtn" id="sbtn" type="button" aria-controls="sbox" aria-expanded="false" aria-label="Search this book">⌕ Search</button>
+  <div class="sbox" id="sbox">
+   <input class="find" id="find" type="search" placeholder="Search this book (press / )" aria-label="Search this book" autocomplete="off">
+   <div id="hits" aria-live="polite"></div>
+  </div>
   <div class="prog" id="prog">0 of 9 units revised<div class="bar"><b id="pbar"></b></div></div>
   <ol><li><a href="#u1" data-u="u1"><span>1</span>Constitutional provisions</a></li><li><a href="#u2" data-u="u2"><span>2</span>Income tax: basic concepts, heads of income, assessment and recovery</a></li><li><a href="#u3" data-u="u3"><span>3</span>Income tax authorities, settlement, appeals and penalties</a></li><li><a href="#u4" data-u="u4"><span>4</span>Wealth Tax Act</a></li><li><a href="#u5" data-u="u5"><span>5</span>Indirect tax laws</a></li><li><a href="#u6" data-u="u6"><span>6</span>Central Sales Tax Act, 1956</a></li><li><a href="#u7" data-u="u7"><span>7</span>A.P. General Sales Tax Act, 1957</a></li><li><a href="#u8" data-u="u8"><span>8</span>Reforms in law: VAT and GST</a></li><li><a href="#u9" data-u="u9"><span>9</span>Sales tax authorities</a></li><li><a href="#paper" data-u="paper"><span>✎</span>Practice paper</a></li><li><a href="#cases"><span>§</span>Case index</a></li><li><a href="#reading"><span>§</span>Suggested readings</a></li></ol>
  </nav>
@@ -445,10 +449,23 @@ const links=[...document.querySelectorAll(".toc a[data-u]")];
 const units=[...document.querySelectorAll("article.unit")];
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle("on",l.dataset.u===e.target.id));const on=links.find(l=>l.dataset.u===e.target.id);if(on&&window.innerWidth<=900)on.scrollIntoView({block:"nearest",inline:"center"})}})},{rootMargin:"-30% 0px -60% 0px"});
 units.forEach(u=>io.observe(u));
-const idx=units.map(u=>({id:u.id,title:u.querySelector("h2").textContent,blocks:[...u.querySelectorAll("p,li,td,b,h3,h4")].map(el=>{const box=el.closest("[id^=c-]");return{t:el.textContent,id:box?box.id:u.id}})}));
-const find=document.getElementById("find"),hits=document.getElementById("hits");
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-find.addEventListener("input",()=>{const q=find.value.trim().toLowerCase();if(q.length<3){hits.innerHTML="";return}const out=[];for(const u of idx){for(const b of u.blocks){const k=b.t.toLowerCase().indexOf(q);if(k>-1){const s=b.t.slice(Math.max(0,k-40),k+q.length+50);out.push(`<a href="#${b.id}"><small>${esc(u.title)}</small><br>…${esc(s)}…</a>`);break}}}hits.innerHTML=out.length?out.join(""):`<small>No match for “${esc(find.value)}”.</small>`});
+const find=document.getElementById("find"),hits=document.getElementById("hits"),sbtn=document.getElementById("sbtn"),toc=document.querySelector("nav.toc");
+const idx=[];document.querySelectorAll(".unit").forEach(u=>{const title=(u.querySelector("h2")||{}).textContent||"";u.querySelectorAll("h3,h4,p,li,td,summary,dt,dd").forEach(el=>{if(el.closest(".ui")||el.querySelector("p,li,td,h3,h4"))return;const t=el.textContent.replace(/\s+/g," ").trim();if(t)idx.push({el,title,t,l:t.toLowerCase()})})});
+let found=[];
+function search(){const q=find.value.trim().toLowerCase();if(q.length<2){hits.innerHTML="";found=[];return}const terms=q.split(/\s+/);found=[];const per={};
+ for(const r of idx){if(!terms.every(w=>r.l.includes(w)))continue;per[r.title]=(per[r.title]||0)+1;if(per[r.title]>8||found.length>=80)continue;found.push(r)}
+ const total=Object.values(per).reduce((a,b)=>a+b,0);
+ if(!found.length){hits.innerHTML=`<span class="hn">No match for “${esc(find.value.trim())}”.</span>`;return}
+ const re=new RegExp("("+terms.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","gi");
+ hits.innerHTML=`<span class="hn">${total} match${total>1?"es":""}${total>found.length?` (showing ${found.length})`:""}</span>`+found.map((r,i)=>{const k=r.l.indexOf(terms[0]);const s=(k>45?"…":"")+r.t.slice(Math.max(0,k-45),k+terms[0].length+75)+(k+terms[0].length+75<r.t.length?"…":"");return`<a href="#" data-k="${i}"><small>${esc(r.title)}</small><br>${esc(s).replace(re,"<mark>$1</mark>")}</a>`}).join("")}
+function go(r){let d=r.el.closest("details");while(d){d.open=true;d=d.parentElement.closest("details")}r.el.scrollIntoView({block:"center",behavior:"smooth"});r.el.classList.add("hit");setTimeout(()=>r.el.classList.remove("hit"),2200);if(window.innerWidth<=900)openS(false)}
+function openS(on){toc.classList.toggle("searching",on);sbtn.setAttribute("aria-expanded",on);if(on)find.focus()}
+find.addEventListener("input",search);
+find.addEventListener("keydown",e=>{if(e.key==="Enter"&&found[0]){e.preventDefault();go(found[0])}if(e.key==="Escape"){find.value="";search();openS(false);find.blur()}});
+hits.addEventListener("click",e=>{const a=e.target.closest("a[data-k]");if(!a)return;e.preventDefault();go(found[+a.dataset.k])});
+sbtn.addEventListener("click",()=>openS(!toc.classList.contains("searching")));
+document.addEventListener("keydown",e=>{if(e.key==="/"&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();openS(true)}});
 }
 </script>
 </body>
