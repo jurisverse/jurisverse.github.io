@@ -141,9 +141,9 @@ MCQ: Gram Nyayalayas were established under the Act of || 1987 | *2008 | 1984 | 
 - **International commercial arbitration** (s.2(1)(f)): where at least one party is a foreign national, body corporate incorporated outside India, or a foreign government.
 - **Arbitration agreement** (s.7): an agreement to submit present or future disputes in respect of a defined legal relationship to arbitration. It must be in writing: a signed document, an exchange of letters or electronic communications, or an exchange of claim and defence in which one party alleges the agreement and the other does not deny it. A reference in a contract to a document containing an arbitration clause also suffices.
 
-CASE: Vidya Drolia v Durga Trading Corporation (2020) :: A three-judge bench laid down a four-fold test for non-arbitrability: disputes that relate to actions in rem; that affect third-party rights or require centralised adjudication; that relate to sovereign and public interest functions of the State; or that are expressly or by necessary implication non-arbitrable under a statute. Landlord-tenant disputes under the Transfer of Property Act were held arbitrable (overruling Himangni Enterprises); disputes under rent control laws are not. At the referral stage, the court only examines the existence of the agreement prima facie ("when in doubt, refer").
+CASE: Vidya Drolia v Durga Trading Corporation (2020) :: Facts: A dispute between landlord and tenant under a lease containing an arbitration clause raised the question whether tenancy disputes can be arbitrated, and how courts should approach arbitrability at the referral stage. || Issue: Which disputes are not arbitrable? || Held: A three-judge bench laid down a four-fold test: disputes that relate to actions in rem; that affect third-party rights or require centralised adjudication; that relate to sovereign and public interest functions of the State; or that are expressly or by necessary implication non-arbitrable under a statute. Landlord-tenant disputes under the Transfer of Property Act are arbitrable (overruling Himangni Enterprises); disputes under rent control laws are not. At the referral stage, the court examines only the existence of the agreement prima facie ("when in doubt, refer"). || Significance: The leading test of arbitrability.
 
-CASE: Cox and Kings Ltd v SAP India Pvt Ltd (2023) :: A Constitution Bench recognised the **group of companies doctrine** in Indian law: a non-signatory may be bound by an arbitration agreement where the circumstances show a mutual intention of the parties to bind it, based on factors such as its participation in the negotiation, performance and termination of the contract, the commonality of subject matter, and the composite nature of the transaction.
+CASE: Cox and Kings Ltd v SAP India Pvt Ltd (2023) :: Facts: In a dispute arising from a software contract, a party sought to bind a group company that had not signed the arbitration agreement. The question was referred to a Constitution Bench. || Issue: Can a non-signatory be bound by an arbitration agreement? || Held: Yes. The Court recognised the group of companies doctrine: a non-signatory may be bound where the circumstances show a mutual intention to bind it, based on factors such as its participation in negotiation, performance and termination of the contract, commonality of subject matter, and the composite nature of the transaction. || Significance: The group of companies doctrine in India.
 
 ## 4.3 Appointment of arbitrators (ss.10 and 11)
 - Parties are free to determine the number (which must not be even) and the procedure. Failing agreement, each party appoints one arbitrator and the two appoint the presiding arbitrator.
@@ -155,9 +155,9 @@ CASE: Cox and Kings Ltd v SAP India Pvt Ltd (2023) :: A Constitution Bench recog
 - **Ineligibility** (s.12(5) and the Seventh Schedule): a person whose relationship with the parties, counsel or subject matter falls within the Seventh Schedule (for example, an employee, consultant or adviser of a party) is ineligible, unless the parties waive this by an express agreement in writing after disputes arise.
 - Challenge procedure (s.13): before the tribunal within 15 days of knowing the grounds; if rejected, the arbitration continues and the challenge can be raised in setting-aside proceedings under s.34.
 
-CASE: Perkins Eastman Architects DPC v HSCC (India) Ltd (2019) :: Following *TRF Ltd v Energo Engineering Projects Ltd* (2017), the Court held that a person who is ineligible to act as an arbitrator (such as a party's managing director) cannot appoint a sole arbitrator either. A party with an interest in the outcome cannot have the exclusive power to appoint a sole arbitrator.
+CASE: Perkins Eastman Architects DPC v HSCC (India) Ltd (2019) :: Facts: A contract gave the chief executive of one party the power to appoint the sole arbitrator. The other party sought appointment of an independent arbitrator by the court. || Issue: Can an interested party unilaterally appoint a sole arbitrator? || Held: No. Following TRF Ltd (2017), a person ineligible to act as arbitrator (such as a party's managing director) cannot appoint a sole arbitrator either. A party with an interest in the outcome cannot have the exclusive power to appoint. || Significance: Ensures neutral sole arbitrators.
 
-CASE: Central Organisation for Railway Electrification v ECI SPIC SMO MCML (JV) (2024) :: A five-judge bench held that the principle of equal treatment of parties applies at the stage of appointment. A clause allowing one party (such as a public sector undertaking) to unilaterally appoint a sole arbitrator, or to compel the other party to choose from a panel curated by it, violates equality and is invalid. The decision applies prospectively to appointments made after it.
+CASE: Central Organisation for Railway Electrification v ECI SPIC SMO MCML (JV) (2024) :: Facts: A railway contract required the contractor to choose arbitrators from a panel of retired officers curated by the railways. The validity of such clauses was referred to five judges. || Issue: Are such appointment clauses valid? || Held: No. The principle of equal treatment of parties applies at the stage of appointment. A clause allowing one party to unilaterally appoint a sole arbitrator, or to compel the other to choose from a panel it curates, violates equality and is invalid. The decision applies prospectively. || Significance: Major impact on public sector contracts.
 
 ## 4.5 Termination of mandate (ss.14 and 15)
 - The mandate terminates if the arbitrator becomes de jure or de facto unable to perform, fails to act without undue delay, withdraws, or the parties agree to terminate (s.14). A substitute arbitrator is then appointed under the same rules (s.15).
@@ -166,11 +166,11 @@ CASE: Central Organisation for Railway Electrification v ECI SPIC SMO MCML (JV) 
 
 ## 4.6 Recent judgments (2025–26)
 
-CASE: Rajia Begum v State (2026) :: Where the arbitration agreement itself is alleged to be forged, the dispute is not arbitrable until its existence is established.
+CASE: Rajia Begum v State (2026) :: Facts: A party alleged that the arbitration agreement itself was forged. || Issue: Can the dispute be referred to arbitration? || Held: Not until the existence of the agreement is established. Where the arbitration agreement itself is alleged to be forged, the dispute is not arbitrable until then. || Significance: Existence of the agreement comes first.
 
-CASE: NagreeKa Indcon Products v State (2026) :: A clause saying parties 'can' arbitrate is not a binding arbitration agreement.
+CASE: NagreeKa Indcon Products v State (2026) :: Facts: A contract said that the parties "can" refer disputes to arbitration. || Issue: Is this a binding arbitration agreement? || Held: No. A clause saying parties "can" arbitrate is not a binding arbitration agreement. || Significance: Drafting matters: use mandatory words.
 
-CASE: T.K.A. Padmanabhan v Union of India (2026) :: An arbitration clause does not oust the jurisdiction of consumer commissions.
+CASE: T.K.A. Padmanabhan v Union of India (2026) :: Facts: A consumer complaint was resisted because the contract contained an arbitration clause. || Issue: Does the clause bar the consumer forum? || Held: No. An arbitration clause does not oust the jurisdiction of consumer commissions. || Significance: Consumer remedies remain available.
 
 * Forged agreement not arbitrable (2026); 'can arbitrate' not binding (2026).
 * The 1996 Act is based on the UNCITRAL Model Law; amendments of 2015, 2019 and 2021.
@@ -214,9 +214,9 @@ MCQ: Unilateral appointment clauses were held to violate equality of parties in 
 - **Patent illegality** (s.34(2A)): an additional ground for domestic awards only, but an erroneous application of law or re-appreciation of evidence is not patent illegality.
 - **Limitation**: three months from receipt of the award, extendable by 30 days for sufficient cause, not beyond. The application must be disposed of within one year (s.34(6)).
 
-CASE: Ssangyong Engineering and Construction Co Ltd v National Highways Authority of India (2019) :: After the 2015 amendment, "fundamental policy of Indian law" is narrowed to fundamental principles (as in Renusagar), and review on merits is excluded. But an award that unilaterally rewrites the contract by applying a new formula not agreed by the parties, and is beyond the contract, is a patent illegality and also violates the most basic notions of justice.
+CASE: Ssangyong Engineering and Construction Co Ltd v National Highways Authority of India (2019) :: Facts: In a highway contract dispute, the arbitral tribunal applied a new price adjustment formula introduced by an NHAI circular, which the contractor had never agreed to. The award was challenged. || Issue: What are the grounds for setting aside an award after the 2015 amendment? || Held: "Fundamental policy of Indian law" is narrowed to fundamental principles, and review on merits is excluded. But an award that unilaterally rewrites the contract by applying a formula not agreed by the parties is a patent illegality and violates the most basic notions of justice. The award was set aside. || Significance: The modern grounds of challenge under s.34.
 
-CASE: Gayatri Balasamy v ISG Novasoft Technologies Ltd (2025) :: A five-judge bench (4:1) held that courts have a limited power to modify arbitral awards under ss.34 and 37: they may sever the invalid part of an award from the valid part, correct clerical, computational or typographical errors, and modify post-award interest in some circumstances. Article 142 may be used sparingly by the Supreme Court, but courts cannot review the merits or rewrite the award. This qualified *NHAI v M. Hakeem* (2021), which had said courts cannot modify awards at all.
+CASE: Gayatri Balasamy v ISG Novasoft Technologies Ltd (2025) :: Facts: In an employment-related arbitration, courts modified the amount awarded, and conflicting views on the power to modify awards led to a reference to five judges. || Issue: Can courts modify arbitral awards under ss.34 and 37? || Held: Yes, to a limited extent (4:1): they may sever the invalid part from the valid part, correct clerical, computational or typographical errors, and modify post-award interest in some circumstances. Article 142 may be used sparingly by the Supreme Court, but courts cannot review the merits or rewrite the award. This qualified NHAI v M. Hakeem (2021). || Significance: The current law on modifying awards.
 
 ## 5.4 Finality and enforcement (ss.35 and 36)
 - The award is final and binding on the parties (s.35). It is enforced as a decree of a civil court once the time to challenge has expired (s.36(1)).
@@ -231,17 +231,17 @@ CASE: Gayatri Balasamy v ISG Novasoft Technologies Ltd (2025) :: A five-judge be
 - **Enforcement** (s.49): once the court is satisfied, the award is deemed a decree.
 - **Geneva Convention** (1927): Part II, Chapter II (ss.53 to 60), for awards from countries party to that Convention but not to New York.
 
-CASE: Bharat Aluminium Co v Kaiser Aluminium Technical Services Inc (BALCO) (2012) :: A Constitution Bench held that Part I of the 1996 Act (including ss.9 and 34) does not apply to arbitrations seated outside India. The seat determines the curial law and the courts with supervisory jurisdiction. It overruled *Bhatia International* (2002) and *Venture Global* (2008), prospectively for arbitration agreements made after 6 September 2012. (The 2015 amendment later allowed ss.9, 27 and 37 to apply to foreign-seated arbitrations unless excluded by agreement.)
+CASE: Bharat Aluminium Co v Kaiser Aluminium Technical Services Inc (BALCO) (2012) :: Facts: In a dispute under an agreement providing for arbitration in England, a party sought to challenge the foreign award in Indian courts under Part I of the 1996 Act. || Issue: Does Part I apply to foreign-seated arbitrations? || Held: No. A Constitution Bench held that Part I (including ss.9 and 34) does not apply to arbitrations seated outside India; the seat determines the curial law and supervisory courts. Bhatia International (2002) and Venture Global (2008) were overruled, prospectively for agreements made after 6 September 2012. || Significance: The 2015 amendment later allowed ss.9, 27 and 37 to apply to foreign-seated arbitrations unless excluded.
 
 ## 5.7 Recent judgments (2025–26)
 
-CASE: MCM Worldwide v State (2026) :: Rejection of a jurisdiction plea under s.16(2) can be challenged only in a s.34 petition against the final award, not immediately.
+CASE: MCM Worldwide v State (2026) :: Facts: A party sought to challenge immediately the tribunal's rejection of its plea that the tribunal lacked jurisdiction. || Issue: Can such a decision be challenged at once? || Held: No. Rejection of a jurisdiction plea under s.16(2) can be challenged only in a s.34 petition against the final award. || Significance: Minimal court interference during arbitration.
 
-CASE: NHAI v T. Younis (2026) :: Where a s.33 application (correction or interpretation) is filed, limitation for a s.34 challenge runs from its disposal.
+CASE: NHAI v T. Younis (2026) :: Facts: A party applied to the tribunal under s.33 for correction of the award and later challenged the award under s.34. || Issue: When does limitation for s.34 start? || Held: Where a s.33 application is filed, limitation for a s.34 challenge runs from its disposal. || Significance: Computing limitation for challenges.
 
-CASE: Home Care Retail Marts v State (2026) :: Any party, including the losing party, may seek interim relief under s.9 after the award.
+CASE: Home Care Retail Marts v State (2026) :: Facts: A losing party sought interim relief under s.9 after the award was made. || Issue: Can it do so? || Held: Yes. Any party, including the losing party, may seek interim relief under s.9 after the award. || Significance: Section 9 is available to both sides.
 
-CASE: Saisudhir Energy Ltd v NTPC Vidyut Vyapar Nigam Ltd (2026) :: A s.37 appellate court cannot recompute damages awarded by the tribunal without a finding of perversity.
+CASE: Saisudhir Energy Ltd v NTPC Vidyut Vyapar Nigam Ltd (2026) :: Facts: An appellate court under s.37 recomputed the damages awarded by the arbitral tribunal. || Issue: Can it do so? || Held: No. A s.37 appellate court cannot recompute damages awarded by the tribunal without a finding of perversity. || Significance: Limits on appellate review of awards.
 
 * s.16 rejection challengeable only after the award (MCM Worldwide, 2026); limits on s.37 interference (Saisudhir, 2026).
 * Proceedings: equal treatment, no CPC or evidence law, time limit of 12 months plus 6 for domestic arbitrations (s.29A), fast track (s.29B), confidentiality (s.42A).
@@ -270,7 +270,7 @@ MCQ: Courts have a limited power to modify arbitral awards, as held in || NHAI v
 - **Section 89** (inserted 1999, in force 2002): where it appears to the court that there exist elements of a settlement acceptable to the parties, it shall formulate the terms of settlement and refer them for **arbitration**, **conciliation**, **judicial settlement including through Lok Adalat**, or **mediation**.
 - **Order X rule 1A**: after recording admissions and denials, the court directs the parties to opt for one of the modes. **Rule 1B**: the parties appear before the forum. **Rule 1C**: if the effort fails, they return to court.
 
-CASE: Afcons Infrastructure Ltd v Cherian Varkey Construction Co (P) Ltd (2010) :: The Court interpreted s.89 sensibly, holding that the court need not formulate detailed terms of settlement; it should only consider whether the case is suitable for ADR and refer it. It listed unsuitable cases (representative suits, election disputes, cases involving fraud, criminal prosecution, cases needing protection of minors and persons of unsound mind, suits against the Government) and suitable ones (commercial, family, tenancy, consumer, tort and partition matters). Arbitration and conciliation need consent of all parties; the court may refer to mediation and Lok Adalat without consent.
+CASE: Afcons Infrastructure Ltd v Cherian Varkey Construction Co (P) Ltd (2010) :: Facts: In a dispute between a contractor and a sub-contractor, the trial court referred the case to arbitration under s.89 CPC, though one party did not consent. || Issue: How should courts apply s.89? || Held: The court need not formulate detailed terms of settlement; it should only consider whether the case is suitable for ADR and refer it. The Court listed unsuitable cases (representative suits, election disputes, fraud, criminal prosecution, cases involving minors and persons of unsound mind, suits against the Government) and suitable ones (commercial, family, tenancy, consumer, tort and partition matters). Arbitration and conciliation need consent of all parties; the court may refer to mediation and Lok Adalat without consent. || Significance: The leading guide to s.89.
 
 - **Commercial Courts Act, 2015, s.12A**: a commercial suit not seeking urgent interim relief cannot be filed without first exhausting **pre-institution mediation**. In *Patil Automation Pvt Ltd v Rakheja Engineers Pvt Ltd* (2022), the Supreme Court held this mandatory, and suits filed in breach are to be rejected (prospectively from 20 August 2022).
 
@@ -328,9 +328,9 @@ MCQ: Pre-institution mediation in commercial suits was held mandatory in || Afco
 
 ## 7.5 Recent judgments (2025–26)
 
-CASE: Shishu Pal v Surjeet (2026) :: Motor Accident Claims Tribunals may award compensation for 'loss of domestic care' when a homemaker dies.
+CASE: Shishu Pal v Surjeet (2026) :: Facts: In a motor accident claim arising from the death of a homemaker, the question was how to value her work. || Issue: Can tribunals award a separate head for domestic care? || Held: Yes. Motor Accident Claims Tribunals may award compensation for "loss of domestic care" when a homemaker dies. || Significance: Values unpaid work.
 
-CASE: New India Assurance Co v Dolly Gandhi (2026) :: Mediclaim receipts are not deductible from motor accident compensation.
+CASE: New India Assurance Co v Dolly Gandhi (2026) :: Facts: An insurer sought to deduct a claimant's mediclaim receipts from motor accident compensation. || Issue: Is the deduction allowed? || Held: No. Mediclaim receipts are not deductible from motor accident compensation. || Significance: Relevant to settlements in Lok Adalats and tribunals.
 
 * MACT: 'loss of domestic care' for homemakers (Shishu Pal, 2026).
 * Family Courts: settlement first (s.9), counsellors, no lawyer as of right (s.13), in-camera proceedings.
@@ -363,7 +363,7 @@ MCQ: No-fault interim compensation for death under s.164 MV Act (after 2019) is 
 - **National Lok Adalats** are held on fixed days across the country and dispose of lakhs of cases.
 - **Permanent Lok Adalats** (s.22B, added 2002): for public utility services (transport, post, telegraph, telephone, power, water, hospitals, insurance, banking), for disputes up to ₹1 crore. If conciliation fails, a Permanent Lok Adalat can decide the dispute on merits, and its award is final.
 
-CASE: State of Punjab v Jalour Singh (2008) :: A Lok Adalat has no adjudicatory function. It can only pass an award based on a compromise or settlement between the parties. If there is no settlement, it must return the case to the court; an "award" made without a settlement is void, and the remedy against it is a writ petition, not an appeal.
+CASE: State of Punjab v Jalour Singh (2008) :: Facts: In a motor accident claim, a Lok Adalat passed an "award" fixing compensation although the parties had not reached a settlement. || Issue: Can a Lok Adalat decide a case without a settlement? || Held: No. A Lok Adalat has no adjudicatory function; it can only pass an award based on a compromise. If there is no settlement, it must return the case to the court. An "award" without a settlement is void, and the remedy is a writ petition, not an appeal. || Significance: The nature of Lok Adalat awards.
 
 ## 8.3 Role of NGOs
 - Legal literacy camps, paralegal volunteers, legal aid clinics (including in law colleges), public interest litigation, assisting victims (domestic violence, trafficking, bonded labour), and community mediation. NALSA schemes and the Legal Aid Defence Counsel System (2022) for criminal cases involve NGOs and volunteers.
@@ -411,7 +411,7 @@ TIP: For the record work (50 marks), write up each simulation you take part in: 
 
 ## 9.6 Recent judgments (2025–26)
 
-CASE: Dhananjay Rathi v State (2026) :: A party cannot walk away from a mediated settlement except on limited grounds such as fraud.
+CASE: Dhananjay Rathi v State (2026) :: Facts: A party tried to back out of a settlement reached in mediation. || Issue: Can a party walk away from a mediated settlement? || Held: No, except on limited grounds such as fraud. || Significance: Finality of mediated settlements (see the Mediation Act, 2023).
 
 NOTE: The Mediation Council of India was established by notification on 27 August 2026, with its head office in Delhi. Many other provisions of the Mediation Act, 2023 still await notification, so check the current position before the exam.
 

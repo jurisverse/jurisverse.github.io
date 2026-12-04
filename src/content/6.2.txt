@@ -30,9 +30,9 @@
 - **Section 33**: only enrolled advocates may practise in courts, subject to exceptions (s.32: the court may permit any person to appear in a particular case).
 - Restrictions: courts may make rules on who may appear (s.34; Art. 145 for the Supreme Court: only Advocates-on-Record may file); the Bar Councils' rules; and the court's control over the conduct of proceedings.
 
-CASE: Bar Council of India v Bonnie FOI Law College (2023) :: A Constitution Bench upheld the BCI's power to hold the All India Bar Examination (AIBE) as a condition for practice after enrolment. It held that the Bar Council can regulate entry into practice, and that the AIBE can be held before enrolment, so final-year students may take it.
+CASE: Bar Council of India v Bonnie FOI Law College (2023) :: Facts: The All India Bar Examination (AIBE), introduced by the BCI in 2010 as a condition for practice after enrolment, was challenged as beyond the BCI's powers. || Issue: Can the BCI require a bar examination? || Held: A Constitution Bench upheld the BCI's power to hold the AIBE. The Bar Council can regulate entry into practice, and the AIBE can be held before enrolment, so final-year students may take it. || Significance: The AIBE is valid.
 
-CASE: Indian Council of Legal Aid and Advice v Bar Council of India (1995) :: A BCI rule barring enrolment of persons above 45 years was struck down as unreasonable and discriminatory. It had no rational relation to the object of maintaining standards in the profession, and it exceeded the BCI's rule-making power under the Advocates Act.
+CASE: Indian Council of Legal Aid and Advice v Bar Council of India (1995) :: Facts: The BCI made a rule barring enrolment of persons above 45 years of age as advocates. It was challenged. || Issue: Was the age bar valid? || Held: No. It was unreasonable and discriminatory, had no rational relation to maintaining standards in the profession, and exceeded the BCI's rule-making power under the Advocates Act. || Significance: Limits on the BCI's rule-making power.
 
 * From vakils to the Advocates Act, 1961: a unified Bar (s.29) under the Bar Councils.
 * The right to practise is a fundamental right (Art. 19(1)(g)), regulated by law; s.30 in force from 2011.
@@ -61,10 +61,10 @@ MCQ: The BCI rule barring enrolment of persons above 45 was struck down in || Bo
 ## 2.2 Is the practice of law a business?
 - Traditionally, law is a profession: the advocate's duty to the court and to justice ranks above private gain. Advertising and soliciting work are prohibited (BCI Rule 36), except that an advocate may give limited information on a website (name, contact, enrolment number, areas of practice). Contingency fees and fees based on a share of the result are prohibited (Rule 20).
 
-CASE: Bar of Indian Lawyers v D.K. Gandhi PS National Institute of Communicable Diseases (2024) :: The Supreme Court held that the legal profession is sui generis and that a complaint for deficiency in service against an advocate does not lie under the Consumer Protection Act, 2019. The advocate works under substantial control of the client and is bound by duties to the court, so the relationship is one of contract of personal service, excluded from "service" under the Act.
+CASE: Bar of Indian Lawyers v D.K. Gandhi PS National Institute of Communicable Diseases (2024) :: Facts: The National Consumer Commission held that a consumer complaint lay against an advocate for deficiency in service. Bar associations appealed. || Issue: Are advocates' services within the Consumer Protection Act, 2019? || Held: No. The legal profession is sui generis. The advocate works under substantial control of the client and is bound by duties to the court, so the relationship is a contract of personal service, excluded from "service" under the Act. || Significance: Clients must use the Bar Council or civil courts instead.
 
 ## 2.3 Is a solicitors' firm an industry?
-CASE: National Union of Commercial Employees v M.R. Meher (1962) :: The Supreme Court held that a solicitors' firm is not an "industry" under the Industrial Disputes Act, because the essential service is the personal, intellectual service of the solicitor, and employees do not contribute directly to it. This was overruled in *Bangalore Water Supply and Sewerage Board v A. Rajappa* (1978), which applied the "triple test" (systematic activity, cooperation of employer and employee, production of goods or services) and held that liberal professions may be industries in respect of their employees. The question was referred to a larger bench in 2005 and remains pending; the IR Code, 2020 has its own definition of "industry".
+CASE: National Union of Commercial Employees v M.R. Meher (1962) :: Facts: Employees of a solicitors' firm raised an industrial dispute, and the question was whether the firm was an "industry" under the Industrial Disputes Act. || Issue: Is a solicitors' firm an industry? || Held: No. The essential service is the personal, intellectual service of the solicitor, to which the employees do not directly contribute. || Significance: Overruled in Bangalore Water Supply (1978), which held that liberal professions may be industries for their employees. In Jai Bir Singh (2026), a nine-judge bench kept the Bangalore Water Supply test for disputes under the repealed Act; the Industrial Relations Code, 2020 has its own definition.
 
 ## 2.4 Elements of advocacy
 - **Preparation**: mastery of facts, law and procedure; knowing the judge and the court.
@@ -76,7 +76,7 @@ CASE: National Union of Commercial Employees v M.R. Meher (1962) :: The Supreme 
 
 ## 2.5 Recent judgments (2025–26)
 
-CASE: Bhumika Trust v Union of India (2026) :: Modifying the 2025 All India Judges Association ruling, the Court reduced the minimum practice for entry-level judicial posts from three years to one year of actual practice, with a transition window until 31 March 2027.
+CASE: Bhumika Trust v Union of India (2026) :: Facts: After the 2025 ruling requiring three years' practice for entry-level judicial posts, questions arose about its effect on recent graduates. || Issue: Should the practice requirement be modified? || Held: The Court reduced the minimum practice for entry-level judicial posts from three years to one year of actual practice, with a transition window until 31 March 2027. || Significance: Modifies All India Judges Association (2025); check the current position.
 
 NOTE: The Supreme Court has also directed reservation of seats for women in State Bar Councils and in Bar Associations (about 30%). Check the latest orders before the exam.
 
@@ -135,11 +135,11 @@ MCQ: Contingency fees for advocates are || permitted | *prohibited under BCI Rul
 
 ## 3.4 Recent judgments (2025–26)
 
-CASE: In re Summoning Advocates who give legal opinion or represent parties (2025) :: Investigating agencies cannot summon advocates merely for advice or representation; client privilege (s.132 BSA) applies, with narrow exceptions.
+CASE: In re Summoning Advocates who give legal opinion or represent parties (2025) :: Facts: An investigating agency summoned senior advocates over advice given to clients. The Supreme Court took the matter up on its own. || Issue: Can investigators summon advocates for their professional work? || Held: No. Investigating agencies cannot summon advocates merely for advice or representation; client privilege (s.132 BSA) applies, with narrow exceptions. || Significance: Protects the independence of the Bar.
 
-CASE: Rehana Khan v Rizwan Siddhiquee (2026) :: An advocate cannot act against a former client using confidential information gained in the earlier engagement.
+CASE: Rehana Khan v Rizwan Siddhiquee (2026) :: Facts: An advocate appeared against a former client in a related matter. || Issue: Can he use confidential information gained earlier? || Held: No. An advocate cannot act against a former client using confidential information gained in the earlier engagement. || Significance: Conflict of interest rules.
 
-CASE: Gummadi Usha Rani v State (2026) :: The Supreme Court criticised a trial court order based on AI-generated, non-existent precedents. Lawyers and judges must verify citations.
+CASE: Gummadi Usha Rani v State (2026) :: Facts: A trial court order relied on precedents that did not exist, apparently generated by an AI tool. || Issue: What is the duty of lawyers and judges in citing authority? || Held: The Supreme Court criticised the order; lawyers and judges must verify citations. || Significance: Professional duty in the AI era.
 
 * Advocate-client privilege protected from investigative summons (2025); former-client confidences (2026).
 * Seven lamps: honesty, courage, industry, wit, eloquence, judgment, fellowship.
@@ -179,27 +179,27 @@ MCQ: Advertising and soliciting by advocates is prohibited by BCI || Rule 11 | *
 - Removal on a finding of misconduct (s.35(3)(d)), and removal of names of persons disqualified under s.24A or who have died or requested removal (s.26A).
 
 ## 4.5 Leading Supreme Court judgments
-CASE: V.C. Rangadurai v D. Gopalan (1979) :: An advocate deceived elderly clients into executing promissory notes and misappropriated money meant for a suit. Krishna Iyer J upheld the finding of misconduct but reduced the punishment, considering the advocate's remorse and directing him to do free legal aid work. The Court stressed that the profession is a trust and that punishment should also be reformative.
+CASE: V.C. Rangadurai v D. Gopalan (1979) :: Facts: An advocate deceived elderly clients into executing promissory notes and misappropriated money they had given him to file a suit. The Bar Council found him guilty of misconduct. || Issue: What punishment is appropriate? || Held: Krishna Iyer J upheld the finding of misconduct but reduced the punishment, considering the advocate's remorse and directing him to do free legal aid work. The profession is a trust, and punishment should also be reformative. || Significance: A leading case on professional ethics.
 
-CASE: Bar Council of Maharashtra v M.V. Dabholkar (1976) :: Advocates who stood at the court gate soliciting clients and touting for work were held guilty of misconduct. Krishna Iyer J said the Bar is not a private guild but a public institution committed to service; touting and soliciting degrade it.
+CASE: Bar Council of Maharashtra v M.V. Dabholkar (1976) :: Facts: Advocates stood at the gate of a court in Bombay soliciting clients and touting for work. || Issue: Is soliciting clients professional misconduct? || Held: Yes. Krishna Iyer J said the Bar is not a private guild but a public institution committed to service; touting and soliciting degrade it. || Significance: The bar on advertising and soliciting (BCI Rule 36).
 
-CASE: Ex-Capt. Harish Uppal v Union of India (2003) :: A Constitution Bench held that lawyers have no right to go on strike or call for a boycott of courts, even a token strike. Abstention is permissible only in the rarest of rare cases, such as where the dignity, integrity and independence of the Bar or Bench are at stake, and only for a day. Advocates who hold vakalats must appear; courts are not bound to adjourn because of strikes.
+CASE: Ex-Capt. Harish Uppal v Union of India (2003) :: Facts: A former army officer whose case was delayed by lawyers' strikes petitioned the Supreme Court against strikes by advocates. || Issue: Do lawyers have a right to strike? || Held: No. A Constitution Bench held that lawyers have no right to go on strike or call for a boycott of courts, even a token strike. Abstention is permissible only in the rarest of rare cases, and only for a day. Advocates who hold vakalats must appear, and courts are not bound to adjourn because of strikes. || Significance: The leading case on lawyers' strikes.
 
-CASE: Supreme Court Bar Association v Union of India (1998) :: A Constitution Bench held that the Supreme Court cannot, in exercise of its contempt jurisdiction under Art. 129 read with Art. 142, suspend an advocate's licence to practise; that power belongs to the Bar Councils under the Advocates Act. It overruled the punishment in *In re Vinay Chandra Mishra* (1995) to that extent, though the Court can debar an advocate from appearing before it for contempt.
+CASE: Supreme Court Bar Association v Union of India (1998) :: Facts: In In re Vinay Chandra Mishra (1995), the Supreme Court, punishing a senior advocate for contempt of a High Court judge, suspended his licence to practise for three years. The Bar challenged the power to do so. || Issue: Can the Supreme Court suspend an advocate's licence under its contempt jurisdiction? || Held: No. That power belongs to the Bar Councils under the Advocates Act; the punishment in Vinay Chandra Mishra was overruled to that extent, though the Court can debar an advocate from appearing before it for contempt. || Significance: Separates contempt from professional discipline.
 
-CASE: R.K. Anand v Registrar, Delhi High Court (2009) :: A senior advocate was caught in a television sting operation trying to influence a prosecution witness in the BMW hit-and-run case. The Court upheld his conviction for contempt and the High Court's order debarring him from appearing in the Delhi High Court and subordinate courts for four months. It held courts can debar advocates guilty of contempt from appearing before them, as distinct from suspending their licence.
+CASE: R.K. Anand v Registrar, Delhi High Court (2009) :: Facts: A senior advocate was caught in a television sting operation trying to influence a prosecution witness in the BMW hit-and-run case in Delhi. The High Court convicted him of contempt and barred him from appearing for four months. || Issue: Can courts bar a contemnor advocate from appearing? || Held: Yes. The conviction and the debarment were upheld; courts can debar advocates guilty of contempt from appearing before them, as distinct from suspending their licence. || Significance: Courts control who appears before them.
 
-CASE: Pravin C. Shah v K.A. Mohd. Ali (2001) :: An advocate found guilty of contempt cannot appear in court until he purges himself of the contempt. The High Court's rule (Rule 11 of the Kerala High Court rules) to this effect is valid, because courts have power to regulate who appears before them.
+CASE: Pravin C. Shah v K.A. Mohd. Ali (2001) :: Facts: An advocate convicted of contempt continued to appear in court without purging the contempt. A Kerala High Court rule barred such advocates from appearing. || Issue: Was the rule valid? || Held: Yes. An advocate found guilty of contempt cannot appear in court until he purges himself of the contempt, because courts have power to regulate who appears before them. || Significance: Follows SCBA.
 
-CASE: Shambhu Ram Yadav v Hanuman Das Khatry (2001) :: An advocate wrote to his client asking for money to bribe the judge. The Supreme Court upheld his removal from the roll, holding that such conduct is extremely serious misconduct that brings the profession into disrepute.
+CASE: Shambhu Ram Yadav v Hanuman Das Khatry (2001) :: Facts: An advocate wrote to his client asking for money to bribe the judge. The client complained to the Bar Council. || Issue: What is the appropriate punishment? || Held: The Supreme Court upheld his removal from the roll, holding that such conduct is extremely serious misconduct that brings the profession into disrepute. || Significance: Removal for gross misconduct.
 
-CASE: P.D. Gupta v Ram Murti (1997) :: An advocate purchased property in dispute from a client, knowing of the dispute, and sold it at a profit. This was held to be professional misconduct under the BCI Rules (Rule 22 analogy and the duty of fidelity), and he was suspended.
+CASE: P.D. Gupta v Ram Murti (1997) :: Facts: An advocate bought property in dispute from a client, knowing of the dispute, and then sold it at a profit. || Issue: Was this professional misconduct? || Held: Yes. It was misconduct under the BCI Rules and the duty of fidelity, and he was suspended. || Significance: Advocates must not acquire interests in clients' disputes.
 
-CASE: N.G. Dastane v Shrikant S. Shivde (2001) :: Seeking repeated adjournments on false grounds, to the detriment of the opposite party, was held to be professional misconduct. The Court remanded the matter to the Bar Council for proper inquiry, criticising its casual dismissal of the complaint.
+CASE: N.G. Dastane v Shrikant S. Shivde (2001) :: Facts: An advocate repeatedly sought adjournments on false grounds, to the detriment of the opposite party. The Bar Council dismissed the complaint casually. || Issue: Was this misconduct? || Held: Yes. Seeking adjournments on false grounds is professional misconduct. The Court remanded the matter to the Bar Council for proper inquiry, criticising its casual dismissal. || Significance: Duty of candour to the court.
 
-CASE: Noratanmal Chouraria v M.R. Murli (2004) :: Misconduct under s.35 includes conduct outside professional work. An advocate who threatened and assaulted the complainant could be held guilty of "other misconduct", because the term covers any conduct that renders him unfit to be a member of the profession.
+CASE: Noratanmal Chouraria v M.R. Murli (2004) :: Facts: An advocate threatened and assaulted the complainant, in a matter not connected with his professional work. || Issue: Does misconduct under s.35 cover conduct outside professional work? || Held: Yes. "Other misconduct" covers any conduct that renders an advocate unfit to be a member of the profession. || Significance: Advocates are judged by their conduct generally.
 
-CASE: Hikmat Ali Khan v Ishwar Prasad Arya (1997) :: An advocate convicted of attempt to murder was removed from the roll. The Court held that a conviction for a serious offence involving violence is gross misconduct justifying removal.
+CASE: Hikmat Ali Khan v Ishwar Prasad Arya (1997) :: Facts: An advocate was convicted of attempt to murder, and the Bar Council imposed only a light punishment. || Issue: What punishment is appropriate? || Held: He was removed from the roll; a conviction for a serious offence involving violence is gross misconduct justifying removal. || Significance: Serious crimes end a lawyer's career.
 
 ## 4.6 Selected opinions of disciplinary committees: themes
 The syllabus requires the study of fifty opinions of disciplinary committees. They fall into recurring themes:
@@ -218,7 +218,7 @@ TIP: For the viva, prepare a short list of ten opinions with the facts, the find
 
 ## 4.7 Recent judgments (2025–26)
 
-CASE: Ajay Vijh v Indian Bar Association (2026) :: The Supreme Court directed the Bar Council of India to audit and improve its disciplinary mechanisms.
+CASE: Ajay Vijh v Indian Bar Association (2026) :: Facts: Concerns were raised about delays and weaknesses in the Bar Councils' handling of disciplinary complaints. || Issue: What should be done? || Held: The Supreme Court directed the Bar Council of India to audit and improve its disciplinary mechanisms. || Significance: Accountability of Bar Councils.
 
 * BCI directed to audit its disciplinary system (2026).
 * Misconduct (s.35) is undefined but covers professional and other dishonourable conduct.
@@ -252,7 +252,7 @@ MCQ: An appeal from an order of the BCI's disciplinary committee lies to || the 
 - Problems: strikes and boycotts, contempt proceedings, allegations of favouritism, delays, and lack of communication.
 - Remedies: grievance redressal committees at the High Court and district levels (as directed in *Harish Uppal* and later cases), regular Bar–Bench meetings, training, and professional discipline by the Bar Councils.
 
-CASE: Mahipal Singh Rana v State of Uttar Pradesh (2016) :: An advocate convicted of criminal contempt for abusing and threatening a judge was held liable to be debarred from appearing. The Court noted the decline in standards and requested the Law Commission to review the regulatory framework of the legal profession under the Advocates Act. (This led to the Law Commission's 266th Report, 2017, on the regulation of the legal profession.)
+CASE: Mahipal Singh Rana v State of Uttar Pradesh (2016) :: Facts: An advocate abused and threatened a judge in open court in Uttar Pradesh and was convicted of criminal contempt. || Issue: What consequences follow, and how should the profession be regulated? || Held: He was liable to be debarred from appearing. The Court noted the decline in standards and asked the Law Commission to review the regulatory framework of the legal profession. || Significance: Led to the Law Commission's 266th Report (2017).
 
 * The Bar and the Bench are partners in justice; mutual duties of respect, courtesy and assistance.
 * Problems: strikes, contempt, delays; remedies: grievance committees and regular dialogue.

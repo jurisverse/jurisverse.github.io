@@ -42,7 +42,7 @@
 - **White collar crime** (Sutherland, 1939 and 1949): a crime committed by a person of respectability and high social status in the course of his occupation. Examples include corporate fraud, tax evasion, insider trading, bribery and cartels.
 - **Corruption in public life**: the Santhanam Committee (1964) led to the Central Vigilance Commission; the Prevention of Corruption Act, 1988 (amended 2018: bribe-giving is an offence (s.8), and prior approval is needed to investigate public servants for decisions in official functions (s.17A)); and the Lokpal and Lokayuktas Act, 2013.
 
-CASE: Neeraj Dutta v State (Government of NCT of Delhi) (2022) :: A Constitution Bench held that the demand and acceptance of a bribe under the Prevention of Corruption Act can be proved by circumstantial evidence where direct evidence (for example, because the complainant turned hostile or died) is not available. The presumption under s.20 arises once demand and acceptance are proved.
+CASE: Neeraj Dutta v State (Government of NCT of Delhi) (2022) :: Facts: In bribery prosecutions, the complainant often turns hostile or dies, leaving no direct evidence of the demand for a bribe. A reference asked how demand can be proved. || Issue: Can demand and acceptance be proved by circumstantial evidence? || Held: Yes. A Constitution Bench held that they can be proved by circumstantial evidence where direct evidence is not available. The presumption under s.20 arises once demand and acceptance are proved. || Significance: Strengthens anti-corruption prosecutions.
 
 - **Socio-economic crimes**: adulteration of food and drugs (the Food Safety and Standards Act, 2006, which replaced the Prevention of Food Adulteration Act, 1954; the Drugs and Cosmetics Act, 1940), black marketing and hoarding (the Essential Commodities Act, 1955), and fraudulent trade practices (the Consumer Protection Act, 2019). The Santhanam Committee recommended that such offences carry strict liability and severe punishment because they harm society at large.
 
@@ -54,7 +54,7 @@ CASE: Neeraj Dutta v State (Government of NCT of Delhi) (2022) :: A Constitution
 ## 1.11 State criminality
 - Crimes committed by State agents: custodial torture and deaths, fake encounters, enforced disappearances, illegal detention, and communal violence with State complicity.
 
-CASE: People's Union for Civil Liberties v State of Maharashtra (2014) :: The Supreme Court laid down 16 guidelines for investigating police encounter killings: recording tip-offs, registering an FIR, an independent investigation by the CID or another police station, a magisterial inquiry, informing the NHRC, prompt medical aid, and no out-of-turn promotions or gallantry awards until the encounter is found genuine.
+CASE: People's Union for Civil Liberties v State of Maharashtra (2014) :: Facts: A civil liberties group challenged the genuineness of nearly a hundred police "encounter" killings in Mumbai. || Issue: How should encounter killings be investigated? || Held: The Supreme Court laid down 16 guidelines, including recording tip-offs, registering an FIR, an independent investigation by the CID or another police station, a magisterial inquiry, informing the NHRC, prompt medical aid, and no out-of-turn promotions or gallantry awards until the encounter is found genuine. || Significance: The governing guidelines on encounters.
 
 ## 1.12 to 1.16 Types of offenders
 - **Situational offender**: commits crime because of circumstances (provocation, opportunity, financial crisis) and is unlikely to repeat it.
@@ -119,7 +119,7 @@ MCQ: Organised crime is defined in || s.103 BNS | *s.111 BNS | s.113 BNS | s.152
 - Prosecution should be independent of the police. The BNSS creates a **Directorate of Prosecution** in each State (s.20). In *S.B. Shahane v State of Maharashtra* (1995), the Court directed the separation of the prosecution wing from the police department.
 
 ## 2.10 Liability of police for custodial violence
-CASE: Nilabati Behera v State of Orissa (1993) :: A young man died in police custody. The Supreme Court awarded compensation to his mother under Art. 32, holding that monetary compensation is an acknowledged public law remedy for violation of fundamental rights by the State. Sovereign immunity is not a defence to such a claim, which is distinct from a private law claim in tort.
+CASE: Nilabati Behera v State of Orissa (1993) :: Facts: Suman Behera, a young man taken into police custody, was found dead on a railway track the next day with multiple injuries. His mother wrote to the Supreme Court. || Issue: Is the State liable to pay compensation? || Held: Yes. Monetary compensation is a public law remedy for violation of fundamental rights by the State, and sovereign immunity is not a defence; it is distinct from a private law claim in tort. || Significance: Compensation for custodial deaths.
 
 - Earlier, *Rudul Sah v State of Bihar* (1983) awarded compensation for 14 years of illegal detention after acquittal. Criminal liability: offences under the BNS for hurt or wrongful confinement to extort a confession (ss.120 and 127 BNS [ss.330 and 348 IPC]), and magisterial inquiries into custodial deaths (s.196 BNSS [s.176(1A) CrPC]).
 
@@ -127,15 +127,15 @@ CASE: Nilabati Behera v State of Orissa (1993) :: A young man died in police cus
 - Problems: distrust, perception of brutality and corruption, poor treatment of complainants, especially women and marginalised groups.
 - **National Police Commission** (1977 to 1981, chaired by Dharma Vira): eight reports recommending a State Security Commission, a fixed tenure for the DGP, separation of investigation from law and order, a new Police Act, a complaints authority, and measures against political interference.
 
-CASE: Prakash Singh v Union of India (2006) :: Acting on a petition by a former DGP, the Supreme Court gave seven directions for police reform, drawn from the NPC and other committees: (1) a State Security Commission; (2) selection of the DGP from a panel of three by the UPSC, with a minimum tenure of two years; (3) a minimum two-year tenure for key field officers; (4) separation of investigation and law and order; (5) a Police Establishment Board for transfers and postings; (6) Police Complaints Authorities at State and district levels; and (7) a National Security Commission for central forces. Implementation by States remains incomplete.
+CASE: Prakash Singh v Union of India (2006) :: Facts: A former Director General of Police petitioned the Supreme Court for police reform, after many commissions' recommendations had been ignored. || Issue: Can the Court direct police reforms? || Held: Yes. The Court gave seven directions: (1) a State Security Commission; (2) selection of the DGP from a panel of three by the UPSC, with a minimum tenure of two years; (3) a minimum two-year tenure for key field officers; (4) separation of investigation and law and order; (5) a Police Establishment Board for transfers and postings; (6) Police Complaints Authorities at State and district levels; and (7) a National Security Commission for central forces. || Significance: Implementation by States remains incomplete.
 
 - The **Model Police Act, 2006** (Soli Sorabjee Committee) was prepared for States to adopt; community policing schemes (such as Kerala's Janamaithri) aim to improve relations.
 
 ## 2.12 Recent judgments (2025–26)
 
-CASE: Mihir Rajesh Shah v State of Maharashtra (2025) :: Written grounds of arrest are mandatory for every offence, at least two hours before production for remand.
+CASE: Mihir Rajesh Shah v State of Maharashtra (2025) :: Facts: An accused arrested in a hit-and-run case in Mumbai was not given written grounds of arrest. || Issue: Are written grounds mandatory? || Held: Yes. Written grounds of arrest are mandatory for every offence, at least two hours before production for remand. || Significance: A key safeguard against police excess.
 
-CASE: G. Ganesh v State of Tamil Nadu (2026) :: Police must register an FIR for every missing-person report.
+CASE: G. Ganesh v State of Tamil Nadu (2026) :: Facts: Police did not register FIRs on reports of missing persons. || Issue: Must an FIR be registered? || Held: Yes. Police must register an FIR for every missing-person report. || Significance: Police accountability.
 
 * Written grounds of arrest in every case (Mihir Rajesh Shah, 2025).
 * Police are a State subject; the Police Act, 1861; State and central structures.
@@ -168,7 +168,7 @@ MCQ: The National Police Commission (1977 to 1981) was chaired by || Soli Sorabj
 | Transportation and exile | To the Andaman Islands (Cellular Jail), under the IPC | Replaced by "imprisonment for life" in 1955 |
 | Public execution | Practised historically | Held unconstitutional |
 
-CASE: Attorney General of India v Lachma Devi (1986) :: The Rajasthan High Court had directed public hanging. The Supreme Court set aside that direction, holding that a barbaric public execution violates Art. 21 and is a shame on a civilised society, even though the death sentence itself was lawful.
+CASE: Attorney General of India v Lachma Devi (1986) :: Facts: The Rajasthan High Court, while confirming a death sentence for a brutal murder, directed that the execution be carried out in public. || Issue: Is a public hanging lawful? || Held: No. The Supreme Court set aside the direction, holding that a barbaric public execution violates Article 21 and is a shame on a civilised society, even though the death sentence itself was lawful. || Significance: Dignity in punishment.
 
 ## 3.5 Appraisal
 - These modes were abandoned because they were cruel and degrading, brutalised society, and did not deter crime effectively. Modern penology emphasises human dignity, proportionality and reformation.
@@ -181,7 +181,7 @@ CASE: Attorney General of India v Lachma Devi (1986) :: The Rajasthan High Court
 ## 3.7 Capital punishment
 - The death penalty is available for murder (s.103 BNS), terrorism, waging war, aggravated rape and gang rape of minors, and some other offences.
 
-CASE: Bachan Singh v State of Punjab (1980) :: A Constitution Bench (4:1) upheld the constitutionality of the death penalty for murder, but held that life imprisonment is the rule and death the exception, to be imposed only in the "rarest of rare cases", when the alternative option is unquestionably foreclosed. The court must weigh aggravating and mitigating circumstances relating to both the crime and the criminal. Bhagwati J dissented.
+CASE: Bachan Singh v State of Punjab (1980) :: Facts: Bachan Singh, sentenced to death for murder, challenged the death penalty. || Issue: Is the death penalty constitutional, and when can it be imposed? || Held: A Constitution Bench (4:1) upheld it, but held that life imprisonment is the rule and death the exception, only in the "rarest of rare cases" when the alternative is unquestionably foreclosed, after weighing aggravating and mitigating circumstances of the crime and the criminal. Bhagwati J dissented. || Significance: The basis of Indian death penalty law.
 
 - **Machhi Singh v State of Punjab** (1983) laid down categories for the "rarest of rare" test (manner, motive, anti-social nature, magnitude, personality of the victim).
 - **Mandatory death sentence** (s.303 IPC, for murder by a life convict) was struck down in *Mithu v State of Punjab* (1983).
@@ -198,9 +198,9 @@ CASE: Bachan Singh v State of Punjab (1980) :: A Constitution Bench (4:1) upheld
 
 ## 3.9 Recent judgments (2025–26)
 
-CASE: Aman Singh v State of Bihar (2026) :: The Court issued directions to structure capital sentencing, requiring collection of mitigation material before the death penalty is considered.
+CASE: Aman Singh v State of Bihar (2026) :: Facts: Concerns were raised that death sentences were being imposed without proper consideration of mitigating factors. || Issue: How should capital sentencing be structured? || Held: The Court issued directions requiring collection of mitigation material before the death penalty is considered. || Significance: Builds on Manoj (2022).
 
-CASE: Rishi Malhotra v Union of India (2026) :: The Court declined to refer the question of hanging as a method of execution to a larger bench.
+CASE: Rishi Malhotra v Union of India (2026) :: Facts: A petition argued that hanging is a cruel method of execution and sought reference to a larger bench. || Issue: Should the method of execution be reconsidered by a larger bench? || Held: The Court declined to refer the question to a larger bench. || Significance: Hanging remains the method of execution.
 
 * Structured mitigation in capital sentencing (Aman Singh, 2026).
 * Discarded punishments: whipping (abolished 1955), mutilation, transportation (replaced 1955), public execution (Lachma Devi).
@@ -233,11 +233,11 @@ MCQ: Community service is a punishment under || s.53 IPC | *s.4(f) BNS | s.401 B
 - By sex (male and female, kept separately), age (juveniles must not be kept in prisons; young offenders separately), status (undertrials separately from convicts), offence and sentence, and security risk. The majority of prisoners in India are undertrials.
 
 ## 4.5 Constitutional imperatives and prison reforms
-CASE: Sunil Batra v Delhi Administration (1978 and 1980) :: The Court held that prisoners retain fundamental rights except those necessarily curtailed by imprisonment. Solitary confinement of a prisoner sentenced to death before his sentence became final, and the use of bar fetters without strict necessity, violated Arts. 14, 19 and 21. In the second case, a letter from a prisoner about torture by a warder was treated as a writ petition; the Court issued guidelines for prison visits, grievance redressal and the role of judges as visitors.
+CASE: Sunil Batra v Delhi Administration (1978 and 1980) :: Facts: In the first case, a prisoner sentenced to death was kept in solitary confinement before his sentence was final, and others were kept in bar fetters. In the second, a prisoner wrote to a judge about torture of a fellow prisoner by a warder. || Issue: Do prisoners retain fundamental rights? || Held: Yes, except those necessarily curtailed by imprisonment. Solitary confinement before the sentence became final, and bar fetters without strict necessity, violated Articles 14, 19 and 21. In the second case, the letter was treated as a writ petition, and the Court issued guidelines for prison visits, grievance redressal and the role of judges as visitors. || Significance: The charter of prisoners' rights.
 
-CASE: Prem Shankar Shukla v Delhi Administration (1980) :: Handcuffing of undertrials as a routine practice was held to violate Art. 21. Handcuffs may be used only where there is a real risk of escape or violence, with reasons recorded and the court's approval.
+CASE: Prem Shankar Shukla v Delhi Administration (1980) :: Facts: An undertrial prisoner was routinely handcuffed while being taken to court, and he wrote to the Supreme Court. || Issue: Is routine handcuffing lawful? || Held: No. It violates Article 21. Handcuffs may be used only where there is a real risk of escape or violence, with reasons recorded and the court's approval. || Significance: Dignity of undertrials.
 
-CASE: Sukanya Shantha v Union of India (2024) :: The Supreme Court struck down provisions of State prison manuals that assigned work to prisoners on the basis of caste (for example, cleaning and sweeping to castes considered "lower") and segregated prisoners by caste, as violating Arts. 14, 15, 17, 21 and 23. It directed States to revise their manuals within three months and removed "caste" columns from prison registers.
+CASE: Sukanya Shantha v Union of India (2024) :: Facts: A journalist's investigation showed that State prison manuals assigned work to prisoners on the basis of caste and segregated them by caste. She petitioned the Supreme Court. || Issue: Are such provisions valid? || Held: No. They violated Articles 14, 15, 17, 21 and 23. The Court directed States to revise their manuals within three months and removed "caste" columns from prison registers. || Significance: Ends caste discrimination in prisons.
 
 - Other directions: *Charles Sobhraj v Superintendent, Central Jail, Tihar* (1978: prison conditions and rights); *Rama Murthy v State of Karnataka* (1996: nine major problems of prisons, including overcrowding, delay in trial, torture, neglect of health and hygiene, and the need for open prisons); and *In re Inhuman Conditions in 1382 Prisons* (2016 onwards: overcrowding, unnatural deaths, undertrial review committees).
 
@@ -254,9 +254,9 @@ CASE: Sukanya Shantha v Union of India (2024) :: The Supreme Court struck down p
 
 ## 4.9 Recent judgments (2025–26)
 
-CASE: Suhas Chakma v Union of India (2026) :: The Court issued directions to expand open correctional institutions across States.
+CASE: Suhas Chakma v Union of India (2026) :: Facts: A petition highlighted overcrowding in prisons and the under-use of open prisons. || Issue: What should be done about open correctional institutions? || Held: The Court issued directions to expand open correctional institutions across States. || Significance: Supports reformative imprisonment.
 
-CASE: Sathyan Naravoor v Union of India (2026) :: Prisons must provide reasonable accommodation for prisoners with disabilities.
+CASE: Sathyan Naravoor v Union of India (2026) :: Facts: Prisoners with disabilities lacked basic facilities in prisons. || Issue: What must prisons provide? || Held: Prisons must provide reasonable accommodation for prisoners with disabilities. || Significance: Applies disability rights in prisons.
 
 * Expansion of open prisons (Suhas Chakma, 2026); rights of prisoners with disabilities.
 * Prisons are a State subject: the Prisons Act, 1894; jail manuals; Model Prison Manual 2016; Model Prisons Act 2023.
@@ -356,9 +356,9 @@ MCQ: Records of juveniles are to be destroyed after the specified period under |
 - Section 401 BNSS (s.360 CrPC) applies where the Act is not in force.
 
 ## 7.2 Attitude of judges
-CASE: Jugal Kishore Prasad v State of Bihar (1972) :: The Court explained that the object of the Probation of Offenders Act is to prevent young and first offenders from becoming hardened criminals through contact with seasoned criminals in jail. Courts should keep this reformative object in mind and apply the Act liberally where appropriate.
+CASE: Jugal Kishore Prasad v State of Bihar (1972) :: Facts: A young offender sought the benefit of the Probation of Offenders Act, and the courts below had not considered it properly. || Issue: How should the Act be applied? || Held: The Act aims to prevent young and first offenders from becoming hardened criminals through contact with seasoned criminals in jail. Courts should keep this reformative object in mind and apply it liberally where appropriate. || Significance: The reformative approach to probation.
 
-CASE: Ishar Das v State of Punjab (1972) :: The benefit of the Act was extended to a young offender convicted under the Prevention of Food Adulteration Act. The Court held that the Act's beneficial provisions can apply even to offences carrying a minimum sentence, unless the special law excludes them.
+CASE: Ishar Das v State of Punjab (1972) :: Facts: A young offender convicted under the Prevention of Food Adulteration Act sought probation, though the offence carried a minimum sentence. || Issue: Can the Probation of Offenders Act apply to offences with a minimum sentence? || Held: Yes. Its beneficial provisions can apply even to such offences, unless the special law excludes them. || Significance: Probation's wide reach.
 
 - But courts have refused probation in socio-economic offences and serious crimes where deterrence is important. Overall, Indian courts use probation sparingly, often because probation services are inadequate.
 
@@ -417,11 +417,11 @@ MCQ: The reformative object of the PO Act was explained in || Bachan Singh | *Ju
 
 ## 8.10 Recent judgments (2025–26)
 
-CASE: Rohit Chaturvedi v State (2026) :: Gravity of the offence alone cannot justify refusing premature release (remission).
+CASE: Rohit Chaturvedi v State (2026) :: Facts: A prisoner's premature release (remission) was refused only because of the gravity of his offence. || Issue: Is gravity alone enough to refuse remission? || Held: No. Gravity of the offence alone cannot justify refusing premature release. || Significance: Remission decisions must consider reform.
 
-CASE: Parveen Kumar v State of Haryana (2026) :: A remission policy under Art. 161 prevails over a later statutory policy.
+CASE: Parveen Kumar v State of Haryana (2026) :: Facts: A conflict arose between a remission policy issued under Article 161 and a later statutory remission policy. || Issue: Which applies? || Held: A remission policy under Article 161 prevails over a later statutory policy. || Significance: Constitutional clemency power.
 
-CASE: NALSA v Union of India (2026) :: The Court approved an early-release framework for elderly and terminally ill prisoners.
+CASE: NALSA v Union of India (2026) :: Facts: NALSA sought a framework for releasing elderly and terminally ill prisoners. || Issue: Should such a framework be approved? || Held: The Court approved an early-release framework for elderly and terminally ill prisoners. || Significance: Humane treatment of vulnerable prisoners.
 
 * Remission cannot be denied on gravity alone (Rohit Chaturvedi, 2026).
 * Parole is conditional executive release; it differs from probation and furlough (Asfaq).
@@ -458,9 +458,9 @@ MCQ: Life convicts for certain offences must serve how many years of actual impr
 - The **NALSA Compensation Scheme for Women Victims/Survivors of Sexual Assault and other Crimes, 2018**, framed on the directions in *Nipun Saxena v Union of India* (2018), sets minimum and maximum amounts for rape, acid attacks and other crimes.
 
 ### Under Arts. 21 and 300A (public law compensation)
-CASE: Rudul Sah v State of Bihar (1983) :: Rudul Sah was kept in jail for 14 years after his acquittal. The Supreme Court ordered the State to pay compensation under Art. 32, holding that the right to life and liberty would be meaningless if the court could not award monetary compensation for its violation.
+CASE: Rudul Sah v State of Bihar (1983) :: Facts: Rudul Sah was acquitted in 1968 but kept in jail for fourteen more years, until 1982. || Issue: Can compensation be awarded under Article 32? || Held: Yes. The Supreme Court ordered the State to pay compensation, holding that the right to life and liberty would be meaningless if the court could not award compensation for its violation. || Significance: The start of public law compensation for victims of State wrongs.
 
-CASE: Delhi Domestic Working Women's Forum v Union of India (1995) :: In a case of rape of domestic workers by army personnel, the Court laid down guidelines for assisting rape victims: legal assistance at the police station, anonymity, a Criminal Injuries Compensation Board, and compensation to victims whether or not the offender is convicted.
+CASE: Delhi Domestic Working Women's Forum v Union of India (1995) :: Facts: Six domestic workers travelling by train were sexually assaulted by army personnel. A women's forum petitioned the Supreme Court for relief and guidelines. || Issue: What support should rape victims receive? || Held: The Court laid down guidelines: legal assistance at the police station, anonymity, a Criminal Injuries Compensation Board, and compensation to victims whether or not the offender is convicted. || Significance: The basis of victim compensation schemes (now s.396 BNSS).
 
 - Compensation for deprivation of property without authority of law is available under Art. 300A (for example, *Vidya Devi v State of Himachal Pradesh*, 2020).
 - Interim compensation to a rape victim during trial was ordered in *Bodhisattwa Gautam v Subhra Chakraborty* (1996).
@@ -476,9 +476,9 @@ CASE: Delhi Domestic Working Women's Forum v Union of India (1995) :: In a case 
 
 ## 9.5 Recent judgments (2025–26)
 
-CASE: Prajwala v Union of India (2026) :: The Court directed a Victim Protection Plan for trafficking survivors and held that rehabilitation is part of Art. 21.
+CASE: Prajwala v Union of India (2026) :: Facts: An anti-trafficking organisation sought a framework for protecting and rehabilitating trafficking survivors. || Issue: Is rehabilitation part of the right to life? || Held: Yes. The Court directed a Victim Protection Plan for trafficking survivors and held that rehabilitation is part of Article 21. || Significance: Victimology in practice.
 
-CASE: Lahra Bai Tamre v State (2026) :: Custodial death: CBI investigation and ₹25 lakh compensation to the victim's family.
+CASE: Lahra Bai Tamre v State (2026) :: Facts: A man died in police custody, and his family alleged a cover-up. || Issue: What relief should be given? || Held: The Court transferred the investigation to the CBI and awarded ₹25 lakh compensation to the victim's family. || Significance: Public law compensation for custodial deaths.
 
 * Victim protection plan for trafficking survivors (Prajwala, 2026).
 * Victimology: Mendelsohn and von Hentig; typologies; secondary victimisation; the UN Declaration (1985).
