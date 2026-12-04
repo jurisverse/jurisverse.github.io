@@ -27,7 +27,7 @@
 - High Courts can amend the rules in the First Schedule (s.122); the sections can be amended only by the legislature.
 - Major amendments: 1976 (wide reform), 1999 and 2002 (time limits for written statements, limit on adjournments, affidavit evidence, ADR under s.89), and the Commercial Courts Act, 2015 (case management, strict timelines and summary judgment for commercial disputes).
 
-CASE: Salem Advocate Bar Association v Union of India (2005) :: The Supreme Court upheld the 1999 and 2002 amendments and approved the Malimath Committee's model case management rules. It held that the 90-day limit for filing a written statement (Order VIII rule 1) is directory, not mandatory, in ordinary suits, and that s.89 ADR should be applied.
+CASE: Salem Advocate Bar Association v Union of India (2005) :: Facts: A Bar association challenged the 1999 and 2002 amendments to the Code of Civil Procedure, which introduced time limits, limits on adjournments and alternative dispute resolution, as unworkable. || Issue: Were the amendments valid, and how should their time limits be read? || Held: The Supreme Court upheld the amendments and approved the Malimath Committee's model case management rules. The 90-day limit for filing a written statement (Order VIII rule 1) is directory, not mandatory, in ordinary suits, and s.89 ADR should be applied. || Significance: The foundation of modern civil case management.
 
 ## 1.4 State amendments
 - Civil procedure is in the Concurrent List (Entry 13, List III), so States may amend the CPC with Presidential assent (Art. 254(2)). Andhra Pradesh, for example, has made amendments on pecuniary jurisdiction and certain procedural rules.
@@ -64,12 +64,12 @@ MCQ: The 90-day limit for filing a written statement in ordinary suits was held 
 - **Representative suit** (rule 8): one or more persons may sue or be sued on behalf of numerous persons having the same interest, with notice to all.
 - Misjoinder or non-joinder does not defeat a suit, except non-joinder of a necessary party (rule 9). The court may add or strike out parties (rule 10).
 
-CASE: Kasturi v Iyyamperumal (2005) :: In a suit for specific performance of a contract for sale, a third party claiming an independent title adverse to the vendor is neither a necessary nor a proper party. The scope of the suit cannot be enlarged into a title dispute.
+CASE: Kasturi v Iyyamperumal (2005) :: Facts: In a suit for specific performance of an agreement to sell, a third party claiming independent title to the property adverse to the vendor sought to be added as a defendant. || Issue: Is such a person a necessary or proper party? || Held: No. A third party claiming an independent title adverse to the vendor is neither a necessary nor a proper party; the scope of a specific performance suit cannot be enlarged into a title dispute. || Significance: Limits impleadment in specific performance suits.
 
 ## 2.3 Frame of suit (Order II)
 - **Rule 2**: a suit must include the whole of the claim arising from the cause of action. If the plaintiff omits or relinquishes part of the claim, or omits a relief without leave, he cannot later sue for it.
 
-CASE: Gurbux Singh v Bhooralal (1964) :: To bar a later suit under Order II rule 2, the defendant must prove the identity of the cause of action in both suits, that the plaintiff omitted the relief, and that leave was not obtained. The pleadings of the earlier suit must be produced to establish the bar.
+CASE: Gurbux Singh v Bhooralal (1964) :: Facts: The plaintiff had earlier sued only for mesne profits in respect of property, and later sued for possession of the same property. The defendant pleaded that the second suit was barred by Order II rule 2, but did not produce the pleadings of the first suit. || Issue: What must be proved to bar a later suit under Order II rule 2? || Held: The defendant must prove the identity of the cause of action in both suits, that the plaintiff omitted the relief, and that leave was not obtained. The pleadings of the earlier suit must be produced to establish the bar, so the plea failed. || Significance: The leading case on Order II rule 2.
 
 ## 2.4 Institution of suit (Order IV)
 - By presenting a plaint, in duplicate, to the court or an officer appointed. Particulars are entered in the register of civil suits.
@@ -83,16 +83,16 @@ CASE: Gurbux Singh v Bhooralal (1964) :: To bar a later suit under Order II rule
 - **Constructive res judicata** (Explanation IV): any matter that might and ought to have been raised in the former suit is deemed to have been in issue.
 - It rests on two maxims: *nemo debet bis vexari pro una et eadem causa* (no one should be vexed twice for the same cause) and *interest reipublicae ut sit finis litium* (it is in the public interest that litigation should end).
 
-CASE: Satyadhyan Ghosal v Deorajin Debi (1960) :: Res judicata applies between different stages of the same proceeding. A decision at an earlier stage (an interlocutory order from which no appeal was taken) binds the parties at a later stage of the same suit, though it may be challenged in appeal from the final decree.
+CASE: Satyadhyan Ghosal v Deorajin Debi (1960) :: Facts: At an earlier stage of an ejectment proceeding, an order was made against the tenant, who did not appeal. At a later stage of the same proceeding, the tenant tried to reopen the point. || Issue: Does res judicata apply between stages of the same proceeding? || Held: Yes. A decision at an earlier stage binds the parties at a later stage of the same suit, though it may be challenged in appeal from the final decree. || Significance: Res judicata within a single proceeding.
 
-CASE: Daryao v State of Uttar Pradesh (1961) :: The principle of res judicata applies to writ petitions under Art. 32. If a writ petition under Art. 226 is dismissed on merits by the High Court, a fresh petition under Art. 32 on the same facts is barred, though not if it was dismissed in limine or for laches.
+CASE: Daryao v State of Uttar Pradesh (1961) :: Facts: Petitioners whose writ petitions under Article 226 had been dismissed on merits by the High Court filed fresh petitions under Article 32 on the same facts. || Issue: Does res judicata apply to writ petitions? || Held: Yes. If a writ petition under Article 226 is dismissed on merits, a fresh petition under Article 32 on the same facts is barred, though not if the earlier petition was dismissed in limine or for laches. || Significance: Res judicata in constitutional litigation.
 
 ## 2.6 Place of suing (ss.15 to 20)
 - **Section 15**: every suit must be instituted in the court of the lowest grade competent to try it.
 - **Section 16**: suits relating to immovable property are filed where the property is situated.
 - **Section 20**: other suits are filed where the defendant resides or carries on business, or where the cause of action arises wholly or in part. A corporation is deemed to carry on business at its principal office or, for a cause of action arising at a place where it has a subordinate office, at that place.
 
-CASE: Patel Roadways Ltd v Prasad Trading Co (1991) :: Under the Explanation to s.20, where a cause of action arises at a place where a corporation has a subordinate office, only the court at that place has jurisdiction, not the court where the principal office is situated. A clause in a contract choosing one of several competent courts is valid (*A.B.C. Laminart v A.P. Agencies*, 1989), but parties cannot confer jurisdiction on a court that has none.
+CASE: Patel Roadways Ltd v Prasad Trading Co (1991) :: Facts: Goods entrusted to a transport company at one of its branch offices were lost. The consignor sued in the city of the company's principal office, though the cause of action arose where the branch was. || Issue: Where can a corporation be sued? || Held: Under the Explanation to s.20, where the cause of action arises at a place where the corporation has a subordinate office, only the court at that place has jurisdiction, not the court where the principal office is. A clause choosing one of several competent courts is valid (A.B.C. Laminart, 1989), but parties cannot confer jurisdiction on a court that has none. || Significance: The leading case on jurisdiction over corporations.
 
 - **Section 21**: objections to territorial and pecuniary jurisdiction must be taken at the earliest opportunity, and an appellate court will not allow them unless there has been a consequent failure of justice.
 
@@ -146,11 +146,11 @@ MCQ: A suit stayed under s.10 CPC is || dismissed | *stayed, not dismissed | dec
 - **Striking out** (rule 16): the court may strike out pleadings that are unnecessary, scandalous, frivolous or vexatious, or that may delay a fair trial, or that are otherwise an abuse of process.
 - **Amendment** (rule 17): the court may allow amendments at any stage that are necessary for determining the real questions in controversy. After the trial has commenced, an amendment is not allowed unless the party shows that, despite due diligence, it could not have raised the matter earlier (proviso added in 2002).
 
-CASE: Revajeetu Builders and Developers v Narayanaswamy and Sons (2009) :: The Court laid down factors for amendment: whether it is imperative for proper and effective adjudication; whether it is bona fide; whether the other side can be compensated in costs; whether refusing it would lead to injustice or multiple litigation; whether it changes the nature of the case; and, as a general rule, whether a fresh suit on the amended claim would be time-barred on the date of application.
+CASE: Revajeetu Builders and Developers v Narayanaswamy and Sons (2009) :: Facts: A party sought to amend its pleadings at a late stage, introducing substantial new matter. || Issue: What factors govern amendment of pleadings under Order VI rule 17? || Held: The Court laid down factors: whether the amendment is imperative for proper and effective adjudication; whether it is bona fide; whether the other side can be compensated in costs; whether refusal would lead to injustice or multiple litigation; whether it changes the nature of the case; and, as a general rule, whether a fresh suit on the amended claim would be time-barred. || Significance: The standard test for amendments.
 
 ## 3.6 Recent judgments (2025–26)
 
-CASE: Mondira Ghosh v Chaitali Ghosh (2026) :: A defendant cannot withdraw admissions made in the original written statement by filing an additional written statement.
+CASE: Mondira Ghosh v Chaitali Ghosh (2026) :: Facts: A defendant filed an additional written statement trying to withdraw admissions made in the original written statement. || Issue: Can admissions be withdrawn this way? || Held: No. A defendant cannot withdraw admissions made in the original written statement by filing an additional written statement. || Significance: Admissions in pleadings bind.
 
 * Admissions cannot be withdrawn by additional written statement (Mondira Ghosh, 2026).
 * Plead material facts, not evidence or law (rule 2); particulars of fraud and similar matters (rule 4).
@@ -178,14 +178,14 @@ MCQ: After trial has commenced, an amendment is allowed only if the party shows 
 ## 4.4 Return of plaint (rule 10)
 - The plaint is returned to be presented in the proper court if the court lacks jurisdiction. The court must endorse the date of presentation and return and the reasons.
 
-CASE: EXL Careers v Frankfinn Aviation Services Pvt Ltd (2020) :: A plaint returned under Order VII rule 10 and presented in the proper court is a fresh suit; it must start afresh, not continue from the stage it reached in the first court, and limitation is computed accordingly (subject to s.14 of the Limitation Act).
+CASE: EXL Careers v Frankfinn Aviation Services Pvt Ltd (2020) :: Facts: A plaint filed in one court was returned under Order VII rule 10 for want of territorial jurisdiction and presented in the proper court in Delhi. The plaintiff argued that the suit should continue from where it had reached. || Issue: Is a returned and re-presented plaint a continuation of the old suit? || Held: No. It is a fresh suit and must start afresh; limitation is computed accordingly, subject to s.14 of the Limitation Act. || Significance: Settles the effect of return of plaint.
 
 ## 4.5 Rejection of plaint (rule 11)
 - Grounds: (a) the plaint does not disclose a cause of action; (b) the relief is undervalued and the plaintiff fails to correct it; (c) the plaint is insufficiently stamped and the plaintiff fails to supply the stamp; (d) the suit appears from the statements in the plaint to be barred by law; (e) the plaint is not filed in duplicate; (f) the plaintiff fails to comply with rule 9.
 - Only the averments in the plaint are considered, not the written statement (*Saleem Bhai v State of Maharashtra*, 2003).
 - A rejection of a plaint is a "decree" (s.2(2)) and appealable, but it does not bar a fresh suit on the same cause of action (rule 13).
 
-CASE: T. Arivandandam v T.V. Satyapal (1977) :: Krishna Iyer J said that if, on a meaningful (not formal) reading of the plaint, it is manifestly vexatious and without merit, and does not disclose a clear right to sue, the trial court should reject it under Order VII rule 11. Clever drafting creating the illusion of a cause of action must be nipped in the bud at the first hearing.
+CASE: T. Arivandandam v T.V. Satyapal (1977) :: Facts: A plaintiff, as part of repeated litigation over the same premises, filed a suit cleverly drafted to appear to disclose a cause of action. || Issue: When should a plaint be rejected at the threshold? || Held: Krishna Iyer J said that if, on a meaningful (not formal) reading, the plaint is manifestly vexatious and without merit, and does not disclose a clear right to sue, the trial court should reject it under Order VII rule 11. Clever drafting creating the illusion of a cause of action must be nipped in the bud at the first hearing. || Significance: Frequently cited on rejection of plaints.
 
 ## 4.6 Documents (rules 14 to 17)
 - The plaintiff must produce documents on which he sues or relies along with the plaint, with a list. Documents not produced cannot be received in evidence later without leave (rule 14(3)).
@@ -241,7 +241,7 @@ MCQ: A counter-claim is provided for in || Order VIII rule 6 | *Order VIII rule 
 ## 5.6 Admissions (Order XII)
 - Admissions may be made in pleadings, by notice, or otherwise. The court may pass **judgment on admissions** at any stage (rule 6), where the admission is clear and unambiguous.
 
-CASE: Uttam Singh Duggal and Co Ltd v United Bank of India (2000) :: Order XII rule 6 is meant to enable a party to obtain a speedy judgment on admissions, at least to the extent of the relief admitted. Admissions may be in pleadings or otherwise, such as in correspondence, and a technical approach should not be adopted.
+CASE: Uttam Singh Duggal and Co Ltd v United Bank of India (2000) :: Facts: A bank sued a company for money due, and the company had admitted the liability in correspondence and other documents. The bank sought judgment on the admissions. || Issue: Can a court pass judgment under Order XII rule 6 on admissions outside the pleadings? || Held: Yes. Order XII rule 6 enables a speedy judgment on admissions, at least to the extent of the relief admitted. Admissions may be in pleadings or otherwise, such as in correspondence, and a technical approach should not be adopted. || Significance: Judgment on admissions.
 
 ## 5.7 Production, impounding and return of documents (Order XIII)
 - Original documents must be produced at or before the settlement of issues; documents admitted in evidence are endorsed and may be impounded if forged, or returned after the appeal period.
@@ -288,9 +288,9 @@ MCQ: Adjournments to a party during hearing are limited to || two | *three | fiv
 - Ex parte injunction: the court must record reasons and decide the application within 30 days (rule 3 and rule 3A).
 - Disobedience: attachment of property and civil detention up to three months (rule 2A).
 
-CASE: Dalpat Kumar v Prahlad Singh (1992) :: The Court explained the three conditions for a temporary injunction: a prima facie case (a bona fide contention raising a substantial question for trial), irreparable injury (not adequately compensable in damages), and balance of convenience (comparative mischief or inconvenience to the parties). All three must be satisfied.
+CASE: Dalpat Kumar v Prahlad Singh (1992) :: Facts: In a dispute over property, a party sought a temporary injunction pending the suit. || Issue: What must be shown for a temporary injunction? || Held: Three conditions: a prima facie case (a bona fide contention raising a substantial question for trial), irreparable injury (not adequately compensable in damages), and balance of convenience (comparative mischief or inconvenience to the parties). All three must be satisfied. || Significance: The standard test for interim injunctions.
 
-CASE: Wander Ltd v Antox India Pvt Ltd (1990) :: An appellate court will not interfere with the trial court's discretion on an interlocutory injunction unless the discretion was exercised arbitrarily, capriciously or perversely, or the court ignored settled principles. The appellate court cannot substitute its own view merely because it would have taken a different view.
+CASE: Wander Ltd v Antox India Pvt Ltd (1990) :: Facts: In a trade mark dispute between two pharmaceutical firms, the trial court refused an interim injunction, and the High Court in appeal reversed the order on its own view of the evidence. || Issue: When can an appellate court interfere with a discretionary interim order? || Held: Only if the discretion was exercised arbitrarily, capriciously or perversely, or the court ignored settled principles. The appellate court cannot substitute its own view merely because it would have decided differently. || Significance: The standard for appeals against interim orders.
 
 ## 6.3 Commissions and receivers
 - **Commissions** (Order XXVI): see Unit 9.
@@ -304,9 +304,9 @@ CASE: Wander Ltd v Antox India Pvt Ltd (1990) :: An appellate court will not int
 
 ## 6.5 Recent judgments (2025–26)
 
-CASE: Pila Pahan v State of Jharkhand (2026) :: High Courts must pronounce reserved judgments within three months; the Court issued directions to curb long delays.
+CASE: Pila Pahan v State of Jharkhand (2026) :: Facts: Judgments reserved by a High Court remained unpronounced for long periods, including in cases of prisoners. || Issue: What should be done about delayed judgments? || Held: High Courts must pronounce reserved judgments within three months, and the Court issued directions to curb long delays. || Significance: Accountability for delay in judgments.
 
-CASE: Jennifer Messias v State (2026) :: Whether an order is a final decree depends on its substance, not its label.
+CASE: Jennifer Messias v State (2026) :: Facts: A party argued that an order was not a final decree because of how it was labelled. || Issue: How is a final decree identified? || Held: Whether an order is a final decree depends on its substance, not its label. || Significance: Substance over form in appeals.
 
 * Reserved judgments within three months (Pila Pahan, 2026).
 * Judgment (s.2(9)), decree (s.2(2)), preliminary and final decrees, order (s.2(14)).
@@ -331,7 +331,7 @@ MCQ: Rejection of a plaint is || an order | *a deemed decree | a judgment only |
 - The executing court cannot go behind the decree, unless it is a nullity (for want of inherent jurisdiction).
 - **Section 47**: all questions between the parties to the suit (or their representatives) relating to execution, discharge or satisfaction of the decree must be decided by the executing court, not by a separate suit.
 
-CASE: Rahul S. Shah v Jinendra Kumar Gandhi (2021) :: Noting the long delays in execution, the Supreme Court issued directions: courts should examine the parties about the property at the trial stage, appoint commissioners, and ensure that execution proceedings are completed within six months from filing, extendable only for recorded reasons.
+CASE: Rahul S. Shah v Jinendra Kumar Gandhi (2021) :: Facts: A decree-holder had been unable to execute his decree for years because of repeated objections and delays in execution proceedings. || Issue: How can execution be speeded up? || Held: The Supreme Court issued directions: courts should examine the parties about the property at the trial stage, appoint commissioners, and ensure that execution proceedings are completed within six months from filing, extendable only for recorded reasons. || Significance: The leading guidelines on execution.
 
 ## 7.3 Courts that execute decrees (ss.38 to 46)
 - A decree may be executed by the court that passed it, or by the court to which it is sent for execution (s.38). The court may transfer a decree to another court where the judgment-debtor resides or has property (s.39). The transferee court has the same powers (s.42).
@@ -342,7 +342,7 @@ CASE: Rahul S. Shah v Jinendra Kumar Gandhi (2021) :: Noting the long delays in 
 - Proviso to s.51: arrest and detention for a money decree is allowed only if the judgment-debtor is likely to abscond or obstruct execution, has dishonestly transferred property, or has, or has had since the decree, the means to pay and refuses or neglects to pay.
 - Decree for partition of an estate assessed to revenue: executed by the Collector (s.54).
 
-CASE: Jolly George Varghese v Bank of Cochin (1980) :: Krishna Iyer J held that a judgment-debtor cannot be detained in civil prison merely for failure to pay a money decree. There must be some element of bad faith beyond mere indifference to pay: the ability to pay and wilful refusal. This reading of s.51 accords with Art. 21 and Art. 11 of the ICCPR (no imprisonment for inability to fulfil a contractual obligation).
+CASE: Jolly George Varghese v Bank of Cochin (1980) :: Facts: In execution of a money decree, warrants were issued for the arrest of the judgment-debtors without any inquiry into their means. || Issue: When can a judgment-debtor be detained in civil prison? || Held: Krishna Iyer J held that a judgment-debtor cannot be detained merely for failure to pay a money decree. There must be some element of bad faith beyond mere indifference: the ability to pay and wilful refusal. This reading of s.51 accords with Article 21 and Article 11 of the ICCPR. || Significance: Humanises civil imprisonment.
 
 ## 7.5 Arrest and detention (ss.55 to 59)
 - Arrest cannot be made in a dwelling house after sunset and before sunrise, and the outer door may not be broken open except in limited cases (s.55). Women cannot be arrested in execution of a money decree (s.56).
@@ -360,7 +360,7 @@ CASE: Jolly George Varghese v Bank of Cochin (1980) :: Krishna Iyer J held that 
 
 ## 7.8 Recent judgments (2025–26)
 
-CASE: Maurice W. Innis v State (2026) :: The executing court cannot go behind or vary the decree; it must execute it as it stands.
+CASE: Maurice W. Innis v State (2026) :: Facts: An executing court modified the terms of a decree while executing it. || Issue: Can an executing court vary the decree? || Held: No. The executing court cannot go behind or vary the decree; it must execute it as it stands. || Significance: Restates the limits of execution.
 
 * Executing court cannot vary the decree (2026).
 * Execution enforces decrees; the executing court cannot go behind the decree; s.47 questions; time limits (Rahul S. Shah).
@@ -389,7 +389,7 @@ MCQ: Execution proceedings should be completed within six months, as directed in
 - **Section 80**: no suit may be filed against the Government or a public officer (for acts in official capacity) until two months after a written notice has been delivered, stating the cause of action, name and relief. With leave of the court, a suit for urgent or immediate relief may be filed without notice (s.80(2)).
 - Execution against the Government only if the decree remains unsatisfied for three months (s.82).
 
-CASE: State of Punjab v Geeta Iron and Brass Works Ltd (1978) :: Krishna Iyer J explained that s.80 notice is meant to give the Government a chance to reconsider and settle legitimate claims without litigation. He criticised the Government's practice of ignoring notices and urged it to respond to them responsibly.
+CASE: State of Punjab v Geeta Iron and Brass Works Ltd (1978) :: Facts: A company served notice on the government under s.80 before suing it, but the government ignored the notice, and litigation followed. || Issue: What is the purpose of a s.80 notice? || Held: Krishna Iyer J explained that the notice is meant to give the government a chance to reconsider and settle legitimate claims without litigation. He criticised the government's practice of ignoring notices and urged it to respond responsibly. || Significance: The State as a responsible litigant.
 
 ## 8.2 Aliens and foreign rulers (ss.83 to 87A)
 - **Alien friends** may sue in Indian courts as if they were citizens; **alien enemies** residing in India may sue only with the Central Government's permission (s.83).
@@ -414,7 +414,7 @@ CASE: State of Punjab v Geeta Iron and Brass Works Ltd (1978) :: Krishna Iyer J 
 
 ## 8.7 Recent judgments (2025–26)
 
-CASE: Krishna Kumar Ojha v State (2026) :: An advocate cannot bind a party to a compromise under Order XXIII without the party's express authority.
+CASE: Krishna Kumar Ojha v State (2026) :: Facts: An advocate entered into a compromise on behalf of a party without the party's express consent. || Issue: Is the party bound? || Held: No. An advocate cannot bind a party to a compromise under Order XXIII without the party's express authority. || Significance: Compromise requires the client's authority.
 
 * Compromise needs the party's express authority (2026).
 * Suits by or against Government: s.80 notice (Geeta Iron and Brass Works), s.82 execution.
@@ -445,7 +445,7 @@ MCQ: A compromise on behalf of a minor without the court's leave is || void | *v
 - **Section 99**: no decree shall be reversed for misjoinder or non-joinder or any error not affecting the merits or jurisdiction (except non-joinder of a necessary party).
 - **Order XLI**: memorandum of appeal with the certified copy of the decree (rule 1); stay of execution (rule 5); cross-objections (rule 22); additional evidence only in limited cases (rule 27); judgment must state the points, the decision and reasons (rule 31).
 
-CASE: Santosh Hazari v Purushottam Tiwari (2001) :: The first appellate court is the final court of fact. When reversing the trial court's findings, it must deal with the trial court's reasons and give its own, after considering the whole evidence. The Court also explained what a "substantial question of law" under s.100 means: a debatable question, not previously settled, that has a material bearing on the decision.
+CASE: Santosh Hazari v Purushottam Tiwari (2001) :: Facts: In a property dispute, the first appellate court reversed the trial court's findings of fact without dealing with its reasoning. In second appeal, the question of what counts as a substantial question of law also arose. || Issue: What are the duties of the first appellate court, and what is a substantial question of law? || Held: The first appellate court is the final court of fact; when reversing, it must deal with the trial court's reasons and give its own after considering the whole evidence. A "substantial question of law" under s.100 is a debatable question, not previously settled, that has a material bearing on the decision. || Significance: The leading case on first and second appeals.
 
 ## 9.2 Appeals from appellate decrees (ss.100 to 103)
 - **Second appeal** to the High Court lies only if the case involves a **substantial question of law** (s.100, after the 1976 amendment). The memorandum must state the question; the High Court formulates it and hears the appeal on that question.
@@ -475,9 +475,9 @@ CASE: Santosh Hazari v Purushottam Tiwari (2001) :: The first appellate court is
 
 ## 9.7 Recent judgments (2025–26)
 
-CASE: Dr Jiji K.S. v State (2026) :: A person who was not a party but is aggrieved by a judgment may seek review with leave.
+CASE: Dr Jiji K.S. v State (2026) :: Facts: A person who had not been a party to a case was adversely affected by its judgment. || Issue: Can such a person seek review? || Held: Yes. A person who was not a party but is aggrieved by a judgment may seek review with leave. || Significance: Widens access to review.
 
-CASE: Basudev v Sanjay Kumar (2026) :: Where a suit and counterclaim are decided by one common judgment, a composite appeal can lie.
+CASE: Basudev v Sanjay Kumar (2026) :: Facts: A suit and a counterclaim were decided together by one common judgment. || Issue: Must separate appeals be filed? || Held: No. Where a suit and counterclaim are decided by one common judgment, a composite appeal can lie. || Significance: Practical rule on appeals.
 
 * Non-party may seek review (2026).
 * Appeals: first appeal on facts and law (s.96; Santosh Hazari); preliminary decree must be appealed (s.97).
@@ -515,9 +515,9 @@ MCQ: Local investigation by a commissioner is under || Order XXVI rule 1 | *Orde
 ### Condonation of delay (s.5)
 - An appeal or application (but not a suit or an application under Order XXI) may be admitted after the period if the appellant or applicant satisfies the court that he had **sufficient cause** for not filing in time.
 
-CASE: Collector, Land Acquisition, Anantnag v Mst Katiji (1987) :: The Supreme Court said courts should adopt a liberal, justice-oriented approach to "sufficient cause". Refusing to condone delay may shut out a meritorious matter. Every day's delay need not be explained pedantically, and substantial justice should prevail over technical considerations.
+CASE: Collector, Land Acquisition, Anantnag v Mst Katiji (1987) :: Facts: The State's appeal against an enhanced land acquisition compensation award was filed a few days late, and the High Court refused to condone the delay. || Issue: How should "sufficient cause" for delay be approached? || Held: Courts should adopt a liberal, justice-oriented approach. Refusing to condone delay may shut out a meritorious matter; every day's delay need not be explained pedantically; and substantial justice should prevail over technical considerations. The delay was condoned. || Significance: The leading case on condonation of delay.
 
-CASE: Esha Bhattacharjee v Managing Committee of Raghunathpur Nafar Academy (2013) :: The Court summarised the principles: a liberal, pragmatic, justice-oriented approach; no strait-jacket formula; distinguishing inordinate delay from short delay; a lack of bona fides or a casual approach weighs against condonation; and the conduct of the parties and the merits of the case are relevant. In *Postmaster General v Living Media India Ltd* (2012), the Court held that the Government cannot claim special latitude for delays caused by bureaucratic lethargy.
+CASE: Esha Bhattacharjee v Managing Committee of Raghunathpur Nafar Academy (2013) :: Facts: An appeal in a school service dispute was filed after a long delay, and condonation was sought. || Issue: What principles govern condonation? || Held: A liberal, pragmatic, justice-oriented approach with no strait-jacket formula; distinguishing inordinate delay from short delay; a lack of bona fides or a casual approach weighs against condonation; and the conduct of the parties and the merits are relevant. || Significance: Read with Postmaster General v Living Media India Ltd (2012): the government gets no special latitude for bureaucratic delay.
 
 ### Exclusion of time
 - **Section 12**: time taken to obtain certified copies of the decree or order is excluded for appeals and reviews.
@@ -539,16 +539,16 @@ CASE: Esha Bhattacharjee v Managing Committee of Raghunathpur Nafar Academy (201
 - **Section 25**: acquisition of easements by prescription after 20 years' peaceable, open and uninterrupted enjoyment (30 years against the Government).
 - **Section 27**: at the end of the period for a suit for possession of property, the owner's right to the property is extinguished. This is the basis of title by **adverse possession** (Article 65: 12 years from when the defendant's possession becomes adverse to the plaintiff).
 
-CASE: Ravinder Kaur Grewal v Manjit Kaur (2019) :: A three-judge bench held that a person who has perfected title by adverse possession can use it not only as a shield (defence) but also as a sword: he can sue as plaintiff for a declaration of title or for possession if dispossessed.
+CASE: Ravinder Kaur Grewal v Manjit Kaur (2019) :: Facts: A person in long adverse possession sued for a declaration of title and to protect his possession. || Issue: Can adverse possession be used as the basis of a suit? || Held: Yes. A three-judge bench held that a person who has perfected title by adverse possession can use it not only as a shield (defence) but also as a sword: he can sue for a declaration of title or for possession if dispossessed. || Significance: Article 65 of the Limitation Act.
 
 - **Section 29(2)**: periods prescribed by special or local laws apply, and ss.4 to 24 apply to them unless expressly excluded.
 - **COVID-19 exclusion**: in *In re Cognizance for Extension of Limitation* (2020 to 2022), the Supreme Court excluded the period from 15 March 2020 to 28 February 2022 from limitation for all judicial and quasi-judicial proceedings.
 
 ## 10.6 Recent judgments (2025–26)
 
-CASE: State of Odisha v Namatara Girls High School (2026) :: Even for the State, an unexplained delay of eleven years cannot be condoned under s.5 of the Limitation Act.
+CASE: State of Odisha v Namatara Girls High School (2026) :: Facts: The State sought condonation of an unexplained delay of eleven years in filing an appeal. || Issue: Can such delay be condoned? || Held: No. Even for the State, an unexplained delay of eleven years cannot be condoned under s.5 of the Limitation Act. || Significance: Limits on condonation for the State.
 
-CASE: Dhiraj Dutta v Anirban Sen (2026) :: An application to revoke probate falls under Art. 137 (three years).
+CASE: Dhiraj Dutta v Anirban Sen (2026) :: Facts: An application to revoke a probate was filed long after the grant. || Issue: What limitation applies? || Held: Such an application falls under Article 137 (three years). || Significance: Limitation for probate revocation.
 
 * No condonation of long unexplained delay, even for the State (2026).
 * Limitation rests on public policy and certainty; it bars the remedy, except s.27 for property.

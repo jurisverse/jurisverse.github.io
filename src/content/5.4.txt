@@ -36,7 +36,7 @@
 | List II, 30 | Money-lending and money-lenders; relief of agricultural indebtedness |
 | List II, 32 | Cooperative societies (incorporation, regulation and winding up) |
 
-CASE: Pandurang Ganpati Chaugule v Vishwasrao Patil Murgud Sahakari Bank Ltd (2020) :: A Constitution Bench held that cooperative banks are "banking companies" for the purpose of the SARFAESI Act, and that Parliament has power under Entry 45 of List I to legislate on the banking activities of cooperative banks, though their incorporation and regulation as societies falls under Entry 32 of List II.
+CASE: Pandurang Ganpati Chaugule v Vishwasrao Patil Murgud Sahakari Bank Ltd (2020) :: Facts: Borrowers of cooperative banks challenged the use of the SARFAESI Act by these banks, arguing that cooperative societies are a State subject and that Parliament could not regulate them. || Issue: Are cooperative banks "banks" for SARFAESI, and does Parliament have power over them? || Held: Yes. A Constitution Bench held that cooperative banks are "banking companies" for the SARFAESI Act, and Parliament has power under Entry 45 of List I to legislate on their banking activities, though their incorporation and regulation as societies falls under Entry 32 of List II. || Significance: Cooperative banks can use SARFAESI remedies.
 
 * From indigenous bankers to presidency banks, the RBI (1935), the BR Act (1949), nationalisation (1969 and 1980) and consolidation.
 * Banking is a Union subject (Entries 43 to 46 and 36 to 38 of List I); money-lending is in List II, entry 30.
@@ -64,7 +64,7 @@ MCQ: The Imperial Bank of India became the State Bank of India in || 1935 | *195
 - **Other relationships**: trustee (money deposited for a specific purpose), agent (collecting cheques, paying bills), bailee (safe deposit), and lessor and lessee (lockers).
 - **Banker's duties**: to honour cheques when funds are available (wrongful dishonour gives rise to damages, especially for a trader); to maintain **secrecy** of the customer's affairs, subject to exceptions; to follow the mandate; to give notice before closing an account.
 
-CASE: Tournier v National Provincial and Union Bank of England (1924) :: The banker's duty of secrecy is a legal duty arising from contract, but it is not absolute. There are four exceptions: disclosure under compulsion of law; a duty to the public; where the bank's interests require disclosure; and disclosure with the customer's express or implied consent.
+CASE: Tournier v National Provincial and Union Bank of England (1924) :: Facts: A bank customer's account was overdrawn. The bank manager, speaking to the customer's employer, disclosed that the customer had been paying money to bookmakers, and the customer lost his job. || Issue: Does a banker owe a duty of secrecy, and what are its limits? || Held: The duty of secrecy is a legal duty arising from contract, but not absolute. There are four exceptions: disclosure under compulsion of law; a duty to the public; where the bank's interests require disclosure; and disclosure with the customer's express or implied consent. The bank was liable. || Significance: The foundation of banking confidentiality.
 
 - In India, the duty is also affected by statutes (Income-tax Act, PMLA, Bankers' Books Evidence Act, Credit Information Companies Act, and RBI KYC directions), and by the right to privacy (*Puttaswamy*, 2017).
 - **Banker's rights**: general lien, set-off, appropriation of payments, and charging interest and commission.
@@ -74,7 +74,7 @@ CASE: Tournier v National Provincial and Union Bank of England (1924) :: The ban
 - A banker has a **general lien** on all goods and securities bailed to him as banker, in the absence of a contract to the contrary (s.171 Contract Act). It is an implied pledge: the banker can sell after reasonable notice.
 - No lien on articles in safe custody, documents deposited for a specific purpose, or money held in trust.
 
-CASE: Syndicate Bank v Vijay Kumar (1992) :: The Supreme Court held that a banker's general lien under s.171 is more than a mere right to retain; it is an implied pledge. The bank could retain fixed deposit receipts deposited as security for a guarantee and apply them towards other debts of the customer, since there was no contract to the contrary.
+CASE: Syndicate Bank v Vijay Kumar (1992) :: Facts: A customer deposited fixed deposit receipts with a bank as security for a bank guarantee. After the guarantee ended, the bank sought to retain the receipts for the customer's other debts. || Issue: Can the bank exercise a general lien over them? || Held: Yes. A banker's general lien under s.171 is more than a mere right to retain; it is an implied pledge. The bank could retain the receipts and apply them towards other debts of the customer, since there was no contract to the contrary. || Significance: The scope of the banker's lien.
 
 ## 2.4 Banking instruments
 - **Bank notes**: promissory notes issued by the RBI (s.26 RBI Act); legal tender.
@@ -86,7 +86,7 @@ CASE: Syndicate Bank v Vijay Kumar (1992) :: The Supreme Court held that a banke
 
 ## 2.5 Recent judgments (2025–26)
 
-CASE: Canara Bank v Kavita Chowdhary (2026) :: A collecting bank that delays presenting a customer's cheque is liable for deficiency in service.
+CASE: Canara Bank v Kavita Chowdhary (2026) :: Facts: A customer complained that her bank had delayed presenting her cheque for clearance. || Issue: Is the bank liable? || Held: Yes. A collecting bank that delays presenting a customer's cheque is liable for deficiency in service. || Significance: Duties of the collecting banker.
 
 * Collecting bank's delay is deficiency in service (2026).
 * Banking (s.5(b)) and banking company (s.5(c)); customer; types of accounts.
@@ -195,7 +195,7 @@ MCQ: The Banking Regulation (Amendment) Act, 2020 mainly concerned || nationalis
 - **Monetary policy**: the **Monetary Policy Committee** (ss.45ZA to 45ZL, inserted 2016) of six members (three from the RBI and three appointed by the Government) sets the policy repo rate to achieve the inflation target set by the Central Government (CPI inflation of 4%, within a band of 2% to 6%).
 - **Currency**: sole right to issue bank notes (s.22); notes are legal tender (s.26). The Central Government may declare series of notes to cease to be legal tender (s.26(2)).
 
-CASE: Vivek Narayan Sharma v Union of India (2023) :: A Constitution Bench (4:1) upheld the November 2016 demonetisation of ₹500 and ₹1,000 notes. It held that the power under s.26(2) is not limited to "any series" in a narrow sense, that the decision-making process was not flawed because the RBI had been consulted, and that the measure was proportionate to its aims. The dissent held that the initiative came from the Government, so it should have been done by legislation.
+CASE: Vivek Narayan Sharma v Union of India (2023) :: Facts: In November 2016 the government demonetised ₹500 and ₹1,000 notes, about 86% of the currency in circulation, by notification under s.26(2) of the RBI Act. Many petitions challenged the decision. || Issue: Was the demonetisation valid? || Held: A Constitution Bench (4:1) upheld it. The power under s.26(2) is not limited to "any series" in a narrow sense; the decision-making process was not flawed because the RBI had been consulted; and the measure was proportionate. The dissent held that since the initiative came from the government, it should have been done by legislation. || Significance: The leading case on demonetisation.
 
 - **Banker to government** (ss.20, 21 and 21A): manages the public debt and accounts of the Centre and the States; ways and means advances.
 - **Banker's bank** (ss.17, 18 and 42): **s.17** lists the business the RBI may transact (accepting deposits, purchase and rediscount of bills, loans and advances to banks and others); **s.18** permits direct discount and loans in special circumstances for regulating credit; **s.42** requires scheduled banks to maintain a cash reserve ratio with the RBI. The RBI is the **lender of last resort**.
@@ -235,7 +235,7 @@ MCQ: Scheduled banks must maintain a cash reserve with the RBI under || s.17 | *
 ## 6.1 The Acts of 1969 and 1970
 - On 19 July 1969, the Banking Companies (Acquisition and Transfer of Undertakings) Ordinance nationalised the 14 largest banks (deposits above ₹50 crore), replaced by the Act of 1969.
 
-CASE: Rustom Cavasjee Cooper v Union of India (Bank Nationalisation case) (1970) :: An eleven-judge bench struck down the 1969 Act (10:1). The Act was discriminatory under Art. 14, because it prohibited the nationalised banks from carrying on banking business while other banks could. The compensation principles under Art. 31(2) were not relevant to the value of the property acquired, so the "compensation" was illusory. The Court also rejected the earlier view (A.K. Gopalan) that each fundamental right must be read in isolation, holding that Arts. 19 and 31 are not mutually exclusive.
+CASE: Rustom Cavasjee Cooper v Union of India (Bank Nationalisation case) (1970) :: Facts: In 1969 the government nationalised fourteen major banks, first by ordinance and then by Act. R.C. Cooper, a shareholder and director of one bank, challenged the law. || Issue: Was the nationalisation law valid? || Held: An eleven-judge bench struck it down (10:1). It was discriminatory under Article 14, because it prohibited the nationalised banks from carrying on banking while other banks could. The compensation principles were not relevant to the value of the property acquired, so the "compensation" was illusory. Articles 19 and 31 are not mutually exclusive. || Significance: Parliament re-enacted the law and amended the Constitution (25th Amendment).
 
 - Parliament then enacted the **Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970**, with new compensation provisions and without the bar on the former banks' business. The 25th Amendment (1971) replaced "compensation" with "amount" in Art. 31(2).
 - Six more banks were nationalised by the Act of **1980**.
@@ -338,9 +338,9 @@ MCQ: Contraventions under FEMA are || criminal offences | *civil, punishable wit
 - **Jurisdiction** (s.142(2), 2015 amendment): the court where the payee's bank branch is situated (account payee cheques).
 - **Interim compensation** up to 20% of the amount (s.143A, 2018) and deposit of 20% in appeal (s.148). Offences are compoundable (s.147).
 
-CASE: Rangappa v Sri Mohan (2010) :: A three-judge bench held that the presumption under s.139 includes the existence of a legally enforceable debt or liability. It is rebuttable; the accused may rebut it on a preponderance of probabilities, by his own evidence or by reference to the complainant's evidence, and need not enter the witness box.
+CASE: Rangappa v Sri Mohan (2010) :: Facts: An accused prosecuted under s.138 for a dishonoured cheque argued that there was no legally enforceable debt. || Issue: What does the presumption under s.139 cover? || Held: A three-judge bench held that it includes the existence of a legally enforceable debt or liability. It is rebuttable; the accused may rebut it on a preponderance of probabilities, by his own evidence or by reference to the complainant's evidence, and need not enter the witness box. || Significance: The leading case on s.139.
 
-CASE: In re Expeditious Trial of Cases under Section 138 of NI Act (2021) :: A Constitution Bench gave directions to speed up s.138 cases: summary trials, treating the inquiry under s.202 CrPC as possible by affidavits, a single trial for multiple cheques arising from one transaction within twelve months, and asked Parliament to consider special courts and pre-litigation mediation.
+CASE: In re Expeditious Trial of Cases under Section 138 of NI Act (2021) :: Facts: Lakhs of cheque-dishonour cases were pending across India. The Supreme Court took the matter up on its own. || Issue: How can s.138 cases be decided faster? || Held: A Constitution Bench gave directions: summary trials, allowing the inquiry under s.202 CrPC by affidavits, a single trial for multiple cheques arising from one transaction within twelve months, and asked Parliament to consider special courts and pre-litigation mediation. || Significance: Procedural reform of cheque cases.
 
 ## 8.7 Pledge of stocks, shares, life policies and documents of title; guarantee and hypothecation
 - **Pledge** (s.172 Contract Act): bailment of goods as security for a debt; possession passes to the pledgee. Shares are pledged through depositories (Depositories Act, 1996); life policies by assignment under s.38 of the Insurance Act, 1938; documents of title to goods (bills of lading, warehouse receipts) by indorsement and delivery.
@@ -348,7 +348,7 @@ CASE: In re Expeditious Trial of Cases under Section 138 of NI Act (2021) :: A C
 - **Guarantee** (s.126 Contract Act): the surety's liability is co-extensive with the principal debtor's (s.128); a bank may proceed against the surety without first suing the debtor.
 - **Enforcement**: the SARFAESI Act, 2002 allows secured creditors to enforce security without court intervention after a 60-day notice (s.13(2)), subject to appeal to the Debts Recovery Tribunal (s.17).
 
-CASE: Mardia Chemicals Ltd v Union of India (2004) :: The Supreme Court upheld the SARFAESI Act, which allows banks to enforce security interests without the intervention of courts, as a reasonable response to the problem of NPAs. It struck down the requirement of a 75% pre-deposit for an appeal to the DRT under s.17(2) as onerous and oppressive.
+CASE: Mardia Chemicals Ltd v Union of India (2004) :: Facts: Borrowers challenged the SARFAESI Act, 2002, which allows banks to take possession of and sell secured assets without going to court, and required a 75% pre-deposit to appeal to the DRT. || Issue: Was the Act valid? || Held: The Act was upheld as a reasonable response to the problem of NPAs. But the requirement of a 75% pre-deposit for an appeal to the DRT under s.17(2) was struck down as onerous and oppressive. || Significance: The foundation of SARFAESI law.
 
 * Promissory notes, bills and cheques (ss.4 to 6, 13).
 * Holder and holder in due course (ss.8 and 9); takes free of defects (s.53); presumptions (s.118).
@@ -389,9 +389,9 @@ MCQ: The SARFAESI Act was upheld, but the 75% pre-deposit struck down, in || Ran
 
 ## 9.3 Recent judgments (2025–26)
 
-CASE: Dhanlaxmi Bank Ltd v State (2026) :: The insolvency process is not a debt recovery tool.
+CASE: Dhanlaxmi Bank Ltd v State (2026) :: Facts: A creditor used insolvency proceedings to press for recovery of a debt. || Issue: Is the IBC a debt recovery tool? || Held: No. The insolvency process is not a debt recovery tool. || Significance: The IBC's purpose is resolution.
 
-CASE: HDFC Bank v Kishore Mehta (2026) :: A DRT recovery certificate is not a 'decree' for the purpose of initiating insolvency proceedings.
+CASE: HDFC Bank v Kishore Mehta (2026) :: Facts: A bank relied on a Debts Recovery Tribunal recovery certificate as a "decree" to start insolvency proceedings. || Issue: Is a DRT recovery certificate a decree for this purpose? || Held: No. A DRT recovery certificate is not a "decree" for initiating insolvency proceedings. || Significance: Limits on triggering insolvency.
 
 * IBC is not a recovery tool (2026).
 * The Banking Commission (1972, Saraiya).

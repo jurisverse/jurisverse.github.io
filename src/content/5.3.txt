@@ -42,7 +42,7 @@
 - **Arbitration**: an arbitral tribunal is not bound by the CPC or the evidence law (s.19(1), Arbitration and Conciliation Act, 1996).
 - **Disciplinary proceedings**: governed by service rules and natural justice; the standard is preponderance of probability.
 
-CASE: State of Haryana v Rattan Singh (1977) :: In a domestic inquiry against a bus conductor, the Court held that the strict rules of the Evidence Act do not apply to departmental inquiries. All materials logically probative for a prudent mind are permissible, provided there is some evidence and natural justice is observed; the "some evidence" rule applies.
+CASE: State of Haryana v Rattan Singh (1977) :: Facts: A bus conductor was found by a flying squad to have carried passengers without issuing tickets. In the departmental inquiry, the inspector's report was relied on, but the passengers were not examined. The conductor was dismissed. || Issue: Do the strict rules of the Evidence Act apply to departmental inquiries? || Held: No. The strict rules of the Evidence Act do not apply to departmental inquiries. All materials logically probative for a prudent mind are permissible, provided there is some evidence and natural justice is observed; the "some evidence" rule applies. The dismissal was upheld. || Significance: The standard of proof in domestic inquiries.
 
 * Classical Hindu proof (documents, possession, witnesses, ordeals) and Islamic proof (shahada, iqrar).
 * Customary systems; Stephen's 1872 Act.
@@ -76,7 +76,7 @@ MCQ: Strict rules of evidence do not apply to domestic inquiries, as held in || 
 - **Direct evidence**: evidence of a fact in issue given by a person who perceived it.
 - **Circumstantial evidence**: evidence of relevant facts from which the fact in issue may be inferred.
 
-CASE: Sharad Birdhichand Sarda v State of Maharashtra (1984) :: The Court laid down five "golden principles" for conviction on circumstantial evidence: the circumstances must be fully established; they must be consistent only with the hypothesis of guilt; they must be conclusive; they must exclude every hypothesis except guilt; and they must form a complete chain leaving no reasonable ground for a conclusion consistent with innocence.
+CASE: Sharad Birdhichand Sarda v State of Maharashtra (1984) :: Facts: Manju died of potassium cyanide poisoning in Pune, about four months after her marriage. Her husband was convicted of murder on circumstantial evidence, including her letters complaining of ill-treatment. || Issue: When can a conviction rest on circumstantial evidence? || Held: The Court laid down five "golden principles": the circumstances must be fully established; they must be consistent only with the hypothesis of guilt; they must be conclusive; they must exclude every hypothesis except guilt; and they must form a complete chain leaving no reasonable ground for a conclusion consistent with innocence. Since suicide could not be ruled out, the husband was acquitted. || Significance: The leading case on circumstantial evidence.
 
 - **Hearsay**: a statement by a person who did not perceive the fact; generally excluded because the maker is not under oath or cross-examination (s.55 [60]: oral evidence must be direct). Exceptions include res gestae, admissions, dying declarations and statements in public documents.
 
@@ -122,14 +122,14 @@ MCQ: The number of witnesses required to prove a fact is || two | *no particular
 - **Section 6 [8]**: motive, preparation and previous or subsequent conduct.
 - **Section 7 [9]**: facts necessary to explain or introduce relevant facts, such as identification.
 
-CASE: Gentela Vijayavardhan Rao v State of Andhra Pradesh (1996) :: Statements recorded by a Magistrate from injured victims of a bus burning, some time after the incident, were held not admissible as res gestae under s.6 IEA. To be part of the res gestae, a statement must be contemporaneous with the transaction or so soon after it that there is no time for fabrication.
+CASE: Gentela Vijayavardhan Rao v State of Andhra Pradesh (1996) :: Facts: Robbers set fire to a bus near Chilakaluripet in Andhra Pradesh, burning passengers alive. Some time later, a Magistrate recorded statements from injured passengers in hospital, and the prosecution relied on them as res gestae. || Issue: Were the statements part of the res gestae under s.6? || Held: No. To be part of the res gestae, a statement must be contemporaneous with the transaction or so soon after it that there is no time for fabrication; these statements were not. || Significance: The test of contemporaneity in res gestae.
 
 - Ratten v R (1972, Privy Council): a telephone call by the victim shortly before her death, in a state of fear, was admissible as part of the res gestae.
 
 ## 3.2 Conspiracy (s.8 [10])
 - Where there are reasonable grounds to believe that two or more persons have conspired to commit an offence or an actionable wrong, anything said, done or written by any of them in reference to their common intention, after the intention was first formed, is relevant against each of them, to prove the conspiracy and each person's participation.
 
-CASE: State (NCT of Delhi) v Navjot Sandhu (Parliament Attack case) (2005) :: The Court explained that s.10 IEA requires prima facie evidence of a conspiracy first. Then acts and statements of one conspirator in furtherance of the common design, made while the conspiracy subsisted, are admissible against the others. Statements made after the conspiracy ended (for example, after arrest) are not covered.
+CASE: State (NCT of Delhi) v Navjot Sandhu (Parliament Attack case) (2005) :: Facts: Armed terrorists attacked Parliament in December 2001. The prosecution relied on statements of some conspirators against others, including statements made after arrest. || Issue: When are statements of one conspirator admissible against another under s.10? || Held: Section 10 requires prima facie evidence of a conspiracy first. Then acts and statements of one conspirator in furtherance of the common design, made while the conspiracy subsisted, are admissible against the others. Statements made after the conspiracy ended (for example, after arrest) are not covered. || Significance: Now s.8 BSA.
 
 ## 3.3 Otherwise irrelevant facts (s.9 [11])
 - Facts not otherwise relevant become relevant if they are inconsistent with a fact in issue or relevant fact (such as an alibi), or if by themselves or with other facts they make its existence highly probable or improbable.
@@ -175,9 +175,9 @@ MCQ: The plea of alibi is relevant under || s.4 | *s.9 BSA | s.12 | s.13 || IEA 
 | By whom | Party, agent, interested persons | The accused only |
 | Use | Against the maker; sometimes for him | Against the maker; against co-accused only under s.24 |
 
-CASE: Pakala Narayana Swami v Emperor (1939) :: Lord Atkin held that a confession must either admit in terms the offence, or at any rate substantially all the facts which constitute the offence. An admission of a gravely incriminating fact, even conclusively incriminating, is not by itself a confession.
+CASE: Pakala Narayana Swami v Emperor (1939) :: Facts: A man's body was found cut into pieces in a trunk. The accused made statements about his dealings with the deceased, which the prosecution treated as a confession. || Issue: What is a "confession"? || Held: Lord Atkin held that a confession must either admit in terms the offence, or at any rate substantially all the facts which constitute the offence. An admission of a gravely incriminating fact, even conclusively incriminating, is not by itself a confession. || Significance: The classic definition of confession (the case is also leading on dying declarations).
 
-CASE: Palvinder Kaur v State of Punjab (1952) :: A statement that contains self-exculpatory matter that would, if true, negative the offence cannot amount to a confession. A confession must be accepted or rejected as a whole; the court cannot accept the inculpatory part and reject the exculpatory part.
+CASE: Palvinder Kaur v State of Punjab (1952) :: Facts: Palvinder Kaur's husband's body was found in a trunk in a well. She stated that he had accidentally taken poison used for developing photographs, and that she had hidden the body in panic. || Issue: Is a statement containing both inculpatory and exculpatory parts a confession, and can part of it be used? || Held: A statement containing self-exculpatory matter that would, if true, negative the offence cannot amount to a confession. A confession must be accepted or rejected as a whole; the court cannot accept the inculpatory part and reject the exculpatory part. || Significance: The rule against splitting confessions.
 
 ## 4.3 Confessions caused by inducement, threat or promise (s.22 [24, 28, 29])
 - A confession is irrelevant if it appears to the court to have been caused by any inducement, threat, coercion or promise, proceeding from a person in authority, relating to the charge, sufficient to give the accused reasonable grounds for supposing he would gain an advantage or avoid an evil (s.22(1)).
@@ -188,9 +188,9 @@ CASE: Palvinder Kaur v State of Punjab (1952) :: A statement that contains self-
 - **Section 23(2) [26]**: no confession made while in police custody shall be proved, unless made in the immediate presence of a Magistrate.
 - **Proviso to s.23(2) [27]**: when a fact is discovered in consequence of information received from an accused in police custody, so much of the information as relates distinctly to the fact discovered may be proved, whether it amounts to a confession or not.
 
-CASE: Pulukuri Kottaya v Emperor (1947) :: The Privy Council held that the "fact discovered" includes the place from which the object is produced and the knowledge of the accused about it. Only the part of the statement that distinctly relates to that fact is admissible. A statement such as "I hid the knife in the roof of my house" is admissible as far as "I hid it in the roof", but not an added statement "with which I stabbed X".
+CASE: Pulukuri Kottaya v Emperor (1947) :: Facts: Accused persons in police custody made statements leading to the recovery of weapons, which they said they had used in a murder. The whole statements were used against them. || Issue: How much of such a statement is admissible under s.27? || Held: The "fact discovered" includes the place from which the object is produced and the accused's knowledge of it. Only the part of the statement that distinctly relates to that fact is admissible: "I hid the knife in the roof" is admissible, but not "with which I stabbed X". || Significance: Now the proviso to s.23(2) BSA.
 
-CASE: State of Uttar Pradesh v Deoman Upadhyaya (1960) :: Section 27 IEA was held not to violate Art. 14, even though it applies only to persons in custody. The distinction was reasonable, because a statement by a person not in custody that leads to discovery is in any case admissible, and the discovery of a fact confirms the truth of the information.
+CASE: State of Uttar Pradesh v Deoman Upadhyaya (1960) :: Facts: An accused, while in police custody, told the police where he had thrown the weapon used to kill a woman, and it was recovered. He argued that s.27, which applies only to persons in custody, was discriminatory. || Issue: Does s.27 violate Article 14? || Held: No. The distinction was reasonable, because a statement by a person not in custody that leads to discovery is admissible anyway, and the discovery of a fact confirms the truth of the information. || Significance: Upholds the discovery rule.
 
 - **Joint statements**: where two accused make statements leading to the same discovery, courts treat simultaneous joint disclosures with caution; the information of each must be shown to have led to the discovery.
 - Confessions recorded by a Magistrate under s.183 BNSS [164 CrPC] after warnings and with time to reflect are admissible.
@@ -198,14 +198,14 @@ CASE: State of Uttar Pradesh v Deoman Upadhyaya (1960) :: Section 27 IEA was hel
 ## 4.5 Confession by co-accused (s.24 [30])
 - When more than one person is jointly tried for the same offence and a confession by one of them affecting himself and others is proved, the court may take it into consideration against the others. Explanation (new): trial of more than one person where one has absconded or failed to comply with a proclamation is treated as a joint trial.
 
-CASE: Kashmira Singh v State of Madhya Pradesh (1952) :: The confession of a co-accused is not evidence in the ordinary sense. The court must first marshal the other evidence against the accused, and only then use the co-accused's confession to lend assurance to the conclusion. It cannot be the foundation of a conviction. This was affirmed in *Haricharan Kurmi v State of Bihar* (1964).
+CASE: Kashmira Singh v State of Madhya Pradesh (1952) :: Facts: Several persons were tried for the murder of a child, and one accused's confession implicated another. || Issue: What is the value of a co-accused's confession? || Held: It is not evidence in the ordinary sense. The court must first marshal the other evidence against the accused, and only then use the co-accused's confession to lend assurance to the conclusion; it cannot be the foundation of a conviction. || Significance: Affirmed in Haricharan Kurmi v State of Bihar (1964); now s.24 BSA.
 
 ## 4.6 Retracted confessions
 - A confession later withdrawn may be relied upon if the court is satisfied that it was voluntary and true. As a rule of prudence, it needs general corroboration in material particulars before a conviction is based on it.
 
 ## 4.7 Recent judgments (2025–26)
 
-CASE: Amlesh Kumar v State of Bihar (2025) :: Results of an involuntary narco-analysis are inadmissible; voluntary results cannot alone support a conviction.
+CASE: Amlesh Kumar v State of Bihar (2025) :: Facts: Narco-analysis tests were sought in a criminal case. || Issue: What is the evidentiary value of narco-analysis? || Held: Results of involuntary narco-analysis are inadmissible; voluntary results cannot alone support a conviction. || Significance: Follows Selvi.
 
 * Narco-analysis results not enough for conviction (Amlesh Kumar, 2025).
 * Admissions are substantive evidence against the maker, but not conclusive (ss.15 to 25).
@@ -236,9 +236,9 @@ MCQ: The confession of a co-accused can only lend assurance to other evidence, a
 - Other statements under s.26: in the course of business, against interest, about public rights or customs, about relationships and family matters, and others.
 
 ## 5.2 Judicial standards for appreciation
-CASE: Khushal Rao v State of Bombay (1958) :: A dying declaration can be the sole basis of conviction without corroboration if the court is satisfied that it is true and voluntary. It is not inferior evidence; each case depends on its circumstances, such as the declarant's opportunity to observe, his mental condition and consistency.
+CASE: Khushal Rao v State of Bombay (1958) :: Facts: A man attacked with weapons made dying declarations naming his assailants before he died. The accused were convicted mainly on these declarations. || Issue: Can a dying declaration alone sustain a conviction? || Held: Yes, without corroboration, if the court is satisfied that it is true and voluntary. A dying declaration is not inferior evidence; each case depends on its circumstances, such as the declarant's opportunity to observe, his mental condition and consistency. || Significance: The leading case on dying declarations.
 
-CASE: Laxman v State of Maharashtra (2002) :: A Constitution Bench held that a doctor's certificate of the declarant's fit mental condition is not a sine qua non. What matters is that the person recording the declaration is satisfied that the declarant was in a fit state of mind. A dying declaration may be recorded by any person, not only a Magistrate.
+CASE: Laxman v State of Maharashtra (2002) :: Facts: A dying declaration was recorded by a Magistrate without a doctor's certificate that the declarant was fit to make a statement, and the accused challenged it. || Issue: Is a doctor's fitness certificate essential? || Held: No. A Constitution Bench held that a doctor's certificate is not a sine qua non; what matters is that the person recording the declaration is satisfied that the declarant was in a fit state of mind. A dying declaration may be recorded by any person, not only a Magistrate. || Significance: Settled a conflict of decisions.
 
 - Further principles (*Atbir v Government of NCT of Delhi*, 2010): the declaration must inspire full confidence; there should be no tutoring or prompting; where there are multiple declarations with inconsistencies, the court must scrutinise them; a declaration that is suspicious should not be acted on without corroboration.
 
@@ -248,11 +248,11 @@ CASE: Laxman v State of Maharashtra (2002) :: A Constitution Bench held that a d
 ## 5.4 Women's rights in marriage and dying declarations
 - In dowry death and bride-burning cases, dying declarations of married women are often the main evidence. The phrase "circumstances of the transaction" covers prior harassment and cruelty that led to the death, if proximate.
 
-CASE: Sharad Birdhichand Sarda v State of Maharashtra (1984) :: Letters and statements written by the deceased wife about her husband's ill-treatment in the months before her death were held admissible under s.32(1) as "circumstances of the transaction", even though they were made before the cause of death arose, if they have a proximate relation to it. Distance in time goes to weight, not admissibility.
+CASE: Sharad Birdhichand Sarda v State of Maharashtra (1984) :: Facts: In the case of Manju's death by poisoning, the prosecution relied on letters she had written to her family in the months before her death about her husband's ill-treatment. || Issue: Were the letters admissible under s.32(1) as statements about the "circumstances of the transaction" resulting in death? || Held: Yes. Statements made before the cause of death arose are admissible as "circumstances of the transaction" if they have a proximate relation to it; distance in time goes to weight, not admissibility. || Significance: Widens s.32(1) (now s.26 BSA).
 
 ## 5.5 Recent judgments (2025–26)
 
-CASE: Neeraj Kumar v State of UP (2025) :: A dying declaration does not lose its value merely because the maker survived for some time after making it.
+CASE: Neeraj Kumar v State of UP (2025) :: Facts: The maker of a dying declaration lived for some time after making it, and the defence argued that it lost its value. || Issue: Does survival for a time affect a dying declaration? || Held: No. A dying declaration does not lose its value merely because the maker survived for some time after making it. || Significance: Applies s.26 BSA.
 
 * Dying declaration not weakened by passage of time (Neeraj Kumar, 2025).
 * A dying declaration is relevant without expectation of death, in civil and criminal cases (s.26(a)).
@@ -281,7 +281,7 @@ MCQ: In India, a dying declaration is admissible || only if the declarant expect
 ## 6.2 Civil and criminal judgments
 - A judgment in a criminal case is not evidence in a civil case of the facts decided (and vice versa), except under ss.34 to 36.
 
-CASE: K.G. Premshanker v Inspector of Police (2002) :: The Court held that a civil judgment is not binding in criminal proceedings and vice versa, unless covered by ss.40 to 43 IEA. Each court must decide on the evidence before it. Where a civil court has decided that a document is not forged, that finding does not automatically end the criminal case, though it may be relevant.
+CASE: K.G. Premshanker v Inspector of Police (2002) :: Facts: A civil court had decided an issue about a document, and the question was whether that decision bound the criminal court trying a related forgery case. || Issue: Are civil judgments binding in criminal proceedings? || Held: No. A civil judgment is not binding in criminal proceedings and vice versa, unless covered by ss.40 to 43 IEA; each court must decide on the evidence before it, though the earlier finding may be relevant. || Significance: Relevance of judgments (now ss.34 to 37 BSA).
 
 ## 6.3 Fraud and collusion (s.38 [44])
 - Any party may show that a judgment relevant under ss.34 to 36 was delivered by a court without competence, or was obtained by fraud or collusion.
@@ -307,12 +307,12 @@ MCQ: Judgments in probate, matrimonial, admiralty and insolvency jurisdiction ar
 - **Types**: medical, forensic, ballistic, handwriting (s.39 and s.41 [47]: opinion of a person acquainted with the handwriting), fingerprints, DNA, digital forensics, valuation, and foreign law.
 - Facts bearing on expert opinion (s.40 [46]); opinion as to general customs (s.42 [48]), usages and tenets (s.43 [49]); grounds of opinion are relevant (s.45 [51]).
 
-CASE: Selvi v State of Karnataka (2010) :: The Court held that compulsory narcoanalysis, polygraph and brain electrical activation profile (BEAP) tests violate Art. 20(3) (the right against self-incrimination) and Art. 21 (personal liberty and privacy). Results of voluntarily administered tests are not admissible as such, though information discovered as a result may be admissible under s.27 IEA.
+CASE: Selvi v State of Karnataka (2010) :: Facts: Accused persons in several cases were subjected to narco-analysis, polygraph and brain-mapping tests without consent. || Issue: Are such tests permissible and admissible? || Held: Compulsory tests violate Articles 20(3) and 21. Results of voluntary tests are not admissible as such, though information discovered as a result may be admissible under the discovery rule. || Significance: Limits on scientific interrogation.
 
 ## 7.3 Opinion on relationship and proof of marriage (s.44 [50])
 - When the court has to form an opinion on the relationship of one person to another, the opinion expressed by conduct of a person who, as a family member or otherwise, has special means of knowledge, is relevant. But such opinion is not sufficient to prove a marriage in proceedings under the Divorce Act or in prosecutions for bigamy and adultery-type offences.
 
-CASE: Dolgobinda Paricha v Nimai Charan Misra (1959) :: The Court explained that under s.50 IEA, what is relevant is the opinion as expressed by conduct, not the opinion itself. The conduct of family members treating persons as related (for example, as legitimate son) is relevant evidence of relationship.
+CASE: Dolgobinda Paricha v Nimai Charan Misra (1959) :: Facts: In a dispute, a family relationship (whether a person was the legitimate son of another) had to be proved, and evidence was led of how family members had treated him. || Issue: How is opinion on relationship proved under s.50? || Held: What is relevant is the opinion as expressed by conduct, not the opinion itself. The conduct of family members treating persons as related is relevant evidence of relationship. || Significance: Now s.43 BSA.
 
 ## 7.4 Judicial deference to expert testimony
 - Expert opinion is advisory; the court must apply its own mind and test the reasons (*State of Himachal Pradesh v Jai Lal*, 1999). Handwriting opinion is weak evidence and normally needs corroboration, though in *Murari Lal v State of Madhya Pradesh* (1980) the Court held that corroboration is a rule of caution, not a rule of law.
@@ -349,7 +349,7 @@ MCQ: The opinion of the Examiner of Electronic Evidence is relevant under || s.3
 
 NOTE: Current law. The s.63(4) BSA certificate (with hash value) was upheld in Pune Bar Association v Union of India (2026); see the end of this unit.
 
-CASE: Arjun Panditrao Khotkar v Kailash Kushanrao Gorantyal (2020) :: A three-judge bench affirmed *Anvar P.V. v P.K. Basheer* (2014) and held that the certificate under s.65B(4) IEA is a mandatory condition for admissibility of secondary electronic evidence. *Shafhi Mohammad v State of HP* (2018), which had relaxed the requirement, was overruled. The certificate is not needed when the original device itself is produced. (BSA s.63 continues this rule, with a two-part certificate.)
+CASE: Arjun Panditrao Khotkar v Kailash Kushanrao Gorantyal (2020) :: Facts: In an election petition in Maharashtra, video recordings were relied on to show that nomination papers were filed late, but the certificate required by s.65B(4) was not produced. || Issue: Is the s.65B certificate mandatory for electronic evidence? || Held: Yes. A three-judge bench affirmed Anvar P.V. v P.K. Basheer (2014) and held that the certificate is a mandatory condition for admissibility of secondary electronic evidence; Shafhi Mohammad (2018) was overruled. The certificate is not needed when the original device itself is produced. || Significance: BSA s.63 continues the rule, with a two-part certificate.
 
 ## 8.3 Exclusion of oral by documentary evidence (ss.94 to 103 [91 to 100])
 - **Section 94 [91]**: when the terms of a contract, grant or disposition of property have been reduced to writing, or are required by law to be in writing, no evidence may be given of them except the document itself (or secondary evidence where admissible).
@@ -359,16 +359,16 @@ CASE: Arjun Panditrao Khotkar v Kailash Kushanrao Gorantyal (2020) :: A three-ju
 ## 8.4 Hearsay
 - Hearsay is excluded by the rule that oral evidence must be direct (s.55). Exceptions: res gestae (s.4), admissions and confessions, statements under s.26 (dying declarations and others), entries in public records, and evidence in former proceedings (s.27).
 
-CASE: Kalyan Kumar Gogoi v Ashutosh Agnihotri (2011) :: The Court explained that hearsay evidence is excluded because the person who made the statement is not before the court, is not on oath, and cannot be cross-examined. Its admission is the exception, not the rule. A document whose author is not examined is hearsay for its contents.
+CASE: Kalyan Kumar Gogoi v Ashutosh Agnihotri (2011) :: Facts: In an election petition from Assam, documents about a candidate's age and education were relied on without examining their authors. || Issue: Is such documentary evidence admissible? || Held: Hearsay evidence is excluded because the maker is not before the court, not on oath and cannot be cross-examined. A document whose author is not examined is hearsay as to its contents. || Significance: The rule against hearsay.
 
 ## 8.5 Estoppel and documents
 - A party who has made a representation in a document, or executed a deed, may be estopped from denying its contents (estoppel by deed, Unit 10).
 
 ## 8.6 Recent judgments (2025–26)
 
-CASE: Pune Bar Association v Union of India (2026) :: A three-judge bench upheld s.63(4) BSA and the Schedule (including disclosure of the hash value) as neither arbitrary nor unreasonable. It held that the Madras High Court's view (that Part B may be signed only by government-notified examiners under s.79A IT Act) is not binding, and left the full scope of 'expert' open.
+CASE: Pune Bar Association v Union of India (2026) :: Facts: Lawyers challenged s.63(4) of the BSA and its Schedule, which require a detailed certificate (including the hash value) for electronic records. || Issue: Were the provisions valid? || Held: A three-judge bench upheld s.63(4) and the Schedule as neither arbitrary nor unreasonable. It held that the Madras High Court's view (that Part B may be signed only by government-notified examiners) is not binding, and left the full scope of "expert" open. || Significance: The current law on electronic evidence certificates.
 
-CASE: Reliance Industries Ltd v NTPC (2026) :: The contents of documents excluded from evidence cannot be brought in through oral testimony.
+CASE: Reliance Industries Ltd v NTPC (2026) :: Facts: A party tried to prove the contents of documents excluded from evidence through oral testimony. || Issue: Is this permissible? || Held: No. The contents of documents excluded from evidence cannot be brought in through oral testimony. || Significance: Documentary evidence rules cannot be bypassed.
 
 * s.63(4) BSA certificate with hash value upheld (Pune Bar Association, 2026).
 * Oral evidence must be direct (s.55).
@@ -401,7 +401,7 @@ MCQ: The constitutional validity of s.63(4) BSA was upheld in || Arjun Panditrao
 ## 9.2 State privilege (s.129 [123])
 - No one shall be permitted to give evidence derived from unpublished official records relating to affairs of State, except with the permission of the head of the department, who may give or withhold it.
 
-CASE: State of Punjab v Sodhi Sukhdev Singh (1961) :: The Court held that the head of department decides whether a document relates to affairs of State and whether its disclosure would harm the public interest. The court may decide the preliminary question whether the document relates to affairs of State, but cannot inspect it. Later, in *S.P. Gupta v Union of India* (1981, Judges' Transfer case), the Court held that it may inspect documents to decide whether their disclosure would harm the public interest, and the claim of privilege is not conclusive.
+CASE: State of Punjab v Sodhi Sukhdev Singh (1961) :: Facts: A district judge removed from service sued the State and sought production of documents, including the Public Service Commission's report on his case. The State claimed privilege. || Issue: Who decides whether a document is privileged as an affair of State? || Held: The head of department decides whether disclosure would harm the public interest; the court may decide the preliminary question whether the document relates to affairs of State, but cannot inspect it. || Significance: Later, in S.P. Gupta (1981), the Court held it may inspect documents and that the claim of privilege is not conclusive.
 
 ## 9.3 Professional privilege (ss.132 and 133 [126 to 129])
 - An advocate shall not disclose communications made by the client in the course of employment, or advice given, without the client's consent, except communications in furtherance of an illegal purpose or facts showing a crime or fraud committed since the start of employment. The privilege extends to interpreters, clerks and servants of advocates. A client cannot be compelled to disclose confidential communications with his legal adviser (s.133).
@@ -411,7 +411,7 @@ CASE: State of Punjab v Sodhi Sukhdev Singh (1961) :: The Court held that the he
 - An accomplice is a competent witness against an accused, and a conviction is not illegal merely because it proceeds on the uncorroborated testimony of an accomplice.
 - But illustration (b) to s.119 [114] says the court may presume that an accomplice is unworthy of credit unless corroborated in material particulars. The combined rule: corroboration is a rule of prudence, almost a rule of law in practice.
 
-CASE: Rameshwar v State of Rajasthan (1952) :: The Court explained that s.133 and illustration (b) to s.114 are to be read together. Corroboration of an accomplice is not required by law, but the rule of prudence requiring corroboration in material particulars, connecting the accused with the crime, is so well established that it has almost become a rule of law. The corroboration must be independent.
+CASE: Rameshwar v State of Rajasthan (1952) :: Facts: A young girl was sexually assaulted and told her mother soon after. The accused was convicted on her evidence and her mother's account. || Issue: Is corroboration needed, and what counts as corroboration? || Held: Section 133 and illustration (b) to s.114 are read together. Corroboration of an accomplice is not required by law, but the rule of prudence requiring corroboration in material particulars is almost a rule of law; the corroboration must be independent. (A victim of a sexual offence is not an accomplice.) || Significance: The leading case on corroboration.
 
 ## 9.5 General principles of examination (ss.140 to 169 [135 to 166])
 - Order of examination: examination-in-chief, cross-examination, re-examination (s.143 [138]). Cross-examination need not be confined to facts deposed in chief.
@@ -428,7 +428,7 @@ CASE: Rameshwar v State of Rajasthan (1952) :: The Court explained that s.133 an
 ## 9.9 Hostile witness (s.157 [154])
 - The court may, in its discretion, permit the person who calls a witness to put questions that might be put in cross-examination.
 
-CASE: Sat Paul v Delhi Administration (1976) :: The evidence of a hostile witness is not to be rejected wholly. The court may accept the part that is creditworthy and consistent with other evidence. This was affirmed in later cases, which say the evidence is not "effaced" or "washed off" by the witness being declared hostile.
+CASE: Sat Paul v Delhi Administration (1976) :: Facts: In a bribery case, prosecution witnesses turned hostile, and the defence argued that their entire evidence must be discarded. || Issue: Must the evidence of a hostile witness be rejected wholly? || Held: No. The court may accept the part that is creditworthy and consistent with other evidence. || Significance: Later cases say the evidence is not "effaced" or "washed off" by a declaration of hostility.
 
 ## 9.10 Impeaching credit (s.158 [155])
 - The credit of a witness may be impeached by the adverse party (or by the calling party with the court's consent) through independent evidence that he is unworthy of credit, proof that he has been bribed or has accepted a bribe, or proof of former statements inconsistent with his evidence.
@@ -439,9 +439,9 @@ CASE: Sat Paul v Delhi Administration (1976) :: The evidence of a hostile witnes
 
 ## 9.12 Recent judgments (2025–26)
 
-CASE: In re Summoning Advocates who give legal opinion or represent parties (2025) :: Investigating agencies cannot summon an advocate merely for advising or representing a client. Professional communications are privileged (s.132 BSA [126 IEA]), subject to narrow exceptions.
+CASE: In re Summoning Advocates who give legal opinion or represent parties (2025) :: Facts: An investigating agency summoned senior advocates over legal advice they had given to clients. The Supreme Court took up the issue on its own. || Issue: Can investigators summon advocates for advising or representing clients? || Held: No. Investigating agencies cannot summon an advocate merely for advising or representing a client; professional communications are privileged (s.132 BSA [126 IEA]), subject to narrow exceptions. || Significance: Protects the lawyer-client relationship.
 
-CASE: State of HP v Hukum Chand (2026) :: Minor discrepancies in testimony do not make a witness unreliable.
+CASE: State of HP v Hukum Chand (2026) :: Facts: A witness's testimony contained minor inconsistencies, and the defence argued that it was unreliable. || Issue: Do minor discrepancies make a witness unreliable? || Held: No. Minor discrepancies in testimony do not make a witness unreliable. || Significance: Restates a settled rule.
 
 * Advocates cannot be summoned for advice given to clients (2025).
 * All persons are competent unless incapable (s.124); child witnesses (Dattu Ramrao Sakhare).
@@ -473,7 +473,7 @@ MCQ: The court may inspect documents for which State privilege is claimed, as he
 - **Section 108 [105]**: the burden of proving that a case falls within a general exception (BNS ss.14 to 44) or a special exception or proviso is on the accused, and the court shall presume the absence of such circumstances.
 - **Section 109 [106]**: when a fact is especially within the knowledge of a person, the burden of proving it is on him.
 
-CASE: Shambhu Nath Mehra v State of Ajmer (1956) :: Section 106 IEA does not relieve the prosecution of its primary burden to prove guilt beyond reasonable doubt. It applies only to facts pre-eminently or exceptionally within the accused's knowledge, which it would be impossible or disproportionately difficult for the prosecution to establish. A railway passenger without a ticket was not presumed to have travelled without paying merely because he did not explain.
+CASE: Shambhu Nath Mehra v State of Ajmer (1956) :: Facts: A government servant was prosecuted for cheating for claiming travelling allowance for a railway journey, on the allegation that he had not bought a ticket. The prosecution relied on s.106, arguing that only he knew whether he had paid. || Issue: Does s.106 shift the burden of proof to the accused? || Held: No. Section 106 does not relieve the prosecution of its primary burden to prove guilt beyond reasonable doubt. It applies only to facts pre-eminently or exceptionally within the accused's knowledge, which would be impossible or disproportionately difficult for the prosecution to establish. The accused could not be convicted merely because he did not explain. || Significance: Now s.109 BSA.
 
 - In criminal cases, the accused's burden under s.108 is discharged on a preponderance of probabilities, not beyond reasonable doubt.
 
@@ -490,7 +490,7 @@ CASE: Shambhu Nath Mehra v State of Ajmer (1956) :: Section 106 IEA does not rel
 ## 10.5 Presumption as to dowry death (s.118 [113B])
 - When the question is whether a person has committed the dowry death of a woman, and it is shown that soon before her death she was subjected to cruelty or harassment by that person for or in connection with a demand for dowry, the court **shall presume** that the person caused the dowry death (BNS s.80 [IPC s.304B]).
 
-CASE: Rajinder Singh v State of Punjab (2015) :: "Soon before" her death does not mean "immediately before". There must be a proximate and live link between the cruelty or harassment for dowry and the death. The interval is a matter of fact in each case.
+CASE: Rajinder Singh v State of Punjab (2015) :: Facts: A young wife died within seven years of marriage after alleged dowry harassment, and the question was whether the cruelty was "soon before" her death. || Issue: What does "soon before" mean? || Held: It does not mean "immediately before"; there must be a proximate and live link between the cruelty or harassment for dowry and the death. The interval is a matter of fact in each case. || Significance: The presumption under s.113B IEA (now s.118 BSA).
 
 ## 10.6 Judicial notice (ss.51 to 53 [56 to 58])
 - Facts of which the court takes judicial notice need not be proved (s.51 [56]). Section 52 [57] lists facts of which courts must take judicial notice, such as laws in force in India, public Acts, the national calendar, articles of war, territories of India, and the course of proceedings in Parliament. Facts admitted need not be proved (s.53 [58]).
@@ -516,7 +516,7 @@ CASE: Rajinder Singh v State of Punjab (2015) :: "Soon before" her death does no
 - **Equitable estoppel**: a broader principle preventing unconscionable conduct.
 - **Promissory estoppel**: where one party makes an unambiguous promise intending it to be acted on, and the other acts on it to his detriment, the promisor is bound, even without consideration, including the Government, unless the public interest requires otherwise.
 
-CASE: Motilal Padampat Sugar Mills Co Ltd v State of Uttar Pradesh (1979) :: The State Government announced a sales tax exemption for new industries for three years; the petitioner set up a hydrogenation plant relying on it. The Government then withdrew the exemption. The Court held the Government bound by promissory estoppel. It is not barred by the doctrine of executive necessity, and can be avoided only if the public interest so demands, which the Government must show. There is no estoppel against a statute.
+CASE: Motilal Padampat Sugar Mills Co Ltd v State of Uttar Pradesh (1979) :: Facts: The State announced a sales tax exemption for new industries for three years, and the company set up a hydrogenation plant relying on it. The State then withdrew the exemption. || Issue: Is the government bound by promissory estoppel? || Held: Yes. The government is not barred by the doctrine of executive necessity, and can avoid the promise only if the public interest so demands, which it must show. There is no estoppel against a statute. || Significance: Estoppel and the State (estoppel is now in ss.121-123 BSA).
 
 ## 10.13 Corroboration (ss.159 and 160 [156 and 157])
 - **Section 159**: questions tending to corroborate evidence of a relevant fact may be asked, such as the witness's observations of circumstances at the time.
@@ -525,9 +525,9 @@ CASE: Motilal Padampat Sugar Mills Co Ltd v State of Uttar Pradesh (1979) :: The
 
 ## 10.14 Recent judgments (2025–26)
 
-CASE: R. Rajendran v Kamar Nisha (2025) :: The presumption of legitimacy (s.116 BSA [112 IEA]) is strong; DNA tests only on eminent necessity.
+CASE: R. Rajendran v Kamar Nisha (2025) :: Facts: A man sought a DNA test to disprove paternity of a child born during a valid marriage. || Issue: When should a DNA test be ordered? || Held: The presumption of legitimacy (s.116 BSA [112 IEA]) is strong; DNA tests should be ordered only on eminent necessity. || Significance: Follows Goutam Kundu.
 
-CASE: Mahesh Chand v State of UP (2026) :: The dowry-death presumption under s.118 BSA [113B IEA] must be considered at the bail stage too.
+CASE: Mahesh Chand v State of UP (2026) :: Facts: An accused in a dowry death case was granted bail without reference to the statutory presumption. || Issue: Is the presumption relevant at the bail stage? || Held: Yes. The dowry-death presumption under s.118 BSA [113B IEA] must be considered at the bail stage too. || Significance: Affects bail in dowry deaths.
 
 * Presumptions of legitimacy and dowry death (2025-26).
 * Burden on the person asserting (ss.104 to 106); exceptions on the accused (s.108) on a preponderance of probability; especially within knowledge (s.109; Shambhu Nath Mehra).
