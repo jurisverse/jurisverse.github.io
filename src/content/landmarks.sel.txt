@@ -1,0 +1,662 @@
+@title Landmark Judgments
+@subtitle The leading decisions every LL.B student must know, gathered from all thirty subject books and grouped by subject, with what each case held and why it matters
+@paper Companion
+@sem All semesters
+@color #3b4a2a
+@dark #2c381f
+@marks1 Cases in this guide :: about 230 leading decisions, mostly of the Supreme Court
+@marks2 Each case links to :: the unit of the subject book where it is discussed in full
+@intro A landmark judgment is one that settles, changes or creates a rule that courts and examiners keep coming back to. This companion gathers the landmark cases from all thirty subject books in one place, grouped by subject, so you can revise them together before an exam, a viva or a moot. Each case box gives the holding in short form and a link to the unit of the subject book where it is explained in context. The case index at the end lists every decision alphabetically. Some of these rulings have since been overruled, limited or replaced by new statutes; where that has happened the box says so. Always read the full judgment before relying on a case.
+@reading The subject books in this library (each case box links to the relevant unit)
+@reading Supreme Court Cases (SCC) and All India Reporter (AIR) for the full text of each judgment
+@reading Supreme Court of India, judgments portal and the Digital SCR (free official reports)
+@reading V.N. Shukla, Constitution of India; M.P. Jain, Indian Constitutional Law
+@reading Ratanlal and Dhirajlal, The Law of Crimes; Pollock and Mulla, Indian Contract and Specific Relief Acts
+@reading Glanville Williams, Learning the Law (on reading cases and finding the ratio)
+
+# 1 | Reading and using a landmark judgment
+@topics What makes a judgment a landmark; ratio decidendi and obiter dicta; binding force under Article 141; bench strength and overruling; how to cite; how to use cases in answers
+>> A case is only as useful as your grasp of what it actually decided. Learn the holding, the bench, the year and whether it still stands, and you can use a landmark case confidently in any answer.
+
+## 1.1 What makes a judgment a landmark
+A judgment becomes a landmark when it does one of four things:
+- **Settles a contested question**, so that later courts simply apply it (for example the test for "State" under Article 12).
+- **Changes the law**, by overruling an earlier view (Maneka Gandhi on Article 21; Kesavananda Bharati on the amending power).
+- **Creates a new doctrine or remedy**, such as the basic structure doctrine, public interest litigation or compensation for violation of fundamental rights.
+- **Fills a gap in legislation** through guidelines that bind until Parliament acts (Vishaka on sexual harassment at work; D.K. Basu on arrest).
+
+## 1.2 Ratio, obiter and binding force
+- **Ratio decidendi:** the principle of law necessary for the decision on the material facts. Only the ratio binds.
+- **Obiter dicta:** observations not necessary for the decision. Supreme Court obiter is still treated with great respect by lower courts.
+- **Article 141:** the law declared by the Supreme Court binds all courts in India. Article 144 requires all authorities to act in aid of the Supreme Court.
+- **Bench strength:** a larger bench binds a smaller one. A bench of equal strength that doubts an earlier ruling refers the question to a larger bench rather than overruling it.
+- **Per incuriam:** a decision given in ignorance of a binding statute or precedent does not bind.
+- **Prospective overruling:** the Court may declare that a new rule applies only from the date of the judgment (first used in Golak Nath).
+
+## 1.3 How to cite and use a landmark case
+- **In exam answers:** name, year, one line on the facts if relevant, the holding, and whether it still stands. "In *Maneka Gandhi v Union of India* (1978) the Supreme Court held that procedure under Article 21 must be fair, just and reasonable."
+- **Full citation in practice:** party names, year and report, for example (1978) 1 SCC 248 or AIR 1978 SC 597. Use the neutral citation where the Court has assigned one.
+- **Check the current position:** many cases have been overruled, distinguished or overtaken by statute (the BNS, BNSS and BSA, the Labour Codes, amendments to the Constitution). Say so in your answer; examiners reward it.
+- **Do not over-cite:** two well-explained cases beat six names in a list.
+
+* A landmark settles, changes or creates law, or fills a legislative gap with binding guidelines.
+* Only the ratio binds; Supreme Court obiter is highly persuasive.
+* Article 141 makes Supreme Court law binding on all courts; larger benches bind smaller ones.
+* In answers give name, year, holding, and whether it still stands.
+
+QS: Ratio decidendi and obiter dicta
+QS: Binding force of Supreme Court decisions under Article 141
+QS: Prospective overruling
+
+MCQ: Under Article 141 the law declared by the Supreme Court binds || only the High Courts | *all courts within the territory of India | only the parties to the case | Parliament and the State legislatures || Article 141 binds all courts in India.
+MCQ: The part of a judgment that binds later courts is the || obiter dictum | *ratio decidendi | headnote | dissent || Only the principle necessary for the decision binds.
+MCQ: The doctrine of prospective overruling was first applied by the Supreme Court in || Kesavananda Bharati | *I.C. Golak Nath v State of Punjab | Minerva Mills | Maneka Gandhi || Golak Nath (1967) applied it so that earlier amendments stood.
+
+# 2 | The Constitution: amendment, basic structure and federalism
+@topics Amendment of fundamental rights; basic structure; judicial review of amendments and the Ninth Schedule; Preamble; federalism and President's rule; judicial appointments; Article 370
+>> From Shankari Prasad to Kesavananda Bharati the Supreme Court moved from unlimited amending power to the basic structure doctrine, which now limits every amendment and every law placed in the Ninth Schedule.
+
+## 2.1 The amending power and the basic structure
+= Shankari Prasad Singh Deo v Union of India (1951)
+= Sajjan Singh v State of Rajasthan (1965)
+= I.C. Golak Nath v State of Punjab (1967)
+= Kesavananda Bharati v State of Kerala (1973) | Kesavananda Bharati Sripadagalvaru v State of Kerala (1973)
+= Indira Nehru Gandhi v Raj Narain (1975)
+= Minerva Mills v Union of India (1980) | Minerva Mills Ltd v Union of India (1980)
+= Waman Rao v Union of India (1981)
+= I.R. Coelho v State of Tamil Nadu (2007)
+= L. Chandra Kumar v Union of India (1997)
+= Supreme Court Advocates-on-Record Association v Union of India (2015)
+
+## 2.2 The Preamble and the nature of the federation
+= In re Berubari Union and Exchange of Enclaves (1960)
+= Dr Balram Singh v Union of India (2024)
+= State of West Bengal v Union of India (1962)
+= S.R. Bommai v Union of India (1994)
+= Shamsher Singh v State of Punjab (1974)
+= Kihoto Hollohan v Zachillhu (1992)
+= ADM Jabalpur v Shivkant Shukla (1976)
+= In re Article 370 of the Constitution (2023)
+= State of Tamil Nadu v Governor of Tamil Nadu (2025)
+= In re Assent, Withholding or Reservation of Bills by the Governor and the President of India (2025)
+
+* Shankari Prasad and Sajjan Singh: Parliament could amend fundamental rights; Golak Nath (1967) reversed this.
+* Kesavananda Bharati (1973, 13 judges): Parliament can amend any part, but not destroy the basic structure.
+* Indira Gandhi v Raj Narain, Minerva Mills and Waman Rao applied the doctrine; I.R. Coelho extended review to Ninth Schedule laws added after 24 April 1973.
+* L. Chandra Kumar: judicial review under Articles 32 and 226 is part of the basic structure.
+* S.R. Bommai: proclamations under Article 356 are reviewable; secularism is a basic feature.
+* NJAC case (2015): judicial primacy in appointments is part of the independence of the judiciary.
+* ADM Jabalpur (1976) was disapproved in K.S. Puttaswamy (2017) and is no longer good law; Khanna J's dissent is now the accepted view.
+
+QL: Trace the development of the basic structure doctrine from Shankari Prasad to I.R. Coelho.
+QL: "The power to amend is not a power to destroy." Discuss with reference to Kesavananda Bharati and Minerva Mills.
+QS: S.R. Bommai v Union of India
+QS: Is the Preamble part of the Constitution?
+
+MCQ: The basic structure doctrine was laid down in || Golak Nath | *Kesavananda Bharati v State of Kerala | Shankari Prasad | Sajjan Singh || A 13-judge bench in 1973.
+MCQ: Laws placed in the Ninth Schedule after 24 April 1973 can be tested against the basic structure, held || Waman Rao alone | *I.R. Coelho v State of Tamil Nadu | Kihoto Hollohan | Berubari || I.R. Coelho (2007), nine judges.
+MCQ: The case holding that a proclamation under Article 356 is subject to judicial review is || Shamsher Singh | *S.R. Bommai v Union of India | State of West Bengal v Union of India | Kihoto Hollohan || S.R. Bommai (1994).
+MCQ: The majority view in ADM Jabalpur v Shivkant Shukla was disapproved in || Maneka Gandhi | *K.S. Puttaswamy v Union of India | Minerva Mills | A.K. Gopalan || The nine-judge privacy bench in 2017.
+
+# 3 | Equality, State and reservation
+@topics Meaning of "State" under Article 12; reasonable classification and arbitrariness under Article 14; equality of opportunity; reservations and the creamy layer; sub-classification; EWS quota; personal laws and equality
+>> Article 14 began as a test of reasonable classification and grew, through Royappa and Maneka Gandhi, into a guarantee against arbitrariness. Reservation cases from Champakam Dorairajan to Janhit Abhiyan define how far the State may treat groups differently to achieve real equality.
+
+## 3.1 Who is the State
+= Rajasthan State Electricity Board v Mohan Lal (1967)
+= Sukhdev Singh v Bhagatram Sardar Singh Raghuvanshi (1975)
+= Ramana Dayaram Shetty v International Airport Authority of India (1979)
+= Ajay Hasia v Khalid Mujib Sehravardi (1981)
+= Pradeep Kumar Biswas v Indian Institute of Chemical Biology (2002)
+= Zee Telefilms Ltd v Union of India (2005)
+
+## 3.2 Classification and arbitrariness
+= State of West Bengal v Anwar Ali Sarkar (1952)
+= Ram Krishna Dalmia v Justice S.R. Tendolkar (1958)
+= E.P. Royappa v State of Tamil Nadu (1974)
+= Shayara Bano v Union of India (2017)
+= Navtej Singh Johar v Union of India (2018)
+
+## 3.3 Reservation
+= State of Madras v Champakam Dorairajan (1951)
+= Indra Sawhney v Union of India (1992)
+= M. Nagaraj v Union of India (2006)
+= Jarnail Singh v Lachhmi Narain Gupta (2018)
+= Janhit Abhiyan v Union of India (2022)
+= State of Punjab v Davinder Singh (2024)
+
+* Article 12 test: deep and pervasive government control (Ajay Hasia, refined in Pradeep Kumar Biswas); BCCI is not "State" but is amenable to Article 226 (Zee Telefilms).
+* Anwar Ali Sarkar and Dalmia: reasonable classification needs an intelligible differentia with a rational nexus to the object.
+* Royappa (1974): equality is antithetic to arbitrariness; in Shayara Bano (3:2) two of the majority judges held instant triple talaq manifestly arbitrary.
+* Indra Sawhney (1992): 50% ceiling, creamy layer excluded, no reservation in promotions (later restored by Article 16(4A)).
+* Nagaraj and Jarnail Singh: promotion quotas need data on inadequacy and efficiency; no proof of SC/ST backwardness needed; creamy layer applies.
+* Janhit Abhiyan upheld the 10% EWS quota; Davinder Singh (2024) allowed sub-classification of Scheduled Castes.
+
+QL: Explain the changing meaning of "State" under Article 12 with reference to the leading cases.
+QL: Discuss the law on reservations under Articles 15 and 16 from Champakam Dorairajan to Davinder Singh.
+QS: New doctrine of equality (E.P. Royappa)
+QS: Creamy layer
+
+MCQ: The six-point "instrumentality of the State" test was set out in || Rajasthan SEB v Mohan Lal | *Ajay Hasia v Khalid Mujib Sehravardi | Zee Telefilms | Pradeep Kumar Biswas || Ajay Hasia (1981) collected the tests from International Airport Authority.
+MCQ: The 50% ceiling on reservations and the creamy layer exclusion were laid down in || Champakam Dorairajan | *Indra Sawhney v Union of India | M. Nagaraj | Janhit Abhiyan || Indra Sawhney (1992), nine judges.
+MCQ: Sub-classification of Scheduled Castes for reservation was allowed in || Indra Sawhney | E.V. Chinnaiah | *State of Punjab v Davinder Singh | Jarnail Singh || Davinder Singh (2024), seven judges.
+MCQ: Section 377 IPC was read down to exclude consensual adult relations in || Suresh Kumar Koushal | *Navtej Singh Johar v Union of India | Shayara Bano | Puttaswamy || Navtej Singh Johar (2018).
+
+# 4 | Life, liberty, expression and religion
+@topics Article 21 from Gopalan to Puttaswamy; privacy; dignity and the right to die; self-incrimination; freedom of speech and the press; internet and sedition; freedom of religion and minority education; constitutional remedies and compensation; PIL
+>> Article 21 was read narrowly in Gopalan and transformed in Maneka Gandhi into a guarantee of fair, just and reasonable procedure. From that base the Court derived privacy, dignity, speedy trial, legal aid, a clean environment and compensation for State wrongs.
+
+## 4.1 Life and personal liberty
+= A.K. Gopalan v State of Madras (1950)
+= Kharak Singh v State of Uttar Pradesh (1963)
+= Maneka Gandhi v Union of India (1978)
+= K.S. Puttaswamy v Union of India (2017)
+= Common Cause v Union of India (2018)
+= Selvi v State of Karnataka (2010)
+= Nandini Satpathy v P.L. Dani (1978)
+= Unni Krishnan v State of Andhra Pradesh (1993)
+
+## 4.2 Speech, press and assembly
+= Romesh Thappar v State of Madras (1950)
+= Sakal Papers v Union of India (1962) | Sakal Papers (P) Ltd v Union of India (1962)
+= Bennett Coleman and Co v Union of India (1973)
+= Indian Express Newspapers v Union of India (1985) | Indian Express Newspapers (Bombay) Pvt Ltd v Union of India (1985) @5.5
+= S. Rangarajan v P. Jagjivan Ram (1989)
+= Hamdard Dawakhana v Union of India (1960)
+= Shreya Singhal v Union of India (2015)
+= Anuradha Bhasin v Union of India (2020)
+= Kedar Nath Singh v State of Bihar (1962)
+= Secretary, Ministry of Information and Broadcasting v Cricket Association of Bengal (1995)
+
+## 4.3 Religion, conscience and education
+= Bijoe Emmanuel v State of Kerala (1986)
+= Ahmedabad St Xavier's College Society v State of Gujarat (1974)
+= T.M.A. Pai Foundation v State of Karnataka (2002)
+= Aligarh Muslim University v Naresh Agarwal (2024)
+
+## 4.4 Remedies and public interest litigation
+= Rudul Sah v State of Bihar (1983)
+= Nilabati Behera v State of Orissa (1993)
+= People's Union for Democratic Rights v Union of India (1982)
+= Bandhua Mukti Morcha v Union of India (1984)
+= Vishaka v State of Rajasthan (1997)
+= Hussainara Khatoon v Home Secretary, State of Bihar (1979)
+= Sunil Batra v Delhi Administration (1978 and 1980)
+
+* Gopalan read Articles 19, 21 and 22 as separate codes; Maneka Gandhi (1978) joined them and required fair, just and reasonable procedure.
+* Puttaswamy (2017, nine judges): privacy is a fundamental right; M.P. Sharma and Kharak Singh overruled to that extent; ADM Jabalpur disapproved.
+* Common Cause (2018): passive euthanasia and living wills permitted under guidelines.
+* Selvi: involuntary narco-analysis, polygraph and BEAP violate Article 20(3) and 21.
+* Romesh Thappar, Sakal Papers, Bennett Coleman and Indian Express protect the press against direct and indirect restraints, including page limits and excessive taxes on newsprint.
+* Shreya Singhal struck down s.66A IT Act; Anuradha Bhasin applied proportionality to internet shutdowns.
+* Rudul Sah and Nilabati Behera: compensation under Article 32 for violation of Article 21; sovereign immunity no defence.
+* PUDR, Bandhua Mukti Morcha and Hussainara Khatoon used public interest litigation for people who could not reach the court themselves: underpaid workers, bonded labourers and undertrials.
+* Hamdard Dawakhana treated purely commercial advertisement as outside free speech; later cases (Tata Press, 1995) brought commercial speech within Article 19(1)(a).
+
+QL: "Maneka Gandhi gave a new dimension to Article 21." Discuss with reference to later cases.
+QL: Discuss the freedom of the press as developed by the Supreme Court.
+QS: Right to privacy (K.S. Puttaswamy)
+QS: Compensation for violation of fundamental rights
+
+MCQ: Procedure under Article 21 must be fair, just and reasonable, held || A.K. Gopalan | *Maneka Gandhi v Union of India | Kharak Singh | Gobind || Maneka Gandhi (1978), seven judges.
+MCQ: Section 66A of the Information Technology Act was struck down in || Anuradha Bhasin | *Shreya Singhal v Union of India | Kaushal Kishor | Sakal Papers || Shreya Singhal (2015).
+MCQ: Monetary compensation under Article 32 for unlawful detention was first awarded in || Nilabati Behera | *Rudul Sah v State of Bihar | Bhim Singh | D.K. Basu || Rudul Sah (1983).
+MCQ: The guidelines against sexual harassment at the workplace were laid down in || Independent Thought | *Vishaka v State of Rajasthan | Gurmit Singh | Laxmi || Vishaka (1997), later replaced by the 2013 Act.
+
+# 5 | Administrative law
+@topics Delegated legislation; natural justice and reasons; quasi-judicial and administrative action; disciplinary inquiries; legitimate expectation; State contracts; State liability in tort; investigating agencies
+>> Administrative law lets courts control power without running the administration. These cases fix the limits of delegation, require a fair hearing and reasons, and make the State answer for its contracts and torts.
+
+## 5.1 Delegation, discretion and investigating agencies
+= In re Delhi Laws Act, 1912 (1951)
+= Barium Chemicals Ltd v Company Law Board (1966)
+= Vineet Narain v Union of India (1998)
+
+## 5.2 Natural justice
+= State of Orissa v Dr (Miss) Binapani Dei (1967)
+= A.K. Kraipak v Union of India (1969)
+= Union of India v Tulsiram Patel (1985)
+= S.N. Mukherjee v Union of India (1990)
+= Managing Director, ECIL v B. Karunakar (1993)
+
+## 5.3 State contracts, legitimate expectation and liability
+= Food Corporation of India v Kamdhenu Cattle Feed Industries (1993)
+= Motilal Padampat Sugar Mills v State of Uttar Pradesh (1979)
+= State of Rajasthan v Vidyawati (1962)
+= Kasturilal Ralia Ram Jain v State of Uttar Pradesh (1965)
+= N. Nagendra Rao and Co v State of Andhra Pradesh (1994)
+
+* Delhi Laws Act: the legislature cannot delegate its essential legislative function (policy and the binding rule of conduct).
+* Vineet Narain: directions to insulate the CBI from executive interference; statutory status for the CVC.
+* Barium Chemicals: subjective satisfaction must rest on relevant material and is reviewable.
+* Binapani Dei and Kraipak: natural justice applies to administrative action affecting rights; the line between administrative and quasi-judicial blurred.
+* Tulsiram Patel: the second proviso to Article 311(2) can exclude an inquiry, but its use is reviewable.
+* S.N. Mukherjee: reasons are part of natural justice; ECIL v Karunakar: the inquiry report must be given to the employee.
+* Promissory estoppel binds the State (Motilal Padampat); legitimate expectation is part of Article 14 (Kamdhenu).
+* Vidyawati imposed tort liability on the State; Kasturilal's sovereign function defence was narrowed in Nagendra Rao and is out of step with Nilabati Behera.
+
+QL: Discuss the principles of natural justice with reference to Kraipak, Binapani Dei and S.N. Mukherjee.
+QL: Examine the liability of the State in tort in India.
+QS: Excessive delegation
+QS: Doctrine of legitimate expectation
+
+MCQ: The case that held natural justice applies to administrative inquiries and blurred the quasi-judicial line is || Delhi Laws Act | *A.K. Kraipak v Union of India | Tulsiram Patel | Barium Chemicals || Kraipak (1969).
+MCQ: The duty to give reasons as part of natural justice was affirmed by a Constitution Bench in || Binapani Dei | *S.N. Mukherjee v Union of India | ECIL v Karunakar | Kamdhenu || S.N. Mukherjee (1990).
+MCQ: The sovereign function defence to State liability in tort was upheld in || Vidyawati | *Kasturilal Ralia Ram Jain v State of UP | Nagendra Rao | Rudul Sah || Kasturilal (1965), since much criticised.
+
+# 6 | Criminal law: the Bharatiya Nyaya Sanhita
+@topics Mens rea; common intention and conspiracy; attempt; insanity and intoxication; necessity; murder and culpable homicide; grave and sudden provocation; death penalty; euthanasia; sexual offences; sedition; corruption
+>> The BNS replaced the IPC from 1 July 2024, but the leading cases on the general principles and on homicide still decide how its sections are read. Cite the case and give the new section alongside.
+
+## 6.1 Guilty mind and joint liability
+= R v Prince (1875)
+= State of Maharashtra v Mayer Hans George (1965)
+= Barendra Kumar Ghosh v King-Emperor (1925)
+= Mahbub Shah v Emperor (1945)
+= Kehar Singh v State (Delhi Administration) (1988)
+= Abhayanand Mishra v State of Bihar (1961)
+
+## 6.2 General exceptions
+= Dahyabhai Chhaganbhai Thakker v State of Gujarat (1964)
+= Basdev v State of PEPSU (1956)
+= R v Dudley and Stephens (1884)
+
+## 6.3 Murder and the death penalty
+= Reg v Govinda (1876)
+= Virsa Singh v State of Punjab (1958)
+= State of Andhra Pradesh v Rayavarapu Punnayya (1976)
+= K.M. Nanavati v State of Maharashtra (1962)
+= Bachan Singh v State of Punjab (1980)
+= Machhi Singh v State of Punjab (1983)
+= Mithu v State of Punjab (1983)
+= Shatrughan Chauhan v Union of India (2014)
+= Manoj v State of Madhya Pradesh (2022)
+
+## 6.4 Other leading cases
+= Tukaram v State of Maharashtra (1979)
+= State of Punjab v Gurmit Singh (1996)
+= Independent Thought v Union of India (2017)
+= Laxmi v Union of India (2014)
+= S.G. Vombatkere v Union of India (2022)
+= Neeraj Dutta v State (Govt of NCT of Delhi) (2022)
+= Sita Soren v Union of India (2024)
+= Mohd. Ajmal Mohd. Amir Kasab v State of Maharashtra (2012)
+
+* Mayer Hans George: mens rea may be excluded by necessary implication; ignorance of a notification is no defence.
+* Barendra Kumar Ghosh and Mahbub Shah: common intention means a prior meeting of minds, which may form on the spot.
+* Abhayanand Mishra: an attempt begins once preparation is over and the accused does an act towards the offence.
+* Dahyabhai: the accused proves insanity on a preponderance of probabilities, but a reasonable doubt about mens rea still earns an acquittal.
+* Basdev: voluntary drunkenness is no excuse; the accused is presumed to have a sober man's knowledge.
+* Virsa Singh: the clause "thirdly" test for murder; Punnayya explains the difference between culpable homicide and murder.
+* Nanavati: grave and sudden provocation lost after a cooling period.
+* Bachan Singh: death only in the "rarest of rare" cases; Machhi Singh gave categories; Mithu struck down the mandatory death sentence; Manoj required mitigation material.
+* Independent Thought: sex with a wife under 18 is rape; Gurmit Singh: a victim's testimony needs no corroboration.
+* Vombatkere (2022) kept s.124A IPC in abeyance; the BNS has no sedition section but s.152 BNS covers acts endangering sovereignty.
+* Sita Soren (2024) overruled P.V. Narasimha Rao: no legislative immunity for bribery.
+
+QL: Distinguish culpable homicide from murder with reference to Govinda, Virsa Singh and Rayavarapu Punnayya.
+QL: Discuss the "rarest of rare" doctrine from Bachan Singh to Manoj.
+QS: Common intention (Mahbub Shah)
+QS: Defence of insanity
+
+MCQ: The "rarest of rare" test for the death penalty comes from || Jagmohan Singh | *Bachan Singh v State of Punjab | Machhi Singh | Mithu || Bachan Singh (1980), five judges.
+MCQ: The mandatory death sentence under s.303 IPC was struck down in || Bachan Singh | *Mithu v State of Punjab | Shatrughan Chauhan | Nanavati || Mithu (1983).
+MCQ: The leading test for clause "thirdly" of murder (intended injury sufficient in the ordinary course of nature to cause death) is in || Govinda | *Virsa Singh v State of Punjab | Nanavati | Basdev || Virsa Singh (1958).
+MCQ: Legislators have no immunity from prosecution for taking a bribe to vote or speak, held || P.V. Narasimha Rao | *Sita Soren v Union of India | Neeraj Dutta | Kehar Singh || Sita Soren (2024), seven judges.
+
+# 7 | Criminal procedure, bail, evidence and penology
+@topics FIR; arrest and custody safeguards; bail and anticipatory bail; quashing; fair trial and speedy trial; confessions and dying declarations; circumstantial evidence; electronic evidence; prisoners' rights; police reform
+>> These cases put Article 21 into criminal procedure: registration of FIRs, limits on arrest, bail as the rule, a fair and speedy trial, and the humane treatment of prisoners. Their principles now run through the BNSS and the BSA.
+
+## 7.1 FIR, arrest and custody
+= Lalita Kumari v Government of Uttar Pradesh (2013)
+= Joginder Kumar v State of Uttar Pradesh (1994)
+= D.K. Basu v State of West Bengal (1997)
+= Arnesh Kumar v State of Bihar (2014)
+= Pankaj Bansal v Union of India (2023)
+= Prabir Purkayastha v State (NCT of Delhi) (2024)
+= State of Haryana v Bhajan Lal (1992)
+
+## 7.2 Bail and trial
+= Gurbaksh Singh Sibbia v State of Punjab (1980)
+= Sushila Aggarwal v State (NCT of Delhi) (2020)
+= Satender Kumar Antil v Central Bureau of Investigation (2022)
+= Abdul Rehman Antulay v R.S. Nayak (1992)
+= Zahira Habibullah Sheikh v State of Gujarat (2004)
+= State of Maharashtra v Dr Praful B. Desai (2003)
+
+## 7.3 Evidence
+= Pakala Narayana Swami v Emperor (1939)
+= Pulukuri Kottaya v Emperor (1947)
+= Kashmira Singh v State of Madhya Pradesh (1952)
+= Khushal Rao v State of Bombay (1958)
+= Laxman v State of Maharashtra (2002)
+= Sharad Birdhichand Sarda v State of Maharashtra (1984)
+= Shambhu Nath Mehra v State of Ajmer (1956)
+= Arjun Panditrao Khotkar v Kailash Kushanrao Gorantyal (2020)
+= State (NCT of Delhi) v Navjot Sandhu (2005)
+
+## 7.4 Prisoners, police and victims
+= Prem Shankar Shukla v Delhi Administration (1980)
+= Prakash Singh v Union of India (2006)
+= Delhi Domestic Working Women's Forum v Union of India (1995)
+= Attorney General of India v Lachma Devi (1986)
+
+* Lalita Kumari: registration of an FIR is mandatory for a cognizable offence; preliminary inquiry only in listed categories.
+* Joginder Kumar and D.K. Basu: the power to arrest must be justified in each case; the D.K. Basu safeguards are now largely codified in the BNSS.
+* Arnesh Kumar: no automatic arrest for offences up to seven years; notice of appearance first.
+* Pankaj Bansal and Prabir Purkayastha: grounds of arrest must be given in writing.
+* Bhajan Lal: seven categories where proceedings may be quashed.
+* Sibbia and Sushila Aggarwal: anticipatory bail is not time-limited by default; Satender Kumar Antil: bail is the rule.
+* Pakala Narayana Swami: a confession must admit the offence or substantially all its facts.
+* Pulukuri Kottaya limits the discovery rule (s.27 IEA, now the proviso to s.23(2) BSA) to the part of the statement that relates distinctly to the fact discovered.
+* Khushal Rao and Laxman: a dying declaration can found a conviction alone; a doctor's fitness certificate is not essential.
+* Sharad Sarda: five golden principles of circumstantial evidence.
+* Arjun Panditrao Khotkar: the certificate for electronic records is mandatory (now s.63 BSA).
+
+QL: Discuss the safeguards available to an arrested person, with reference to Joginder Kumar, D.K. Basu and Arnesh Kumar.
+QL: When can a conviction rest on circumstantial evidence or on a dying declaration alone? Discuss with leading cases.
+QS: Lalita Kumari v Government of UP
+QS: Anticipatory bail (Sibbia and Sushila Aggarwal)
+
+MCQ: Registration of an FIR on information disclosing a cognizable offence is mandatory, held || Bhajan Lal | *Lalita Kumari v Government of UP | Joginder Kumar | Arnesh Kumar || Lalita Kumari (2013), five judges.
+MCQ: The "five golden principles" of circumstantial evidence were laid down in || Hanumant | *Sharad Birdhichand Sarda v State of Maharashtra | Kashmira Singh | Pulukuri Kottaya || Sharad Sarda (1984).
+MCQ: Detailed guidelines on arrest and custody (memo of arrest, informing a relative, medical examination) were laid down in || Joginder Kumar | *D.K. Basu v State of West Bengal | Nilabati Behera | Prem Shankar Shukla || D.K. Basu (1997).
+MCQ: Under the Evidence Act the certificate for electronic evidence was held mandatory in || Anvar P.V. alone | *Arjun Panditrao Khotkar v Kailash Kushanrao Gorantyal | Navjot Sandhu | Tomaso Bruno || Arjun Panditrao Khotkar (2020), three judges, now s.63 BSA.
+
+# 8 | Contracts, sale, negotiable instruments and specific relief
+@topics Offer and acceptance; intention to create legal relations; capacity; unconscionable terms; public policy; frustration; damages and penalty; promissory estoppel; sale of goods; dishonour of cheques; injunction against breach
+>> The leading contract cases are a mix of English classics and Indian decisions that adapted them. Know which English rules Indian courts follow, and where the Contract Act departs from them.
+
+## 8.1 Formation and validity
+= Carlill v Carbolic Smoke Ball Co (1893)
+= Lalman Shukla v Gauri Dutt (1913)
+= Balfour v Balfour (1919)
+= Bhagwandas Goverdhandas Kedia v Girdharilal Parshottamdas (1966)
+= Mohori Bibee v Dharmodas Ghose (1903)
+= Chinnaya v Ramayya (1882)
+= Central Inland Water Transport Corporation v Brojo Nath Ganguly (1986)
+= Gherulal Parakh v Mahadeodas Maiya (1959)
+= Niranjan Shankar Golikari v Century Spinning and Manufacturing Co (1967)
+
+## 8.2 Discharge and remedies
+= Satyabrata Ghose v Mugneeram Bangur and Co (1954)
+= Energy Watchdog v Central Electricity Regulatory Commission (2017)
+= Hadley v Baxendale (1854)
+= Fateh Chand v Balkishan Das (1963)
+= ONGC Ltd v Saw Pipes Ltd (2003)
+= Kailash Nath Associates v Delhi Development Authority (2015)
+= Lumley v Wagner (1852)
+
+## 8.3 Special contracts
+= Bank of Bihar v Damodar Prasad (1969)
+= Lallan Prasad v Rahmat Ali (1967)
+= Priest v Last (1903)
+= Rangappa v Sri Mohan (2010)
+
+* Carlill: a general offer is accepted by performing its conditions; Lalman Shukla: no reward without knowledge of the offer.
+* Bhagwandas Kedia: a contract by telephone is made where acceptance is heard.
+* Mohori Bibee: a minor's agreement is void ab initio.
+* Brojo Nath Ganguly: unconscionable standard terms between unequal parties are void under s.23.
+* Satyabrata Ghose: s.56 covers impossibility in the practical sense; Energy Watchdog: a rise in cost does not frustrate.
+* Hadley v Baxendale gives the two limbs of remoteness (s.73).
+* Fateh Chand, Saw Pipes and Kailash Nath: only reasonable compensation up to the stated sum; legal injury must be shown.
+* Bank of Bihar: a surety's liability is co-extensive and immediate.
+* Rangappa: s.139 NI Act presumes a legally enforceable debt.
+
+QL: "An agreement with a minor is void ab initio." Discuss with reference to Mohori Bibee and the doctrine of restitution.
+QL: Discuss the doctrine of frustration under s.56 of the Contract Act with leading cases.
+QS: Hadley v Baxendale
+QS: Penalty and liquidated damages (Fateh Chand)
+
+MCQ: An agreement with a minor was held void ab initio in || Khan Gul v Lakha Singh | *Mohori Bibee v Dharmodas Ghose | Chinnaya v Ramayya | Balfour v Balfour || Mohori Bibee (1903), Privy Council.
+MCQ: The leading Indian case on frustration under s.56 is || Taylor v Caldwell | *Satyabrata Ghose v Mugneeram Bangur | Energy Watchdog | Hadley v Baxendale || Satyabrata Ghose (1954).
+MCQ: A standard-form term letting a public employer dismiss on three months' notice without reason was held void in || Gherulal Parakh | *Central Inland Water Transport Corporation v Brojo Nath Ganguly | Niranjan Shankar Golikari | Saw Pipes || Brojo Nath Ganguly (1986).
+
+# 9 | Torts, consumer protection and the environment
+@topics Duty of care; strict and absolute liability; nuisance; remoteness; State liability; medical negligence; consumer law and services; environmental principles; forests and wildlife
+>> Indian tort law borrowed Donoghue and Rylands and then went its own way with absolute liability in Oleum gas. The same court built environmental law on Article 21: polluter pays, precaution and the public trust.
+
+## 9.1 Torts
+= Ashby v White (1703)
+= Bradford Corporation v Pickles (1895)
+= Donoghue v Stevenson (1932)
+= Rylands v Fletcher (1868)
+= M.C. Mehta v Union of India (1987)
+= Overseas Tankship (UK) v Morts Dock and Engineering Co, The Wagon Mound (No. 1) (1961)
+= Bhim Singh v State of Jammu and Kashmir (1985)
+= Municipal Corporation of Delhi v Subhagwanti (1966)
+
+## 9.2 Medical negligence and consumer protection
+= Jacob Mathew v State of Punjab (2005)
+= Indian Medical Association v V.P. Shantha (1995)
+= Lucknow Development Authority v M.K. Gupta (1994)
+= Spring Meadows Hospital v Harjol Ahluwalia (1998)
+= Dr Balram Prasad v Dr Kunal Saha (2013)
+= Bar of Indian Lawyers v D.K. Gandhi PS National Institute of Communicable Diseases (2024)
+
+## 9.3 Environment
+= Municipal Council, Ratlam v Vardhichand (1980)
+= Rural Litigation and Entitlement Kendra v State of Uttar Pradesh (1985)
+= Subhash Kumar v State of Bihar (1991)
+= Indian Council for Enviro-Legal Action v Union of India (1996)
+= Vellore Citizens' Welfare Forum v Union of India (1996)
+= T.N. Godavarman Thirumulpad v Union of India (1996)
+= M.C. Mehta v Kamal Nath (2000)
+= A.P. Pollution Control Board v M.V. Nayudu (1999)
+= Narmada Bachao Andolan v Union of India (2000)
+= Samatha v State of Andhra Pradesh (1997)
+= M.K. Ranjitsinh v Union of India (2024)
+
+* Ashby v White: injuria sine damno is actionable; Bradford v Pickles: malice does not make a lawful act a tort.
+* Donoghue: the neighbour principle of duty of care.
+* Rylands: strict liability for escape of dangerous things; M.C. Mehta (Oleum gas, 1987): absolute liability for hazardous enterprises, no exceptions.
+* Wagon Mound: remoteness is tested by reasonable foreseeability.
+* Jacob Mathew: criminal liability of doctors needs gross negligence (Bolam test).
+* V.P. Shantha: medical services are "services" under consumer law; Bar of Indian Lawyers (2024): advocates' services are not.
+* Ratlam: statutory duties of a municipality are enforceable regardless of budget.
+* Vellore: polluter pays and precautionary principle are part of Indian law; Kamal Nath: public trust doctrine.
+* Godavarman: "forest" includes all forests in the dictionary sense, whatever the ownership.
+* Ranjitsinh (2024): a right against the adverse effects of climate change under Articles 14 and 21.
+
+QL: Compare strict liability under Rylands v Fletcher with absolute liability under M.C. Mehta v Union of India.
+QL: Discuss the principles of environmental law developed by the Supreme Court.
+QS: Medical negligence (Jacob Mathew)
+QS: Public trust doctrine
+
+MCQ: The rule of absolute liability for hazardous industries was laid down in || Rylands v Fletcher | *M.C. Mehta v Union of India (Oleum gas, 1987) | Vellore Citizens' Welfare Forum | Ratlam || M.C. Mehta (1987), five judges.
+MCQ: The polluter pays and precautionary principles were declared part of Indian environmental law in || Ratlam | *Vellore Citizens' Welfare Forum v Union of India | Godavarman | Subhash Kumar || Vellore (1996).
+MCQ: Professional services of advocates are outside the Consumer Protection Act, held || V.P. Shantha | *Bar of Indian Lawyers v D.K. Gandhi PS NICD | Lucknow Development Authority | Spring Meadows || Bar of Indian Lawyers (2024).
+MCQ: The public trust doctrine was applied in || Ratlam | *M.C. Mehta v Kamal Nath | Narmada Bachao Andolan | M.V. Nayudu || Kamal Nath (2000).
+
+# 10 | Family law and succession
+@topics Maintenance of Muslim women; triple talaq; conversion and bigamy; irretrievable breakdown and Article 142; cruelty; restitution of conjugal rights; guardianship; coparcenary rights of daughters; women's estate; live-in relationships; same-sex unions; maintenance guidelines
+>> Family law cases test how far courts can push personal law toward constitutional equality. Shah Bano, Shayara Bano and Vineeta Sharma are the high points; Supriyo marks the limit the Court set itself.
+
+## 10.1 Marriage and divorce
+= Mohd. Ahmed Khan v Shah Bano Begum (1985)
+= Danial Latifi v Union of India (2001)
+= Mohd. Abdul Samad v State of Telangana (2024)
+= Shamim Ara v State of Uttar Pradesh (2002)
+= Sarla Mudgal v Union of India (1995)
+= Lily Thomas v Union of India (2000)
+= Saroj Rani v Sudarshan Kumar Chadha (1984)
+= N.G. Dastane v S. Dastane (1975)
+= Samar Ghosh v Jaya Ghosh (2007)
+= Naveen Kohli v Neelu Kohli (2006)
+= Amardeep Singh v Harveen Kaur (2017)
+= Shilpa Sailesh v Varun Sreenivasan (2023)
+= Rajnesh v Neha (2020)
+= Indra Sarma v V.K.V. Sarma (2013)
+= Supriyo v Union of India (2023)
+
+## 10.2 Guardianship, adoption and succession
+= Githa Hariharan v Reserve Bank of India (1999)
+= Shabnam Hashmi v Union of India (2014)
+= Gurupad Khandappa Magdum v Hirabai Khandappa Magdum (1978)
+= V. Tulasamma v Sesha Reddy (1977)
+= Vineeta Sharma v Rakesh Sharma (2020)
+= Revanasiddappa v Mallikarjun (2023)
+= Mary Roy v State of Kerala (1986)
+= Satish Chander Ahuja v Sneha Ahuja (2020)
+
+* Shah Bano: s.125 CrPC applies to Muslim women; Danial Latifi upheld the 1986 Act by reading "fair provision" for life; Abdul Samad (2024): s.125 still available.
+* Shamim Ara: talaq must be for reasonable cause with attempts at reconciliation; Shayara Bano struck down instant triple talaq.
+* Sarla Mudgal and Lily Thomas: conversion to Islam does not dissolve a Hindu marriage; a second marriage is bigamy.
+* Saroj Rani upheld restitution of conjugal rights.
+* Dastane: civil standard of proof for cruelty; Samar Ghosh listed illustrations of mental cruelty.
+* Amardeep Singh: the six-month wait for mutual consent is directory; Shilpa Sailesh: divorce on irretrievable breakdown under Article 142.
+* Rajnesh v Neha: uniform guidelines and affidavits of assets for maintenance.
+* Supriyo (2023): no fundamental right to marry; recognising same-sex unions is for Parliament.
+* Githa Hariharan: the mother can be natural guardian when the father is absent from the child's care.
+* Vineeta Sharma (2020): daughters are coparceners by birth whether or not the father was alive on 9 September 2005.
+* V. Tulasamma: property given in lieu of maintenance becomes absolute under s.14(1) HSA.
+
+QL: Trace the maintenance rights of Muslim women from Shah Bano to Mohd. Abdul Samad.
+QL: Discuss the coparcenary rights of daughters after the 2005 amendment with reference to Vineeta Sharma.
+QS: Irretrievable breakdown of marriage
+QS: Conversion and bigamy (Sarla Mudgal)
+
+MCQ: Daughters have coparcenary rights by birth whether or not the father was alive on 9 September 2005, held || Prakash v Phulavati | *Vineeta Sharma v Rakesh Sharma | Danamma | Gurupad Magdum || Vineeta Sharma (2020), three judges.
+MCQ: Conversion to Islam to contract a second marriage was held not to dissolve the first Hindu marriage in || Shah Bano | *Sarla Mudgal v Union of India | Shamim Ara | Danial Latifi || Sarla Mudgal (1995).
+MCQ: Guidelines requiring affidavits of assets in maintenance cases were laid down in || Shah Bano | *Rajnesh v Neha | Chaturbhuj v Sita Bai | Danial Latifi || Rajnesh v Neha (2020).
+
+# 11 | Labour, property, land, company, tax, banking and IPR
+@topics Meaning of industry; closure and retrenchment; contract labour; transfer of property and registration; land reform and acquisition; corporate personality; indoor management; minority oppression; insolvency; tax avoidance; bank nationalisation; securitisation; copyright, trade marks and patents
+>> These cases come from the commercial and social-welfare papers. Many turn on how widely a statutory definition should be read, and on how much freedom the State has to regulate property and business.
+
+## 11.1 Labour
+= Bangalore Water Supply and Sewerage Board v A. Rajappa (1978)
+= State of UP v Jai Bir Singh (2026)
+= Excel Wear v Union of India (1978)
+= Steel Authority of India Ltd v National Union Waterfront Workers (2001)
+= Consumer Education and Research Centre v Union of India (1995)
+= Workmen v Reptakos Brett and Co Ltd (1992)
+
+## 11.2 Property and land
+= Suraj Lamp and Industries v State of Haryana (2011)
+= State of Bihar v Maharajadhiraja Sir Kameshwar Singh (1952)
+= Rustom Cavasjee Cooper v Union of India (Bank Nationalisation case) (1970)
+= K.T. Plantation v State of Karnataka (2011) | K.T. Plantation Pvt Ltd v State of Karnataka (2011)
+= Indore Development Authority v Manoharlal (2020)
+= Vidya Devi v State of Himachal Pradesh (2020)
+= Property Owners Association v State of Maharashtra (2024)
+
+## 11.3 Company, insolvency, tax and banking
+= Salomon v A. Salomon and Co Ltd (1897)
+= Royal British Bank v Turquand (1856)
+= Foss v Harbottle (1843)
+= Tata Consultancy Services Ltd v Cyrus Investments Pvt Ltd (2021)
+= Swiss Ribbons Pvt Ltd v Union of India (2019)
+= Commissioner, Hindu Religious Endowments, Madras v Sri Lakshmindra Thirtha Swamiar of Sri Shirur Mutt (1954)
+= McDowell and Co v Commercial Tax Officer (1985)
+= Union of India v Azadi Bachao Andolan (2003)
+= Vodafone International Holdings BV v Union of India (2012)
+= Mineral Area Development Authority v Steel Authority of India (2024)
+= Mardia Chemicals Ltd v Union of India (2004)
+
+## 11.4 Intellectual property
+= R.G. Anand v Delux Films (1978)
+= Eastern Book Company v D.B. Modak (2008)
+= N.R. Dongre v Whirlpool Corporation (1996)
+= Satyam Infoway Ltd v Sifynet Solutions Pvt Ltd (2004)
+= Novartis AG v Union of India (2013)
+
+* Bangalore Water Supply gave the triple test for "industry". In Jai Bir Singh (2026) a nine-judge bench kept it for disputes under the repealed Industrial Disputes Act; the Industrial Relations Code definition is applied on its own terms.
+* Excel Wear: the right to close a business is part of Article 19(1)(g) but can be regulated.
+* SAIL (2001): no automatic absorption of contract labour on abolition.
+* Suraj Lamp: sale by GPA, agreement and will does not transfer title; only a registered conveyance does.
+* R.C. Cooper: "compensation" must not be illusory, and fundamental rights are not separate compartments (rejecting the Gopalan approach).
+* Indore Development Authority (2020): lapse under s.24(2) of the 2013 Act needs both non-payment and non-possession.
+* Property Owners Association (2024): not every private resource is a "material resource of the community" under Article 39(b).
+* Salomon: a company is a separate person from its members.
+* Turquand: outsiders may assume internal formalities have been complied with.
+* Foss v Harbottle: the company is the proper plaintiff, subject to exceptions.
+* Shirur Mutt: a tax is for general public purposes; a fee is charged for special services to a class.
+* McDowell disapproved colourable devices; Azadi Bachao and Vodafone allowed legitimate tax planning.
+* Mineral Area (2024): royalty is not a tax; States can tax mineral rights.
+* R.G. Anand: no copyright in an idea, only in its expression; EBC v Modak: the "modicum of creativity" test.
+* Novartis: s.3(d) Patents Act bars evergreening without enhanced efficacy.
+
+QL: What is an "industry"? Discuss the triple test in Bangalore Water Supply and later developments.
+QL: Explain the doctrine of corporate personality and the exceptions to it.
+QS: Indoor management (Turquand)
+QS: Tax avoidance and tax evasion (McDowell, Azadi Bachao, Vodafone)
+
+MCQ: The "triple test" for industry was laid down in || Dimakuchi Tea Estate | *Bangalore Water Supply and Sewerage Board v A. Rajappa | Excel Wear | SAIL || Bangalore Water Supply (1978), seven judges.
+MCQ: A company is a legal person distinct from its members, held || Foss v Harbottle | *Salomon v A. Salomon and Co Ltd | Royal British Bank v Turquand | Ashbury Railway || Salomon (1897), House of Lords.
+MCQ: Section 3(d) of the Patents Act was upheld against evergreening in || Natco v Bayer | *Novartis AG v Union of India | Monsanto v Nuziveedu | Bajaj v TVS || Novartis (2013).
+MCQ: Transfer of immovable property by GPA, sale agreement and will does not pass title, held || Associated Hotels | *Suraj Lamp and Industries v State of Haryana | Shantabai | Hero Vinoth || Suraj Lamp (2011).
+
+# 12 | Interpretation, international law, the legal profession, ADR, media and RTI
+@topics Rules and aids of interpretation; precedent and per incuriam; international law in domestic courts; ICJ landmarks; advocates' ethics and strikes; contempt; arbitration and the courts; mediation; broadcasting and airwaves; the Right to Information Act
+>> The last group comes from the papers on interpretation, international law and the practical training papers. They show how courts read statutes and treaties, and how they regulate advocates, arbitrators and public information.
+
+## 12.1 Interpretation and precedent
+= Reserve Bank of India v Peerless General Finance and Investment Co (1987)
+= Bengal Immunity Co v State of Bihar (1955)
+= Venkataramana Devaru v State of Mysore (1958)
+= A.R. Antulay v R.S. Nayak (1988)
+= Commissioner of Customs v Dilip Kumar and Co (2018)
+= Commissioner of Income Tax v Vatika Township (2014)
+
+## 12.2 International law
+= Jolly George Varghese v Bank of Cochin (1980)
+= Gramophone Co of India v Birendra Bahadur Pandey (1984)
+= The S.S. Lotus (France v Turkey) (1927)
+= Reparation for Injuries Suffered in the Service of the United Nations (Advisory Opinion) (1949)
+= North Sea Continental Shelf cases (Germany v Denmark; Germany v Netherlands) (1969)
+= Military and Paramilitary Activities in and against Nicaragua (Nicaragua v USA) (1986)
+= Legality of the Threat or Use of Nuclear Weapons (Advisory Opinion) (1996)
+= Trail Smelter Arbitration (United States v Canada) (1938, 1941)
+
+## 12.3 The legal profession
+= V.C. Rangadurai v D. Gopalan (1979)
+= Supreme Court Bar Association v Union of India (1998)
+= Ex-Capt. Harish Uppal v Union of India (2003)
+= R.K. Anand v Registrar, Delhi High Court (2009)
+= Pravin C. Shah v K.A. Mohd. Ali (2001)
+
+## 12.4 Arbitration and ADR
+= Bharat Aluminium Co v Kaiser Aluminium Technical Services Inc (BALCO) (2012)
+= Afcons Infrastructure Ltd v Cherian Varkey Construction Co (P) Ltd (2010)
+= Vidya Drolia v Durga Trading Corporation (2020)
+= Ssangyong Engineering and Construction Co Ltd v National Highways Authority of India (2019)
+= Perkins Eastman Architects DPC v HSCC (India) Ltd (2019)
+= In re: Interplay between Arbitration Agreements under the Arbitration and Conciliation Act, 1996 and the Indian Stamp Act, 1899 (2023)
+= Cox and Kings Ltd v SAP India Pvt Ltd (2023)
+= Gayatri Balasamy v ISG Novasoft Technologies Ltd (2025)
+
+## 12.5 Media and the right to information
+= S.P. Gupta v Union of India (1981)
+= K.A. Abbas v Union of India (1970)
+= Central Board of Secondary Education v Aditya Bandopadhyay (2011)
+= Girish Ramchandra Deshpande v Central Information Commissioner (2012)
+= Thalappalam Service Cooperative Bank Ltd v State of Kerala (2013)
+= Central Public Information Officer, Supreme Court of India v Subhash Chandra Agarwal (2019)
+
+* RBI v Peerless: interpretation must be textual and contextual.
+* Bengal Immunity: the Supreme Court can depart from its own earlier decisions.
+* Venkataramana Devaru: harmonious construction of competing provisions.
+* A.R. Antulay (1988): a decision given in breach of law and fundamental rights can be corrected.
+* Dilip Kumar (2018, five judges): ambiguity in an exemption notification is read in favour of the revenue.
+* Gramophone: rules of international law are part of Indian law unless they conflict with an Act of Parliament; Jolly George Varghese read s.51 CPC consistently with the ICCPR.
+* Lotus: what international law does not prohibit, a State may do (the Lotus principle).
+* North Sea: elements of custom (State practice and opinio juris); Nicaragua: prohibition on use of force is custom.
+* Harish Uppal: advocates have no right to strike.
+* SCBA (1998): the contempt power cannot be used to suspend an advocate's licence, which is for the Bar Councils; R.K. Anand and Pravin C. Shah: a court may bar a contemnor advocate from appearing before it.
+* S.P. Gupta: open government and the right to know flow from Article 19(1)(a).
+* BALCO: Part I of the 1996 Act does not apply to foreign-seated arbitrations; Perkins Eastman: a party cannot unilaterally appoint the sole arbitrator.
+* Interplay (2023): an unstamped arbitration agreement is not void; Cox and Kings: group of companies doctrine.
+* Gayatri Balasamy (2025): courts have a limited power to modify awards.
+* CBSE v Aditya Bandopadhyay: answer sheets are "information"; CPIO v Subhash Chandra Agarwal: the CJI's office is a public authority under the RTI Act.
+
+QL: Discuss the role of the courts in arbitration under the Arbitration and Conciliation Act, 1996, with reference to BALCO, Vidya Drolia and Gayatri Balasamy.
+QL: How far are international treaties enforceable in Indian courts? Discuss with leading cases.
+QS: Advocates' right to strike (Harish Uppal)
+QS: The Lotus principle
+
+MCQ: Part I of the Arbitration and Conciliation Act does not apply to arbitrations seated outside India, held || Bhatia International | *BALCO v Kaiser Aluminium | Vidya Drolia | Ssangyong || BALCO (2012), prospectively overruling Bhatia International.
+MCQ: Lawyers have no right to go on strike, held || V.C. Rangadurai | *Ex-Capt. Harish Uppal v Union of India | R.K. Anand | Pravin C. Shah || Harish Uppal (2003).
+MCQ: The elements of customary international law (State practice and opinio juris) were explained in || Lotus | *North Sea Continental Shelf cases | Reparation | Trail Smelter || North Sea (1969).
+MCQ: The office of the Chief Justice of India is a public authority under the RTI Act, held || CBSE v Aditya Bandopadhyay | *CPIO, Supreme Court v Subhash Chandra Agarwal | Thalappalam | Girish Deshpande || Subhash Chandra Agarwal (2019), five judges.

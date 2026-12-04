@@ -1,6 +1,6 @@
 # LL.B Study Books
 
-Interactive study books for the **Vikrama Simhapuri University (VSU) 3-year LL.B syllabus (2025-26 onwards)**, one per paper across all six semesters, plus three companion guides. Law is stated as of November 2026: the BNS, BNSS and BSA (with old IPC, CrPC and Evidence Act numbers in brackets), the Labour Codes, and Supreme Court and High Court rulings up to November 2026.
+Interactive study books for the **Vikrama Simhapuri University (VSU) 3-year LL.B syllabus (2025-26 onwards)**, one per paper across all six semesters, plus four companion guides. Law is stated as of November 2026: the BNS, BNSS and BSA (with old IPC, CrPC and Evidence Act numbers in brackets), the Labour Codes, and Supreme Court and High Court rulings up to November 2026.
 
 Each book is a single, self-contained HTML file. Open it in any browser, on a phone or a computer. Every book has:
 
@@ -72,6 +72,7 @@ The site is published with GitHub Pages from the top folder of the `main` branch
 
 | Book | What it covers |
 |---|---|
+| [Landmark Judgments](landmarks.html) | 261 leading decisions from all thirty subject books, grouped by subject, with the holding and a link to the unit where each is discussed |
 | [Legal Maxims](maxims.html) | The Latin (and equity) maxims an LL.B student needs, grouped by subject, with meaning, explanation and the leading case for each |
 | [Legal Writing](writing.html) | How to write exam answers, research and cite the law, brief a case, and write memos, opinions, papers and letters in clear legal English |
 | [Bail and Bail Conditions](bail.html) | A practical guide for young lawyers under the BNSS: kinds of bail, where to apply, how to argue, conditions, sureties, cancellation and special statutes |

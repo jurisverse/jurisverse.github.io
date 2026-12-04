@@ -25,6 +25,7 @@ def inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
+    s = re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", r'<a class="xl" href="\2" target="_blank" rel="noopener">\1</a>', s)
     return s
 
 def slug(s):

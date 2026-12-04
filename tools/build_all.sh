@@ -8,7 +8,7 @@ declare -A BOOKS=(
  [4.1]=labour-2 [4.2]=family-2 [4.3]=taxation [4.4]=ipr [4.5]=land
  [5.1]=cpc [5.2]=bnss [5.3]=bsa [5.4]=banking [5.5]=media
  [6.1]=drafting [6.2]=ethics [6.3]=adr [6.4]=moot [6.5]=penology
- [maxims]=maxims [writing]=writing [bail]=bail
+ [landmarks]=landmarks [maxims]=maxims [writing]=writing [bail]=bail
 )
 for src in "${!BOOKS[@]}"; do
   python3 src/build.py "src/content/$src.txt" "${BOOKS[$src]}.html"
