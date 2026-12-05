@@ -200,7 +200,10 @@ def render_body(lines, cases, unit):
         if s.startswith("|"):
             if para or ul or ol:
                 t = table; table = []; flush(); table = t
-            table.append([c.strip() for c in s.strip("|").split("|")]); continue
+            cells = [c.strip() for c in s.strip("|").split("|")]
+            if table and all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
+                continue
+            table.append(cells); continue
         elif table:
             flush()
         if s.startswith("## "):
