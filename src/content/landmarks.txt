@@ -49,6 +49,15 @@ TIP: Before citing any case in a moot or practice filing, record the citation, c
 - **Check the current position:** many cases have been overruled, distinguished or overtaken by statute (the BNS, BNSS and BSA, the Labour Codes, amendments to the Constitution). Say so in your answer; examiners reward it.
 - **Do not over-cite:** two well-explained cases beat six names in a list.
 
+
+## 1.5 Case verification register and authoritative research
+The [case verification register](data/landmarks-review-register.csv) tracks all 264 entries, their textbook cross-links and whether a report citation is identifiable in this study guide. **Every row is marked as needing primary-source review.** An extracted citation is a lead for research, not proof that the citation or holding has been verified.
+- **Supreme Court Reports:** [Official e-SCR search](https://scr.sci.gov.in/scrsearch/) contains the Court's official reports; search by party names and report citation.
+- **Supreme Court orders and judgments:** [Verdict Finder](https://verdictfinder.sci.gov.in/elk_frontend/index.php) allows case-based research.
+- **Historical case law:** consult the relevant official High Court record and recognised law reports. Some older decisions cannot be accessed by a stable free URL.
+- **Current statute:** consult [India Code](https://www.indiacode.nic.in/) and gazette notifications where commencement or amendment dates matter.
+Do not treat an automatically extracted year or report reference as proof of precedent status. Verify the original decision, bench, relevant paragraphs and later history before using the case in court.
+
 * A landmark settles, changes or creates law, or fills a legislative gap with binding guidelines.
 * Only the ratio binds; Supreme Court obiter is highly persuasive.
 * Article 141 makes Supreme Court law binding on all courts; larger benches bind smaller ones.
