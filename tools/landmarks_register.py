@@ -53,7 +53,7 @@ def collect():
 def check(rows):
     errors = []
     html = HTML.read_text(encoding="utf-8")
-    rendered_count = len(re.findall(r'<aside class="box case"\b', html))
+    rendered_count = len(re.findall(r'<aside class="box case"', html))
     if rendered_count != len(rows):
         errors.append(f"source has {len(rows)} cases but generated HTML has {rendered_count}")
     if len(set(row["case_name"] for row in rows)) != len(rows):
