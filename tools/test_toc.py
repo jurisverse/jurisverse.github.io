@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Browser regression for the table-of-contents toggle and navigation.
+"""Regression: only second-level content headings collapse their sections.
 
 Usage: python3 tools/test_toc.py contracts-1.html landmarks.html
-Requires: pip install playwright && python -m playwright install chromium
+Requires Playwright Chromium.
 """
 import asyncio
 import sys
@@ -12,44 +12,61 @@ from playwright.async_api import async_playwright
 async def exercise(browser, path, width):
     page = await browser.new_page(viewport={"width": width, "height": 900})
     errors = []
-    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("pageerror", lambda e: errors.append(str(e)))
     await page.goto(path.resolve().as_uri(), wait_until="domcontentloaded")
-    toggle = page.locator("#cbtn")
-    nav = page.locator("nav.toc")
     mobile = width <= 900
+    toc = page.locator("nav.toc")
+    menu = page.locator("#cbtn")
+    heading = page.locator("main > .unit.cur .body > h3.section-heading").first
+    toggle = heading.locator("button.section-toggle")
+    assert await heading.count() == 1, (path, width, "section heading missing")
+    assert await toggle.get_attribute("aria-expanded") == "true"
+    assert await page.locator("main > .unit.cur header h2").first.is_visible()
 
     if mobile:
-        assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "mobile starts closed")
-        await toggle.click()
-        assert await nav.evaluate("(el) => el.classList.contains('open')"), (path, width, "mobile opens")
+        assert await menu.is_visible()
+        assert await menu.get_attribute("aria-expanded") == "false"
+        await menu.click()
+        assert await toc.evaluate("(el) => el.classList.contains('open')")
+        await menu.click()
+        assert not await toc.evaluate("(el) => el.classList.contains('open')")
     else:
-        assert await toggle.get_attribute("aria-expanded") == "true", (path, width, "desktop starts open")
-        await toggle.click()
-        assert await nav.evaluate("(el) => el.classList.contains('collapsed')"), (path, width, "desktop collapses")
-        await toggle.click()
-        assert not await nav.evaluate("(el) => el.classList.contains('collapsed')"), (path, width, "desktop reopens")
+        # First-level table of contents must stay visible, not toggle on desktop.
+        assert not await menu.is_visible()
+        assert await page.locator("#tocl > li > a").first.is_visible()
+        assert not await toc.evaluate("(el) => el.classList.contains('collapsed')")
 
-    # Selecting a unit should navigate AND close the list without closing the unit content.
-    target = page.locator("#tocl > li > a[href='#u2']").first
-    await target.click()
-    assert await page.evaluate("location.hash") == "#u2", (path, width, "navigation")
-    assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "auto close")
-    if mobile:
-        assert not await nav.evaluate("(el) => el.classList.contains('open')")
-    else:
-        assert await nav.evaluate("(el) => el.classList.contains('collapsed')")
-    assert await page.locator("#u2").count() == 1
+    panel = heading.locator("xpath=following-sibling::*[1]")
+    assert await panel.evaluate("(el) => el.classList.contains('section-content')")
     await toggle.click()
-    assert await toggle.get_attribute("aria-expanded") == "true", (path, width, "reopen")
+    assert await panel.evaluate("(el) => el.hidden")
+    assert await toggle.get_attribute("aria-expanded") == "false"
+    assert await heading.is_visible()
+    assert await page.locator("main > .unit.cur header h2").first.is_visible()
+    await toggle.click()
+    assert not await panel.evaluate("(el) => el.hidden")
+
+    # A deep link to an H3 must expand it if it had previously been collapsed.
+    await toggle.click()
+    anchor = await heading.get_attribute("id")
+    await page.evaluate("(h) => { location.hash = '#' + h }", anchor)
+    await page.wait_for_timeout(100)
+    assert await toggle.get_attribute("aria-expanded") == "true", (path, width, "deep link restores section")
+    assert not await panel.evaluate("(el) => el.hidden")
+
+    # Clicking the level-one TOC link navigates without collapsing the desktop sidebar.
     if mobile:
-        await page.keyboard.press("Escape")
-        assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "escape closes")
+        await menu.click()
+    await page.locator("#tocl > li > a[href='#u2']").first.click()
+    assert await page.evaluate("location.hash") == "#u2"
+    if mobile:
+        assert await menu.get_attribute("aria-expanded") == "false"
     else:
-        await toggle.click()
-        assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "desktop toggle closes")
+        assert await page.locator("#tocl > li > a").first.is_visible()
+        assert not await toc.evaluate("(el) => el.classList.contains('collapsed')")
     assert not errors, (path, width, errors)
+    print(f"PASS {path.name}: {width}px, H3-only toggle, deep link, TOC navigation")
     await page.close()
-    print(f"PASS {path.name}: {width}px, navigation, close, reopen, Escape")
 
 async def main():
     names = sys.argv[1:] or ["contracts-1.html", "landmarks.html"]
