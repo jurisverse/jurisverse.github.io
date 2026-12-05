@@ -54,6 +54,22 @@ async def exercise(browser, path, width):
     assert await toggle.get_attribute("aria-expanded") == "true", (path, width, "deep link restores section")
     assert not await panel.evaluate("(el) => el.hidden")
 
+    # Second-level TOC entry must toggle the SAME H3 section both ways.
+    sublink = page.locator("nav.toc .secs a").first
+    assert await sublink.count() == 1, (path, width, "missing second-level TOC")
+    if mobile:
+        await menu.click()
+    await sublink.click()
+    assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "TOC click closes section")
+    assert await sublink.get_attribute("aria-expanded") == "false"
+    assert await panel.evaluate("(el) => el.hidden")
+    if mobile:
+        await menu.click()
+    await sublink.click()
+    assert await toggle.get_attribute("aria-expanded") == "true", (path, width, "TOC click reopens section")
+    assert await sublink.get_attribute("aria-expanded") == "true"
+    assert not await panel.evaluate("(el) => el.hidden")
+
     # Clicking the level-one TOC link navigates without collapsing the desktop sidebar.
     if mobile:
         await menu.click()
