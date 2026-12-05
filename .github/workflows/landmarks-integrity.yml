@@ -1,0 +1,33 @@
+name: Landmark guide integrity
+
+on:
+  push:
+    paths:
+      - 'src/content/landmarks.txt'
+      - 'landmarks.html'
+      - 'data/landmarks-review-register.csv'
+      - 'tools/landmarks_register.py'
+      - '.github/workflows/landmarks-integrity.yml'
+  pull_request:
+    paths:
+      - 'src/content/landmarks.txt'
+      - 'landmarks.html'
+      - 'data/landmarks-review-register.csv'
+      - 'tools/landmarks_register.py'
+      - '.github/workflows/landmarks-integrity.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify-landmarks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check case count and review register
+        run: python3 tools/landmarks_register.py --check
+      - name: Check syntax of the generation script
+        run: python3 -m py_compile tools/landmarks_register.py
