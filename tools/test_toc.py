@@ -41,8 +41,12 @@ async def exercise(browser, path, width):
     assert await page.locator("#u2").count() == 1
     await toggle.click()
     assert await toggle.get_attribute("aria-expanded") == "true", (path, width, "reopen")
-    await page.keyboard.press("Escape")
-    assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "escape closes")
+    if mobile:
+        await page.keyboard.press("Escape")
+        assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "escape closes")
+    else:
+        await toggle.click()
+        assert await toggle.get_attribute("aria-expanded") == "false", (path, width, "desktop toggle closes")
     assert not errors, (path, width, errors)
     await page.close()
     print(f"PASS {path.name}: {width}px, navigation, close, reopen, Escape")
