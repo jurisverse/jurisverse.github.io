@@ -72,7 +72,7 @@ The site is published with GitHub Pages from the top folder of the `main` branch
 
 | Book | What it covers |
 |---|---|
-| [Landmark Judgments](landmarks.html) | 261 leading decisions from all thirty subject books, grouped by subject, with the holding and a link to the unit where each is discussed |
+| [Landmark Judgments](landmarks.html) | 274 curated decisions from all thirty subject books, grouped by subject, with the holding and a link to the unit where each is discussed |
 | [Legal Maxims](maxims.html) | The Latin (and equity) maxims an LL.B student needs, grouped by subject, with meaning, explanation and the leading case for each |
 | [Legal Writing](writing.html) | How to write exam answers, research and cite the law, brief a case, and write memos, opinions, papers and letters in clear legal English |
 | [Bail and Bail Conditions](bail.html) | A practical guide for young lawyers under the BNSS: kinds of bail, where to apply, how to argue, conditions, sureties, cancellation and special statutes |
