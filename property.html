@@ -61,6 +61,13 @@ nav.toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);
 main{max-width:46em}
 .unit{padding-top:12px;margin-bottom:72px;border-top:1px solid var(--line)}
 .unit header{padding:22px 0 6px}
+main.one>.unit:not(.cur){display:none}main.one>.unit{margin-bottom:40px}main.one .uf .next{display:none}
+.unit [id]{scroll-margin-top:16px}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px;font:500 15px/1.35 Inter,system-ui,sans-serif}main:not(.one) .pager{display:none}
+.pager a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none}.pager a:hover{background:var(--surf)}.pager .nx{grid-column:2;text-align:right}
+.pager small{display:block;margin-bottom:3px;color:var(--c);font-weight:600;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase}
+.vbtn{margin:10px 0 0;padding:8px 10px;width:100%;border:1px solid var(--line);border-radius:6px;background:none;color:var(--mute);font:500 13.5px/1.2 Inter,system-ui,sans-serif;cursor:pointer;text-align:left}.vbtn:hover{background:var(--surf);color:var(--ink)}
+.sp.cur{outline:3px solid var(--c);outline-offset:2px}
 .un{font:600 14px/1 Inter,system-ui,sans-serif;color:var(--c)}
 h2{font:650 clamp(28px,3.4vw,38px)/1.08 Newsreader,Georgia,serif;letter-spacing:-.015em;margin:8px 0 10px;text-wrap:balance}
 .thesis{font-size:19px;line-height:1.5;color:var(--mute);margin:0 0 8px}
@@ -139,11 +146,11 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 #cases h2,#reading h2{margin-top:24px}
 #cases td:last-child{white-space:nowrap}
 .foot{color:var(--mute);font-size:14.5px;border-top:1px solid var(--line);padding-top:16px}
-@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:8px}nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);max-height:none;margin:0 -16px;padding:8px 16px;border-bottom:1px solid var(--line)}.toc ol{display:flex;gap:4px;overflow-x:auto}.toc li{flex:none}.toc a{display:block;padding:8px 12px;white-space:nowrap}.toc a span{margin-right:6px}.prog{display:none}nav.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.toc ol{flex:1 1 0;min-width:0}.sbtn{display:block}.sbox{display:none;flex:1 0 100%}.toc.searching .sbox{display:block}#hits{max-height:55vh;overflow:auto;border-bottom:1px solid var(--line)}}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:8px}nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);max-height:none;margin:0 -16px;padding:8px 16px;border-bottom:1px solid var(--line)}.toc ol{display:flex;gap:4px;overflow-x:auto}.toc li{flex:none}.toc a{display:block;padding:8px 12px;white-space:nowrap}.toc a span{margin-right:6px}.prog{display:none}.vbtn{display:none}@media(max-width:600px){.unit [id]{scroll-margin-top:64px}}nav.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.toc ol{flex:1 1 0;min-width:0}.sbtn{display:block}.sbox{display:none;flex:1 0 100%}.toc.searching .sbox{display:block}#hits{max-height:55vh;overflow:auto;border-bottom:1px solid var(--line)}}
 @media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.sp{flex-basis:46px}.sp .t{font-size:13px}}
 @media(max-width:600px){body{font-size:16.5px}table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-weight:600;color:var(--mute);font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sp,.bar b{transition:none}.sp:hover{transform:none}}
-@media print{.band,.toc,.quiz,.uf,.how{display:none}.wrap{display:block}}
+@media print{.band,.toc,.quiz,.uf,.how,.pager{display:none}.wrap{display:block}main.one>.unit{display:block!important}}
 .disc{box-sizing:border-box;width:calc(min(1240px,100%) - 2*max(5vw,16px));margin:18px auto 0;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;background:var(--surf);font-size:14px;line-height:1.5;color:var(--ink)}
 </style>
 </head>
@@ -177,8 +184,9 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
   </div>
   <div class="prog" id="prog">0 of 6 units revised<div class="bar"><b id="pbar"></b></div></div>
   <ol><li><a href="#u1" data-u="u1"><span>1</span>Jurisprudential contours of property</a></li><li><a href="#u2" data-u="u2"><span>2</span>General principles of transfer of property and sale</a></li><li><a href="#u3" data-u="u3"><span>3</span>Mortgage</a></li><li><a href="#u4" data-u="u4"><span>4</span>Actionable claims, security interests, charges, leases, exchange and gifts</a></li><li><a href="#u5" data-u="u5"><span>5</span>Easements and licences</a></li><li><a href="#u6" data-u="u6"><span>6</span>Recordation of property rights: registration and stamp duty</a></li><li><a href="#paper" data-u="paper"><span>✎</span>Practice paper</a></li><li><a href="#cases"><span>§</span>Case index</a></li><li><a href="#reading"><span>§</span>Suggested readings</a></li></ol>
+  <button class="vbtn" id="vbtn" type="button">Show all units on one page</button>
  </nav>
- <main>
+ <main class="one">
 <article class="unit" id="u1">
 <header><span class="un">Unit 1</span><h2>Jurisprudential contours of property</h2><p class="thesis">Property is not a thing but a bundle of rights over things, recognised and limited by law. Its meaning has widened from land and goods to intangible and "new" forms of wealth.</p></header>
 <details class="syl"><summary>What the syllabus lists for this unit</summary><ul><li>Concept and meaning of property</li><li>new property</li><li>government largesse</li><li>Kinds: movable and immovable, tangible and intangible, intellectual property (copyright, patents, designs, trademarks)</li><li>Private and public property</li><li>natural resources</li><li>privatisation</li><li>Capitalist and socialist analysis</li><li>Possession and ownership</li><li>finder of lost goods</li><li>Social functions of property</li></ul></details>
@@ -484,10 +492,25 @@ paint();
 document.querySelectorAll(".mcq").forEach(m=>{const a=+m.dataset.a;m.querySelectorAll("button").forEach(btn=>btn.addEventListener("click",()=>{const i=+btn.dataset.i;m.querySelectorAll("button").forEach(x=>x.classList.remove("right","wrong"));btn.classList.add(i===a?"right":"wrong");m.querySelectorAll("button")[a].classList.add("right");m.querySelector(".why").hidden=false}))});
 const pall=document.getElementById("pall");if(pall)pall.addEventListener("click",()=>{const ds=[...document.querySelectorAll(".pq")];const open=!ds.every(d=>d.open);ds.forEach(d=>d.open=open);pall.textContent=open?"Hide all answers":"Show all answers"});
 const links=[...document.querySelectorAll(".toc a[data-u]")];
+function tocCenter(a){if(innerWidth>900)return;const ol=a.closest("ol");ol.scrollLeft=a.offsetLeft-ol.offsetLeft-(ol.clientWidth-a.offsetWidth)/2}
 const units=[...document.querySelectorAll("article.unit")];
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle("on",l.dataset.u===e.target.id));const on=links.find(l=>l.dataset.u===e.target.id);if(on&&window.innerWidth<=900)on.scrollIntoView({block:"nearest",inline:"center"})}})},{rootMargin:"-30% 0px -60% 0px"});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle("on",l.dataset.u===e.target.id));const on=links.find(l=>l.dataset.u===e.target.id);if(on)tocCenter(on)}})},{rootMargin:"-30% 0px -60% 0px"});
 units.forEach(u=>io.observe(u));
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const main=document.querySelector("main");
+const pages=[...main.children].filter(e=>e.classList.contains("unit"));
+const label=p=>{const u=p.querySelector("header .un"),h=p.querySelector("header h2");return(u?u.textContent.trim()+": ":"")+(h?h.textContent.trim():"")};
+pages.forEach((p,i)=>{const pr=pages[i-1],nx=pages[i+1];const nav=document.createElement("nav");nav.className="pager ui";nav.setAttribute("aria-label","Previous and next unit");nav.innerHTML=(pr?`<a class="pv" href="#${pr.id}"><small>← Previous</small>${esc(label(pr))}</a>`:"")+(nx?`<a class="nx" href="#${nx.id}"><small>Next →</small>${esc(label(nx))}</a>`:"");p.appendChild(nav)});
+const VKEY="jv-view";let all=false;try{all=localStorage.getItem(VKEY)==="all"}catch(e){}
+const vbtn=document.getElementById("vbtn");let cur=null;
+function show(p){cur=p;pages.forEach(x=>x.classList.toggle("cur",x===p));document.querySelectorAll(".toc ol a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+p.id));document.querySelectorAll(".sp").forEach(s=>s.classList.toggle("cur",s.id==="sp-"+p.id));const on=document.querySelector(`.toc ol a[href="#${p.id}"]`);if(on)tocCenter(on)}
+function reveal(el){let d=el.closest("details");while(d){d.open=true;d=d.parentElement.closest("details")}}
+function route(scroll){let id="";try{id=decodeURIComponent(location.hash.slice(1))}catch(e){}const t=id?document.getElementById(id):null;const p=(t&&pages.find(x=>x.contains(t)))||cur||pages[0];const changed=p!==cur;show(p);if(!scroll)return;if(t&&t!==p){reveal(t);t.scrollIntoView({block:"start",behavior:"instant"})}else if(changed||t===p){const top=(all?p:main).getBoundingClientRect().top+scrollY-(innerWidth<=900?60:12);scrollTo({top:Math.max(0,top),behavior:"instant"})}}
+function setAll(v){all=v;main.classList.toggle("one",!all);vbtn.textContent=all?"Show one unit at a time":"Show all units on one page";try{localStorage.setItem(VKEY,all?"all":"one")}catch(e){}}
+vbtn.addEventListener("click",()=>{setAll(!all);if(cur)cur.scrollIntoView({block:"start",behavior:"instant"})});
+setAll(all);route(!!location.hash);
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey)return;const h=a.getAttribute("href");if(h==="#")return;e.preventDefault();if(location.hash!==h)history.pushState(null,"",h);route(true)});
+addEventListener("popstate",()=>route(true));addEventListener("hashchange",()=>route(true));
 const find=document.getElementById("find"),hits=document.getElementById("hits"),sbtn=document.getElementById("sbtn"),toc=document.querySelector("nav.toc");
 const idx=[];document.querySelectorAll(".unit").forEach(u=>{const title=(u.querySelector("h2")||{}).textContent||"";u.querySelectorAll("h3,h4,p,li,td,summary,dt,dd").forEach(el=>{if(el.closest(".ui")||el.querySelector("p,li,td,h3,h4"))return;const t=el.textContent.replace(/\s+/g," ").trim();if(t)idx.push({el,title,t,l:t.toLowerCase()})})});
 let found=[];
@@ -497,7 +520,7 @@ function search(){const q=find.value.trim().toLowerCase();if(q.length<2){hits.in
  if(!found.length){hits.innerHTML=`<span class="hn">No match for “${esc(find.value.trim())}”.</span>`;return}
  const re=new RegExp("("+terms.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","gi");
  hits.innerHTML=`<span class="hn">${total} match${total>1?"es":""}${total>found.length?` (showing ${found.length})`:""}</span>`+found.map((r,i)=>{const k=r.l.indexOf(terms[0]);const s=(k>45?"…":"")+r.t.slice(Math.max(0,k-45),k+terms[0].length+75)+(k+terms[0].length+75<r.t.length?"…":"");return`<a href="#" data-k="${i}"><small>${esc(r.title)}</small><br>${esc(s).replace(re,"<mark>$1</mark>")}</a>`}).join("")}
-function go(r){let d=r.el.closest("details");while(d){d.open=true;d=d.parentElement.closest("details")}r.el.scrollIntoView({block:"center",behavior:"smooth"});r.el.classList.add("hit");setTimeout(()=>r.el.classList.remove("hit"),2200);if(window.innerWidth<=900)openS(false)}
+function go(r){const pp=pages.find(x=>x.contains(r.el));if(pp&&pp!==cur){history.pushState(null,"","#"+pp.id);show(pp)}let d=r.el.closest("details");while(d){d.open=true;d=d.parentElement.closest("details")}r.el.scrollIntoView({block:"center",behavior:"smooth"});r.el.classList.add("hit");setTimeout(()=>r.el.classList.remove("hit"),2200);if(window.innerWidth<=900)openS(false)}
 function openS(on){toc.classList.toggle("searching",on);sbtn.setAttribute("aria-expanded",on);if(on)find.focus()}
 find.addEventListener("input",search);
 find.addEventListener("keydown",e=>{if(e.key==="Enter"&&found[0]){e.preventDefault();go(found[0])}if(e.key==="Escape"){find.value="";search();openS(false);find.blur()}});
