@@ -51,7 +51,7 @@ TIP: Before citing any case in a moot or practice filing, record the citation, c
 
 
 ## 1.5 Case verification register and authoritative research
-The [case verification register](data/landmarks-review-register.csv) tracks all 264 entries, their textbook cross-links and whether a report citation is identifiable in this study guide. **Every row is marked as needing primary-source review.** An extracted citation is a lead for research, not proof that the citation or holding has been verified.
+The [case verification register](https://jurisverse.github.io/data/landmarks-review-register.csv) tracks all 264 entries, their textbook cross-links and whether a report citation is identifiable in this study guide. **Every row is marked as needing primary-source review.** An extracted citation is a lead for research, not proof that the citation or holding has been verified.
 - **Supreme Court Reports:** [Official e-SCR search](https://scr.sci.gov.in/scrsearch/) contains the Court's official reports; search by party names and report citation.
 - **Supreme Court orders and judgments:** [Verdict Finder](https://verdictfinder.sci.gov.in/elk_frontend/index.php) allows case-based research.
 - **Historical case law:** consult the relevant official High Court record and recognised law reports. Some older decisions cannot be accessed by a stable free URL.
