@@ -82,9 +82,11 @@ CASE: Irrawaddy Flotilla Co v Bugwandas (1891) :: Facts: Goods carried by a rive
 | Feature | English common law | Indian Contract Act |
 |---|---|---|
 | Source | Judge-made over centuries | Statute of 1872, codifying English law |
-| Past consideration | Not good consideration | Good consideration (s.2(d): "has done") |
+| Past consideration | Generally insufficient, subject to the previous-request/understood-remuneration exception (Pao On v Lau Yiu Long) | Past acts at the promisor's desire may qualify under s.2(d) ("has done") |
+
+NOTE: Comparative-law qualification: English-law treatment of minors' contracts is not a single universal 'voidable' rule. Past consideration also has a recognised previous-request exception. Primary references: [Minors' Contracts Act 1987](https://www.legislation.gov.uk/ukpga/1987/13/contents), [Pao On v Lau Yiu Long (1979)](https://www.bailii.org/cgi-bin/format.cgi?doc=%2Fuk%2Fcases%2FUKPC%2F1979%2F1979_17.html), and s.2(d) of the Indian Contract Act, 1872.
 | Consideration from third party | Must move from promisee | May move from promisee "or any other person" |
-| Minor's agreement | Voidable at minor's option | Void ab initio (Mohori Bibee) |
+| Minor's agreement | Rules vary: necessaries and beneficial contracts of service can bind a minor; other contracts may be unenforceable or repudiable, depending on their type | Generally void ab initio (Mohori Bibee), subject to distinct statutory restitution rules for necessaries |
 | Frustration theories | Implied term, foundation, just solution | Statutory rule in s.56 |
 
 * Medieval writs of debt, covenant and account left informal promises unenforceable.
@@ -169,7 +171,9 @@ An express contract is made in words. An implied contract is inferred from condu
 
 ### Electronic contracts
 SEC: s.10A, Information Technology Act, 2000 :: Where formation of a contract involves communication of proposals, acceptances or revocations in electronic form, the contract shall not be deemed unenforceable solely because electronic form was used.
-Click-wrap and browse-wrap terms, email exchanges and electronic signatures under the IT Act are valid ways to contract.
+Electronic contracts can be enforceable, but s.10A does not remove the ordinary requirements of a valid contract (including offer, acceptance, capacity, free consent and lawful object). Email exchanges and click-wrap terms may show assent; browse-wrap terms require particular care because merely posting terms on a website does not by itself establish that a user had reasonable notice of them or agreed to them. Check any applicable requirements for electronic signatures and excluded classes of documents.
+
+NOTE: Primary statutory reference: [Information Technology Act, 2000, s.10A](https://www.meity.gov.in/static/uploads/2024/02/ITAct_0-1.pdf). Electronic form alone is not a ground for denying enforceability; formation and proof of consent still matter.
 
 CASE: Trimex International FZE v Vedanta Aluminium Ltd (2010) :: Facts: Trimex offered by email to supply bauxite to Vedanta; Vedanta confirmed acceptance by email. A formal contract containing an arbitration clause was to follow but was never signed, and Vedanta later backed out. Trimex sought appointment of an arbitrator. || Issue: Was a concluded contract, including the arbitration clause, formed by the exchange of emails? || Held: Yes. Once the essential terms were agreed by email, a binding contract existed even though a formal document was contemplated and never signed; the arbitration clause bound the parties. || Significance: Confirms that contracts can be formed by electronic communication.
 
