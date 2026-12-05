@@ -257,6 +257,7 @@ MCQ: The sovereign function defence to State liability in tort was upheld in || 
 = Abhayanand Mishra v State of Bihar (1961)
 = Malkiat Singh v State of Punjab (1969)
 = State of Maharashtra v Mohd. Yakub (1980)
+= Asgarali Pradhania v Emperor (1933)
 
 ## 6.2 General exceptions
 = Dahyabhai Chhaganbhai Thakker v State of Gujarat (1964)
@@ -287,7 +288,7 @@ MCQ: The sovereign function defence to State liability in tort was upheld in || 
 * Mayer Hans George: mens rea may be excluded by necessary implication; ignorance of a notification is no defence.
 * Barendra Kumar Ghosh and Mahbub Shah: common intention means a prior meeting of minds, which may form on the spot.
 * Abhayanand Mishra: an attempt begins once preparation is over and the accused does an act towards the offence.
-* Malkiat Singh: a truck of paddy stopped inside Punjab was only preparation, since the accused could still turn back (locus poenitentiae); Mohd. Yakub: silver brought to the coast at night to await a boat was an attempt.
+* Malkiat Singh: a truck of paddy stopped inside Punjab was only preparation, since the accused could still turn back (locus poenitentiae); Mohd. Yakub: silver brought to the coast at night to await a boat was an attempt. Asgarali Pradhania: giving substances that could not cause a miscarriage was not an attempt.
 * Dahyabhai: the accused proves insanity on a preponderance of probabilities, but a reasonable doubt about mens rea still earns an acquittal.
 * Basdev: voluntary drunkenness is no excuse; the accused is presumed to have a sober man's knowledge.
 * Virsa Singh: the clause "thirdly" test for murder; Punnayya explains the difference between culpable homicide and murder.
