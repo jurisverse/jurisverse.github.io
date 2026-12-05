@@ -21,9 +21,15 @@ URL_RE = re.compile(r"\]\((https://[^)]+)\)")
 YEAR_RE = re.compile(r"\((18\d{2}|19\d{2}|20\d{2})\)\s*$")
 CIT_RE = re.compile(r"\bAIR\s+\d{4}\s+\w+\s+\d+\b|\(\d{4}\)\s+\d+\s+SCC\s+\d+|\[\d{4}\]\s+(?:Supp\s+)?\d*\s*SCR\s+\d+|\b\d{4}\s+INSC\s+\d+\b")
 FIELDS = ["unit", "case_name", "year", "report_citations_in_text", "book_links",
-          "source_guide_line", "review_status", "original_judgment_url", "verified_on", "reviewer"]
+          "source_guide_line", "review_status", "original_judgment_url", "verified_on", "reviewer",
+          "citation_source_url", "citation_checked_on"]
 
 def collect():
+    # Preserve human-entered review metadata when regenerating the derived index.
+    previous = {}
+    if REGISTER.exists():
+        with REGISTER.open(encoding="utf-8", newline="") as f:
+            previous = {r["case_name"]: r for r in csv.DictReader(f)}
     unit = ""
     rows = []
     for line_no, line in enumerate(SOURCE.read_text(encoding="utf-8").splitlines(), 1):
@@ -36,6 +42,7 @@ def collect():
         citations = sorted(set(CIT_RE.findall(body)))
         urls = URL_RE.findall(body)
         # Existing educational 'Read more' links are NOT proof of original judgments.
+        existing = previous.get(name, {})
         rows.append({
             "unit": unit,
             "case_name": name,
@@ -43,10 +50,12 @@ def collect():
             "report_citations_in_text": "; ".join(citations),
             "book_links": str(sum("jurisverse.github.io/" in url for url in urls)),
             "source_guide_line": str(line_no),
-            "review_status": "needs_primary_source_review",
-            "original_judgment_url": "",
-            "verified_on": "",
-            "reviewer": "",
+            "review_status": existing.get("review_status") or "needs_primary_source_review",
+            "original_judgment_url": existing.get("original_judgment_url", ""),
+            "verified_on": existing.get("verified_on", ""),
+            "reviewer": existing.get("reviewer", ""),
+            "citation_source_url": existing.get("citation_source_url", ""),
+            "citation_checked_on": existing.get("citation_checked_on", ""),
         })
     return rows
 
@@ -84,7 +93,8 @@ def main():
             writer.writeheader()
             writer.writerows(rows)
     annotated = sum(bool(row["report_citations_in_text"]) for row in rows)
-    print(f"{len(rows)} cases; {annotated} with report citations detected; {len(rows)-annotated} need citation investigation.")
+    referenced = sum(bool(row["citation_source_url"]) for row in rows)
+    print(f"{len(rows)} cases; {annotated} with report citations detected; {referenced} with citation source records.")
     if args.check:
         errors = check(rows)
         for error in errors:
@@ -92,7 +102,7 @@ def main():
         if errors:
             return 1
         print("PASS: source, HTML case count, subject links and review register are consistent.")
-    print("All cases remain unverified until independently reviewed against primary judgments.")
+    print("Recorded citations are not complete legal verification; check judgments and subsequent treatment.")
     return 0
 
 if __name__ == "__main__":
