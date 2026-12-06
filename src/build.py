@@ -63,7 +63,7 @@ def parse(text):
             indraft = True
             ch["lines"].append(line)
             continue
-        if line.startswith("@") and ch is None or (line.startswith("@") and line.split()[0] in ("@title","@subtitle","@paper","@sem","@color","@dark","@intro","@reading","@marks1","@marks2")):
+        if line.startswith("@") and ch is None or (line.startswith("@") and line.split()[0] in ("@title","@subtitle","@paper","@sem","@color","@dark","@intro","@reading","@marks1","@marks2","@chrono")):
             k, _, v = line[1:].partition(" ")
             if k == "reading":
                 meta["reading"].append(v.strip())
@@ -346,6 +346,32 @@ def build(src, dst, template):
     rows = sorted(seen.items(), key=lambda kv: re.sub(r"^(the|in re|re)\s+", "", kv[0].lower()))
     case_rows = "".join(f'<tr><td><a href="#{cid}">{inline(n)}</a></td><td><a href="#{u}">Unit {u[1:]}</a></td></tr>' for n, (u, cid) in rows)
     readings = "".join(f"<li>{inline(r)}</li>" for r in meta["reading"])
+    chrono, chrono_toc = "", ""
+    if meta.get("chrono") and rows:
+        utitle = {f"u{c['num']}": c["title"].split(":")[0].strip() for c in chapters}
+        items = []
+        for n, (u, cid) in rows:
+            m = re.search(r"\((\d{4})", n)
+            items.append((int(m.group(1)) if m else 9999, n, u, cid))
+        items.sort(key=lambda t: (t[0], re.sub(r"^(the|in re|re)\s+", "", t[1].lower())))
+        def era(y):
+            if y < 1900: return ("before-1900", "Before 1900")
+            if y < 1950: return ("1900-1949", "1900 to 1949")
+            if y == 9999: return ("undated", "Year not given")
+            return (f"{y//10*10}s", f"{y//10*10}s")
+        groups = {}
+        for it in items:
+            groups.setdefault(era(it[0]), []).append(it)
+        chips = "".join(f'<a href="#chrono-{k}">{lab}<small>{len(v)}</small></a>' for (k, lab), v in groups.items())
+        body = ""
+        for (k, lab), v in groups.items():
+            trs = "".join(f'<tr><td data-l="Year">{y if y != 9999 else ""}</td><td data-l="Case"><a href="#{cid}">{inline(n)}</a></td><td data-l="Where"><a href="#{u}">Unit {u[1:]}</a> {html.escape(utitle.get(u, ""))}</td></tr>' for y, n, u, cid in v)
+            body += f'<h3 id="chrono-{k}">{lab} <small class="cnt">{len(v)} cases</small></h3><div class="scroll"><table class="stack chron"><thead><tr><th>Year</th><th>Case</th><th>Where</th></tr></thead><tbody>{trs}</tbody></table></div>'
+        y0, y1 = items[0][0], max(t[0] for t in items if t[0] != 9999)
+        chrono = (f'\n  <section id="chrono" class="unit">\n   <header><span class="un">Index</span><h2>Chronological index</h2>'
+                  f'<p class="thesis">{len(items)} decisions from {y0} to {y1}, oldest first. Pick a period, then open a case.</p></header>\n'
+                  f'   <nav class="eras ui" aria-label="Jump to a period">{chips}</nav>\n   {body}\n  </section>')
+        chrono_toc = '<li><a href="#chrono"><span>§</span>Chronological index</a></li>'
     page = template
     rep = {
         "{{TITLE}}": html.escape(meta["title"]),
@@ -361,6 +387,8 @@ def build(src, dst, template):
         "{{NCASES}}": str(len(rows)),
         "{{NUNITS}}": str(len(chapters)),
         "{{READINGS}}": readings,
+        "{{CHRONO}}": chrono,
+        "{{CHRONOTOC}}": chrono_toc,
         "{{SHELF}}": json.dumps(shelf),
         "{{KEY}}": "llb-" + meta["paper"],
         "{{M1L}}": html.escape(meta.get("marks1","University exam :: 70 marks, 3 hours").split("::")[0].strip()),
