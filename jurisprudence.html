@@ -150,6 +150,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 @media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.sp{flex-basis:46px}.sp .t{font-size:13px}}
 @media(max-width:600px){body{font-size:16.5px}table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-weight:600;color:var(--mute);font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sp,.bar b{transition:none}.sp:hover{transform:none}}
+.eras{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}.eras a{display:inline-flex;align-items:baseline;gap:6px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font:500 14px/1.2 Inter,system-ui,sans-serif}.eras a:hover{background:var(--surf)}.eras small{color:var(--mute);font-size:12px}h3 .cnt{font:500 13px Inter,system-ui,sans-serif;color:var(--mute);margin-left:6px}.chron td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--c);font-weight:600}
 .cbtn,.mbar{display:none}
 @media(max-width:900px){
 .cbtn{display:flex;align-items:center;gap:8px;flex:1 1 0;min-width:0;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:var(--ink);font:600 14.5px/1.2 Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
@@ -165,8 +166,15 @@ nav.toc.open>ol li{display:block}nav.toc.open>ol a{display:grid;grid-template-co
 body.hasbar{padding-bottom:calc(76px + env(safe-area-inset-bottom))}main.one .pager{display:none}.unit [id]{scroll-margin-top:72px}
 }
 @media(min-width:901px){.toc .secs{margin:0 0 8px 30px;padding:0;list-style:none;border-left:2px solid var(--line)}.toc .secs a{display:block;padding:7px 10px;color:var(--mute);font-size:13px}.toc .secs a::after{content:"▾";float:right;color:var(--c)}.toc .secs a[aria-expanded=false]::after{content:"▸"}}
-/* Only second-level content headings collapse their own sections. */
-.body > h3.section-heading{scroll-margin-top:88px}.body > h3.section-heading .section-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;font:inherit;text-align:left;background:none;color:inherit;border:0;border-bottom:1px solid var(--line);padding:6px 0 10px;cursor:pointer}.body > h3.section-heading .section-toggle::after{content:"▾";flex:none;font:600 18px/1 Inter,system-ui,sans-serif;color:var(--c)}.body > h3.section-heading .section-toggle[aria-expanded=false]::after{content:"▸"}.body > h3.section-heading .section-toggle:focus-visible{outline:2px solid var(--c);outline-offset:3px}.body > .section-content[hidden]{display:none!important}
+/* Only second-level content headings (h3) collapse their own sections. */
+.body > h3.section-heading{scroll-margin-top:88px}
+.body > h3.section-heading .section-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;font:inherit;text-align:left;background:none;color:inherit;border:0;border-bottom:1px solid var(--line);padding:6px 0 10px;cursor:pointer}
+.body > h3.section-heading .section-toggle::after{content:"▾";flex:none;font:600 18px/1 Inter,system-ui,sans-serif;color:var(--c)}
+.body > h3.section-heading .section-toggle[aria-expanded=false]::after{content:"▸"}
+.body > h3.section-heading .section-toggle:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.body > .section-content[hidden]{display:none!important}
+
+@media(max-width:600px){.chron tr{grid-template-columns:3.1em minmax(0,1fr);column-gap:10px;padding-block:9px}.chron td::before{display:none}.chron td:nth-child(3){grid-column:2;font-size:13px;color:var(--mute)}.chron td:first-child{padding-top:3px}}
 @media print{.mbar{display:none!important}}
 @media print{.band,.toc,.quiz,.uf,.how,.pager{display:none}.wrap{display:block}main.one>.unit{display:block!important}}
 .disc{box-sizing:border-box;width:calc(min(1240px,100%) - 2*max(5vw,16px));margin:18px auto 0;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;background:var(--surf);font-size:14px;line-height:1.5;color:var(--ink)}
@@ -498,7 +506,7 @@ const cbtn=document.getElementById("cbtn"),ctxt=document.getElementById("ctxt"),
 pages.forEach(p=>{let k=0;p.querySelectorAll("h3").forEach(h=>{if(!h.id&&!h.closest(".ui"))h.id=p.id+"-s"+(++k)})});
 const short=p=>{const u=p.querySelector("header .un");return u?u.textContent.trim():""};
 const ttl=p=>{const h=p.querySelector("header h2");return h?h.textContent.trim():""};
-function sheet(on){toc.classList.toggle("open",on);cbtn.setAttribute("aria-expanded",on);if(on){openS(false);const a=toc.querySelector("ol a.on");if(a)a.scrollIntoView({block:"nearest"})}}
+function sheet(on){toc.classList.toggle("open",on);cbtn.setAttribute("aria-expanded",String(on));if(on){openS(false);const a=toc.querySelector("ol a.on");if(a)a.scrollIntoView({block:"nearest"})}}
 cbtn.addEventListener("click",()=>sheet(!toc.classList.contains("open")));
 function mobile(p){const i=pages.indexOf(p);ctxt.innerHTML=`<b>${esc(short(p))}</b>${esc(ttl(p))}`;
  const set=(a,q)=>{if(!q){a.hidden=true;return}a.hidden=false;a.setAttribute("href","#"+q.id);a.querySelector("span").textContent=(short(q)?short(q)+": ":"")+ttl(q)};set(mprev,pages[i-1]);set(mnext,pages[i+1]);
