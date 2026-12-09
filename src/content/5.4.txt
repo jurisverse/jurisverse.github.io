@@ -116,11 +116,18 @@ MCQ: The basic relationship between banker and customer is || principal and agen
 - Renamed the **Banking Regulation Act** in 1966 when extended to cooperative banks.
 
 ## 3.2 Business of banking companies
-- **Permitted business** (s.6): borrowing, lending, discounting, issuing letters of credit, collecting, acting as agents, guarantees, safe deposit, and other forms of business listed.
-- **Prohibited business** (s.8): trading in goods, except in connection with realisation of security.
-- **Restrictions**: on holding immovable property (s.9), on loans to directors and their concerns (s.20), on removal of records, and on payment of dividends (s.15).
-- **Capital and reserves** (ss.11 to 17): minimum paid-up capital; transfer of 20% of profits to a reserve fund (s.17).
-- **Cash reserve** (s.18) and **statutory liquidity ratio** (s.24).
+- **"Banking"** (s.5(b)): accepting, for the purpose of lending or investment, deposits of money from the public, repayable on demand or otherwise and withdrawable by cheque, draft, order or otherwise. Both elements (accepting public deposits, and using them for lending or investment) are needed.
+- **Licence** (s.22): no company can carry on banking in India without a licence from the RBI, which considers its ability to pay depositors, its management, capital structure, earnings prospects and the public interest. The RBI may cancel a licence after giving an opportunity to be heard.
+- **Use of the word "bank"** (s.7): only banking companies may use "bank", "banker" or "banking" in their names.
+- **Permitted business** (s.6): borrowing, lending and advancing money; discounting and dealing in bills; issuing letters of credit and guarantees; collecting and transmitting money and securities; acting as agents; safe deposit; underwriting; and other business specified by the Central government.
+- **Prohibited business** (s.8): buying, selling or bartering goods, except in connection with realising security, or bills of exchange received for collection or negotiation.
+- **Holding immovable property** (s.9): a bank cannot hold immovable property, other than for its own use, for more than seven years from acquisition (extendable by the RBI).
+- **Management** (ss.10 to 10B): limits on employing managing agents; a majority of directors must have special knowledge or experience in accountancy, agriculture, banking, economics, finance, law or small-scale industry (s.10A); a whole-time chairman or managing director approved by the RBI (s.10B).
+- **Capital and reserves**: minimum paid-up capital (s.11); voting rights of shareholders limited (s.12); transfer of at least twenty per cent of each year's profits to a reserve fund before declaring a dividend (s.17); no dividend until capitalised expenses are written off (s.15).
+- **Liquidity**: cash reserve (s.18, read with s.42 RBI Act) and statutory liquidity ratio in cash, gold or approved securities (s.24).
+- **Loans to directors** (s.20): a bank may not grant loans to its directors or firms and companies in which they are interested, except as permitted.
+- **RBI's control over advances** (s.21): the RBI may lay down policy on advances, including purposes, margins and interest rates.
+- **Unclaimed deposits** (s.26A): amounts unclaimed for ten years are transferred to the Depositor Education and Awareness Fund, but the depositor can still claim them.
 
 ## 3.3 Control and management by the RBI
 - **Licensing** (s.22): no company may carry on banking business without an RBI licence.
@@ -130,27 +137,51 @@ MCQ: The basic relationship between banker and customer is || principal and agen
 - **Banking Laws (Amendment) Act, 2025**: raised the "substantial interest" threshold to ₹2 crore, extended the tenure of directors in cooperative banks (other than chairman and whole-time directors) from 8 to 10 years, and allowed up to four nominees for deposits and lockers (simultaneous or successive).
 
 ## 3.4 Suspension of business and winding up
-- **Moratorium and reconstruction** (s.45): on the RBI's application, the Central Government may impose a moratorium on a banking company and the RBI may prepare a scheme of reconstruction or amalgamation, as in the case of YES Bank (2020) and Lakshmi Vilas Bank's amalgamation with DBS Bank India (2020).
-- **Winding up** (Part III, ss.38 to 45): only by the High Court, on the RBI's application in specified cases (inability to pay debts, conduct detrimental to depositors, or failure to comply with the Act).
+### Control and supervision by the RBI
+- **Inspection** (s.35): the RBI may inspect any bank at any time, and must give the bank a copy of the report.
+- **Directions** (s.35A): the RBI may give directions to banks in the public interest, in the interest of banking policy, or to protect depositors. Since 2017 (ss.35AA and 35AB), the Central government may authorise the RBI to direct banks to start insolvency proceedings for particular defaults under the IBC.
+- **Removal of managerial persons** (s.36AA) and **supersession of the board** of a private bank for up to twelve months, with an administrator appointed (s.36ACA).
+
+### Moratorium and reconstruction (s.45)
+- **Moratorium**: on the RBI's application, the Central government may order a moratorium on a banking company for up to six months, staying actions and proceedings against it; withdrawals by depositors may be capped during the period.
+- **Scheme of reconstruction or amalgamation**: during the moratorium (or otherwise), the RBI may prepare a scheme to reconstruct the bank or amalgamate it with another, which the Central government sanctions. It binds the bank, its depositors, creditors and employees. Examples: YES Bank's reconstruction with investment by SBI (2020) and Lakshmi Vilas Bank's amalgamation with DBS Bank India (2020).
+- **Voluntary amalgamation** (s.44A): needs approval by two-thirds of shareholders and the RBI's sanction.
+
+### Winding up (Part III, ss.38 to 45)
+- **Only by the High Court**; a bank cannot be wound up voluntarily without the RBI's certificate that it can pay its depositors in full (s.44).
+- **On the RBI's application** (s.38): the High Court must order winding up if the RBI applies on the grounds that the bank (a) has failed to comply with requirements on capital and reserves, (b) has had its licence cancelled, (c) has been prohibited from receiving deposits, or (d) cannot pay its debts or its continuance is prejudicial to depositors.
+- **Liquidator** (s.39): the RBI, SBI, another bank or a person nominated by the RBI may be appointed official liquidator.
 
 ## 3.5 Speedy disposal of winding up proceedings (Part IIIA, ss.45A to 45X)
-- The High Court has exclusive jurisdiction to decide all claims; the RBI may be appointed official liquidator; preferential payments to depositors; summary procedures; and time limits.
-- **Deposit insurance**: the DICGC Act, 1961 (amended 2021) insures deposits up to ₹5 lakh per depositor per bank, payable within 90 days of a moratorium.
+- **Exclusive jurisdiction** (s.45B): the High Court has exclusive jurisdiction to decide all claims by or against a bank being wound up, including claims about priority, and no other court can entertain them.
+- **Transfer of pending proceedings** (s.45C): proceedings pending in other courts are transferred to the winding-up court.
+- **Summary procedure** (s.45D): the liquidator settles a list of debtors and contributories, and the court decides claims summarily on affidavits.
+- **Preferential payment to depositors** (s.45R): insured depositors are paid first, through the deposit insurer.
+- **Time limits**: the Act sets time limits for steps in the winding up, to avoid the long delays seen in the 1950s and 1960s.
+- **Deposit insurance** (Deposit Insurance and Credit Guarantee Corporation Act, 1961, as amended in 2021):
+  - deposits are insured up to ₹5 lakh per depositor per bank, across all accounts held in the same capacity and right;
+  - covers commercial banks, regional rural banks, local area banks and cooperative banks;
+  - where the RBI imposes restrictions or a moratorium, the DICGC must pay insured depositors within ninety days, even before liquidation.
 
 * The BR Act (1949, renamed 1966) applies to banking companies and, with modifications, to cooperative banks.
 * Business (s.6), prohibitions (s.8), capital and reserves, CRR (s.18) and SLR (s.24).
 * RBI control: licensing (s.22), directions (s.35A), management, IBC referral (s.35AA); 2025 amendments.
 * Moratorium and reconstruction (s.45: YES Bank); winding up by the High Court; speedy disposal (Part IIIA); deposit insurance of ₹5 lakh.
+* Licence (s.22); prohibited trading (s.8); 20% to reserve fund (s.17); RBI inspection and directions (ss.35, 35A), removal of managers and supersession of boards.
+* Moratorium up to six months and schemes of reconstruction (s.45); winding up only by the High Court on RBI grounds (s.38); deposit insurance ₹5 lakh paid within 90 days.
 
 QL: Explain the control exercised by the Reserve Bank over banking companies under the Banking Regulation Act.
 QL: Discuss the provisions relating to moratorium, reconstruction and winding up of banking companies.
 QS: Section 22 of the BR Act
 QS: Deposit insurance
 QS: Banking Laws (Amendment) Act, 2025
+QS: Moratorium under s.45 of the Banking Regulation Act
+QS: Deposit insurance
 
 MCQ: No company can carry on banking business without a licence from the RBI under || s.6 | *s.22 BR Act | s.35A | s.45 || Licensing.
 MCQ: The Banking Laws (Amendment) Act, 2025 raised the "substantial interest" threshold to || ₹50 lakh | *₹2 crore | ₹5 crore | ₹10 lakh || From ₹5 lakh, unchanged since 1968.
 MCQ: Deposit insurance under the DICGC Act covers up to || ₹1 lakh | *₹5 lakh | ₹10 lakh | ₹2 lakh || Per depositor per bank.
+MCQ: A moratorium on a banking company under s.45 can be imposed for up to || one month | three months | *six months | one year || On the RBI's application.
 
 # 4 | Banking Regulation Act: extent, business and winding up
 @topics Extent and application; Business of banking companies; Provisions for winding up
@@ -186,9 +217,23 @@ MCQ: The Banking Regulation (Amendment) Act, 2020 mainly concerned || nationalis
 >> The RBI is India's central bank: it issues currency, conducts monetary policy, acts as banker to the government and the banks, regulates and supervises the financial system, and manages foreign exchange.
 
 ## 5.1 Legal status and organisation
-- Established on 1 April 1935 under the RBI Act, 1934; nationalised from 1 January 1949. It is a body corporate with perpetual succession.
-- **Central Board of Directors** (s.8): Governor, up to four Deputy Governors, directors nominated by the Central Government, and government officials. Local Boards for four regions.
-- The Central Government may give directions to the RBI in the public interest, after consulting the Governor (s.7).
+- **Establishment**: the RBI was set up on 1 April 1935 under the RBI Act, 1934, as a shareholders' bank, and nationalised from 1 January 1949. It is a body corporate with perpetual succession and a common seal.
+- **Central Board of Directors** (s.8): the Governor and up to four Deputy Governors (appointed by the Central government), directors nominated from the Local Boards, ten directors nominated by the Central government, and two government officials. Four Local Boards cover the regions.
+- **Government directions** (s.7): the Central government may give the RBI directions it considers necessary in the public interest, after consulting the Governor. The power was first publicly discussed in 2018 and has not been formally used.
+- **Main functions**:
+
+| Function | Provision |
+|---|---|
+| Sole right to issue bank notes (other than one-rupee notes and coins) | ss.22 to 26 |
+| Banker to the Central and State governments; managing public debt | ss.20 and 21 |
+| Bankers' bank: cash reserve ratio and lender of last resort | ss.42 and 17 |
+| Monetary policy: inflation targeting (four per cent, with a band of two to six per cent) by the Monetary Policy Committee | ss.45ZA and 45ZB |
+| Regulation of banks | Banking Regulation Act, 1949 |
+| Regulation of non-banking financial companies: registration, net owned funds, reserve fund | ss.45-IA to 45-IC (Chapter IIIB) |
+| Foreign exchange management | FEMA, 1999 |
+| Payment and settlement systems | Payment and Settlement Systems Act, 2007 |
+
+- **Business the RBI may transact** (s.17) and may not (s.19): it may accept deposits from governments and banks, buy and sell securities, make advances against approved security, and act as lender of last resort; it may not trade, have a direct interest in commercial undertakings, or lend against immovable property.
 
 ## 5.2 Objectives and functions
 - **Preamble**: to regulate the issue of bank notes, keep reserves to secure monetary stability, operate the currency and credit system to its advantage, and (since 2016) to operate a modern monetary policy framework to meet the challenge of an increasingly complex economy.
@@ -216,6 +261,7 @@ CASE: Vivek Narayan Sharma v Union of India (2023) :: Facts: In November 2016 th
 * Banker to government; banker's bank (ss.17, 18 and 42); lender of last resort.
 * Foreign exchange, NBFC regulation (Chapter IIIB), payment systems, supervision.
 * Cooperative banking: 1904 and 1912 Acts, State and multi-State Acts, the 1966 Rules, the 2020 amendment, the 97th Amendment (Rajendra N. Shah).
+* RBI functions: note issue (s.22), government's banker, bankers' bank (CRR s.42), inflation targeting by the MPC (ss.45ZA, 45ZB), NBFC regulation (Chapter IIIB).
 
 QL: Discuss the functions of the Reserve Bank of India under the RBI Act, 1934.
 QL: Explain the role of the Monetary Policy Committee and the RBI's power over currency, with reference to the demonetisation case.
@@ -227,6 +273,7 @@ QS: Section 42 of the RBI Act
 MCQ: The Monetary Policy Committee was inserted into the RBI Act in || 2000 | *2016 | 1991 | 2020 || ss.45ZA to 45ZL.
 MCQ: The 2016 demonetisation was upheld in || Rajendra N. Shah | *Vivek Narayan Sharma v Union of India | R.C. Cooper | Pandurang Chaugule || 2023, by 4:1.
 MCQ: Scheduled banks must maintain a cash reserve with the RBI under || s.17 | *s.42 RBI Act | s.18 | s.22 || CRR.
+MCQ: The Monetary Policy Committee is constituted under || s.7 | s.22 | *s.45ZB RBI Act | s.35A BR Act || The inflation target is fixed under s.45ZA.
 
 # 6 | Nationalisation of banks
 @topics Banking Companies (Acquisition and Transfer of Undertakings) Acts, 1969 and 1970; Legislative competence for nationalisation; Banks before and after nationalisation
@@ -317,19 +364,55 @@ MCQ: Contraventions under FEMA are || criminal offences | *civil, punishable wit
 - **Presumptions** (s.118): consideration, date, time of acceptance, transfer before maturity, and holder in due course.
 
 ## 8.3 Negotiation, presentment and discharge
-- **Negotiation** (s.14): transfer so as to constitute the transferee a holder. By delivery for bearer instruments (s.47); by indorsement and delivery for order instruments (s.48). Kinds of indorsement: blank, special, restrictive, conditional, and sans recourse.
-- **Presentment**: for acceptance (s.61, bills payable after sight) and for payment (s.64), at the proper place and time; excused in certain cases (s.76).
-- **Discharge**: by payment in due course (s.10, s.82), cancellation, release, material alteration (s.87), and other modes.
+### Holder and holder in due course
+- **Holder** (s.8): the person entitled in his own name to possession of the instrument and to receive or recover the amount due.
+- **Holder in due course** (s.9): a person who, for consideration, became the possessor of a bearer instrument or the payee or indorsee of an order instrument, before the amount became payable, and without sufficient cause to believe that any defect existed in the title of the person from whom he derived his title.
+- **Privileges** (ss.36, 53 and 58): a holder in due course takes the instrument free from defects of title of prior parties and from defences available between them; every prior party is liable to him until the instrument is satisfied; and a person who derives title from him has the same rights. Even a forged instrument confers no title, however (forgery is a nullity).
+- **Presumptions** (s.118): until the contrary is proved, it is presumed that every instrument was made or drawn for consideration, was accepted, indorsed and transferred for consideration, was dated and indorsed in the order shown, and that the holder is a holder in due course. The presumption is rebuttable.
+
+### Negotiation
+- **Meaning** (s.14): transfer of an instrument to a person so as to constitute him the holder.
+- **Modes**: bearer instruments by delivery (s.47); order instruments by indorsement and delivery (s.48).
+- **Kinds of indorsement**: blank (only the signature, s.16), special or full (naming the indorsee), restrictive (limiting further negotiation, s.50), conditional, and *sans recours* (excluding the indorser's liability, s.52).
+- **Indorsement must be of the whole amount** (s.56): a partial indorsement is not valid for negotiation.
+
+### Presentment
+- **For acceptance** (s.61): a bill payable after sight must be presented to the drawee for acceptance, otherwise no party is liable on it.
+- **For payment** (s.64): an instrument must be presented for payment to the maker, acceptor or drawee, at the proper place (s.68 to 70) and within business hours (s.65); otherwise the other parties are not liable to the holder. A cheque must be presented within a reasonable time to keep the drawer liable (s.72; RBI rules fix three months for validity).
+- **When presentment is excused** (s.76): the maker or drawee intentionally prevents it, the place of payment is closed, no person is there to pay, he cannot be found after search, or the party has promised to pay notwithstanding non-presentment.
+
+### Discharge
+- **From liability on the instrument**: payment in due course (s.10, s.82), cancellation of the acceptor's or indorser's name, release, allowing the drawee more than forty-eight hours to accept, and material alteration without the consent of the parties (s.87), which discharges every party who did not consent.
 
 ## 8.4 Dishonour, noting, protest and payment for honour
-- **Dishonour** by non-acceptance (s.91) or non-payment (s.92). Notice of dishonour must be given to prior parties to charge them (s.93).
-- **Noting** (s.99): a notary public records the fact of dishonour on the instrument. **Protest** (s.100): a formal certificate of dishonour by a notary. Protest is compulsory for foreign bills (s.104).
-- **Acceptance and payment for honour** (ss.108 to 116): a stranger may accept or pay for the honour of a party, acquiring the rights of the holder against that party.
+- **Dishonour by non-acceptance** (s.91): when the drawee does not accept within forty-eight hours of presentment, or where presentment is excused and the bill is not accepted.
+- **Dishonour by non-payment** (s.92): when the maker, acceptor or drawee defaults in payment on being duly required to pay.
+- **Notice of dishonour** (ss.93 to 98):
+  - must be given by the holder to all other parties whom he seeks to make liable; a party who is not given notice is discharged (s.93);
+  - may be oral or written, must be given within a reasonable time, and may be given to the party's agent (ss.94 and 95);
+  - is **not necessary** (s.98) where it is dispensed with by the party entitled to it, where the drawer has countermanded payment, where the party charged could not suffer damage for want of notice, where the party cannot be found after reasonable search, where the party has promised to pay unconditionally, or where the instrument is not payable because the drawer has no funds.
+- **Noting** (s.99): a notary public records on the instrument, or a paper attached to it, the fact of dishonour, its date and the reasons, within a reasonable time.
+- **Protest** (s.100): a formal certificate by a notary attesting the dishonour; it may also be made for better security where the acceptor becomes insolvent. Protest is compulsory for foreign bills (s.104) when required by the law of the place where they are drawn.
+- **Acceptance and payment for honour** (ss.108 to 116): after noting or protest, a stranger may, with the holder's consent, accept or pay the bill for the honour of a party liable on it. He then acquires the rights of the holder against the party for whose honour he paid and all parties liable to that party.
+- **Compensation** (s.117): the holder recovers the amount due, interest at eighteen per cent per annum from maturity, and expenses of presentment, noting and protest.
+- **Criminal liability for dishonoured cheques**: see 8.6 (s.138).
 
 ## 8.5 Cheques: crossing and protection of bankers
-- **Crossing** (ss.123 to 131): general crossing (two parallel transverse lines, with or without "and company"), special crossing (the name of a banker), and "not negotiable" crossing (s.130: the holder cannot give a better title than he has). "Account payee" is a direction to the collecting banker by banking practice.
-- **Paying banker's protection** (s.85 and s.128): payment in due course of a cheque purporting to be indorsed by the payee.
-- **Collecting banker's protection** (s.131): a banker who in good faith and without negligence receives payment for a customer of a crossed cheque is not liable to the true owner if the customer's title is defective.
+### Crossing (ss.123 to 131A)
+- **General crossing** (s.123): two parallel transverse lines, with or without the words "and company" or "not negotiable". The paying banker must pay only to a banker.
+- **Special crossing** (s.124): the name of a particular banker is added; payment only to that banker or his agent for collection.
+- **"Not negotiable"** (s.130): the cheque can still be transferred, but the transferee cannot get a better title than the transferor had, so the protection of a holder in due course is lost.
+- **"Account payee only"**: not in the Act, but by banking practice a direction to the collecting banker to credit the proceeds only to the payee's account; a collecting banker who credits another account is negligent.
+- **Who may cross** (s.125): the drawer, the holder, and the banker to whom it is crossed specially.
+
+### Duties of the paying banker
+- To honour the customer's cheques up to the available balance and any agreed overdraft (s.31), within a reasonable time. **Wrongful dishonour** makes the bank liable to compensate the drawer for loss, and for loss of credit in the case of a trader.
+- To stop payment on the customer's countermand, or on notice of his death, insolvency, insanity, or an attachment or prohibitory order.
+- To verify the drawer's signature. A bank that pays a cheque with a **forged signature** pays without authority and must bear the loss, unless the customer's own negligence directly caused it; a mere failure by the customer to detect the forgery from his pass book does not stop him from claiming (*Canara Bank v Canara Sales Corporation*, 1987).
+
+### Statutory protection
+- **Paying banker** (s.85): a banker who pays a cheque payable to order, purporting to be indorsed by or on behalf of the payee, is discharged by payment in due course, even if the indorsement was forged. For bearer cheques, payment to the bearer discharges him. Under s.128, a banker who pays a crossed cheque in due course in accordance with the crossing is in the same position as if he had paid the true owner. "Payment in due course" (s.10) means payment according to the apparent tenor, in good faith and without negligence.
+- **Collecting banker** (s.131): a banker who in good faith and without negligence receives payment for a customer of a cheque crossed generally or specially to himself is not liable to the true owner merely because the customer's title proves defective. Negligence includes opening an account without proper introduction or KYC, crediting a cheque payable to a company or an official into an individual's account without inquiry, and ignoring an "account payee" crossing.
 
 ## 8.6 Dishonour of cheques: s.138
 - **Offence**: dishonour of a cheque for insufficiency of funds or because it exceeds the arranged amount, for the discharge of a legally enforceable debt or liability. Conditions: presentation within the cheque's period of validity (three months under RBI directions); a written demand notice within 30 days of receiving information of dishonour; failure to pay within 15 days of receiving the notice. Punishment: imprisonment up to two years, or fine up to twice the amount, or both.
@@ -356,6 +439,9 @@ CASE: Mardia Chemicals Ltd v Union of India (2004) :: Facts: Borrowers challenge
 * Crossing (ss.123 to 131); protection of paying and collecting bankers (ss.85 and 131).
 * Section 138: notice within 30 days, payment within 15 days; presumption including the debt (Rangappa); company liability; interim compensation; expeditious trial directions (2021).
 * Pledge, hypothecation, guarantee; SARFAESI (Mardia Chemicals).
+* Holder in due course takes free from prior defects (s.9; ss.36, 53); presumptions under s.118 are rebuttable.
+* Notice of dishonour needed to charge prior parties (s.93), except as in s.98; compensation with 18% interest (s.117).
+* Forged signature: bank bears the loss unless the customer's negligence caused it (Canara Bank v Canara Sales Corporation); protection for paying (ss.85, 128) and collecting bankers (s.131) depends on good faith and no negligence.
 
 QL: Define promissory note, bill of exchange and cheque. Distinguish between them.
 QL: Who is a holder in due course? What are his privileges?
@@ -364,11 +450,16 @@ QL: Explain the protection available to paying and collecting bankers.
 QS: Noting and protest
 QS: "Not negotiable" crossing
 QS: Hypothecation
+QS: Holder in due course
+QS: Notice of dishonour
+QS: Protection of the collecting banker
 
 MCQ: The presumption under s.139 NI Act includes the existence of a legally enforceable debt, as held in || Mardia Chemicals | *Rangappa v Sri Mohan | Syndicate Bank | Tournier || 2010.
 MCQ: A demand notice under s.138 NI Act must be issued within || 15 days | *30 days of receiving information of dishonour | 3 months | 60 days || Payment within 15 days of notice.
 MCQ: A holder in due course takes the instrument || subject to all equities | *free from defects in the title of prior parties | only if registered | only after maturity || s.53.
 MCQ: The SARFAESI Act was upheld, but the 75% pre-deposit struck down, in || Rangappa | *Mardia Chemicals v Union of India | R.C. Cooper | Pandurang Chaugule || 2004.
+MCQ: A bank that pays a cheque bearing the drawer's forged signature || is protected by s.85 | *must bear the loss unless the customer's negligence caused it | can debit the customer always | is protected by s.131 || Canara Bank v Canara Sales Corporation (1987).
+MCQ: Notice of dishonour is NOT necessary where || the drawer has funds | *the drawer has countermanded payment | the holder wishes to sue all parties | the bill is inland || s.98.
 
 # 9 | Reforms in Indian banking law
 @topics The Indian Banking Commission and banking laws
