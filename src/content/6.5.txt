@@ -174,27 +174,43 @@ CASE: Attorney General of India v Lachma Devi (1986) :: Facts: The Rajasthan Hig
 - These modes were abandoned because they were cruel and degrading, brutalised society, and did not deter crime effectively. Modern penology emphasises human dignity, proportionality and reformation.
 
 ## 3.6 Punishments under Indian criminal law
-- **Section 4 BNS** (s.53 IPC): (a) death; (b) imprisonment for life; (c) imprisonment, rigorous or simple; (d) forfeiture of property; (e) fine; and (f) **community service** (new).
-- **Community service** is provided for petty offences such as attempting suicide to compel or restrain a public servant (s.226), petty theft on return of property by a first offender (s.303(2)), defamation (s.356), and misconduct in public by a drunken person (s.355).
-- "Imprisonment for life" means imprisonment for the remainder of the convict's natural life, unless commuted or remitted (*Gopal Vinayak Godse v State of Maharashtra*, 1961).
+- **Section 4 BNS** (s.53 IPC) lists the punishments: (a) death; (b) imprisonment for life; (c) imprisonment, which is rigorous (with hard labour) or simple; (d) forfeiture of property; (e) fine; and (f) **community service** (new in 2023).
+- **Who decides the sentence**: the trial court, after convicting, hears the accused on the question of sentence (s.258(2) BNSS in sessions trials, with a similar rule in warrant cases). The hearing is not a formality: the court must consider the offender's age, background, conduct and prospects of reform as well as the crime (*Santa Singh v State of Punjab*, 1976).
+- **Limits on the court**: it cannot exceed the maximum fixed for the offence, must impose any minimum the law prescribes, and must give special reasons where it departs from a statutory norm (for example, s.402 BNSS when it refuses probation to an eligible offender).
+- **Commutation by the government**: the appropriate government may commute a sentence (s.5 BNS; s.474 BNSS), for example death to life imprisonment, or life to imprisonment up to fourteen years.
+- **Imprisonment for life** means imprisonment for the remainder of the convict's natural life, unless commuted or remitted (*Gopal Vinayak Godse v State of Maharashtra*, 1961). Some BNS offences (such as gang rape, s.70) now say so expressly. Fractions of life imprisonment are reckoned as twenty years only for calculating other terms (s.6 BNS), not for release.
+- **Community service** (s.4(f); explained in s.23 BNSS as work the court orders a convict to do as a form of punishment that benefits the community, for which he is not paid). It is provided for petty offences such as attempting suicide to compel or restrain a public servant (s.226), petty theft of property worth under five thousand rupees by a first offender who returns it (s.303(2)), defamation (s.356(2)), and misconduct in public by a drunken person (s.355). It can be ordered only where the offence provides for it.
+- **Forfeiture of property** survives only where a specific offence provides for it (for example, s.154 BNS on property taken in waging war against a friendly power).
 
 ## 3.7 Capital punishment
-- The death penalty is available for murder (s.103 BNS), terrorism, waging war, aggravated rape and gang rape of minors, and some other offences.
+- **Offences carrying death**: murder (s.103 BNS), murder by a life convict (s.104, now with an alternative of life imprisonment), waging war (s.147), fabricating false evidence leading to an innocent person's execution (s.230(2)), terrorist act causing death (s.113), organised crime causing death (s.111), rape causing death or persistent vegetative state (s.66), gang rape of a woman under eighteen (s.70(2)), repeat offenders in rape (s.71), and certain offences under special laws (NDPS Act s.31A, POCSO s.6 as amended in 2019).
+- **Who decides and how**:
+  - The Sessions Court imposes the sentence and must give **special reasons** for choosing death over life imprisonment (s.393(3) BNSS [s.354(3) CrPC]).
+  - The sentence cannot be carried out until the **High Court confirms** it (s.407 BNSS [s.366 CrPC]). The High Court may confirm, order further inquiry, acquit, or convict of another offence.
+  - An appeal lies to the Supreme Court; a review petition in a death case is heard in open court by at least three judges (*Mohd. Arif v Registrar, Supreme Court*, 2014).
+  - Mercy petitions go to the Governor (Art. 161) and the President (Art. 72). Section 472 BNSS now sets the procedure and time limits for them.
+- **Judicial review of mercy decisions**: the President and Governor may examine the merits afresh and need not give an oral hearing (*Kehar Singh v Union of India*, 1989); but a decision can be reviewed by courts on narrow grounds such as mala fides, irrelevant or extraneous considerations, or failure to apply the mind (*Epuru Sudhakar v Government of Andhra Pradesh*, 2006).
 
 CASE: Bachan Singh v State of Punjab (1980) :: Facts: Bachan Singh, sentenced to death for murder, challenged the death penalty. || Issue: Is the death penalty constitutional, and when can it be imposed? || Held: A Constitution Bench (4:1) upheld it, but held that life imprisonment is the rule and death the exception, only in the "rarest of rare cases" when the alternative is unquestionably foreclosed, after weighing aggravating and mitigating circumstances of the crime and the criminal. Bhagwati J dissented. || Significance: The basis of Indian death penalty law.
 
-- **Machhi Singh v State of Punjab** (1983) laid down categories for the "rarest of rare" test (manner, motive, anti-social nature, magnitude, personality of the victim).
-- **Mandatory death sentence** (s.303 IPC, for murder by a life convict) was struck down in *Mithu v State of Punjab* (1983).
-- **Delay in executing a death sentence**: in *Shatrughan Chauhan v Union of India* (2014), inordinate delay in deciding mercy petitions was held to be a ground for commutation. The BNSS now sets timelines for mercy petitions (s.472).
+- **Machhi Singh v State of Punjab** (1983) gave categories for applying the test: the manner of the murder (extremely brutal or diabolical), the motive (total depravity, such as murder for money or by a hired killer), the anti-social or abhorrent nature (such as dowry deaths or killings of Scheduled Caste members), the magnitude (many victims), and the personality of the victim (an innocent child, a helpless woman, an old or infirm person, or a public figure killed for political reasons). It asks the court to draw up a balance sheet of aggravating and mitigating circumstances.
+- **Mitigating circumstances** recognised since Bachan Singh: the offender's young or old age, mental or emotional disturbance, the probability of reform, acting under duress or the domination of another, and a reasonable belief that the act was morally justified.
+- **Mandatory death sentence** (s.303 IPC, for murder by a life convict) was struck down in *Mithu v State of Punjab* (1983), because the court must be able to weigh the circumstances. Section 104 BNS therefore allows life imprisonment as an alternative.
+- **Delay and supervening circumstances**: in *Shatrughan Chauhan v Union of India* (2014), inordinate and unexplained delay in deciding mercy petitions, insanity, illegal solitary confinement and procedural lapses were held to be grounds for commutation.
 - **Method of execution**: hanging was upheld in *Deena Dayal v Union of India* (1983).
-- **Sentencing process**: *Manoj v State of Madhya Pradesh* (2022) required trial courts to collect mitigating information (psychological evaluation, background, prison conduct) before sentencing in capital cases.
-- **Special category of life sentence**: in *Union of India v V. Sriharan* (2015), a Constitution Bench held that the High Court and Supreme Court may impose a life sentence without remission for a fixed term beyond 14 years, or for the whole of life, as an alternative to the death penalty (following *Swamy Shraddananda*, 2008).
-- **Debate**: the Law Commission's 262nd Report (2015) recommended abolition of the death penalty for all crimes other than terrorism-related offences and waging war. Arguments for retention: deterrence, retribution, public sentiment. Arguments for abolition: irreversibility of errors, arbitrariness in application, no proven deterrent effect, and the global trend towards abolition.
+- **Sentencing information**: *Manoj v State of Madhya Pradesh* (2022) requires trial courts to collect mitigating material (psychological evaluation, background, and the convict's conduct in prison) before deciding on death.
+- **Special category of life sentence**: in *Union of India v V. Sriharan* (2015), a Constitution Bench held that the High Court and Supreme Court may impose a life sentence without remission for a fixed term beyond fourteen years, or for the whole of life, as an alternative to death (following *Swamy Shraddananda*, 2008). Trial courts cannot.
+- **Debate**: the Law Commission's 262nd Report (2015) recommended abolition for all crimes other than terrorism-related offences and waging war. For retention: deterrence, retribution, public sentiment. For abolition: irreversibility of errors, arbitrariness and class bias in application, no proven extra deterrent effect over life imprisonment, and the global trend.
 
 ## 3.8 Imprisonment, fine and cancellation of licences
-- **Imprisonment**: rigorous (with hard labour) or simple; solitary confinement only within limits (ss.11 and 12 BNS).
-- **Fine**: imposed alone or with imprisonment; imprisonment in default of fine (s.8 BNS).
-- **Cancellation or withdrawal of licences**: driving licences (Motor Vehicles Act), arms licences (Arms Act), trade and professional licences, as regulatory sanctions.
+- **Imprisonment** is rigorous (with hard labour) or simple. The court decides which, where the offence allows either.
+- **Solitary confinement** is allowed only as part of rigorous imprisonment for certain offences, and only within limits: not more than three months in all (one month if the term is up to six months, two months if up to a year), not more than fourteen days at a time with equal intervals, and not more than seven days in a month where the term exceeds three months (ss.11 and 12 BNS). The Supreme Court has held that it cannot be imposed on prisoners merely awaiting the outcome of death-sentence proceedings (*Sunil Batra*, 1978).
+- **Fine**:
+  - Where no amount is fixed, the fine is unlimited but must not be excessive (s.8(1) BNS).
+  - Imprisonment in default of payment may be ordered (s.8(2)). Where the offence is punishable with imprisonment and fine, the default term cannot exceed one-fourth of the maximum imprisonment for the offence (s.8(3)). Where the offence is punishable with fine only, default imprisonment is simple and limited by a scale linked to the amount of the fine (s.8(5)).
+  - Paying the fine, or a proportionate part, ends the default imprisonment (s.9).
+- **Fine and compensation**: the court may order all or part of the fine to be paid to the victim (s.395 BNSS). See 9.2.
+- **Cancellation or withdrawal of licences**: driving licences (Motor Vehicles Act), arms licences (Arms Act), trade and professional licences, as regulatory sanctions imposed by the licensing authority, usually after a notice and hearing.
 
 ## 3.9 Recent judgments (2025–26)
 
@@ -207,6 +223,8 @@ CASE: Rishi Malhotra v Union of India (2026) :: Facts: A petition argued that ha
 * Punishments under s.4 BNS, including community service (new).
 * Death penalty: rarest of rare (Bachan Singh; Machhi Singh); mandatory death struck down (Mithu); delay (Shatrughan Chauhan); mitigation (Manoj); fixed-term life without remission (Sriharan); abolition debate (262nd Report).
 * Imprisonment, fine and licence cancellation.
+* Death sentence: special reasons (s.393(3) BNSS), High Court confirmation (s.407), open-court review (Mohd. Arif), mercy under Arts. 72 and 161 with limited judicial review (Kehar Singh; Epuru Sudhakar).
+* Solitary confinement limits (ss.11 and 12 BNS); default imprisonment for fine capped at one-fourth of the maximum term (s.8 BNS).
 
 QL: Trace the history of discarded modes of punishment and explain why they were abandoned.
 QL: "Life imprisonment is the rule and death sentence an exception." Discuss with reference to Bachan Singh and later cases.
@@ -214,10 +232,14 @@ QL: Discuss community service as a new form of punishment under the BNS.
 QS: Public execution
 QS: Rarest of rare doctrine
 QS: Union of India v V. Sriharan
+QS: Confirmation of death sentence by the High Court
+QS: Machhi Singh categories
 
 MCQ: Public hanging was held to violate Art. 21 in || Bachan Singh | *Attorney General of India v Lachma Devi | Mithu | Deena Dayal || 1986.
 MCQ: The mandatory death penalty under s.303 IPC was struck down in || Bachan Singh | *Mithu v State of Punjab | Machhi Singh | Shatrughan Chauhan || 1983.
 MCQ: Community service is a punishment under || s.53 IPC | *s.4(f) BNS | s.401 BNSS | the Probation of Offenders Act || New in 2023.
+MCQ: A death sentence passed by a Court of Session can be executed only after || the President rejects mercy | *confirmation by the High Court | an appeal to the Supreme Court | the Governor's approval || s.407 BNSS (s.366 CrPC).
+MCQ: Judicial review of the President's mercy decision is available on grounds such as mala fides, as held in || Kehar Singh | *Epuru Sudhakar v Government of AP | Bachan Singh | Mithu || 2006.
 
 # 4 | The prison system
 @topics Administrative organisation of prisons; Recruitment and training; Jail manuals and powers of prison officials; Classification of prisoners; Constitutional imperatives and prison reforms; Open prisons; Violation of prison rules; Appraisal of imprisonment
@@ -230,7 +252,13 @@ MCQ: Community service is a punishment under || s.53 IPC | *s.4(f) BNS | s.401 B
 - **Model Prison Manual, 2016** and the **Model Prisons and Correctional Services Act, 2023** (circulated by the Ministry of Home Affairs for States): classification and separation of prisoners, high-security jails, open and semi-open prisons, use of technology (video conferencing, electronic monitoring for leave), legal aid, vocational training, and aftercare.
 
 ## 4.4 Classification of prisoners
-- By sex (male and female, kept separately), age (juveniles must not be kept in prisons; young offenders separately), status (undertrials separately from convicts), offence and sentence, and security risk. The majority of prisoners in India are undertrials.
+- **By sex**: women are kept in separate prisons or enclosures, guarded by women staff (s.27 Prisons Act, 1894). Children up to six may stay with their mothers.
+- **By age**: children in conflict with the law are never kept in a prison or police lock-up (ss.10 and 12 JJ Act, 2015). Prisoners under twenty-one are kept apart from adults.
+- **By status**: undertrials are kept separately from convicts, and civil prisoners from criminal prisoners (s.27). Undertrials are about three-quarters of India's prison population.
+- **By offence, sentence and risk**: first offenders apart from habitual offenders; high-security prisoners in separate wards; classification boards in some States.
+- **Undertrials and the law**: an undertrial who has been detained for half the maximum term of imprisonment for the offence must be released on bond; a first-time offender, after one-third (s.479 BNSS [s.436A CrPC]). This does not apply to offences punishable with death or life imprisonment. The superintendent must apply to the court for release. Undertrial Review Committees in each district review such cases (*In re Inhuman Conditions in 1382 Prisons*, 2016 onwards).
+
+CASE: Hussainara Khatoon v State of Bihar (1979) :: Facts: Newspaper reports showed that thousands of undertrials in Bihar's jails had been held for years, some for longer than the maximum sentence for their alleged offences, because they could not afford bail or lawyers. A petition was filed in the Supreme Court. || Issue: Does prolonged detention without trial violate fundamental rights? || Held: Yes. A procedure that keeps a person in jail for years without trial is not "reasonable, fair and just" under Article 21. Speedy trial is part of Article 21; the State must provide free legal aid to the poor (Article 39A); and undertrials held for longer than the maximum term were ordered released. || Significance: The origin of the right to speedy trial and of legal aid in criminal cases.
 
 ## 4.5 Constitutional imperatives and prison reforms
 CASE: Sunil Batra v Delhi Administration (1978 and 1980) :: Facts: In the first case, a prisoner sentenced to death was kept in solitary confinement before his sentence was final, and others were kept in bar fetters. In the second, a prisoner wrote to a judge about torture of a fellow prisoner by a warder. || Issue: Do prisoners retain fundamental rights? || Held: Yes, except those necessarily curtailed by imprisonment. Solitary confinement before the sentence became final, and bar fetters without strict necessity, violated Articles 14, 19 and 21. In the second case, the letter was treated as a writ petition, and the Court issued guidelines for prison visits, grievance redressal and the role of judges as visitors. || Significance: The charter of prisoners' rights.
@@ -246,7 +274,10 @@ CASE: Sukanya Shantha v Union of India (2024) :: Facts: A journalist's investiga
 - Advantages: reformation, reduced cost, preparation for release, reduced overcrowding. The Supreme Court has repeatedly encouraged States to expand open prisons.
 
 ## 4.7 Violation of prison rules
-- **Prison offences** (s.45 Prisons Act): disobedience, assault, possessing prohibited articles, escape attempts. Punishments by the superintendent include loss of remission, restrictions on privileges, and separate confinement within limits (s.46). Due process and proportionality apply (Sunil Batra).
+- **Prison offences** (s.45 Prisons Act, 1894) include wilful disobedience of rules, assault or criminal force, use of insulting or threatening language, immoral or indecent conduct, wilfully disabling himself from labour, conspiring to escape, possessing prohibited articles, and wilfully damaging prison property.
+- **Who punishes**: the superintendent, after examining the prisoner (s.46). Punishments include a formal warning, change of labour, loss of privileges, loss of remission earned, restricted diet within limits, and separate or cellular confinement within limits. Where the offence is serious and the superintendent's powers are inadequate, the prisoner is sent to a Magistrate for trial (s.52).
+- **Safeguards**: every punishment must be recorded in the punishment book (s.51); the prisoner must be told the charge and heard; punishments must be proportionate; and bar fetters or solitary confinement cannot be imposed without strict necessity and review (*Sunil Batra*, 1978).
+- **Escape** from lawful custody is an offence under s.262 BNS.
 
 ## 4.8 Appraisal of imprisonment
 - **Arguments for**: incapacitation, deterrence, retribution, and the possibility of reformation.
@@ -263,6 +294,8 @@ CASE: Sathyan Naravoor v Union of India (2026) :: Facts: Prisoners with disabili
 * Classification by sex, age, status and risk; most prisoners are undertrials.
 * Prisoners' rights (Sunil Batra; Prem Shankar Shukla; Charles Sobhraj); caste-based discrimination struck down (Sukanya Shantha, 2024); prison problems (Rama Murthy).
 * Open prisons; prison offences; appraisal of imprisonment.
+* Undertrials: release after half the maximum term, first offenders after one-third (s.479 BNSS); speedy trial and legal aid (Hussainara Khatoon).
+* Prison offences and punishments (ss.45 to 47 Prisons Act); safeguards (Sunil Batra).
 
 QL: Discuss the rights of prisoners as developed by the Supreme Court.
 QL: Critically appraise imprisonment as a mode of punishment. What are the alternatives?
@@ -270,6 +303,8 @@ QL: Explain the concept and advantages of open prisons.
 QS: Sukanya Shantha v Union of India
 QS: Model Prisons and Correctional Services Act, 2023
 QS: Classification of prisoners
+QS: Hussainara Khatoon v State of Bihar
+QS: Prison offences under the Prisons Act, 1894
 
 MCQ: Routine handcuffing of undertrials was held to violate Art. 21 in || Sunil Batra | *Prem Shankar Shukla v Delhi Administration | Rama Murthy | Charles Sobhraj || 1980.
 MCQ: Caste-based division of work in prison manuals was struck down in || Rama Murthy | *Sukanya Shantha v Union of India | Sunil Batra | Prem Shankar Shukla || 2024.
@@ -347,13 +382,29 @@ MCQ: Records of juveniles are to be destroyed after the specified period under |
 >> Probation releases an offender on good conduct, under supervision, instead of sending him to prison. Indian law provides for it, but courts use it less than they could, and probation services are weak.
 
 ## 7.1 The Probation of Offenders Act, 1958
-- **Section 3**: release after admonition for certain offences (theft, criminal misappropriation, cheating and offences punishable with up to two years), with no previous conviction.
-- **Section 4**: release on probation of good conduct, on entering a bond, for up to three years, with or without supervision by a probation officer, for any offence not punishable with death or life imprisonment.
-- **Section 5**: the court may order compensation and costs to the victim.
-- **Section 6**: a person under 21 shall not be sentenced to imprisonment unless the court, after considering the probation officer's report, records reasons that it would not be desirable to deal with him under ss.3 or 4.
-- **Section 12**: no disqualification attaching to a conviction for persons dealt with under ss.3 or 4.
-- **Sections 13 and 14**: appointment and duties of probation officers (inquiries, supervision, reports).
-- Section 401 BNSS (s.360 CrPC) applies where the Act is not in force.
+Probation releases a convicted offender into the community, under conditions and sometimes supervision, instead of sending him to prison. The court records a conviction but suspends punishment.
+
+| Section | Who qualifies | What the court can do | Key condition |
+|---|---|---|---|
+| s.3 Admonition | Offender convicted of theft (s.303 BNS [379 IPC]), theft in a building or by a servant, dishonest misappropriation, cheating, or any offence punishable with up to two years' imprisonment or fine or both | Release after due admonition (a formal warning) | No previous conviction proved |
+| s.4 Probation of good conduct | Any offender convicted of an offence not punishable with death or life imprisonment | Release on a bond, with or without sureties, to appear for sentence when called within up to three years, and to keep the peace and be of good behaviour; may add a supervision order | Offender or surety must have a fixed abode or regular occupation within the court's jurisdiction |
+| s.6 Young offenders | Under twenty-one, offence not punishable with life imprisonment | Court must not imprison unless satisfied that ss.3 or 4 are unsuitable, and must record reasons | Must call for and consider the probation officer's report |
+
+- **What the court considers** (ss.3 and 4): the circumstances of the case, including the nature of the offence and the character of the offender, and any report of a probation officer.
+- **Supervision order** (s.4(3) and (4)): places the offender under a named probation officer for at least one year, with conditions about residence, abstention from intoxicants and the like, explained to the offender.
+- **Compensation and costs** (s.5): when releasing under ss.3 or 4, the court may order the offender to pay compensation for loss or injury to any person and the costs of the proceedings.
+- **Variation** (s.8): the court may vary the conditions of the bond, or extend probation, but not beyond three years in all.
+- **Breach of conditions** (s.9): the court may issue a warrant or summons. If satisfied that the offender has broken the bond, it may sentence him for the original offence, or, for a first failure, impose a penalty not exceeding fifty rupees while continuing the bond.
+- **Appeal and revision** (s.11): appellate and revisional courts, including the High Court, may pass orders under the Act. In *Rattan Lal v State of Punjab* (1964), the Supreme Court held that an appellate court could apply the Act's beneficial provisions to a young offender whose offence was committed before the Act came into force in the area.
+- **Removal of disqualification** (s.12): a person dealt with under ss.3 or 4 suffers no disqualification attaching to conviction, for example for government employment. The protection does not extend to a later dismissal for misconduct proved in departmental proceedings.
+- **Probation officers** (ss.13 and 14): inquire into the offender's circumstances for the court, supervise probationers, advise and help them, and report breaches. Reports are confidential (s.7), though the court may share their substance with the offender.
+- **Exclusions** (s.18): the Act does not apply to offences under certain special laws named there or in later Acts. Where it is in force, s.401 BNSS (formerly s.360 CrPC) gives way to it (s.19).
+
+### Release under s.401 BNSS (s.360 CrPC)
+Where the PO Act is not in force, the BNSS provides a parallel power:
+- **Adults over twenty-one** convicted of an offence punishable with fine only or imprisonment up to seven years, and **persons under twenty-one or women** convicted of an offence not punishable with death or life imprisonment, with no previous conviction, may be released on a bond for up to three years (s.401(1)).
+- **Admonition** is available for theft, theft in a building, dishonest misappropriation, cheating, or offences punishable with up to two years or fine only, for first offenders (s.401(3)).
+- **Special reasons** must be recorded where the court could have used s.401 or the PO Act but chooses imprisonment (s.402 BNSS [s.361 CrPC]).
 
 ## 7.2 Attitude of judges
 CASE: Jugal Kishore Prasad v State of Bihar (1972) :: Facts: A young offender sought the benefit of the Probation of Offenders Act, and the courts below had not considered it properly. || Issue: How should the Act be applied? || Held: The Act aims to prevent young and first offenders from becoming hardened criminals through contact with seasoned criminals in jail. Courts should keep this reformative object in mind and apply it liberally where appropriate. || Significance: The reformative approach to probation.
@@ -371,38 +422,73 @@ CASE: Ishar Das v State of Punjab (1972) :: Facts: A young offender convicted un
 - Prospects: expanding probation for first offenders and petty crimes, combining it with community service under the BNS, and using technology for supervision.
 
 ## 7.5 The suspended sentence
-- A court imposes a sentence but suspends its execution, on conditions. If the offender commits another offence or breaks the conditions, the suspended sentence is executed. Indian law does not provide a general suspended sentence (it is common in the UK and Europe), but probation and suspension pending appeal (s.430 BNSS) serve similar purposes.
+- In a suspended sentence the court fixes the punishment but suspends its execution on conditions (usually good behaviour for a period). If the offender breaks the conditions or reoffends, the suspended term is put into effect, often with the new sentence. It is common in the UK and Europe.
+- **Difference from probation**: under probation in India, no sentence is fixed at the time of release; if the offender breaks the bond, the court then decides the sentence (s.9 PO Act). Under a suspended sentence, the sentence is fixed first and only its execution is postponed.
+- **Indian position**: there is no general power to suspend a sentence. The nearest equivalents are probation, suspension of sentence pending appeal (s.430 BNSS [s.389 CrPC]), and executive suspension or remission (s.473 BNSS).
+- **For**: it keeps the offender out of prison while the threat of a fixed sentence deters breach. **Against**: without supervision it may be seen as a let-off; it is less flexible than probation.
 
 * PO Act: ss.3, 4, 5, 6, 12, 13 and 14; s.401 BNSS where the Act is not in force.
 * Judicial attitude: reformative object (Jugal Kishore Prasad; Ishar Das), but sparing use.
 * Probation officers: pre-sentence reports and supervision; problems of staffing and training.
 * Suspended sentences are not generally available in India.
+* Admonition (s.3), probation of good conduct up to three years (s.4), supervision order of at least a year, breach (s.9), no disqualification (s.12).
+* s.401 BNSS: adults for offences up to seven years; under-21s and women for offences not punishable with death or life; special reasons if not used (s.402).
 
 QL: Explain the main provisions of the Probation of Offenders Act, 1958. Why is probation not widely used in India?
 QL: Discuss the role of probation officers and the standards of probation services.
+QL: Compare release on probation under the Probation of Offenders Act, 1958 with release under s.401 BNSS. What happens if the offender breaks the conditions?
 QS: Suspended sentence
 QS: Section 6 of the Probation of Offenders Act
+QS: Supervision order
+QS: Section 9 of the Probation of Offenders Act
+QS: Difference between probation and suspended sentence
 
 MCQ: Release on probation of good conduct is provided under || s.3 | *s.4 PO Act | s.6 | s.12 || s.3 is admonition.
 MCQ: The reformative object of the PO Act was explained in || Bachan Singh | *Jugal Kishore Prasad v State of Bihar | Asfaq | Lachma Devi || 1972.
+MCQ: Under s.401 BNSS, a woman convicted of an offence NOT punishable with death or life imprisonment || cannot be released | *may be released on probation of good conduct | must be admonished | must be imprisoned || s.401(1)(b).
+MCQ: If a probationer breaks the bond for the first time, the court may impose a penalty not exceeding || ₹500 | *₹50 | ₹1,000 | ₹5,000 || s.9(3) PO Act, while continuing the bond.
 
 # 8 | Parole
 @topics Nature of parole; Authority for granting parole; Supervision; Parole and conditional release; Release of the offender; Problems of released offenders; Community attitudes; Prisoner aid societies; Government action; Appraisal
 >> Parole is the conditional, temporary release of a convict, supervised in the community. Unlike probation, it is granted by the executive after part of a prison sentence has been served.
 
 ## 8.1 Nature of parole
-- Parole is a conditional release of a prisoner before the end of the sentence or for a specific period, on good behaviour and supervision. It is a form of correctional treatment, not a right, though it should not be refused arbitrarily.
-- **Parole and probation** differ: probation is granted by the court instead of imprisonment; parole is granted by the executive after a part of imprisonment.
-- **Parole and furlough**: parole is for a specific reason (illness or death in the family, marriage, child-birth, harvest) and may not count towards the sentence; furlough is periodic leave after a fixed period, as an incentive for good conduct, and counts towards the sentence (*Asfaq v State of Rajasthan*, 2017).
+- Parole is the conditional, temporary release of a convicted prisoner, with the remainder of the sentence suspended while he is out. It is part of correctional treatment, not a right; but it must not be refused arbitrarily, and the authority must consider the application fairly and give reasons.
+- **Kinds of parole** under State rules:
+  - **Emergency (custody) parole**: a short release, often under escort, for a death or serious illness in the family, or a marriage.
+  - **Regular parole**: release for longer (for example, up to a month, renewable) for reasons such as illness of a family member, a family member's marriage, delivery of a child by the prisoner's wife, serious damage to the home by natural calamity, or agricultural work, after a minimum period in prison and with good conduct.
+- **Parole and probation**: probation is ordered by the court instead of imprisonment; parole is granted by the executive after part of a prison sentence has been served.
+- **Parole and furlough** (*Asfaq v State of Rajasthan*, 2017):
+
+| | Parole | Furlough |
+|---|---|---|
+| Purpose | A specific need (family emergency, illness, marriage) | Periodic break from prison life, to keep family and social ties, and as an incentive for good conduct |
+| Eligibility | Need-based; may be granted even in short sentences | Only after a fixed period of actual imprisonment (often several years for long-term prisoners) |
+| Nature | Discretionary | Treated as closer to a right once eligibility conditions are met, though it may be refused on grounds of public interest |
+| Effect on sentence | Period usually does not count towards the sentence | Period counts towards the sentence |
+
+- **Who is excluded**: State rules commonly exclude prisoners convicted of certain grave offences (such as offences against the State or terrorism), habitual offenders, and those who previously absconded on parole.
 
 ## 8.2 Authority for granting parole
-- Parole is governed by State prison rules (for example, the Andhra Pradesh Prisons Rules and parole guidelines), not the BNSS. It is granted by the government or a designated authority (Inspector General of Prisons, District Magistrate) on the recommendation of the superintendent and after a police report. The Model Prisons Act, 2023 provides a uniform framework.
+- **Source of law**: parole is not in the BNSS. It is governed by State prison rules and parole guidelines framed under the Prisons Act, 1894 (s.59) and the Prisoners Act, 1900, and now by the Model Prisons and Correctional Services Act, 2023, where a State adopts it.
+- **Who grants**: the State government or an authority it designates, usually the District Magistrate or the Inspector General of Prisons for regular parole, and the superintendent for short emergency parole.
+- **Procedure**: the prisoner applies through the superintendent, who forwards it with a conduct report; the police report on the likely effect of release (risk of absconding or breach of peace) and verify the family emergency; the authority decides within the time the rules fix, and may impose conditions and require a surety bond.
+- **Challenge**: a refusal can be challenged in the High Court under Article 226 if it is arbitrary, ignores relevant material, or is made without reasons.
 
 ## 8.3 Supervision
 - The parolee reports to a police station or probation officer, stays within an area, and may not commit any offence. Violation leads to cancellation and re-arrest, and may affect remission.
 
 ## 8.4 Parole and conditional release
-- **Conditional (premature) release**: release of a convict before the end of the sentence by remission (s.473 BNSS), on conditions, through State sentence review boards. Life convicts in certain offences must serve 14 years of actual imprisonment (s.475 BNSS [s.433A CrPC]).
+### Premature release by remission
+- **Remission** reduces the term of a sentence without changing its character; the convict is released when the reduced term ends. It may be earned (days of remission for good conduct and work under prison rules) or granted by the government.
+- **Power** (s.473 BNSS [s.432 CrPC]): the appropriate government may suspend or remit the whole or part of a sentence, with or without conditions. It may ask the presiding judge of the convicting court for an opinion with reasons. If a condition is not fulfilled, the government may cancel the remission and the convict may be re-arrested to serve the rest.
+- **Commutation** (s.474 BNSS [s.433 CrPC]): the appropriate government may commute death to any other punishment, life imprisonment to imprisonment up to fourteen years or fine, rigorous imprisonment to simple imprisonment or fine, and simple imprisonment to fine.
+- **Fourteen-year rule** (s.475 BNSS [s.433A CrPC]): where life imprisonment is imposed for an offence that also carries death, or a death sentence is commuted to life, the convict cannot be released until he has served at least fourteen years of actual imprisonment. Upheld in *Maru Ram v Union of India* (1981), which also held that the constitutional power of pardon under Articles 72 and 161 is not limited by the section.
+- **Central government's role** (ss.476 and 477 BNSS [ss.434 and 435 CrPC]): in cases investigated by a central agency or involving central laws, the State must act in consultation with (in some cases, with the concurrence of) the Central government (*V. Sriharan*, 2015).
+- **How the decision is made**: State sentence review boards consider the prisoner's case under the State's remission policy. The prisoner has no right to remission, but has a right to be considered fairly under the policy in force on the date of conviction (*State of Haryana v Mahender Singh*, 2007). Relevant factors include whether the offence affected society at large, the chance of reoffending, the convict's potential for reform, whether further detention serves any purpose, and the family's circumstances (*Laxman Naskar v Union of India*, 2000).
+
+### Conditional release under the constitutional power
+- The President (Art. 72) and Governor (Art. 161) may grant pardon, reprieve, respite or remission, or suspend or commute a sentence. The power is exercised on the advice of the Council of Ministers (*Maru Ram*).
 
 ## 8.5 to 8.7 Release and its problems
 - Problems of released offenders: stigma, unemployment, homelessness, family rejection, police surveillance, and lack of skills.
@@ -410,7 +496,10 @@ MCQ: The reformative object of the PO Act was explained in || Bachan Singh | *Ju
 - **Prisoner aid societies** and voluntary organisations: help with shelter, jobs, documents and counselling.
 
 ## 8.8 Government action
-- State aftercare schemes, skill development programmes, loans for self-employment, and the Model Prisons Act's provisions on aftercare and rehabilitation.
+- **Aftercare schemes**: State aftercare homes and departments of social welfare provide shelter, training and help with jobs for released prisoners and for women and juveniles leaving institutions.
+- **Skill development and finance**: prison vocational courses linked to national skill certification; loans and grants for self-employment through State corporations.
+- **Model Prisons and Correctional Services Act, 2023**: provides for rehabilitation and reintegration plans, aftercare, legal aid, parole and furlough rules, and use of electronic tracking for prisoners released on leave.
+- **Legal aid** for prisoners through District Legal Services Authorities and prison legal aid clinics.
 
 ## 8.9 Appraisal
 - Parole helps maintain family ties, rewards good behaviour, and eases the transition to freedom. But it is often granted inconsistently, sometimes to influential prisoners, and abuse (absconding, committing offences) undermines public trust. Clear rules, reasons for decisions and effective supervision are needed.
@@ -429,14 +518,18 @@ CASE: NALSA v Union of India (2026) :: Facts: NALSA sought a framework for relea
 * Conditional release by remission (s.473 BNSS); 14 years' actual imprisonment for certain life convicts (s.475).
 * Problems of released offenders; community attitudes; prisoner aid societies; government action.
 * Appraisal: benefits and risks; the need for consistent rules.
+* Remission (s.473 BNSS), commutation (s.474), fourteen-year rule (s.475; Maru Ram), central consultation (ss.476 and 477); a right to be considered, not to be released (Mahender Singh; Laxman Naskar factors).
 
 QL: Explain the nature of parole and distinguish it from probation and furlough. Who grants parole?
 QL: Discuss the problems of released offenders and the role of prisoner aid societies.
 QS: Conditional release
 QS: Section 475 BNSS
+QS: Remission and commutation
+QS: Parole and furlough
 
 MCQ: Parole in India is governed mainly by || the BNSS | *State prison rules | the Probation of Offenders Act | the Constitution || Not a statutory right.
 MCQ: Life convicts for certain offences must serve how many years of actual imprisonment before release? || 10 | *14 | 20 | 7 || s.475 BNSS (s.433A CrPC).
+MCQ: The period of furlough || does not count towards the sentence | *counts towards the sentence | doubles the sentence | is decided by the trial court || Asfaq (2017).
 
 # 9 | Victimology: nature and development
 @topics Expanding dimensions; Typology of victims; Compensation, including under Arts. 21 and 300A; Victims and criminal justice; Emerging trends and policies
@@ -466,8 +559,16 @@ CASE: Delhi Domestic Working Women's Forum v Union of India (1995) :: Facts: Six
 - Interim compensation to a rape victim during trial was ordered in *Bodhisattwa Gautam v Subhra Chakraborty* (1996).
 
 ## 9.3 Victims and criminal justice
-- **Definition** of "victim" (s.2(1)(y) BNSS): a person who has suffered loss or injury because of the act or omission of the accused, including the guardian or legal heir.
-- **Rights under the BNSS**: a free copy of the FIR (s.173(2)); information on the progress of the investigation within 90 days (s.193(3)(ii)); a copy of the police report and documents (s.230); the right to engage an advocate to assist the prosecution (s.18(8)); the right to appeal against acquittal, conviction for a lesser offence or inadequate compensation (s.413 proviso; *Mallikarjun Kodagali*, 2018); and protection in sexual offences (in-camera trials, women magistrates, audio-video recording of statements).
+- **Definition** of "victim" (s.2(1)(y) BNSS): a person who has suffered loss or injury because of the act or omission of the accused, and includes the guardian or legal heir of such a victim.
+- **Rights under the BNSS**:
+  - a free copy of the FIR (s.173(2));
+  - information on the progress of the investigation within ninety days (s.193(3)(ii));
+  - a copy of the police report and documents, in the same way as the accused (s.230);
+  - to be heard before a case is withdrawn from prosecution (s.360);
+  - to engage an advocate to assist the prosecution (s.18(8));
+  - to appeal against acquittal, conviction for a lesser offence or inadequate compensation (s.413 proviso; *Mallikarjun Kodagali v State of Karnataka*, 2018, held that the victim's appeal lies as of right without leave);
+  - to receive compensation (ss.395 to 397);
+  - in sexual offences: recording of the statement by a woman officer or Magistrate, audio-video recording, in-camera trial, and a bar on publishing the victim's identity (s.72 BNS).
 - **Witness protection**: the Witness Protection Scheme, 2018, approved in *Mahender Chawla v Union of India* (2018), and s.398 BNSS requiring States to notify witness protection schemes.
 - The **Malimath Committee** (2003) recommended a victim-oriented criminal justice system, with participation rights and a victim compensation fund.
 
