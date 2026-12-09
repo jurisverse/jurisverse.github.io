@@ -102,8 +102,16 @@ MCQ: The "realist" theory of corporate personality is associated with || Savigny
 | Registration | Compulsory | Optional | Compulsory |
 
 ## State corporations and government companies
-- **Statutory corporations** created by special Acts (LIC, FCI, Airports Authority) are distinct from **government companies** registered under the Companies Act (ONGC, SAIL, BHEL).
-- Both are "State" under Art. 12 if they are instrumentalities of government (Ajay Hasia; Pradeep Kumar Biswas), and are subject to CAG audit (s.143(5), (6)) and parliamentary scrutiny.
+- **Statutory corporations** are created by special Acts of Parliament or State legislatures (LIC, Food Corporation of India, Airports Authority of India, State Road Transport Corporations). Their powers, management and accountability are set by the Act creating them.
+- **Government companies** (s.2(45)) are companies in which not less than **51% of the paid-up share capital** is held by the Central Government, State Government(s), or both; subsidiaries of such companies are also government companies (ONGC, SAIL, BHEL).
+- **Differences**: a statutory corporation's constitution can be changed only by legislation; a government company is governed by the Companies Act and its articles, with flexibility like a private company.
+- **"State" under Art. 12**: both are "State" if they are instrumentalities or agencies of government, judged by financial, functional and administrative control (*Ajay Hasia*, 1981; *Pradeep Kumar Biswas*, 2002), so they must respect fundamental rights.
+- **Accountability**:
+  - the **CAG** appoints the auditor of a government company and may conduct a supplementary audit (s.143(5), (6));
+  - the annual report of a Central government company must be laid before both Houses of Parliament (s.394), and of a State government company before the State legislature (s.395);
+  - the **Committee on Public Undertakings** of Parliament examines their working;
+  - they are "public authorities" under the RTI Act.
+- **Exemptions**: the Central Government may exempt government companies from certain provisions of the Companies Act by notification (s.462).
 
 ## Sectors
 - **Public sector**: government-owned enterprises; disinvestment and strategic sale policies since 1991.
@@ -112,7 +120,13 @@ MCQ: The "realist" theory of corporate personality is associated with || Savigny
 - **Corporate and joint sectors**: joint ventures between government and private enterprise, and between Indian and foreign companies.
 
 ## Foreign collaboration
-Joint ventures, technology licensing and foreign direct investment, regulated by FEMA, 1999 and the FDI Policy (automatic and government approval routes), the Companies Act (foreign companies, Chapter XXII) and competition law.
+- **Forms**: joint ventures with Indian partners, technology licensing and royalty agreements, wholly owned subsidiaries, and branch or liaison offices of foreign companies.
+- **Regulation of foreign investment**:
+  - **FEMA, 1999** and the Foreign Exchange Management (Non-debt Instruments) Rules, 2019;
+  - the **FDI Policy**, under which investment comes through the **automatic route** (no prior approval, within sectoral caps) or the **government route** (approval by the ministry concerned) in sensitive sectors;
+  - **Press Note 3 (2020)**: investment from entities of countries sharing a land border with India, or whose beneficial owner is situated in such a country, needs government approval.
+- **Companies Act**: a **foreign company** (s.2(42)) having a place of business in India must register and comply with Chapter XXII (ss.379 to 393): filing documents with the Registrar, keeping accounts, and annual returns.
+- **Other laws**: competition law (approval of combinations above thresholds by the CCI), taxation (transfer pricing and tax treaties), and sector-specific regulation.
 
 ## Companies and the rule of law: civil and criminal liability
 - Companies can be sued in contract and tort, and are vicariously liable for acts of employees.
@@ -615,7 +629,11 @@ CASE: Hind Overseas Pvt Ltd v Raghunath Prasad Jhunjhunwalla (1976) :: Facts: In
 CASE: Swiss Ribbons Pvt Ltd v Union of India (2019) :: Facts: Several corporate debtors challenged the Insolvency and Bankruptcy Code, 2016, including the different treatment of financial and operational creditors. || Issue: Is the Code constitutional? || Held: Yes. The Supreme Court upheld the Code, including the distinction between financial and operational creditors, noting that it is beneficial legislation aimed at resolution and revival rather than liquidation. || Significance: The foundation of IBC jurisprudence.
 
 ## Unclaimed dividends
-Unpaid or unclaimed dividends and refunds in a company in liquidation are paid into the Company Liquidation Dividend and Undistributed Assets Account (s.352), and later to the Investor Education and Protection Fund.
+- **Going company** (s.124): a dividend declared but not paid or claimed within thirty days must be transferred within seven days to a special **Unpaid Dividend Account** in a scheduled bank, and the company must publish the details on its website.
+- **Transfer to IEPF** (ss.124(5) and 125): amounts remaining unpaid or unclaimed for **seven years** are transferred to the **Investor Education and Protection Fund**. Shares in respect of which dividends have not been claimed for seven consecutive years are also transferred to the IEPF (s.124(6)).
+- **Claiming back**: the shareholder may claim the dividend or shares from the IEPF Authority by following the prescribed procedure.
+- **Company in liquidation** (s.352): unpaid dividends and undistributed assets held by the liquidator are paid into the Company Liquidation Dividend and Undistributed Assets Account, and later to the IEPF.
+- **Purpose of the IEPF**: investor education, awareness and protection, and refund of claims.
 
 ## Winding up of unregistered companies (ss.375, 376)
 Any unregistered company (an association of more than seven members not registered under the Act, excluding railway companies incorporated by statute and others) may be wound up by the Tribunal if it is dissolved, has ceased business, is carrying on business only for winding up, or if it is just and equitable.
