@@ -146,6 +146,8 @@ The clubbing provisions include in the assessee's income the income of another p
   - **search assessments**: block assessment of undisclosed income found in a search (Chapter XIV-B, restored from 2024).
 - **Under the Income-tax Act, 2025**: the same scheme continues with a single tax year and renumbered provisions.
 
+CASE: Union of India v Ashish Agarwal (2022) :: Facts: After a new reassessment regime took effect on 1 April 2021, the department issued about 90,000 reassessment notices under the old s.148. High Courts quashed them. || Issue: What should happen to these notices? || Held: The Supreme Court treated them as show-cause notices under the new s.148A, to be dealt with under the new procedure, using Article 142 to balance the revenue's interest with taxpayers' rights. || Significance: Shaped reassessment litigation.
+
 ## 2.8 Collection and recovery
 - Tax is collected by deduction at source (TDS, ss.192 to 206), collection at source (TCS, s.206C), advance tax (ss.207 to 219), and self-assessment tax (s.140A).
 - Recovery: an assessee who does not pay is treated as an assessee in default (s.220); the Tax Recovery Officer recovers by attachment and sale of property (ss.222 to 232); interest is charged under ss.234A, 234B and 234C.
@@ -224,6 +226,8 @@ MCQ: Before issuing a reassessment notice under s.148, the officer must || simpl
   - **s.263**: he may revise an order that is both **erroneous** and **prejudicial to the interests of the revenue**, after hearing the assessee, within two years from the end of the financial year in which the order was passed (*Malabar Industrial*, 2000);
   - **s.264**: he may revise any order (other than one under s.263) on the assessee's application or on his own motion, but not to the assessee's prejudice; the application must be made within one year.
 - **Rectification** (s.154): any authority may correct a mistake apparent from the record within four years.
+
+CASE: Malabar Industrial Co Ltd v Commissioner of Income Tax (2000) :: Facts: The Commissioner used his revisional power under s.263 to set aside an assessment order that he considered wrong and harmful to the revenue. || Issue: When can the Commissioner revise an order under s.263? || Held: Only if it is both erroneous and prejudicial to the interests of the revenue. Where the officer adopts one of two possible views and the Commissioner disagrees, the order cannot be treated as erroneous unless the view taken is unsustainable in law. || Significance: The standard test under s.263.
 
 ## 3.4 Penalties, offences and prosecution (ss.270 to 280)
 - **Penalty for under-reporting and misreporting income** (s.270A, from 2017): 50% of the tax on under-reported income, and 200% for misreporting (such as misrepresentation or suppression of facts). Immunity is possible under s.270AA if tax is paid and no appeal is filed.

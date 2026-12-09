@@ -92,10 +92,18 @@ MCQ: The Indian Constitution does not recognise separation of powers in its abso
 >> The civil service turns law and policy into action. Its strength lies in permanence, expertise and neutrality; its weaknesses include rigidity, corruption and remoteness from citizens.
 
 ## 2.1 Organisation
-- **All-India services** (Art. 312): IAS, IPS, Indian Forest Service; recruited by the Centre, serving in States.
-- **Central services** (Group A, B, C, D): Indian Revenue Service, Indian Foreign Service and others.
+- **All-India services** (Art. 312): the IAS, IPS and Indian Forest Service, created by Parliament on a Rajya Sabha resolution; recruited by the Union, allotted to State cadres, and serving both the Union and the States.
+- **Central services** (Group A, B, C): the Indian Revenue Service, Indian Foreign Service, and others, serving the Union only.
 - **State services**: State civil, police and other services.
-- **Recruitment** through the Union and State Public Service Commissions (Arts. 315 to 323); conditions of service by law or rules under Art. 309.
+- **Recruitment** through the Union and State Public Service Commissions (Arts. 315 to 323), which conduct examinations and advise on appointments, promotions and disciplinary matters (Art. 320).
+- **Conditions of service** (Art. 309): regulated by laws of the appropriate legislature, or, until such laws are made, by rules made by the President or Governor. Most service conditions are governed by such rules.
+- **Doctrine of pleasure** (Art. 310): civil servants hold office during the pleasure of the President or Governor, but this is limited by Article 311 and by law.
+- **Safeguards under Article 311**:
+  - **Art. 311(1)**: no civil servant may be dismissed or removed by an authority subordinate to the one that appointed him;
+  - **Art. 311(2)**: no civil servant may be dismissed, removed or reduced in rank except after an inquiry in which he has been informed of the charges and given a reasonable opportunity of being heard in respect of them; the penalty may be imposed on the evidence adduced in the inquiry, without a further hearing on the penalty (since the 42nd Amendment);
+  - **exceptions** (second proviso): no inquiry is needed (a) where the person is dismissed for conduct that led to his conviction on a criminal charge; (b) where the disciplinary authority is satisfied, for reasons recorded in writing, that it is not reasonably practicable to hold an inquiry; or (c) where the President or Governor is satisfied that in the interest of the security of the State it is not expedient to hold one.
+- **Tulsiram Patel** (*Union of India v Tulsiram Patel*, 1985): a Constitution Bench held that where the second proviso applies, the audi alteram partem rule is excluded, but the decision is subject to judicial review: the reasons for dispensing with the inquiry must be recorded and must be relevant, and the court may examine whether the satisfaction was genuine. The penalty must not be arbitrary or disproportionate.
+- **Who is protected**: Article 311 applies to members of civil services and holders of civil posts under the Union or a State; it does not protect employees of public sector corporations, who rely on Articles 14 and 16 and their service rules instead.
 
 ## 2.2 Hierarchy, accountability and responsiveness
 - Weber's ideal-type bureaucracy: hierarchy, written rules, specialisation, impersonality, merit-based appointment.
@@ -129,22 +137,36 @@ TIP: Combine constitutional safeguards (Arts. 309 to 311), service rules, vigila
 * Fixed tenure and written orders (T.S.R. Subramanian).
 * Deviance: corruption, nepotism, mal-administration.
 * Disciplinary rules and the PC Act; CBI and CVC insulation (Vineet Narain); s.6A DSPE Act struck down (Subramanian Swamy).
+* Art. 311: no dismissal by a subordinate authority; inquiry with notice of charges and reasonable opportunity; exceptions for conviction, impracticability and security of the State, subject to judicial review (Tulsiram Patel).
 
 QL: Discuss the nature and organisation of the civil services in India. How is the bureaucracy made accountable?
 QL: Examine the problem of corruption in administration and the legal mechanisms to control it.
 QS: All-India services
 QS: Vineet Narain case
 QS: Major and minor penalties
+QS: Article 311 and Tulsiram Patel
 
 MCQ: The Central Vigilance Commission was given statutory status following || Kesavananda | *Vineet Narain v Union of India | Tulsiram Patel | T.S.R. Subramanian || CVC Act, 2003.
 MCQ: Section 6A of the DSPE Act was struck down in || Vineet Narain | *Subramanian Swamy v Director, CBI | T.S.R. Subramanian | Neeraj Dutta || 2014.
+MCQ: The exclusion of an inquiry under the second proviso to Art. 311(2), subject to judicial review, was explained in || Anwar Ali Sarkar | *Union of India v Tulsiram Patel | Gullapalli Nageswara Rao | Dwarka Prasad || 1985.
 
 # 3 | Legislative powers of the administration
 @topics Necessity of delegation; Constitutionality: powers of exclusion, inclusion and modification; Requirements for validity: consultation, publication; Administrative directions, circulars and policy statements; Legislative control: laying, committees, hearings; Judicial control: ultra vires; Sub-delegation
 >> The legislature may delegate rule-making power, but it cannot abdicate its essential function of laying down policy. Delegated legislation is controlled by the legislature, the courts and procedural requirements.
 
 ## 3.1 Necessity of delegation
-Pressure on parliamentary time, technical subject-matter, need for flexibility and experiment, emergencies, and local conditions. Forms: rules, regulations, bye-laws, orders, notifications, schemes.
+- **Why legislatures delegate**:
+  - **pressure on parliamentary time**: legislatures can only lay down broad policy; detailed rules on thousands of matters cannot be debated in Parliament;
+  - **technical subject matter**: standards for food safety, drugs, emissions or telecommunications need expert knowledge;
+  - **flexibility and experiment**: rules can be changed quickly as conditions change, without amending the Act;
+  - **emergencies**: swift action may be needed (epidemics, natural disasters, economic crises);
+  - **local conditions**: rules may need to vary from place to place.
+- **Forms of delegated legislation**: rules (made by the government under an Act), regulations (often by statutory bodies such as the RBI or SEBI), bye-laws (by local authorities), orders, notifications, schemes and directions.
+- **Kinds of delegation**:
+  - **skeleton legislation**, where the Act lays down only the bare framework and leaves most of the law to rules;
+  - **conditional legislation**, where the Act is complete but its application depends on the executive deciding that a condition has been met (for example, bringing the Act into force in an area by notification); this is not delegation of legislative power at all (*Queen v Burah*, 1878);
+  - **power to modify the statute** (Henry VIII clause), which is valid only within narrow limits (see 3.2).
+- **Dangers**: excessive executive power, inadequate scrutiny, and laws that citizens cannot easily find. Hence the controls in the rest of this unit: the essential function test, legislative control, judicial control, and publication.
 
 ## 3.2 Constitutionality of delegated legislation
 CASE: In re Delhi Laws Act, 1912 (1951) :: Facts: The President referred to the Supreme Court the validity of laws that allowed the executive to extend other laws to Delhi and other areas "with such restrictions and modifications" as it thought fit, and even to repeal existing laws. || Issue: What are the limits of delegated legislation? || Held: A seven-judge bench held that the legislature may delegate subordinate legislative power, but cannot delegate essential legislative functions, namely the determination of legislative policy and its formulation as a binding rule of conduct. The power to extend laws with modifications is valid if it does not change essential policy; the power to repeal existing laws was invalid. || Significance: The foundation of the law on delegated legislation.
@@ -172,8 +194,15 @@ CASE: Harla v State of Rajasthan (1951) :: Facts: The Council of Ministers of th
 - Publication in the Official Gazette is ordinarily required (s.3(39), General Clauses Act defines "Official Gazette"); delegated legislation operates from the date of publication unless otherwise stated.
 
 ## 3.4 Administrative directions, circulars and policy statements
-- Executive instructions issued without statutory authority are not law, generally not enforceable by courts against the government, and cannot override statutes or rules. But they can fill gaps in rules (Sant Ram Sharma v State of Rajasthan, 1967), and may create legitimate expectations.
-- Circulars of revenue authorities bind the department but not the taxpayer or courts.
+- **Nature**: executive instructions issued without statutory authority, to guide officials in exercising their powers (for example, office memoranda, guidelines, policy statements, circulars).
+- **Legal status**:
+  - they are not law, and generally cannot be enforced by citizens in court against the government, unless they create rights by legitimate expectation or are made binding by statute;
+  - they cannot override a statute or statutory rules, nor impose obligations on citizens that the law does not impose;
+  - but where the statutory rules are silent, the executive may fill the gaps by instructions consistent with the rules (*Sant Ram Sharma v State of Rajasthan*, 1967, on promotions);
+  - once issued, the government must apply them fairly and without discrimination (Art. 14); departure without reason may be arbitrary.
+- **Circulars of revenue authorities**: circulars issued by the CBDT or CBIC under statutory powers bind the department, but not the taxpayer or the courts. A beneficial circular cannot be withdrawn retrospectively to the taxpayer's prejudice.
+- **Statutory directions** (issued under a power in a statute, such as s.35A of the Banking Regulation Act or s.5 of the Environment (Protection) Act) are different: they have the force of law within the statute.
+- **Legitimate expectation**: a clear and unambiguous policy statement or practice may give rise to a legitimate expectation of fair treatment, which cannot be defeated without good reason (see 5.2).
 
 ## 3.5 Legislative control
 ### 3.5.1 Laying procedures
@@ -197,7 +226,15 @@ CASE: Indian Express Newspapers v Union of India (1985) :: Facts: Newspapers cha
 CASE: Kerala Samsthana Chethu Thozhilali Union v State of Kerala (2006) :: Facts: Rules framed under the Kerala Abkari Act prohibited the employment of women in shops selling toddy and arrack. A workers' union challenged them. || Issue: Were the rules within the power given by the Act? || Held: No. They were ultra vires, as the parent Act did not authorise discrimination on that ground. || Significance: Delegated legislation must stay within the parent Act.
 
 ## 3.7 Sub-delegation
-*Delegatus non potest delegare*: a delegate cannot further delegate unless the parent statute expressly or by necessary implication permits it. Sub-delegated legislation must comply with the conditions of the parent Act.
+- **The rule**: *delegatus non potest delegare*: a person to whom a power has been delegated cannot delegate it further, unless the parent statute expressly or by necessary implication permits it.
+- **Why**: Parliament chose a particular authority, trusting its judgment; letting it pass the power to someone else defeats that choice and dilutes accountability.
+- **When sub-delegation is valid**:
+  - the parent Act authorises it, expressly or by clear implication (for example, by allowing the government to delegate its powers to officers by notification);
+  - the sub-delegate acts within the limits of the power and the conditions laid down;
+  - the sub-delegated legislation is published as the law requires.
+- **Administrative and legislative powers**: the rule applies strictly to quasi-judicial and legislative powers. Purely administrative functions may be carried out by subordinates acting on the authority's behalf (the "agency" or *Carltona* principle: an official acts as the minister's alter ego).
+- **Effect of invalid sub-delegation**: the rule or order made by the sub-delegate is ultra vires and void.
+- **Examples**: a State government empowered to make rules may delegate the power to fix fees to a Collector only if the Act allows it; a disciplinary power vested in a specific authority cannot be exercised by its subordinate.
 
 TIP: For excessive delegation, cite Delhi Laws Act (essential functions), Harishankar Bagla (policy laid down, valid) and Hamdard Dawakhana (no guidelines, invalid). For judicial control, give substantive and procedural ultra vires with one case each.
 
@@ -274,19 +311,33 @@ CASE: Manak Lal v Dr Prem Chand Singhvi (1957) :: Facts: An advocate faced a mis
 CASE: Ranjit Thakur v Union of India (1987) :: Facts: A soldier who had complained against his commanding officer was punished, and was then tried by a summary court martial in which that same officer sat. || Issue: Was the court martial vitiated by bias? || Held: Yes. The test is the reasonable apprehension of the party, not whether the officer was actually biased; the proceedings were quashed. The punishment was also held disproportionate. || Significance: Applies the bias rule to military justice.
 
 ## 4.6 Rules of evidence
-Tribunals are not bound by the Evidence Act but must base decisions on evidence. Standards of review:
-- **No evidence rule**: a finding based on no evidence is perverse and can be quashed.
-- **Some evidence rule**: in disciplinary matters, courts do not reweigh evidence if there is some evidence.
-- **Substantial evidence rule** (US): evidence a reasonable mind might accept as adequate.
+- **Not bound by the Evidence Act**: tribunals and domestic inquiries are generally not bound by the strict rules of the Evidence Act (hearsay, formal proof of documents), unless the statute so provides (*State of Haryana v Rattan Singh*, 1977). They must still act on material that is logically probative and comply with natural justice.
+- **Basic requirements**:
+  - the decision must be based on evidence, not on suspicion or conjecture;
+  - evidence relied on must be disclosed to the affected person, who must be given a chance to rebut it;
+  - the decision-maker must not rely on material gathered behind the person's back.
+- **Standards on judicial review**:
+  - **no evidence rule**: a finding based on no evidence, or on evidence no reasonable person could accept, is perverse and can be quashed;
+  - **some evidence rule**: in disciplinary matters, courts do not reweigh evidence or substitute their own view if there is some evidence reasonably supporting the finding;
+  - **substantial evidence rule** (US): evidence a reasonable mind might accept as adequate to support the conclusion.
+- **Standard of proof**: in departmental inquiries, the standard is preponderance of probabilities, not proof beyond reasonable doubt. An acquittal in a criminal case does not automatically bar disciplinary action on the same facts, unless the acquittal was honourable on the same evidence.
 
 ## 4.7 Reasoned decisions
 CASE: S.N. Mukherjee v Union of India (1990) :: Facts: An army officer was convicted by a court martial, and the confirming authority confirmed the findings without giving reasons. || Issue: Must administrative authorities give reasons? || Held: A Constitution Bench held that an authority exercising quasi-judicial functions must record reasons, unless expressly or impliedly excluded, as reasons ensure fairness, enable judicial review and minimise arbitrariness. The confirming authority of a court martial was exempted by the statute. || Significance: The leading case on the duty to give reasons.
 
 ## 4.8 Right to counsel
-Not a general right before tribunals and domestic inquiries; it depends on the rules. But where the opposite side is represented by a lawyer or a legally trained officer, or the matter is complex, denial may violate natural justice (Board of Trustees, Port of Bombay v Dilipkumar Nadkarni, 1983).
+- **General position**: there is no general right to be represented by a lawyer before tribunals and domestic inquiries; it depends on the statute or the rules. Many service rules allow representation by a fellow employee (a "defence assistant") but not by a lawyer.
+- **When denial violates natural justice**: where the presenting officer for the employer is a legally trained person, or the matter involves complex questions of law or fact, refusing the delinquent legal help may make the inquiry unfair. In *Board of Trustees, Port of Bombay v Dilipkumar Raghavendranath Nadkarni* (1983), the Supreme Court held that where the employer is represented by legally trained officers, the employee must be allowed a lawyer.
+- **Criminal proceedings**: the right to counsel is a constitutional right under Article 22(1), and free legal aid is part of Article 21.
+- **Industrial disputes**: s.36 of the Industrial Disputes Act (now the Industrial Relations Code) permits legal representation only with the consent of the other parties and the leave of the tribunal.
+- **Effect**: an inquiry vitiated by an unfair refusal of representation can be quashed, and the authority directed to hold a fresh inquiry.
 
 ## 4.9 Institutional decisions
-Decisions taken by an institution (department) rather than the person who heard the matter ("one who decides must hear") create problems; the person who decides should consider the evidence and arguments himself (Gullapalli Nageswara Rao v APSRTC, 1959, where the hearing was given by the Secretary but the decision taken by the Minister: the order was quashed).
+- **The principle**: "one who decides must hear". In quasi-judicial matters, the person who decides must personally consider the evidence and arguments; a hearing given by one person and a decision taken by another defeats the purpose of the hearing.
+- **The problem with institutional decisions**: in a government department, a hearing may be given by one official and the decision taken by a superior (or the "department" as a whole), with the person affected not knowing who really decided or on what material.
+- **Gullapalli Nageswara Rao v APSRTC** (1959): under a scheme to nationalise bus routes in Andhra Pradesh, objections were heard by the Secretary of the Transport Department, but the decision was taken by the Chief Minister on the Secretary's notes. The Supreme Court quashed the order: the division of the hearing and the decision violated natural justice.
+- **Limits**: the decision-maker may use officials to collect evidence and prepare a summary, provided he applies his own mind to the material and the person affected has had a fair chance to answer it. A report of an inquiry officer must be supplied to the delinquent before the disciplinary authority acts on it (*Managing Director, ECIL v B. Karunakar*, 1993).
+- **Contrast with policy decisions**: purely administrative or policy decisions taken collectively by a department are not subject to the same rule.
 
 ## 4.10 to 4.12 Administrative appeals and comparative models
 - **Administrative appeals** to higher authorities are provided by statutes; there is no inherent right of appeal.
@@ -306,6 +357,7 @@ TIP: For natural justice, structure the answer as: (1) the two rules; (2) when t
 * Hearing: notice, disclosure, opportunity; post-decisional hearing possible.
 * Bias: pecuniary, personal, official; reasonable likelihood test (Manak Lal; Ranjit Thakur).
 * Reasons must be recorded (S.N. Mukherjee); he who decides must hear (Gullapalli).
+* One who decides must hear (Gullapalli Nageswara Rao); inquiry report must be supplied before action (ECIL v Karunakar); lawyer allowed where employer uses legal officers (Nadkarni).
 
 QL: Discuss the reasons for the growth of administrative tribunals and compare their working with that of courts.
 QL: Explain the principles of natural justice. Are they applicable to administrative actions?
@@ -320,6 +372,7 @@ MCQ: The distinction between administrative and quasi-judicial functions was ero
 MCQ: The duty to give reasons for quasi-judicial decisions was affirmed by a Constitution Bench in || Maneka Gandhi | *S.N. Mukherjee v Union of India | Kraipak | Ranjit Thakur || 1990.
 MCQ: "He who decides must hear" was applied in || Manak Lal | *Gullapalli Nageswara Rao v APSRTC | Binapani | Harla || 1959.
 MCQ: The MRTP Commission has been replaced by || CESTAT | *the Competition Commission of India | NCLT | SEBI || Competition Act, 2002.
+MCQ: A hearing by the Secretary and a decision by the Chief Minister was held to violate natural justice in || Nadkarni | *Gullapalli Nageswara Rao v APSRTC | Tulsiram Patel | Rattan Singh || 1959.
 
 # 5 | Judicial control of administrative action
 @topics Courts as final authority; Exhaustion of remedies; Standing; Laches; Res judicata; Grounds of review: jurisdictional error and ultra vires, abuse and non-exercise of jurisdiction, error apparent on the face of the record, natural justice, primary jurisdiction, ripeness, political question, legitimate expectation; Methods: statutory appeals, writs, declaration and injunction, specific performance and civil suits, fact-finding commissions
@@ -400,12 +453,23 @@ MCQ: Legitimate expectation was linked to Art. 14 non-arbitrariness in || Hindus
 >> Discretion is the power to choose among courses of action. It is necessary in modern government, but unfettered discretion is the enemy of the rule of law, so courts control both its grant and its exercise.
 
 ## 6.1 and 6.2 Need for discretion and the rule of law
-- Discretion allows individualised decisions, flexibility and expertise in complex situations.
-- Dicey regarded wide discretion as inconsistent with the rule of law; modern theory (K.C. Davis, Discretionary Justice, 1969) accepts discretion but calls for it to be confined, structured and checked.
+- **Why discretion is needed**:
+  - rules cannot foresee every situation; officials need flexibility to respond to individual cases;
+  - modern government involves complex, technical and fast-changing matters (licensing, planning, regulation) that need expert judgment;
+  - welfare administration requires individualised decisions about needs and eligibility.
+- **Dicey's view**: wide discretionary power is inconsistent with the rule of law, because it substitutes the will of officials for fixed rules.
+- **Modern view** (K.C. Davis, *Discretionary Justice*, 1969): discretion is unavoidable and often desirable; the problem is unnecessary discretion. It should be **confined** (by setting limits), **structured** (by rules, policies, reasons and open processes) and **checked** (by supervision and review).
+- **Dangers of discretion**: arbitrariness, discrimination, corruption, inconsistency, and decisions on irrelevant grounds.
+- **Indian approach**: discretion is valid if the statute gives guidance (control at the stage of grant), and its exercise is reviewable for abuse or failure to exercise it (control at the stage of exercise). Unfettered discretion is antithetical to the rule of law and Art. 14 (*E.P. Royappa*, 1974).
 
 ## 6.4 Control at the stage of grant: constitutional imperatives
-- A statute conferring unguided, uncanalised discretion may violate Art. 14 (Anwar Ali Sarkar, 1952) or be an unreasonable restriction under Art. 19 (Dwarka Prasad, 1954).
-- Discretion is valid if the statute lays down policy and guidance (Kathi Raning Rawat, 1952).
+- **Article 14**: a statute that confers unguided and uncanalised discretion on the executive to treat persons differently, without laying down any policy or principle, is void, because it permits arbitrary discrimination.
+  - *State of West Bengal v Anwar Ali Sarkar* (1952): the West Bengal Special Courts Act allowed the State government to refer "cases" or "classes of cases" to special courts with a shorter procedure, without stating any criterion. The provision was struck down as giving unguided discretion.
+  - *Kathi Raning Rawat v State of Saurashtra* (1952): a similar law was upheld because its preamble and the circumstances indicated the policy (offences arising from a disturbed situation), which guided the discretion.
+- **Ram Krishna Dalmia's classification** (1958): a statute may (a) itself classify and apply its provisions; (b) not classify but leave the selection to the government with a policy or principle stated; or (c) leave the selection to the government without any policy. Laws in the last category are invalid; in the middle category, the law is valid, and only an arbitrary exercise of discretion is struck down.
+- **Article 19**: a law that gives an official unrestricted discretion to grant or refuse a licence to carry on a trade, without guidance, is an unreasonable restriction (*Dwarka Prasad Laxmi Narain v State of Uttar Pradesh*, 1954, on the coal control order).
+- **Article 21**: a law that deprives liberty by an arbitrary procedure fails the test of fair, just and reasonable procedure (*Maneka Gandhi*, 1978).
+- **Safeguards that save a grant of discretion**: a stated policy in the Act or preamble, guidelines, an appeal or revision to a higher authority, a requirement of reasons, and the seniority or expertise of the authority.
 
 ## Control at the stage of exercise
 ### Abuse of discretion
@@ -447,6 +511,7 @@ CASE: State of Maharashtra v Reliance Industries Ltd (2026) :: Facts: The State 
 * Abuse: mala fides (Pratap Singh), irrelevant considerations (Barium Chemicals).
 * Non-exercise: acting under dictation (Gordhandas Bhanji), fettering, abdication.
 * Withdrawal of prosecution under s.360 BNSS needs good faith and court consent (Sheonandan Paswan); victim to be heard.
+* Unguided discretion void (Anwar Ali Sarkar); guided discretion valid (Kathi Raning Rawat); Ram Krishna Dalmia's three categories; unrestricted licensing discretion unreasonable under Art. 19 (Dwarka Prasad).
 
 QL: Discuss the judicial control of administrative discretion at the stage of grant and the stage of exercise.
 QL: What is meant by abuse of discretion and failure to exercise discretion? Illustrate with cases.
@@ -542,7 +607,13 @@ CASE: Kasturi Lal Lakshmi Reddy v State of Jammu and Kashmir (1980) :: Facts: Th
 - Writs lie against them for public law duties; purely contractual disputes are generally left to civil remedies, unless the action is arbitrary (ABL International v Export Credit Guarantee Corporation, 2004).
 
 ## 8.3 Legal remedies
-Writs under Arts. 32 and 226; civil suits for damages, injunction and declaration; consumer complaints (public utilities as service providers); arbitration under contract; complaints to regulators.
+Against public authorities, corporations and departmental undertakings, a person may use:
+- **Writs** under Articles 32 (for violation of Fundamental Rights) and 226 (for Fundamental Rights and other legal rights): certiorari and prohibition against decisions in excess of jurisdiction or contrary to natural justice, mandamus to compel performance of a public duty, quo warranto against usurpation of public office, and habeas corpus. Bodies that are "State" (Art. 12) or perform public functions are amenable (*Zee Telefilms v Union of India*, 2005, on the BCCI).
+- **Civil suits** for damages, injunction and declaration, subject to notice under s.80 CPC against the government.
+- **Tortious liability of the State**: the State is liable for torts of its servants in the course of employment, except for acts done in the exercise of sovereign functions (*State of Rajasthan v Vidyawati*, 1962; contrast *Kasturi Lal Ralia Ram Jain v State of UP*, 1965, which applied sovereign immunity to police negligence). The sovereign immunity defence has been narrowed and does not apply to violations of Fundamental Rights, for which public law compensation is available (*Nilabati Behera*, 1993).
+- **Contractual remedies**: suits for breach and arbitration under the contract; in contractual matters, writs are available only where the State acts arbitrarily or unfairly, especially at the stage of awarding contracts (*Tata Cellular*, 1994).
+- **Consumer complaints** against public utilities as service providers (Consumer Protection Act, 2019).
+- **Regulators and ombudsmen**: complaints to sectoral regulators (TRAI, CERC, IRDAI, the RBI's Integrated Ombudsman Scheme) and to Lokpal and Lokayuktas.
 
 ## 8.4 Accountability
 - **Ministerial control**: directions, appointments, budget approvals.
@@ -559,12 +630,14 @@ TIP: Link public undertakings to Art. 12 (Unit 4 of Constitutional Law I) and to
 * Departmental undertakings, statutory corporations and government companies differ in form but are all "State" if instrumentalities.
 * Writs lie for public law duties; contractual disputes generally go to civil remedies.
 * Accountability through ministers, the COPU, Estimates and Public Accounts Committees, CAG, courts, RTI and CVC.
+* State liable in tort except for sovereign functions (Vidyawati; Kasturi Lal); sovereign immunity no defence to Fundamental Rights violations (Nilabati Behera).
 
 QL: Discuss the legal position and accountability of public corporations in India.
 QL: Explain the principle that the State must not act arbitrarily even in granting contracts and largesse, with reference to R.D. Shetty.
 QS: Committee on Public Undertakings
 QS: Government company
 QS: Departmental undertaking
+QS: Sovereign and non-sovereign functions
 
 MCQ: The State's duty not to act arbitrarily in granting largesse was laid down in || Sukhdev Singh | *Ramana Dayaram Shetty v International Airport Authority | Zee Telefilms | Ajay Hasia || 1979.
 MCQ: State monopoly in trade is permitted by || Art. 14 | *Art. 19(6) | Art. 39 | Art. 298 || Added by the 1st Amendment.
@@ -585,9 +658,16 @@ MCQ: State monopoly in trade is permitted by || Art. 14 | *Art. 19(6) | Art. 39 
 CASE: Ram Krishna Dalmia v Justice S.R. Tendolkar (1958) :: Facts: The Central Government set up a commission of inquiry under the Commissions of Inquiry Act, 1952 into the affairs of the Dalmia group companies. || Issue: Is such a commission, aimed at particular persons, valid? || Held: Yes. A commission's function is fact-finding and recommendation, so it does not offend Article 14 merely because it relates to particular persons, provided there is a definite matter of public importance. || Significance: Commissions of inquiry as informal methods of investigation.
 
 ## 9.4 Ombudsman and Parliamentary Commissioner
-- The **Ombudsman** originated in Sweden (1809): an independent officer appointed by the legislature to investigate citizens' complaints of maladministration, with powers of inquiry and recommendation.
-- **UK Parliamentary Commissioner for Administration** (Parliamentary Commissioner Act, 1967): complaints routed through MPs (the "MP filter"); recommendations, not binding orders.
-- Features: independence, accessibility, informality, wide investigative powers, publicity of reports.
+- **Origin**: the **Ombudsman** originated in Sweden (1809) as an independent officer appointed by the legislature to investigate citizens' complaints of maladministration by officials, with powers of inquiry and recommendation. Finland (1919), Denmark (1955), Norway and New Zealand (1962) followed.
+- **Features**:
+  1. **independence** from the executive, usually appointed by and reporting to the legislature;
+  2. **accessibility**: complaints can be made informally and without cost;
+  3. **wide investigative powers**: access to files and power to summon officials;
+  4. **recommendation, not decision**: the ombudsman cannot overturn decisions, but publishes findings and recommends remedies;
+  5. **publicity**: annual and special reports to the legislature.
+- **UK Parliamentary Commissioner for Administration** (Parliamentary Commissioner Act, 1967): investigates complaints of injustice caused by maladministration (bias, neglect, delay, incompetence, arbitrariness) in central government departments. Complaints must be routed through a Member of Parliament (the "MP filter"). Recommendations are not binding, but are almost always followed.
+- **Indian adaptation**: the Administrative Reforms Commission (1966) recommended a Lokpal and Lokayuktas. The **Lokpal and Lokayuktas Act, 2013** created a Lokpal for the Union and required States to set up Lokayuktas. Unlike a classical ombudsman, the Lokpal deals with corruption (not general maladministration) and has investigative and prosecutorial powers (see 9.5).
+- **Comparison**: the ombudsman model relies on persuasion and publicity; the Lokpal relies on investigation and prosecution. Many Indian sectors also have their own ombudsmen (banking, insurance, electricity).
 
 ## 9.5 Lokpal and Lokayukta
 - The first Administrative Reforms Commission (1966) recommended a Lokpal at the Centre and Lokayuktas in States. Lokpal Bills lapsed several times; Maharashtra created the first Lokayukta in 1971.
