@@ -57,11 +57,17 @@ CASE: State of West Bengal v Union of India (1962) :: Facts: Parliament's Coal B
 CASE: M. Karunanidhi v Union of India (1979) :: Facts: A former Chief Minister of Tamil Nadu, prosecuted for corruption under the IPC and the Prevention of Corruption Act, argued that a Tamil Nadu law on misconduct by public men was repugnant to and had replaced those central laws, so he could not be tried under them. || Issue: When is a State law repugnant to a Central law under Article 254? || Held: Repugnancy arises only where there is a direct conflict between a Central and a State law on a Concurrent List subject, such that both cannot stand together, or where Parliament intended to occupy the whole field. There was no repugnancy, and the prosecution continued. || Significance: The standard test of repugnancy.
 
 ## 1.4 Administrative relations (Arts. 256 to 263)
-- States must exercise executive power to ensure compliance with Union laws (Art. 256); the Union may give directions (Arts. 256, 257). Failure to comply may justify Art. 356 (Art. 365).
-- Delegation of functions between the Union and States (Arts. 258, 258A).
-- **Inter-State water disputes** (Art. 262): Parliament may exclude courts' jurisdiction; tribunals under the Inter-State River Water Disputes Act, 1956.
-- **Inter-State Council** (Art. 263), set up in 1990 on the Sarkaria Commission's recommendation.
-- All-India services (Art. 312) give the Centre a hold over State administration.
+- **Obligation of States** (Art. 256): the executive power of every State must be exercised so as to ensure compliance with laws made by Parliament, and the Union may give such directions as appear necessary.
+- **Control of the Union over States** (Art. 257): State executive power must not impede the Union's executive power; the Union may give directions on the construction and maintenance of means of communication of national or military importance and the protection of railways.
+- **Effect of non-compliance** (Art. 365): if a State fails to comply with Union directions, the President may hold that the State's government cannot be carried on in accordance with the Constitution, opening the way to Art. 356 (subject to *Bommai*).
+- **Delegation of functions**:
+  - the President may, with the State's consent, entrust Union executive functions to the State (Art. 258(1)), and Parliament may confer powers on States by law (Art. 258(2));
+  - the Governor may, with the Union's consent, entrust State functions to the Union (Art. 258A).
+- **Full faith and credit** (Art. 261): public acts, records and judicial proceedings of the Union and every State must be given full faith and credit throughout India.
+- **Inter-State water disputes** (Art. 262): Parliament may provide for adjudication and exclude the jurisdiction of courts; tribunals are set up under the Inter-State River Water Disputes Act, 1956.
+- **Inter-State Council** (Art. 263): set up in 1990 on the Sarkaria Commission's recommendation, to inquire into and advise on disputes between States and subjects of common interest. **Zonal Councils**, created by the States Reorganisation Act, 1956, also promote cooperation.
+- **All-India services** (Art. 312): officers recruited by the Union serve the States but can be disciplined by the Union, giving the Centre a hold over State administration.
+- **Commissions on Centre-State relations**: the Sarkaria Commission (1988) and the Punchhi Commission (2010) recommended more consultation, sparing use of Art. 356, and a stronger Inter-State Council.
 
 ## 1.5 Financial relations (Arts. 264 to 293)
 - Separate taxing powers in Lists I and II; no taxing entry in the Concurrent List except stamp duties (and GST under Art. 246A).
@@ -117,6 +123,7 @@ TIP: Build a federalism essay around three questions: How is power divided? How 
 * No judicial timelines or deemed assent for Bills (Presidential Reference, 2025).
 * Art. 356 is subject to judicial review (Bommai; Rameshwar Prasad).
 * Abrogation of Art. 370 upheld (2023).
+* Art. 365 links non-compliance with Union directions to Art. 356; Art. 261 full faith and credit; Sarkaria (1988) and Punchhi (2010) Commissions.
 
 QL: "The Indian Constitution is federal with a unitary bias." Discuss with reference to legislative, administrative and financial relations.
 QL: Discuss the position of the Governor in the Indian federal scheme, with reference to assent to Bills.
@@ -138,8 +145,26 @@ MCQ: The Sarkaria Commission was concerned with || electoral reform | *Centre-St
 >> India adopted the Westminster model: a nominal head of State, a real executive responsible to the legislature, and collective responsibility of ministers.
 
 ## 2.1 The Westminster model and why India chose it
-- Features: nominal head of State; real executive (Prime Minister and Cabinet) drawn from and responsible to the legislature; collective responsibility; fusion of executive and legislature; opposition as a government in waiting.
-- India had experience of responsible government in provinces under the Government of India Act, 1935. The Constituent Assembly preferred responsibility (daily accountability to the legislature) to stability (as in the US presidential system).
+- **Features of the Westminster (parliamentary) model**:
+  - a **nominal head of State** (the President) and a **real executive** (the Prime Minister and Council of Ministers);
+  - the real executive is drawn from the legislature and is **collectively responsible** to the popular House (Art. 75(3));
+  - **fusion** rather than strict separation of executive and legislature;
+  - the Prime Minister's leadership of the majority party;
+  - an **opposition** as a government in waiting;
+  - the executive's power to advise dissolution of the popular House.
+- **Contrast with the presidential system**:
+| Point | Parliamentary (India) | Presidential (USA) |
+|---|---|---|
+| Head of State and government | Separate (President and PM) | Same person (President) |
+| Executive's tenure | Depends on confidence of the House | Fixed term |
+| Ministers | Members of the legislature | Not members of Congress |
+| Accountability | Daily, through questions and no-confidence motions | Periodic, through elections and impeachment |
+| Dissolution | House can be dissolved early | No dissolution |
+- **Why India chose it**:
+  - experience of responsible government in the provinces under the Government of India Act, 1935;
+  - Dr Ambedkar explained in the Constituent Assembly that the Drafting Committee preferred **responsibility** (daily assessment through questions, motions and debates) to **stability** (as in the US presidential system);
+  - fear that a powerful directly elected executive might become authoritarian in a diverse country.
+- **Indian adaptations**: a written Constitution with judicial review, a federal structure, a President elected indirectly, and constitutional limits on Parliament (the basic structure).
 
 ## 2.2 The President
 | Point | Provision |
@@ -160,7 +185,14 @@ SEC: Art. 74(1) :: There shall be a Council of Ministers with the Prime Minister
 CASE: Ram Jawaya Kapur v State of Punjab (1955) :: Facts: The Punjab government, by executive decision and without any law, took over the publication of school textbooks, effectively shutting out private publishers, who challenged the action. || Issue: What is the nature of executive power, and does it need a law? || Held: The executive may act in any field within the State's legislative competence even without a specific law, unless it infringes rights. India has a parliamentary system on the British model; the President is a formal head and real executive power vests in the Council of Ministers. || Significance: The classic description of executive power.
 
 ## 2.4 Governor and State government
-The Governor's position mirrors the President's (Arts. 163, 164), but Art. 163 expressly preserves areas of discretion (for example, reserving Bills under Art. 200, reports under Art. 356, special responsibilities in some States under Arts. 371 to 371J, and Sixth Schedule functions).
+- **Parallel with the Union**: the Governor's position mirrors the President's. He appoints the Chief Minister and, on the Chief Minister's advice, the other ministers, who hold office during his pleasure; the Council of Ministers is collectively responsible to the Legislative Assembly (Art. 164). The Chief Minister must communicate the Council's decisions to the Governor and furnish information he asks for (Art. 167).
+- **Discretion** (Art. 163): unlike the President, the Governor acts on the aid and advice of the Council of Ministers **except where he is required by or under the Constitution to exercise his functions in his discretion**. If a question arises whether a matter is within his discretion, his decision is final (Art. 163(2)). Areas of discretion include:
+  - reserving Bills for the President (Art. 200; see 1.6 and the 2025 cases);
+  - reports to the President under Art. 356;
+  - special responsibilities in some States under Arts. 371 to 371J, and functions under the Sixth Schedule;
+  - situational discretion: choosing a Chief Minister when no party has a clear majority, and dismissing a ministry that has lost the confidence of the House.
+- **Limits of discretion**: discretion is narrow and is not a general power to act against ministerial advice (*Shamsher Singh*, 1974; *Nabam Rebia*, 2016; see 1.6).
+- **Floor test**: the majority of a government must be tested on the floor of the House, not in the Raj Bhavan (*Bommai*, 1994). The Governor may call for a floor test where there is objective material suggesting the government has lost its majority (*Shivraj Singh Chouhan v Speaker, MP Legislative Assembly*, 2020), but not on the basis of internal party disputes without such material (*Subhash Desai v Principal Secretary, Governor of Maharashtra*, 2023).
 
 ## 2.5 Legislative process and privileges
 - **Ordinary Bills**: passed by both Houses and assented to by the President (Art. 111); deadlock resolved by joint sitting (Art. 108).
@@ -213,6 +245,7 @@ CASE: Association for Democratic Reforms v Election Commission of India (2026) :
 * Privileges are subject to judicial review (Keshav Singh; Raja Ram Pal); no immunity for bribery (Sita Soren).
 * Collective responsibility to the Lok Sabha (Art. 75(3)); Council size capped at 15%.
 * Tenth Schedule upheld with judicial review of the Speaker's decision (Kihoto Hollohan).
+* Responsibility preferred to stability (Ambedkar); floor test is the test of majority (Bommai; Shivraj Singh Chouhan, 2020; Subhash Desai, 2023).
 
 QL: Discuss the constitutional position of the President of India. Is he a mere figurehead?
 QL: Explain the principle of collective responsibility and the relationship between the President and the Prime Minister.
@@ -227,6 +260,7 @@ MCQ: The proviso allowing the President to return advice once for reconsideratio
 MCQ: The "split" exception in the Tenth Schedule was deleted by the || 52nd Amendment | 61st Amendment | *91st Amendment | 101st Amendment || 2003.
 MCQ: The Speaker's decision under the Tenth Schedule is || final and unreviewable | *subject to limited judicial review | appealable to the President | decided by the Election Commission || Kihoto Hollohan (1992).
 MCQ: The size of the Council of Ministers is limited to || 10% | *15% of the Lok Sabha | 20% | one-third || Art. 75(1A).
+MCQ: The Governor's call for a floor test without objective material was held improper in || Shivraj Singh Chouhan | *Subhash Desai v Principal Secretary, Governor of Maharashtra | Nabam Rebia | Rameshwar Prasad || 2023.
 
 # 3 | Constitutional amendment and the basic structure
 @topics Methods of amendment; Written, unwritten, rigid and flexible constitutions; Ordinary procedure, special procedure; Shankari Prasad and Sajjan Singh; Golak Nath; Basic structure: Kesavananda Bharati; Indira Gandhi v Raj Narain; Attempts to bury the doctrine: special bench, 42nd and 44th Amendments; Minerva Mills and later developments; Activism v restraint
