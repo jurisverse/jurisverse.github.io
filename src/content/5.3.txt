@@ -19,10 +19,17 @@
 - **Islamic law**: proof by **shahada** (testimony; generally two male witnesses, or one male and two female witnesses in some civil matters), **iqrar** (admission), documents, oath (yamin), and qasama (oaths in homicide cases). The qazi weighed the credibility (adalat) of witnesses.
 
 ## 1.2 Customary law systems
-- Village panchayats, caste councils and tribal communities decided disputes by oath, local knowledge, ordeals and the testimony of elders. These continue in non-State dispute resolution, but are not bound by the BSA.
+- **Methods of proof**: village panchayats, caste councils and tribal communities decided disputes on the basis of local knowledge, the testimony of elders, oaths and, in some cases, **ordeals** (for example, by fire, water, poison or the balance, described in the Dharmashastras), which appealed to divine judgment.
+- **Features**: oral and informal procedure, reliance on community knowledge of the parties, emphasis on reconciliation rather than strict proof, and decisions enforced by social pressure.
+- **Today**: such bodies continue in non-State dispute resolution in many areas. They are not bound by the BSA, but they cannot impose punishments or act contrary to law; illegal orders by caste panchayats (for example, in honour-related matters) have been condemned by the Supreme Court (*Shakti Vahini v Union of India*, 2018).
+- **Influence on formal law**: customs may be proved as facts in courts, including through the opinions of persons likely to know of the existence of a general custom or right [s.48 IEA], and community testimony remains important in land and family disputes.
 
 ## 1.3 British principles
-- Common law rules (hearsay exclusion, best evidence, the jury's role) were applied in presidency courts. Sir James Fitzjames Stephen drafted the **Indian Evidence Act, 1872**, a comprehensive code based on relevancy.
+- **English common law of evidence**: in the presidency towns, the Supreme Courts and later High Courts applied English rules: exclusion of hearsay, the best evidence rule, competency of witnesses, and rules developed for jury trials.
+- **Confusion in the mofussil**: courts outside the presidency towns followed a mixture of regulations, Hindu and Muslim rules and English practice, without uniformity. Early statutes (such as Act II of 1855) dealt with parts of the subject.
+- **The Indian Evidence Act, 1872**: drafted by **Sir James Fitzjames Stephen**, it codified the law of evidence on the basis of **relevancy**: only facts in issue and relevant facts, as defined, may be proved. It applied uniformly to judicial proceedings in all courts, but not to affidavits or arbitration.
+- **Features of Stephen's code**: a clear distinction between relevancy and admissibility, detailed rules on admissions and confessions, documentary evidence, burden of proof, presumptions, and the examination of witnesses.
+- **The Bharatiya Sakshya Adhiniyam, 2023**: replaced the 1872 Act from 1 July 2024, keeping its structure and most of its rules, while expanding the treatment of electronic and digital records as documents and primary evidence and requiring a certificate for electronic records (s.63).
 
 ## 1.4 Main features of the BSA
 - In force from 1 July 2024; 170 sections in 11 chapters (the IEA had 167 sections).
@@ -33,7 +40,13 @@
 - References to "British", "Queen" and colonial terms have been removed.
 
 ## 1.5 Other laws dealing with evidence
-- The CPC (Orders XI to XIX: discovery, admissions, documents, witnesses, affidavits); the BNSS (examination of witnesses, statements, medical evidence, electronic modes); the Bankers' Books Evidence Act, 1891 (certified copies of bank entries); the IT Act, 2000 (electronic signatures, s.79A examiners); fiscal and revenue laws (presumptions, burden on the assessee); the Commercial Courts Act (electronic evidence and discovery).
+- **Procedural codes**:
+  - the **CPC**: Orders XI to XIX (discovery, admissions, production of documents, witnesses, affidavits); and evidence by commission (Order XXVI);
+  - the **BNSS**: examination of witnesses, statements recorded by Magistrates, medical and forensic evidence, and evidence by electronic means.
+- **Special evidence statutes**: the **Bankers' Books Evidence Act, 1891** (certified copies of bank entries are evidence without producing the books); the **IT Act, 2000** (electronic signatures and records; examiners of electronic evidence under s.79A).
+- **Statutory presumptions and burdens** in special laws: the NI Act (ss.118 and 139), the NDPS Act (ss.35 and 54: culpable mental state and possession), POCSO (s.29: presumption as to certain offences), the Customs Act (s.123: burden on the person from whom goods are seized), and the Prevention of Corruption Act (s.20).
+- **Forums not bound by strict rules of evidence**: arbitral tribunals (s.19, Arbitration and Conciliation Act), Family Courts (s.14, Family Courts Act), consumer commissions, and many administrative tribunals, which must still follow natural justice.
+- **Constitutional limits**: Art. 20(3) (self-incrimination) and Art. 21 (fair trial and privacy) shape the collection and use of evidence.
 
 ## 1.6 Applicability
 - **Section 1**: the BSA applies to all judicial proceedings in or before any court, including courts-martial, but not to affidavits presented to any court or officer, or to proceedings before an arbitrator.
@@ -48,6 +61,7 @@ CASE: State of Haryana v Rattan Singh (1977) :: Facts: A bus conductor was found
 * Customary systems; Stephen's 1872 Act.
 * The BSA (from 1 July 2024): 170 sections; electronic records as documents; s.63 certificate.
 * Applies to courts and courts-martial, not to affidavits or arbitration; tribunals follow natural justice (Rattan Singh).
+* Stephen's Evidence Act (1872) codified evidence on relevancy; the BSA (2023) keeps its structure and expands electronic evidence.
 
 QL: Trace the development of the law of evidence in India and state the main features of the Bharatiya Sakshya Adhiniyam, 2023.
 QL: To what extent do the rules of evidence apply to tribunals, commissions of inquiry, arbitration and disciplinary proceedings?

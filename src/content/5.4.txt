@@ -112,8 +112,11 @@ MCQ: The basic relationship between banker and customer is || principal and agen
 >> The Banking Regulation Act (originally the Banking Companies Act, 1949) is the main law regulating banks. It controls entry, business, management, capital and exit, with the RBI as regulator.
 
 ## 3.1 Extent and application
-- The Act applies to banking companies, and with modifications to corresponding new banks (nationalised banks), SBI and its subsidiaries (to the extent specified), regional rural banks and cooperative banks (Part V, s.56).
-- Renamed the **Banking Regulation Act** in 1966 when extended to cooperative banks.
+- **Banking companies**: the Act applies primarily to **banking companies**, that is, companies which transact the business of banking in India (s.5(c)).
+- **Other banks**, with modifications and to the extent specified: the nationalised banks (corresponding new banks), the State Bank of India, and regional rural banks.
+- **Cooperative banks** (Part V, s.56): the Act was extended to cooperative banks in 1966, and its title was changed from the Banking Companies Act, 1949 to the **Banking Regulation Act**. The **Banking Regulation (Amendment) Act, 2020** brought urban and multi-State cooperative banks more fully under RBI regulation on management, capital, audit and resolution, after failures such as that of the Punjab and Maharashtra Co-operative Bank (2019). Primary agricultural credit societies remain outside.
+- **Relationship with other laws**: the Act applies in addition to, and not in derogation of, the Companies Act and other laws, except where it expressly provides otherwise (s.2); RBI powers under the RBI Act, 1934 and FEMA apply alongside.
+- **Non-banking financial companies** are regulated under Chapter IIIB of the RBI Act, not the Banking Regulation Act.
 
 ## 3.2 Business of banking companies
 - **"Banking"** (s.5(b)): accepting, for the purpose of lending or investment, deposits of money from the public, repayable on demand or otherwise and withdrawable by cheque, draft, order or otherwise. Both elements (accepting public deposits, and using them for lending or investment) are needed.
@@ -169,6 +172,7 @@ MCQ: The basic relationship between banker and customer is || principal and agen
 * Moratorium and reconstruction (s.45: YES Bank); winding up by the High Court; speedy disposal (Part IIIA); deposit insurance of ₹5 lakh.
 * Licence (s.22); prohibited trading (s.8); 20% to reserve fund (s.17); RBI inspection and directions (ss.35, 35A), removal of managers and supersession of boards.
 * Moratorium up to six months and schemes of reconstruction (s.45); winding up only by the High Court on RBI grounds (s.38); deposit insurance ₹5 lakh paid within 90 days.
+* Cooperative banks brought more fully under RBI by the 2020 amendment; NBFCs regulated under the RBI Act.
 
 QL: Explain the control exercised by the Reserve Bank over banking companies under the Banking Regulation Act.
 QL: Discuss the provisions relating to moratorium, reconstruction and winding up of banking companies.
@@ -200,12 +204,20 @@ MCQ: A moratorium on a banking company under s.45 can be imposed for up to || on
 - The **Banking Regulation (Amendment) Act, 2020**, passed after the PMC Bank crisis (2019), brought urban and multi-State cooperative banks under RBI regulation for management, capital, audit and resolution, while leaving registration and elections to the cooperative registrars.
 
 ## 4.2 Business and winding up
-- See Unit 3 for business (ss.6 to 24) and winding up (Part III and Part IIIA).
-- Banks are excluded from the Insolvency and Bankruptcy Code as corporate debtors (s.3(7) IBC excludes financial service providers, and a separate resolution framework applies). The Financial Resolution and Deposit Insurance Bill, 2017 was withdrawn in 2018.
+- **Business** (ss.6 to 24; see Unit 3):
+  - forms of business a bank may carry on (s.6), and prohibition of trading (s.8);
+  - disposal of non-banking assets acquired in satisfaction of claims within seven years (s.9);
+  - restrictions on management, loans to directors and their concerns (s.20), and the RBI's power to issue directions on advances (s.21) and generally (s.35A);
+  - licensing of banks and branches (ss.22, 23), maintenance of liquid assets (s.24) and cash reserves.
+- **Reconstruction and amalgamation** (s.45): the RBI may apply to the Central Government for a moratorium on a bank and prepare a scheme of reconstruction or amalgamation, as was done for Yes Bank (2020) and Lakshmi Vilas Bank (2020).
+- **Winding up** (Part III and Part IIIA): a bank may be wound up by the High Court, including on the RBI's application where it is unable to pay its debts or its continuance is prejudicial to depositors (s.38); the RBI or its nominee may be appointed liquidator, and depositors receive preferential payments.
+- **Deposit insurance**: the Deposit Insurance and Credit Guarantee Corporation insures each depositor up to ₹5 lakh per bank (since 2020), and after the 2021 amendment pays insured depositors within ninety days of a moratorium.
+- **Exclusion from the IBC**: banks are excluded from the Insolvency and Bankruptcy Code as corporate debtors (s.3(7) IBC excludes financial service providers). The Financial Resolution and Deposit Insurance Bill, 2017 was withdrawn in 2018.
 
 * The BR Act applies differently to private, nationalised, SBI, RRBs and cooperative banks.
 * The 2020 amendment brought cooperative banks under RBI regulation after the PMC crisis.
 * Banks are outside the IBC as corporate debtors; the FRDI Bill was withdrawn.
+* Moratorium and reconstruction under s.45 (Yes Bank, Lakshmi Vilas Bank, 2020); DICGC cover ₹5 lakh, paid within ninety days.
 
 QL: Explain the application of the Banking Regulation Act to different categories of banks, with special reference to cooperative banks after 2020.
 QS: PMC Bank crisis and the 2020 amendment
@@ -466,7 +478,14 @@ MCQ: Notice of dishonour is NOT necessary where || the drawer has funds | *the d
 >> Banking law reform has been driven by commissions and committees, from the Banking Commission of 1972 to the post-1991 liberalisation and recent consolidation and digitalisation.
 
 ## 9.1 The Banking Commission (1972)
-- Chaired by R.G. Saraiya. It recommended a single comprehensive banking law, the regulation of non-banking financial intermediaries, an expansion of rural banking, and improvements in recovery laws.
+- **Constitution**: the Banking Commission was appointed in 1969, after bank nationalisation, under the chairmanship of **R.G. Saraiya**, and reported in 1972.
+- **Recommendations**:
+  - a **single comprehensive banking law** covering commercial and cooperative banks, in place of the scattered legislation;
+  - regulation of **non-banking financial intermediaries** that accept deposits;
+  - expansion of banking in rural areas and to small borrowers, through branch expansion and specialised institutions;
+  - improvements in **recovery laws** and procedures, including special tribunals for bank dues;
+  - better training and personnel policies, and reform of bank management.
+- **Implementation**: some recommendations were later implemented: regulation of NBFCs under Chapter IIIB of the RBI Act (1974 onwards); regional rural banks (1975); and Debts Recovery Tribunals (Recovery of Debts Due to Banks and Financial Institutions Act, 1993). A single comprehensive banking code has not been enacted.
 
 ## 9.2 Major legislative reforms
 - **Recovery of Debts Due to Banks and Financial Institutions Act, 1993** (now the Recovery of Debts and Bankruptcy Act): Debts Recovery Tribunals for claims of ₹20 lakh and above.

@@ -15,12 +15,26 @@
 >> Procedure is the machinery for enforcing rights. The CPC lays down a uniform, adversarial procedure for civil courts, with State amendments to adapt it locally.
 
 ## 1.1 Before British rule
-- Classical Hindu law recognised a four-stage trial: plaint (purvapaksha), reply (uttara), proof (kriya) and decision (nirnaya). Kings' courts sat alongside guilds, families and village assemblies.
-- Under Muslim rule, the qazi administered justice according to Islamic law, with mostly oral procedure.
+- **Classical Hindu law**: the Dharmashastras (Manu, Yajnavalkya, Narada, Brihaspati) described a four-stage trial:
+  1. **plaint** (*purvapaksha*): the plaintiff's statement of claim;
+  2. **reply** (*uttara*): the defendant's answer, which could be denial, confession, special plea or plea of former judgment (a forerunner of res judicata);
+  3. **proof** (*kriya*): documents, witnesses, possession and, in some cases, ordeals;
+  4. **decision** (*nirnaya*).
+- **Hierarchy of tribunals**: the king's court and courts of judges appointed by him sat alongside popular bodies: families (*kula*), guilds of traders and artisans (*shreni*), and assemblies of the locality (*puga*). Appeals lay from the lower bodies to the higher.
+- **Under Muslim rule**: the **qazi** administered justice according to Islamic law, with the help of the **mufti** (who stated the law); procedure was mostly oral. The emperor was the fountain of justice, and village panchayats continued to decide local disputes.
+- **Significance**: these systems show that ideas such as pleadings, burden of proof and finality of judgments existed before codification, though procedure was not uniform.
 
 ## 1.2 Evolution, 1712 to 1901
-- Mayor's Courts in the presidency towns (Charter of 1726); the Adalat system of Warren Hastings (1772); Cornwallis's Regulations (1793).
-- The first uniform Code of Civil Procedure was enacted in 1859, followed by Codes of 1877 and 1882, and the present **Code of Civil Procedure, 1908**.
+- **Presidency towns**: **Mayor's Courts** were set up in Madras, Bombay and Calcutta under the Charter of 1726, applying English law and procedure. The Regulating Act, 1773 established the **Supreme Court at Calcutta** (1774), followed by Supreme Courts at Madras and Bombay.
+- **Mofussil (outside the presidency towns)**:
+  - Warren Hastings's **Adalat system** (1772): Diwani Adalats (civil courts) in districts, with appeals to the Sadar Diwani Adalat;
+  - **Cornwallis's Regulations** (1793) reorganised the courts and laid down procedure, separating revenue collection from adjudication.
+- **Codification**:
+  - the first uniform **Code of Civil Procedure** was enacted in **1859** (Act VIII of 1859) for the mofussil courts;
+  - the **Indian High Courts Act, 1861** replaced the Supreme Courts and Sadar Adalats with **High Courts** (1862) at Calcutta, Bombay and Madras;
+  - revised Codes followed in 1877 and 1882;
+  - the present **Code of Civil Procedure, 1908** (Act V of 1908) divided the Code into a body of sections (substantive principles, amendable only by the legislature) and the First Schedule of Orders and Rules (procedural details, which High Courts may also amend).
+- **Later reforms**: the 1976 amendment (simplification), the 1999 and 2002 amendments (time limits, s.89 ADR; upheld in *Salem Advocate Bar Association v Union of India*, 2003 and 2005), and the Commercial Courts Act, 2015, which modified the CPC for commercial disputes.
 
 ## 1.3 Principal features of the CPC
 - The CPC has two parts: the **body of the Code** (158 sections), dealing with jurisdiction and substantive procedural principles, and the **First Schedule** (51 Orders with rules), dealing with the method and manner of procedure.
@@ -30,7 +44,11 @@
 CASE: Salem Advocate Bar Association v Union of India (2005) :: Facts: A Bar association challenged the 1999 and 2002 amendments to the Code of Civil Procedure, which introduced time limits, limits on adjournments and alternative dispute resolution, as unworkable. || Issue: Were the amendments valid, and how should their time limits be read? || Held: The Supreme Court upheld the amendments and approved the Malimath Committee's model case management rules. The 90-day limit for filing a written statement (Order VIII rule 1) is directory, not mandatory, in ordinary suits, and s.89 ADR should be applied. || Significance: The foundation of modern civil case management.
 
 ## 1.4 State amendments
-- Civil procedure is in the Concurrent List (Entry 13, List III), so States may amend the CPC with Presidential assent (Art. 254(2)). Andhra Pradesh, for example, has made amendments on pecuniary jurisdiction and certain procedural rules.
+- **Legislative power**: civil procedure is in the Concurrent List (Entry 13, List III). State legislatures may amend the CPC in its application to the State; where a State amendment conflicts with the Central Code, it prevails in that State if it has received the President's assent (Art. 254(2)).
+- **High Court rules**: High Courts may make rules annulling, altering or adding to the rules in the First Schedule for courts subject to their superintendence, subject to the limits in ss.122 to 131 CPC. So the Orders and Rules may differ from State to State.
+- **Pecuniary jurisdiction**: the monetary limits of civil courts are fixed by State Civil Courts Acts (in Andhra Pradesh, the Andhra Pradesh Civil Courts Act, 1972, as amended), not by the CPC itself.
+- **Examples of State variations**: rules on service of summons, deposits in execution, court fees (governed by State Court Fees Acts), and local amendments to Orders on matters such as arrest and attachment.
+- **Practical point**: a lawyer must always check the State amendments and High Court rules along with the Central text before drafting or arguing.
 
 ## 1.5 Types of procedure
 - **Adversarial** (common law): the parties frame the case and lead evidence; the judge is a neutral umpire.
@@ -42,6 +60,7 @@ CASE: Salem Advocate Bar Association v Union of India (2005) :: Facts: A Bar ass
 * The body of the Code (sections) and the First Schedule (Orders); High Courts can amend the rules.
 * The 1976, 1999 and 2002 amendments upheld (Salem Advocate Bar); the Commercial Courts Act 2015.
 * An adversarial system with inquisitorial powers; procedure as handmaid of justice.
+* CPC history: Mayor's Courts (1726), Adalats (1772), Cornwallis (1793), Codes of 1859, 1877, 1882 and 1908; State amendments under Art. 254(2) and High Court rules (s.122).
 
 QL: Trace the evolution of civil procedure in India and describe the principal features of the Code of Civil Procedure, 1908.
 QS: Procedure as the handmaid of justice
@@ -133,8 +152,17 @@ CASE: Patel Roadways Ltd v Prasad Trading Co (1991) :: Facts: Goods entrusted to
 - **Summons to witnesses** (s.31; Order XVI): see 5.4.
 
 ## 2.9 and 2.10 Foreign summons; power to order discovery
-- **Section 29**: summonses issued by foreign courts may be served in India as if issued by Indian courts, where the Central Government has so provided.
-- **Section 30** and **Order XI**: the court may order discovery and inspection, interrogatories, admission of documents and facts, and production of documents.
+- **Section 29, foreign summonses**: summonses and other processes issued by civil or revenue courts outside India, to which the Central Government has by notification extended this provision, may be sent to courts in India and served as if issued by them. India acceded to the **Hague Service Convention** in 2006, which provides a channel for serving judicial documents between member States.
+- **Section 30, discovery and the like**: subject to conditions and limitations, the court may, on its own or on application, make orders for:
+  - **interrogatories**: written questions to the other party, to be answered on affidavit (Order XI, Rules 1 to 11);
+  - **discovery of documents**: a party may be required to disclose documents in its possession or power relating to the matter in question (Order XI, Rules 12 and 13);
+  - **inspection** of documents (Order XI, Rules 15 to 19) and **production** of documents;
+  - **admission** of documents and facts (Order XII);
+  - summoning of witnesses and production of documents by any person;
+  - issue of commissions.
+- **Consequence of non-compliance**: a plaintiff who fails to comply may have the suit dismissed for want of prosecution, and a defendant may have his defence struck out (Order XI, Rule 21).
+- **Commercial suits**: under the Commercial Courts Act, 2015, Order XI is substituted for commercial disputes, requiring parties to file all documents in their power, possession, control or custody with the plaint and written statement.
+- **Purpose**: discovery narrows the issues, prevents surprise, and saves time and cost at trial.
 
 * A suit begins with a plaint (s.26); civil courts try all civil suits unless barred (s.9).
 * Parties: necessary and proper parties (Kasturi); representative suits.
