@@ -35,9 +35,19 @@ Under the BNS, "offence" means a thing made punishable by the Sanhita (s.2(24));
 - The power is limited by Fundamental Rights: Art. 14 (no arbitrary classification), Art. 19 (reasonable restrictions only), Art. 20 (no retrospective offences, no double jeopardy, no self-incrimination) and Art. 21 (fair procedure and substantive fairness). Courts have struck down vague or arbitrary offences: s.66A of the IT Act (Shreya Singhal, 2015), s.303 IPC mandatory death sentence (Mithu, 1983), s.497 IPC adultery (Joseph Shine, 2018), and read down s.377 IPC (Navtej Johar, 2018).
 
 ## 1.3 State's responsibility to detect, control and punish crime
-- The State maintains police, prosecution, courts and prisons.
-- Procedure is now governed by the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) and evidence by the Bharatiya Sakshya Adhiniyam, 2023 (BSA), both also in force from 1 July 2024.
-- The State also owes duties to victims: compensation (s.395 and the victim compensation scheme under s.396 BNSS) and a fair investigation.
+- **Machinery**: the State maintains:
+  - the **police**, to prevent crime, register and investigate offences, and arrest offenders (police is a State subject: Entry 2, List II);
+  - the **prosecution**: Public Prosecutors and a Directorate of Prosecution in each State, independent of the police (BNSS);
+  - **criminal courts**, from Magistrates to Sessions Courts and High Courts;
+  - **prisons** and correctional institutions.
+- **Procedure and evidence**: procedure is governed by the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) and evidence by the Bharatiya Sakshya Adhiniyam, 2023 (BSA), both in force from 1 July 2024.
+- **Duty to register and investigate**: registration of an FIR is mandatory when information discloses a cognizable offence (*Lalita Kumari v Government of UP*, 2014); the BNSS allows a "zero FIR" at any police station and electronic FIRs, and a preliminary inquiry in specified cases. Investigation must be fair, prompt and impartial.
+- **Police reform**: in *Prakash Singh v Union of India* (2006), the Supreme Court directed States to set up State Security Commissions, fix tenure for police chiefs, separate investigation from law and order, and create Police Complaints Authorities.
+- **Duties to victims**:
+  - compensation ordered by the court (s.395 BNSS) and the State victim compensation scheme (s.396 BNSS);
+  - free first aid or medical treatment of victims of offences by all hospitals;
+  - the victim's right to be informed of the progress of investigation, to engage an advocate to assist the prosecution, and to appeal against an acquittal, conviction for a lesser offence or inadequate compensation.
+- **Prevention**: preventive powers (security for keeping the peace, preventive arrest) and special laws on organised crime and terrorism.
 
 ## 1.4 Crime distinguished from other wrongs
 | Point | Crime | Tort | Breach of contract |
@@ -74,6 +84,7 @@ TIP: In every answer on the BNS, give the BNS section first and the old IPC sect
 * BNS in force from 1 July 2024; 358 sections; repealed the IPC (s.358).
 * Jurisdiction is intra-territorial and extra-territorial (s.1(3) to (5)); Mobarik Ali Ahmed.
 * New offences: organised crime, terrorist act, mob lynching, snatching, s.152; community service added; sedition, adultery, s.377 and s.309 dropped.
+* FIR registration mandatory for cognizable offences (Lalita Kumari, 2014); police reform directions (Prakash Singh, 2006); victim compensation (ss.395, 396 BNSS).
 
 QL: What is crime? Distinguish crime from tort and breach of contract.
 QL: Discuss the territorial and extra-territorial application of the Bharatiya Nyaya Sanhita, 2023.
@@ -176,7 +187,18 @@ MCQ: The Mayer Hans George case involved || murder | *smuggling of gold contrary
 >> When several people act together, the law may hold each of them liable for what the group does: through common intention, common object, abetment, conspiracy and organised crime.
 
 ## 3.1 Why stringent provisions for groups
-Combinations of persons are more dangerous than individuals: they increase the likelihood of the crime, make resistance harder, and threaten public peace. So the law punishes agreement, assembly and participation, sometimes before the main crime occurs.
+- **Greater danger**: a combination of persons is more dangerous than an individual:
+  - it increases the likelihood that the crime will be committed, because members encourage one another and the plan is harder to abandon;
+  - it allows division of labour and planning, making detection harder;
+  - it makes resistance by victims and the police more difficult;
+  - it threatens public peace and order, beyond the harm to the immediate victim.
+- **Problem of proof**: when several people act together, it is often impossible to prove who struck the fatal blow. Group liability lets the law hold each participant responsible for the joint act.
+- **How the law responds**:
+  - **constructive (joint) liability**: each person is liable for acts done by others in furtherance of the **common intention** (s.3(5) BNS) or in prosecution of the **common object** of an unlawful assembly (s.190 BNS);
+  - **inchoate liability**: punishing **abetment** (ss.45 to 60) and **criminal conspiracy** (s.61) even if the main offence is not committed;
+  - **offences of collective violence**: unlawful assembly, rioting and affray (ss.189 to 194);
+  - **organised and terrorist crime**: s.111 (organised crime), s.112 (petty organised crime) and s.113 (terrorist act).
+- **Safeguards**: constructive liability is an exception to the rule that a person is liable only for his own acts, so courts insist on strict proof of the shared intention or object and of participation, and avoid convicting mere bystanders.
 
 ## 3.2 Common intention: s.3(5) BNS (s.34 IPC)
 SEC: s.3(5), BNS :: When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone.
@@ -300,9 +322,23 @@ MCQ: Organised crime is defined in || s.61 BNS | *s.111 BNS | s.113 BNS | s.189 
 | Preparation | Arranging means or measures for the commission | Generally no, with exceptions |
 | Attempt | A direct movement towards commission after preparation | Yes |
 | Commission | The offence is completed | Yes |
+- **Illustration**: A decides to kill B (intention). A buys poison and mixes it in a sweet (preparation). A gives the sweet to B's servant to place on B's table (attempt). B eats it and dies (commission).
+- **Why the line is drawn between preparation and attempt**: preparation is usually ambiguous, as the same acts may be done for innocent purposes, and the person still has a chance to withdraw (*locus poenitentiae*). An attempt shows a firm resolve, and comes close enough to the harm to threaten the protected interest.
+- **Liability grows with the stages**: the law punishes some agreements and preparations for grave offences, punishes attempts generally (s.62 BNS and specific sections), and punishes the completed offence most severely.
 
 ## 4.1 Mere intention is not punishable
-The law does not punish thoughts alone. Intention is hard to prove and the person may change his mind. Exceptions where agreement or intent combined with minimal conduct is punished: criminal conspiracy (s.61), and sedition-type offences (s.152).
+- **Principle**: the law does not punish thoughts alone. As Brian CJ said in 1477, "the thought of man is not triable, for the devil himself knoweth not the thought of man".
+- **Reasons**:
+  - intention cannot be proved without some outward act;
+  - a person may change his mind;
+  - punishing thoughts would invade freedom of thought and be open to abuse;
+  - no harm has been caused or threatened to anyone.
+- **Exceptions where intention plus minimal conduct is punished**:
+  - **criminal conspiracy** (s.61): the agreement itself is the offence for serious crimes; the agreement is an act, not mere intention;
+  - **acts endangering sovereignty** (s.152) and **waging war** offences, where words or acts done with the prohibited intention are enough;
+  - **preparation offences** for grave crimes (4.2);
+  - **possession offences** (for example, forged currency or housebreaking implements), where possession is treated as evidence of criminal purpose.
+- **Intention is still essential**: though not punishable alone, intention is the mental element (mens rea) of most offences and decides the gravity of an offence, for example the difference between culpable homicide and murder (Unit 7).
 
 ## 4.2 Preparation
 Preparation is generally not punishable because it is difficult to prove that preparations were made to commit a crime, and the person may still abandon the plan (*locus poenitentiae*).
@@ -394,7 +430,12 @@ MCQ: Attempt to murder is punishable under || s.62 | *s.109 | s.101 | s.110 || s
 >> The General Exceptions (ss.14 to 44 BNS) describe situations in which an act that would otherwise be an offence is excused or justified, because the guilty mind is absent or the act is lawful.
 
 ## Burden of proof
-Under s.108 of the Bharatiya Sakshya Adhiniyam, 2023 (s.105 of the Evidence Act), the burden of proving that the case falls within a General Exception is on the accused, and the court shall presume its absence. But the accused need only establish it on a preponderance of probabilities, not beyond reasonable doubt.
+- **General rule**: the prosecution must prove every element of the offence beyond reasonable doubt; the accused is presumed innocent.
+- **General Exceptions** (s.108 BSA, s.105 IEA): when a person is accused of an offence, the burden of proving circumstances bringing the case within any of the General Exceptions in the BNS, or within any special exception or proviso, is on the accused, and the court shall presume the absence of such circumstances.
+- **Standard for the accused**: the accused need only establish the exception on a **preponderance of probabilities**, not beyond reasonable doubt. He may do so from the prosecution's own evidence, by cross-examination, or by leading defence evidence.
+- **Reasonable doubt still benefits the accused**: even if the accused fails to prove insanity fully, if the evidence raises a reasonable doubt about whether he had the mental state required for the offence, he is entitled to acquittal, because the prosecution has not proved mens rea (*Dahyabhai Chhaganbhai Thakker v State of Gujarat*, 1964).
+- **No need to plead**: the court may consider a General Exception such as private defence if the evidence on record supports it, even if the accused did not expressly plead it (*Munshi Ram v Delhi Administration*, 1968).
+- **Statutory presumptions**: some special laws (and offences such as dowry death, s.118 BSA) shift a burden to the accused once foundational facts are proved.
 
 ## 5.1 Mental incapacity
 ### 5.1.1 Minority (doli incapax)
@@ -488,6 +529,7 @@ TIP: For an insanity answer, set out s.22, then the McNaghten Rules, then the di
 * Private defence (ss.34 to 44) is defensive, proportionate and arises on reasonable apprehension; death may be caused only in s.38 and s.41 cases.
 * Necessity (s.19) excuses harm to prevent greater harm, but not murder (Dudley and Stephens).
 * Mistake of fact in good faith excuses (ss.14, 17; Chirangi); mistake of law does not.
+* Reasonable doubt about mens rea from evidence of insanity entitles acquittal (Dahyabhai, 1964); private defence may be considered though not pleaded (Munshi Ram, 1968).
 
 QL: Discuss the defence of insanity under s.22 of the BNS with reference to the McNaghten Rules. Distinguish medical from legal insanity.
 QL: Explain the right of private defence of body and property. When does it extend to causing death?
@@ -504,6 +546,7 @@ MCQ: Insanity under s.22 BNS is based on || the Durham rule | *the McNaghten Rul
 MCQ: Voluntary intoxication || is a complete defence | *is no defence, and the accused is presumed to have a sober man's knowledge | negates all intention conclusively | reduces murder to hurt || s.24 BNS; Basdev (1956).
 MCQ: The right of private defence of property extends to causing death in a case of || simple theft | criminal trespass by day | *house-breaking after sunset and before sunrise | mischief to a fence || s.41(b) BNS.
 MCQ: R v Dudley and Stephens held that || necessity justifies killing to survive | *necessity is no defence to murder | insanity was proved | the boy consented || Shipwrecked sailors killed the cabin boy.
+MCQ: Even if insanity is not fully proved, a reasonable doubt about mens rea entitles the accused to acquittal, as held in || Ratan Lal | *Dahyabhai Chhaganbhai Thakker v State of Gujarat | Munshi Ram | Basdev || 1964.
 
 # 6 | Types of punishment
 @topics Death: social relevance of capital punishment and alternatives; Imprisonment: life, rigorous, simple; Forfeiture of property; Fine; Community service
@@ -549,7 +592,15 @@ The **Law Commission's 262nd Report (2015)** recommended abolition of the death 
 - Commutation by the appropriate government is governed by s.5 BNS and ss.474 to 477 BNSS.
 
 ## 6.3 Forfeiture of property
-Forfeiture is ordered for offences such as committing depredation on territories of such a power (s.154) and receiving property taken by such war or depredation (s.155). General forfeiture of all property (once in s.62 IPC) was abolished in 1921. Other laws provide for confiscation: the Prevention of Money Laundering Act, 2002, the NDPS Act, 1985 and the BNSS (attachment and forfeiture of proceeds of crime, s.107 BNSS).
+- **Under the BNS**: forfeiture is a punishment only for specific offences, such as committing depredation on the territories of a power at peace with India (s.154) and receiving property taken by such war or depredation (s.155), where the property used or taken is forfeited. Forfeiture is listed among the punishments in s.4 BNS.
+- **General forfeiture abolished**: the forfeiture of all the offender's property, once provided in ss.61 and 62 IPC, was abolished in 1921, as it punished the offender's family.
+- **Confiscation of proceeds and instruments of crime under other laws**:
+  - the **BNSS** provides for attachment, forfeiture or restoration of property that is the proceeds of crime, on the court's order, and for disposal of property at the end of trial;
+  - the **Prevention of Money Laundering Act, 2002**: provisional attachment of proceeds of crime by the Enforcement Directorate, confirmation by the Adjudicating Authority, and confiscation on conviction;
+  - the **NDPS Act, 1985**: forfeiture of illegally acquired property of persons convicted or detained under it;
+  - the **Fugitive Economic Offenders Act, 2018**: confiscation of property of persons declared fugitive economic offenders;
+  - the **Prevention of Corruption Act, 1988** and the **Benami Act** also provide for attachment and confiscation.
+- **Constitutional limits**: forfeiture must be by law (Art. 300A); a penalty greater than that provided at the time of the offence cannot be imposed (Art. 20(1)).
 
 ## 6.4 Fine
 - Where no sum is expressed, the amount of fine is unlimited but must not be excessive (s.8(1) BNS).
@@ -568,6 +619,7 @@ TIP: For a capital punishment essay, cover: constitutional validity (Jagmohan, B
 * Life imprisonment means the whole of natural life (Gopal Godse); reckoned as 20 years for fractions.
 * Special life sentences without remission are an alternative to death (Swamy Shraddananda; V. Sriharan).
 * Community service is new; applies to petty offences such as first-time theft below ₹5,000 with restitution.
+* General forfeiture abolished (1921); confiscation of proceeds of crime under BNSS, PMLA, NDPS and the Fugitive Economic Offenders Act.
 
 QL: Discuss the constitutional validity of the death penalty and the "rarest of rare" doctrine.
 QL: Explain the various punishments under s.4 of the BNS. Evaluate community service as a new form of punishment.
@@ -751,7 +803,16 @@ MCQ: In kidnapping from lawful guardianship, the consent of the minor is || a co
 >> Chapter V of the BNS groups offences against women and children together and places them first among offences against persons. Most of these provisions were shaped by the Criminal Law (Amendment) Acts of 1983, 2013 and 2018.
 
 ## 8.1 Word, gesture or act intended to insult modesty: s.79 BNS (s.509 IPC)
-Uttering any word, making any sound or gesture, exhibiting any object in any form, intending that it be heard or seen by a woman, or intruding upon her privacy, with intent to insult her modesty. Punishment: simple imprisonment up to three years and fine.
+- **Ingredients**:
+  - uttering any word, making any sound or gesture, or exhibiting any object **in any form**;
+  - intending that the word or sound be heard, or the gesture or object be seen, by a woman; **or** intruding upon the privacy of a woman;
+  - with the **intention to insult the modesty** of that woman.
+- **Punishment**: simple imprisonment up to three years and fine.
+- **"In any form"**: the BNS makes clear that words, gestures and objects in electronic form, such as obscene messages, images or videos sent by phone or social media, are covered.
+- **Modesty**: the essence of a woman's modesty is her sex; the test is whether the act is capable of shocking a woman's sense of decency, judged by the reaction of a reasonable woman (*Rupan Deol Bajaj*, 1995; see 8.2).
+- **Distinguished from s.74**: s.74 requires assault or criminal force; s.79 covers words, sounds, gestures, objects and intrusion upon privacy, without any physical contact.
+- **Examples**: obscene remarks or songs aimed at a woman, lewd gestures, showing obscene pictures, peeping into a woman's room.
+- **Related laws**: the Indecent Representation of Women (Prohibition) Act, 1986, s.67 of the IT Act (obscene material in electronic form), and sexual harassment at the workplace under the POSH Act, 2013.
 
 ## 8.2 Assault or criminal force to outrage modesty: s.74 BNS (s.354 IPC)
 Punishment: one to five years and fine.
@@ -807,13 +868,34 @@ A man committing physical contact and advances involving unwelcome and explicit 
 CASE: Vishaka v State of Rajasthan (1997) :: Facts: Bhanwari Devi, a social worker in Rajasthan who tried to stop a child marriage, was gang-raped. Women's groups filed a petition because there was no law on sexual harassment at the workplace. || Issue: Can the Court lay down binding guidelines in the absence of a law? || Held: Yes. The Court framed guidelines on prevention of sexual harassment at the workplace, treating it as a violation of Articles 14, 15, 19(1)(g) and 21. || Significance: Replaced by the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
 
 ## 8.12 Assault with intent to disrobe: s.76 BNS (s.354B IPC)
-Assault or use of criminal force on a woman, or abetting it, with intent to disrobe or compel her to be naked: three to seven years and fine.
+- **Ingredients**:
+  - assault or use of criminal force on a woman, or abetting such act;
+  - with the **intention of disrobing her or compelling her to be naked**.
+- **Punishment**: imprisonment of not less than three years, which may extend to seven years, and fine.
+- **Background**: inserted in the IPC by the Criminal Law (Amendment) Act, 2013, after the Justice Verma Committee report, because public stripping and parading of women had been prosecuted only under the general offence of outraging modesty.
+- **Intention**: the offence is complete once force is used with the intention to disrobe; it is not necessary that the woman is actually disrobed.
+- **Abetment**: those who encourage or assist a mob in stripping a woman are punishable as abettors.
+- **Related offences**: outraging modesty (s.74), sexual harassment (s.75) and, where a group parades a woman naked, rioting and other offences against the body.
 
 ## 8.13 Voyeurism: s.77 BNS (s.354C IPC)
-A man who watches or captures the image of a woman engaging in a private act, in circumstances where she would usually expect not to be observed, or disseminates such image. First conviction: one to three years and fine; second: three to seven years and fine. Explanation: dissemination without consent of images captured with consent is also covered.
+- **Offence**: a man who watches, or captures the image of, a woman engaging in a **private act** in circumstances where she would usually expect not to be observed by the perpetrator or any other person at his behest, or who **disseminates** such image.
+- **Punishment**: on first conviction, one to three years and fine; on a second or subsequent conviction, three to seven years and fine.
+- **"Private act"** (Explanation 1): an act of watching carried out in a place which, in the circumstances, would reasonably be expected to provide privacy, where the victim's genitals, posterior or breasts are exposed or covered only in underwear, or the victim is using a lavatory, or the victim is doing a sexual act not of a kind ordinarily done in public.
+- **Consent to capture is not consent to share** (Explanation 2): where the victim consents to the capture of images but not to their dissemination to third persons, dissemination is an offence.
+- **Examples**: hidden cameras in changing rooms, hotel rooms or toilets; secretly filming a partner; circulating private images ("revenge porn").
+- **Related laws**: s.66E of the IT Act (capturing, publishing or transmitting images of a private area of any person without consent, which is gender-neutral), and ss.67 and 67A IT Act (publishing obscene and sexually explicit material).
 
 ## 8.14 Stalking: s.78 BNS (s.354D IPC)
-A man who follows a woman and contacts or attempts to contact her to foster personal interaction repeatedly despite a clear indication of disinterest; or monitors her use of the internet, email or any other form of electronic communication. Exceptions: in pursuit of preventing or detecting crime under State authority, under law, or reasonable and justified in the particular circumstances. First conviction: up to three years and fine; subsequent: up to five years and fine.
+- **Offence**: a man who:
+  - **follows** a woman and contacts, or attempts to contact, her to foster personal interaction **repeatedly despite a clear indication of disinterest** by her; or
+  - **monitors** her use of the internet, email or any other form of electronic communication.
+- **Exceptions**: the conduct is not stalking if the man proves that it was pursued for the purpose of preventing or detecting crime, and he had been entrusted with that responsibility by the State; or it was pursued under any law or to comply with a condition or requirement imposed by any person under any law; or in the particular circumstances it was reasonable and justified.
+- **Punishment**: on first conviction, up to three years and fine; on a second or subsequent conviction, up to five years and fine.
+- **Key points**:
+  - repetition and a clear indication of disinterest are essential for the physical stalking limb;
+  - cyber-stalking by monitoring does not require repetition in the same way, as monitoring itself is the wrong;
+  - persistent stalking often precedes acid attacks and murder, so early complaints should be registered and acted on.
+- **Related offences**: criminal intimidation (s.351), sexual harassment (s.75), and IT Act offences for online harassment.
 
 ## 8.15 Cruelty by husband or relatives: ss.85 and 86 BNS (s.498A IPC)
 SEC: s.86, BNS :: "Cruelty" means (a) any wilful conduct which is of such a nature as is likely to drive the woman to commit suicide or to cause grave injury or danger to life, limb or health (whether mental or physical) of the woman; or (b) harassment of the woman where such harassment is with a view to coercing her or any person related to her to meet any unlawful demand for any property or valuable security, or is on account of failure by her or any person related to her to meet such demand.
@@ -850,6 +932,7 @@ CASE: State of UP v Anurudh (2026) :: Facts: In a POCSO case, a dispute arose ab
 * Marital rape exception remains for wives above 18; challenge pending.
 * Sexual harassment (s.75), disrobing (s.76), voyeurism (s.77), stalking (s.78).
 * Cruelty (ss.85, 86): Arnesh Kumar guidelines against automatic arrest.
+* Voyeurism covers dissemination without consent of images captured with consent; s.66E IT Act is gender-neutral.
 
 QL: Define rape under the BNS. Discuss the law relating to consent and the marital rape exception.
 QL: Discuss the offence of dowry death and the presumption attached to it.
