@@ -104,7 +104,16 @@ MCQ: A conciliator may make proposals for settlement under || s.36 | *s.67(4) AC
 - Two approaches: **positional bargaining** (each side takes and concedes positions) and **principled negotiation** (Fisher and Ury, *Getting to Yes*): separate the people from the problem; focus on interests, not positions; invent options for mutual gain; insist on objective criteria; and know your **BATNA** (best alternative to a negotiated agreement).
 
 ## 3.3 Mediation, conciliation and arbitration
-- Covered in Units 4 to 6 and 9.
+These three processes form a spectrum, from the parties keeping full control of the outcome to a third party deciding it. They are dealt with in detail in Units 4 to 6 and 9.
+
+| | Mediation | Conciliation | Arbitration |
+|---|---|---|---|
+| Role of the neutral | Facilitates; helps the parties reach their own settlement | Facilitates and may propose terms of settlement (s.67(4) of the 1996 Act) | Decides the dispute, like a private judge |
+| Outcome | Binding only if the parties sign a settlement agreement | Binding only if the parties sign a settlement agreement, which has the status of an arbitral award (s.74) | Award binding whether or not the parties agree with it (s.35) |
+| Consent needed | To start and to settle | To start and to settle | To start (through the arbitration agreement), not to the result |
+| Main law | Mediation Act, 2023; s.89 CPC | Part III, Arbitration and Conciliation Act, 1996 | Parts I and II of the 1996 Act |
+| Confidentiality | Yes (s.22 Mediation Act) | Yes (s.75) | Yes (s.42A) |
+| Challenge | Settlement can be challenged only on limited grounds such as fraud (s.28 Mediation Act) | Same as an award | Setting aside on limited grounds (s.34) |
 
 ## 3.4 Alternative models
 - **Panchayats**: traditional village panchayats and caste councils resolved disputes informally. Nyaya Panchayats were set up under State laws after independence, with limited success. The **Gram Nyayalayas Act, 2008** created mobile village courts at the intermediate panchayat level, with power to follow summary procedures and conciliation, but few have been set up.
@@ -146,9 +155,15 @@ CASE: Vidya Drolia v Durga Trading Corporation (2020) :: Facts: A dispute betwee
 CASE: Cox and Kings Ltd v SAP India Pvt Ltd (2023) :: Facts: In a dispute arising from a software contract, a party sought to bind a group company that had not signed the arbitration agreement. The question was referred to a Constitution Bench. || Issue: Can a non-signatory be bound by an arbitration agreement? || Held: Yes. The Court recognised the group of companies doctrine: a non-signatory may be bound where the circumstances show a mutual intention to bind it, based on factors such as its participation in negotiation, performance and termination of the contract, commonality of subject matter, and the composite nature of the transaction. || Significance: The group of companies doctrine in India.
 
 ## 4.3 Appointment of arbitrators (ss.10 and 11)
-- Parties are free to determine the number (which must not be even) and the procedure. Failing agreement, each party appoints one arbitrator and the two appoint the presiding arbitrator.
-- If a party fails to appoint within 30 days, or the appointed arbitrators fail to agree, the **Supreme Court** (international commercial arbitration) or the **High Court** (domestic) appoints on application (s.11(4) to (6)). The court examines only the existence of an arbitration agreement (s.11(6A), 2015).
-- The 2019 amendment provides for appointments by arbitral institutions designated by the courts (s.11(3A)), but this is yet to be fully operationalised.
+- **Number** (s.10): the parties may fix the number of arbitrators, but it must not be even. If they do not, there is a sole arbitrator.
+- **Procedure agreed by the parties** (s.11(2)): the parties may agree on any procedure, subject to the neutrality rules (see below).
+- **Default procedure** (s.11(3)): in an arbitration with three arbitrators, each party appoints one, and the two appointed arbitrators appoint the third, who acts as presiding arbitrator.
+- **When the court steps in** (s.11(4) to (6)): if a party fails to appoint within thirty days of a request, or the two arbitrators fail to agree on the third within thirty days, or the agreed procedure fails, a party may apply to the **High Court** (domestic arbitration) or the **Supreme Court** (international commercial arbitration). The court is to decide the application within sixty days of service of notice (s.11(13)).
+- **Scope of the court's examination** (s.11(6A)): the court only examines whether an arbitration agreement exists. It does not decide questions of arbitrability, limitation or the merits, which are for the tribunal (s.16), except where a claim is ex facie dead or non-arbitrable (*Vidya Drolia*, 2020: "when in doubt, refer").
+  - An unstamped or insufficiently stamped arbitration agreement is not void; stamping is a curable defect to be addressed by the tribunal, not a bar to appointment (*In re Interplay between Arbitration Agreements under the Arbitration and Conciliation Act, 1996 and the Indian Stamp Act, 1899*, 2023, seven judges, overruling *N.N. Global*).
+  - Whether a claim was settled by "accord and satisfaction" is also for the tribunal, not the s.11 court (*SBI General Insurance v Krish Spinning*, 2024).
+- **Neutrality** (s.12(5) and Seventh Schedule): a person with a relationship listed in the Seventh Schedule (for example, an employee, consultant or adviser of a party) is ineligible to be an arbitrator, unless the parties waive it by an express written agreement after the dispute has arisen. A person who is ineligible cannot nominate a sole arbitrator either (*Perkins Eastman*, 2019), and unilateral appointment clauses are invalid (*CORE*, 2024).
+- **Institutional appointment** (s.11(3A), 2019): the courts may designate arbitral institutions to make appointments; this part of the amendment has not yet been fully brought into effect.
 
 ## 4.4 Grounds for challenge (ss.12 and 13)
 - A prospective arbitrator must disclose in writing any circumstances likely to give rise to **justifiable doubts** about independence or impartiality, and any circumstances affecting his ability to devote sufficient time (s.12(1); Fifth and Sixth Schedules).
@@ -160,9 +175,22 @@ CASE: Perkins Eastman Architects DPC v HSCC (India) Ltd (2019) :: Facts: A contr
 CASE: Central Organisation for Railway Electrification v ECI SPIC SMO MCML (JV) (2024) :: Facts: A railway contract required the contractor to choose arbitrators from a panel of retired officers curated by the railways. The validity of such clauses was referred to five judges. || Issue: Are such appointment clauses valid? || Held: No. The principle of equal treatment of parties applies at the stage of appointment. A clause allowing one party to unilaterally appoint a sole arbitrator, or to compel the other to choose from a panel it curates, violates equality and is invalid. The decision applies prospectively. || Significance: Major impact on public sector contracts.
 
 ## 4.5 Termination of mandate (ss.14 and 15)
-- The mandate terminates if the arbitrator becomes de jure or de facto unable to perform, fails to act without undue delay, withdraws, or the parties agree to terminate (s.14). A substitute arbitrator is then appointed under the same rules (s.15).
-- The tribunal also has power to rule on its own jurisdiction, including on the existence or validity of the arbitration agreement (**kompetenz-kompetenz**, s.16).
-- **Interim measures**: by the court before, during or after the arbitration (s.9), and by the tribunal (s.17, enforceable like a court order). In *Amazon.com NV Investment Holdings v Future Retail Ltd* (2021), an emergency arbitrator's order in an Indian-seated arbitration was held enforceable under s.17(2).
+### Termination and substitution
+- **When the mandate ends** (s.14(1)): if the arbitrator (a) becomes de jure or de facto unable to perform his functions, or for other reasons fails to act without undue delay; and (b) withdraws from office or the parties agree to terminate the mandate.
+- **Disputes about termination** (s.14(2)): a party may apply to the court to decide whether the mandate has terminated.
+- **Substitution** (s.15): where the mandate ends for any reason (including under ss.13 and 14), a substitute arbitrator is appointed under the rules that applied to the original appointment. Hearings held earlier may be repeated at the tribunal's discretion, and orders already made remain valid unless the parties agree otherwise.
+- **Time limit and fees** (s.29A(4) and (6)): where the mandate ends because the award is delayed beyond the time limit, the court may substitute arbitrators and continue the proceedings from the stage they had reached.
+
+### Jurisdiction of the tribunal (s.16)
+- **Kompetenz-kompetenz**: the tribunal may rule on its own jurisdiction, including objections about the existence or validity of the arbitration agreement.
+- **Separability**: the arbitration clause is treated as an agreement independent of the other terms of the contract; a decision that the contract is void does not by itself make the arbitration clause invalid.
+- **Timing of objections**: a plea that the tribunal lacks jurisdiction must be raised no later than the statement of defence; a plea that the tribunal is exceeding its authority must be raised as soon as the matter arises. The tribunal may admit a later plea if the delay is justified.
+- **Effect of rejection**: if the tribunal rejects the plea, it continues and makes an award; the party may challenge the award under s.34 (see *MCM Worldwide*, 2026). If the tribunal accepts the plea, an appeal lies under s.37(2)(a).
+
+### Interim measures
+- **By the court** (s.9): a party may apply before, during, or after the award but before enforcement, for interim measures such as preservation of goods, securing the amount in dispute, injunctions and receivers. If the court grants relief before the arbitration starts, the arbitration must begin within ninety days (s.9(2)). Once the tribunal is constituted, the court will not entertain a s.9 application unless the remedy under s.17 would not be efficacious (s.9(3)).
+- **By the tribunal** (s.17): the tribunal has the same powers to grant interim measures as a court, and its orders are enforceable as if they were orders of a court (s.17(2)).
+- **Emergency arbitrators**: in an Indian-seated arbitration, an emergency arbitrator's order under institutional rules agreed by the parties is enforceable under s.17(2) (*Amazon.com NV Investment Holdings v Future Retail Ltd*, 2021).
 
 ## 4.6 Recent judgments (2025–26)
 
@@ -178,6 +206,9 @@ CASE: T.K.A. Padmanabhan v Union of India (2026) :: Facts: A consumer complaint 
 * Appointment (ss.10 and 11); courts look only at the existence of the agreement (s.11(6A)).
 * Disclosure and ineligibility (s.12, Fifth and Seventh Schedules); no unilateral appointment by an interested party (Perkins; CORE, 2024).
 * Termination of mandate (ss.14 and 15); kompetenz-kompetenz (s.16); interim measures (ss.9 and 17; Amazon v Future Retail).
+* s.11: court examines only the existence of the agreement (s.11(6A)); stamping is curable, not a bar (In re Interplay, 2023); accord and satisfaction for the tribunal (Krish Spinning, 2024).
+* s.16: plea of no jurisdiction by the statement of defence; separability; acceptance appealable (s.37(2)), rejection challenged under s.34.
+* Interim relief: court (s.9, arbitration within 90 days; restricted once tribunal formed), tribunal (s.17), emergency arbitrator (Amazon v Future Retail).
 
 QL: Define "arbitration agreement". What are its essentials? Discuss the arbitrability of disputes with reference to Vidya Drolia.
 QL: Explain the procedure for appointment of arbitrators and the grounds on which an arbitrator may be challenged.
@@ -185,28 +216,45 @@ QL: Can one party unilaterally appoint a sole arbitrator? Discuss Perkins Eastma
 QS: Kompetenz-kompetenz
 QS: Group of companies doctrine
 QS: Interim measures under s.17
+QS: Kompetenz-kompetenz and separability
+QS: Section 9 v section 17 interim measures
 
 MCQ: The four-fold test for non-arbitrability was laid down in || Perkins Eastman | *Vidya Drolia v Durga Trading Corporation | Cox and Kings | Amazon v Future Retail || 2020.
 MCQ: The number of arbitrators must not be || odd | *even | more than three | less than three || s.10.
 MCQ: Unilateral appointment clauses were held to violate equality of parties in || TRF Ltd | *CORE v ECI SPIC SMO MCML (JV) | Vidya Drolia | BALCO || Five-judge bench, 2024.
+MCQ: Under s.11(6A), at the appointment stage the court examines || the merits of the claim | *the existence of an arbitration agreement | limitation of every claim | the quantum of damages || Vidya Drolia; In re Interplay (2023).
+MCQ: An unstamped arbitration agreement, as held in In re Interplay (2023), is || void | *not void; stamping is a curable defect | enforceable only by the Supreme Court | a bar to appointment || Seven-judge bench, overruling N.N. Global.
 
 # 5 | Arbitral proceedings, awards and enforcement
 @topics Proceedings in arbitral tribunals; Arbitral award; Termination of proceedings; Setting aside of awards; Finality and enforcement; Appeals; Enforcement of foreign awards: New York and Geneva Conventions
 >> The tribunal conducts proceedings with party autonomy and fairness, and must make its award within a time limit. Courts may set aside an award only on narrow grounds; otherwise it is enforced as a decree. Foreign awards are enforced under the New York Convention.
 
 ## 5.1 Conduct of proceedings (ss.18 to 27)
-- **Equal treatment** and full opportunity to present the case (s.18). The tribunal is not bound by the CPC or the evidence law (s.19); the parties may agree on procedure.
-- Place (s.20), commencement (s.21: on receipt of a request by the respondent), language (s.22), statements of claim and defence (s.23, to be completed within six months), hearings (s.24), default of a party (s.25), expert evidence (s.26), and court assistance in taking evidence (s.27).
-- **Time limit** (s.29A): for domestic arbitrations, the award must be made within 12 months of completion of pleadings, extendable by six months by consent, and further only by the court (which may reduce arbitrators' fees for delay). International commercial arbitrations are only encouraged to finish within 12 months.
-- **Fast-track procedure** (s.29B): on written pleadings, award within six months.
-- **Confidentiality** (s.42A, 2019): of all proceedings, except the award where needed for enforcement.
+- **Equal treatment** (s.18): the parties must be treated with equality and each given a full opportunity to present his case. This is the core of arbitral due process; breach is a ground for setting aside (s.34(2)(a)(iii)).
+- **Procedure** (s.19): the tribunal is not bound by the CPC or the Bharatiya Sakshya Adhiniyam. The parties may agree on the procedure; failing agreement, the tribunal conducts the proceedings as it considers appropriate, and decides admissibility, relevance and weight of evidence.
+- **Seat or place** (s.20): agreed by the parties or fixed by the tribunal. The seat decides which courts have supervisory jurisdiction (*BALCO*, 2012). The tribunal may meet at any convenient place for hearings.
+- **Commencement** (s.21): the arbitration starts on the date on which the respondent receives a request to refer the dispute to arbitration. This date matters for limitation (s.43).
+- **Language** (s.22): agreed by the parties or fixed by the tribunal.
+- **Pleadings** (s.23): the claimant states the facts, the points at issue and the relief; the respondent states his defence and may make a counter-claim or set-off. Pleadings must be completed within six months of the arbitrators receiving notice of their appointment (s.23(4)).
+- **Hearings** (s.24): oral hearings for evidence or argument if a party asks for them, held as far as possible day to day, without adjournments except for sufficient cause; costs may be imposed for adjournments without sufficient cause.
+- **Default of a party** (s.25): if the claimant fails to file his statement of claim without sufficient cause, the tribunal terminates the proceedings; if the respondent fails to file a defence, the tribunal continues without treating the failure as an admission; if a party fails to appear or produce evidence, the tribunal may continue and make the award on the evidence before it.
+- **Experts** (s.26) and **court assistance in taking evidence** (s.27): the tribunal may appoint experts; the tribunal or a party with its approval may ask the court to summon witnesses or order production of documents.
+- **Time limit** (s.29A): in domestic arbitrations, the award must be made within twelve months of completion of pleadings, extendable by six months by consent. Further extension only by the court, on sufficient cause; if the delay is attributable to the tribunal, the court may reduce the arbitrators' fees by up to five per cent for each month of delay. International commercial arbitrations are only encouraged to finish within twelve months.
+- **Fast-track procedure** (s.29B): if the parties agree, a sole arbitrator decides on written pleadings and documents, without oral hearings unless required, and must make the award within six months.
+- **Confidentiality** (s.42A, 2019): the arbitrator, institution and parties must keep all arbitral proceedings confidential, except the award where disclosure is needed to implement or enforce it.
 
 ## 5.2 The arbitral award (ss.28 to 33)
-- The tribunal decides according to the substantive law (and, in international arbitration, the law chosen by the parties); it decides ex aequo et bono only if expressly authorised (s.28).
-- **Form and contents** (s.31): in writing, signed, **reasoned** (unless agreed otherwise), stating the date and place, with interest and costs (s.31A, costs follow the event as a rule).
-- **Settlement** (s.30): the tribunal may encourage settlement and record it as an award.
-- **Termination of proceedings** (s.32): by the final award, withdrawal of the claim, agreement, or impossibility.
-- **Correction and interpretation** (s.33): within 30 days.
+- **Rules applicable to the substance** (s.28): in domestic arbitration, the tribunal decides in accordance with the substantive law in force in India; in international commercial arbitration, the law chosen by the parties. It decides *ex aequo et bono* (on fairness rather than law) only if the parties expressly authorise it. In all cases it must take into account the terms of the contract and the trade usages applicable (s.28(3)).
+- **Majority** (s.29): in a tribunal of more than one arbitrator, decisions are by majority; procedural questions may be decided by the presiding arbitrator if authorised.
+- **Settlement** (s.30): the tribunal may encourage settlement and use mediation or conciliation with the parties' agreement. A settlement is recorded as an arbitral award on agreed terms, with the same status as any other award.
+- **Form and contents** (s.31):
+  - in writing and signed by the arbitrators (by a majority, with reasons for any omitted signature);
+  - **reasoned**, unless the parties agreed otherwise or it is an award on agreed terms;
+  - stating its date and the place of arbitration; a signed copy is delivered to each party;
+  - **interest**: the tribunal may award interest for the period before the award; unless the award directs otherwise, the sum carries post-award interest at two per cent higher than the current rate of interest prevalent on the date of the award (s.31(7)(b));
+  - **costs** (s.31A): costs generally follow the event; the tribunal considers the parties' conduct, partial success, frivolous claims and refusals of reasonable settlement offers.
+- **Termination of proceedings** (s.32): by the final award, or by an order of the tribunal where the claimant withdraws (unless the respondent objects and the tribunal recognises his legitimate interest in a final settlement), the parties agree, or continuing has become unnecessary or impossible.
+- **Correction, interpretation and additional award** (s.33): within thirty days of receiving the award, a party may ask for correction of computational, clerical or typographical errors, or (if agreed) an interpretation of a specific point; and may ask for an additional award on claims presented but omitted, which the tribunal makes within sixty days. The time for a s.34 challenge runs from the disposal of such a request (*NHAI v T. Younis*, 2026).
 
 ## 5.3 Setting aside (s.34)
 - An award may be set aside only if the applicant establishes that: a party was under some incapacity; the agreement is invalid; proper notice was not given or the party was unable to present his case; the award deals with disputes beyond the scope of the submission; the composition of the tribunal or procedure was not in accordance with the agreement; the subject matter is not arbitrable; or the award is in conflict with the **public policy of India**.
@@ -219,11 +267,23 @@ CASE: Ssangyong Engineering and Construction Co Ltd v National Highways Authorit
 CASE: Gayatri Balasamy v ISG Novasoft Technologies Ltd (2025) :: Facts: In an employment-related arbitration, courts modified the amount awarded, and conflicting views on the power to modify awards led to a reference to five judges. || Issue: Can courts modify arbitral awards under ss.34 and 37? || Held: Yes, to a limited extent (4:1): they may sever the invalid part from the valid part, correct clerical, computational or typographical errors, and modify post-award interest in some circumstances. Article 142 may be used sparingly by the Supreme Court, but courts cannot review the merits or rewrite the award. This qualified NHAI v M. Hakeem (2021). || Significance: The current law on modifying awards.
 
 ## 5.4 Finality and enforcement (ss.35 and 36)
-- The award is final and binding on the parties (s.35). It is enforced as a decree of a civil court once the time to challenge has expired (s.36(1)).
-- Filing an application under s.34 does not automatically stay the award; the court may grant a stay on conditions (such as deposit of the money) under s.36(3). Since 2021, an unconditional stay must be granted if the agreement or the award was induced by fraud or corruption (proviso to s.36(3)).
+- **Finality** (s.35): an award is final and binding on the parties and persons claiming under them.
+- **Enforcement as a decree** (s.36(1)): once the time for making a s.34 application has expired (three months, extendable by thirty days), or the application has been refused, the award is enforced under the CPC in the same manner as a decree of the court.
+- **No automatic stay** (s.36(2) and (3), 2015): filing a s.34 application does not by itself make the award unenforceable. The court may stay its operation on a separate application, on conditions it thinks fit; for a money award, the court must have due regard to the CPC provisions on stay of money decrees, and usually requires a deposit or security.
+- **Fraud and corruption** (proviso to s.36(3), 2021): where the court is satisfied prima facie that the arbitration agreement or contract, or the making of the award, was induced or effected by fraud or corruption, it must stay the award unconditionally until the s.34 challenge is decided.
+- **Where to enforce**: the award may be filed for execution in any court where the assets are located; a transfer from the court with jurisdiction over the arbitration is not needed (*Sundaram Finance v Abdul Samad*, 2018).
+- **Foreign awards**: enforced under Part II (New York Convention awards, ss.44 to 52), on proof of the award and agreement and subject to the limited defences in s.48. See 5.6.
 
 ## 5.5 Appeals (s.37)
-- Appeals lie only from orders refusing to refer parties to arbitration (s.8), granting or refusing interim measures (s.9), setting aside or refusing to set aside an award (s.34), and from certain orders of the tribunal (accepting a plea of lack of jurisdiction under s.16, or granting or refusing interim measures under s.17). No second appeal, but a special leave petition to the Supreme Court is possible.
+- **Only listed orders are appealable** (s.37(1)): an appeal lies to the court authorised to hear appeals from original decrees of the court that passed the order, from an order:
+  - (a) refusing to refer the parties to arbitration under s.8;
+  - (b) granting or refusing to grant an interim measure under s.9;
+  - (c) setting aside or refusing to set aside an award under s.34.
+- **Orders of the tribunal** (s.37(2)): an appeal lies to the court from an order of the tribunal (a) accepting a plea that it lacks jurisdiction or is exceeding its authority (s.16(2) or (3)); or (b) granting or refusing an interim measure under s.17.
+- **No second appeal** (s.37(3)), but a special leave petition under Article 136 to the Supreme Court is not affected.
+- **No other appeal**: no appeal lies against an order appointing an arbitrator under s.11, or an order of the tribunal rejecting a jurisdictional plea (which is challenged only through s.34 after the award).
+- **Scope of the appeal against a s.34 order**: the appellate court exercises the same limited review as the s.34 court; it cannot reassess the evidence or substitute its own view of the merits, and cannot recompute damages without a finding of perversity (*Saisudhir Energy*, 2026; *Gayatri Balasamy*, 2025, on limited powers of modification).
+- **Commercial disputes**: appeals lie to the Commercial Appellate Division or Court, under s.13 of the Commercial Courts Act, read with s.37.
 
 ## 5.6 Enforcement of foreign awards (Part II)
 - **New York Convention** (1958): India is a party, with reservations for reciprocity (only awards from notified countries) and commercial relationships. Part II, Chapter I (ss.44 to 52).
@@ -250,6 +310,10 @@ CASE: Saisudhir Energy Ltd v NTPC Vidyut Vyapar Nigam Ltd (2026) :: Facts: An ap
 * Enforcement as decree (s.36); unconditional stay for fraud or corruption.
 * Appeals only under s.37.
 * Foreign awards: New York (ss.44 to 52) and Geneva (ss.53 to 60); seat theory (BALCO).
+* Time limits: pleadings in six months (s.23(4)); award within twelve months of pleadings, plus six by consent, then court (s.29A); fast track six months (s.29B).
+* Award: reasoned, post-award interest two per cent above current rate unless directed otherwise (s.31(7)(b)); costs follow the event (s.31A).
+* No automatic stay on a s.34 challenge (s.36(2)); unconditional stay for fraud or corruption; enforce where assets are (Sundaram Finance).
+* s.37: appeals only from listed orders; no second appeal.
 
 QL: On what grounds can an arbitral award be set aside under s.34 of the Arbitration and Conciliation Act? Discuss the meaning of "public policy" after the 2015 amendment.
 QL: Explain the procedure for enforcement of foreign awards under the New York Convention.
@@ -257,10 +321,13 @@ QL: Can a court modify an arbitral award? Discuss Gayatri Balasamy v ISG Novasof
 QS: Time limit for arbitral awards (s.29A)
 QS: Seat of arbitration
 QS: Patent illegality
+QS: Section 29A time limit
+QS: Appeals under s.37
 
 MCQ: An application to set aside an award must be filed within || 30 days | *three months, extendable by 30 days | one year | 90 days, extendable by 90 days || s.34(3).
 MCQ: Part I of the Act does not apply to foreign-seated arbitrations, as held in || Bhatia International | *BALCO v Kaiser Aluminium | Ssangyong | Vidya Drolia || 2012, prospectively.
 MCQ: Courts have a limited power to modify arbitral awards, as held in || NHAI v M. Hakeem | *Gayatri Balasamy v ISG Novasoft | Ssangyong | Perkins Eastman || Five-judge bench, 2025.
+MCQ: Filing an application to set aside an award under s.34 || automatically stays the award | *does not by itself make the award unenforceable | makes the award void | transfers the case to the Supreme Court || s.36(2), 2015.
 
 # 6 | Section 89 CPC and conciliation
 @topics Section 89 and Order X rules 1A to 1C CPC; Conciliation: meaning, agreement, appointment of conciliator, powers and functions, techniques, enforceability
@@ -318,13 +385,33 @@ MCQ: Pre-institution mediation in commercial suits was held mandatory in || Afco
 - In *National Insurance Co Ltd v Pranay Sethi* (2017), a Constitution Bench standardised the addition for future prospects and conventional heads in computing compensation (building on *Sarla Verma v DTC*, 2009, for multipliers).
 
 ## 7.3 Administrative Tribunals
-- Art. 323A and the **Administrative Tribunals Act, 1985**: the Central Administrative Tribunal and State Administrative Tribunals for service matters of government employees. In *L. Chandra Kumar v Union of India* (1997), the Court held that tribunal decisions are subject to the writ jurisdiction of the High Court (a division bench) under Arts. 226 and 227, which is part of the basic structure.
-- Other tribunals: the National Green Tribunal, the National Company Law Tribunal, Debts Recovery Tribunals and others (Art. 323B).
+- **Constitutional basis**: Article 323A (added by the 42nd Amendment, 1976) allows Parliament to set up administrative tribunals for service disputes of public servants; Article 323B allows the appropriate legislature to set up tribunals for other matters (taxation, foreign exchange, land reforms, elections, rent, and so on).
+- **Administrative Tribunals Act, 1985**:
+  - the **Central Administrative Tribunal** (CAT) and **State Administrative Tribunals** decide recruitment and service matters of public servants (s.14);
+  - an aggrieved person applies under s.19, after exhausting departmental remedies, within one year of the final order (s.21; the tribunal may condone delay);
+  - the tribunal follows natural justice, is not bound by the CPC, and has the powers of a civil court for summoning, discovery and evidence (s.22).
+- **Judicial review**: in *L. Chandra Kumar v Union of India* (1997), a seven-judge bench held that the power of High Courts under Articles 226 and 227 and of the Supreme Court under Article 32 is part of the basic structure. Decisions of tribunals are subject to scrutiny by a Division Bench of the High Court within whose jurisdiction the tribunal sits; tribunals can decide constitutional questions as courts of first instance, but not to the exclusion of the High Court.
+- **Independence**: the Supreme Court has repeatedly struck down rules that gave the executive too much control over appointments, tenure and conditions of service of tribunal members (*Madras Bar Association v Union of India*, 2021, on the Tribunals Reforms Ordinance). The Tribunals Reforms Act, 2021 abolished several appellate tribunals and transferred their work to High Courts.
+- **Other tribunals**: the National Green Tribunal (NGT Act, 2010), the National Company Law Tribunal and its Appellate Tribunal (Companies Act, 2013; IBC, 2016), Debts Recovery Tribunals (RDB Act, 1993), the Income Tax Appellate Tribunal, and the Armed Forces Tribunal.
 
 ## 7.4 Consumer Commissions (Consumer Protection Act, 2019)
-- Three tiers: **District Commission** (claims up to ₹50 lakh), **State Commission** (₹50 lakh to ₹2 crore) and **National Commission** (above ₹2 crore), as revised in 2021.
-- Complaints may be filed electronically and where the complainant resides; **mediation** is available at each level through consumer mediation cells (Chapter V); settlements are recorded as orders with no appeal.
-- Remedies: removal of defects, replacement, refund, compensation, punitive damages and corrective advertising.
+- **Who is a consumer** (s.2(7)): a person who buys goods or hires or avails of services for consideration, including through e-commerce, but not one who obtains them for resale or for a commercial purpose (buying for earning a livelihood by self-employment is not a commercial purpose).
+- **What can be complained of** (s.2(6)): unfair or restrictive trade practices; defective goods; deficient services; excess prices; hazardous goods or services; and unfair contract terms (before the State and National Commissions).
+- **Three tiers** (pecuniary limits by the value of goods or services paid, as revised in 2021):
+
+| Forum | Pecuniary jurisdiction | Appeal from its order |
+|---|---|---|
+| District Commission | Up to ₹50 lakh | To the State Commission within forty-five days, after depositing fifty per cent of the amount ordered (s.41) |
+| State Commission | ₹50 lakh to ₹2 crore; appeals from District Commissions | To the National Commission within thirty days, with a similar deposit (s.51) |
+| National Commission | Above ₹2 crore; appeals from State Commissions | To the Supreme Court within thirty days (s.67) |
+
+- **Where to file**: where the opposite party resides or carries on business, where the cause of action arose, or where the complainant resides or works (s.34(2)); electronically through the e-Daakhil portal.
+- **Limitation** (s.69): two years from the date on which the cause of action arose, extendable for sufficient cause.
+- **Procedure**: summary, with the aim of deciding complaints within three months (five months if testing of goods is needed).
+- **Mediation** (Chapter V): with the parties' consent, the Commission may refer the complaint to a consumer mediation cell; a settlement is recorded as an order of the Commission, and no appeal lies from it.
+- **Remedies** (s.39): removal of defects, replacement, refund, compensation, punitive damages, discontinuing an unfair trade practice, and corrective advertisement.
+- **Product liability** (Chapter VI): manufacturers, service providers and sellers are liable for harm caused by defective products.
+- **Covered and excluded services**: medical services for consideration are covered (*Indian Medical Association v V.P. Shantha*, 1995); advocates' services are not (*Bar of Indian Lawyers*, 2024). An arbitration clause does not oust the Commission's jurisdiction (*T.K.A. Padmanabhan*, 2026).
 
 ## 7.5 Recent judgments (2025–26)
 
@@ -337,11 +424,14 @@ CASE: New India Assurance Co v Dolly Gandhi (2026) :: Facts: An insurer sought t
 * MACT: 2019 amendments (no-fault ₹5 lakh and ₹2.5 lakh; hit-and-run ₹2 lakh; golden hour; six-month limit); compensation principles (Pranay Sethi).
 * Administrative Tribunals under writ review (L. Chandra Kumar).
 * Consumer Commissions: pecuniary limits; mediation; remedies.
+* Consumer: three tiers by value; appeals with fifty per cent deposit; two-year limitation (s.69); medical services covered (V.P. Shantha); advocates excluded (Bar of Indian Lawyers).
+* Tribunals: Arts. 323A and 323B; High Court review is basic structure (L. Chandra Kumar); independence (Madras Bar Association).
 
 QL: Discuss the role of Family Courts in the settlement of family disputes.
 QL: Explain the provisions of the Motor Vehicles Act, 1988 relating to Claims Tribunals and compensation after the 2019 amendment.
 QS: Consumer mediation
 QS: Administrative Tribunals
+QS: Pecuniary jurisdiction of Consumer Commissions
 
 MCQ: The duty of a Family Court to first attempt settlement is in || s.7 | *s.9 Family Courts Act | s.13 | s.11 || Before adjudication.
 MCQ: The pecuniary limit of a District Consumer Commission is || ₹20 lakh | *₹50 lakh | ₹1 crore | ₹2 crore || As revised in 2021.
@@ -352,9 +442,23 @@ MCQ: No-fault interim compensation for death under s.164 MV Act (after 2019) is 
 >> The Legal Services Authorities Act gives free legal services to the poor and organises Lok Adalats, whose awards are final and binding. NGOs support access to justice through legal literacy and paralegal work.
 
 ## 8.1 Legal Services Authorities Act, 1987
-- Gives effect to **Art. 39A** (equal justice and free legal aid).
-- **Authorities**: NALSA (national), State Legal Services Authorities, District Legal Services Authorities, Taluk Legal Services Committees, and committees for the Supreme Court and High Courts.
-- **Eligibility for free legal services** (s.12): members of Scheduled Castes and Tribes; victims of trafficking or begar; women and children; persons with disabilities; victims of mass disasters, ethnic violence, caste atrocities, floods, drought, earthquake or industrial disaster; industrial workmen; persons in custody; and persons with annual income below the prescribed limit.
+- **Purpose**: gives effect to **Article 39A** (equal justice and free legal aid) by providing free and competent legal services to the weaker sections, and organising Lok Adalats.
+- **Structure**:
+
+| Level | Authority | Headed by |
+|---|---|---|
+| National | NALSA (s.3) | Chief Justice of India as Patron-in-Chief; a Supreme Court judge as Executive Chairman |
+| Supreme Court | Supreme Court Legal Services Committee (s.3A) | A sitting Supreme Court judge |
+| State | State Legal Services Authority (s.6) | Chief Justice of the High Court as Patron-in-Chief; a High Court judge as Executive Chairman |
+| High Court | High Court Legal Services Committee (s.8A) | A sitting High Court judge |
+| District | District Legal Services Authority (s.9) | The District Judge |
+| Taluk | Taluk Legal Services Committee (s.11A) | The senior-most civil judge |
+
+- **Who is entitled to free legal services** (s.12): members of Scheduled Castes and Scheduled Tribes; victims of trafficking or begar; women and children; persons with disabilities; persons in unmerited want, such as victims of mass disasters, ethnic or caste atrocity, flood, drought, earthquake or industrial disaster; industrial workmen; persons in custody, including protective custody and psychiatric hospitals; and persons whose annual income is below the limit fixed by the government.
+- **Proof of entitlement** (s.13): an affidavit of income is ordinarily accepted unless there is reason to disbelieve it.
+- **What legal services include** (s.2(1)(c)): representation in any court or authority, payment of court fees and expenses, drafting, and legal advice.
+- **NALSA's functions** (s.4): framing policies and schemes, legal literacy and awareness camps, monitoring legal aid, and encouraging settlement through negotiation, arbitration and conciliation.
+- **Legal aid in criminal cases**: free legal aid to an accused who cannot afford a lawyer is part of Article 21, and the court must inform him of the right (*Khatri v State of Bihar*, 1981; s.304 CrPC, carried into the BNSS).
 
 ## 8.2 Lok Adalats (ss.19 to 22)
 - Organised by Legal Services Authorities, with serving or retired judicial officers and other persons. They may take up cases pending in court (with the consent of the parties, or on one party's application if the court is satisfied there is a chance of settlement) and pre-litigation matters.
@@ -392,12 +496,37 @@ MCQ: A Lok Adalat cannot adjudicate in the absence of settlement, as held in || 
 - **Singapore Convention on Mediation** (2019): India signed it in August 2019 but has not ratified it. It provides for cross-border enforcement of international commercial mediated settlements.
 
 ## 9.2 Role and functions of the mediator
-- Opening the session and explaining the process; ensuring each party is heard; identifying issues and interests; facilitating communication; holding joint and separate sessions (caucuses); helping parties generate and evaluate options; reality-testing; and helping draft the settlement. The mediator does not decide or impose a solution.
-- **Stages of mediation**: introduction and opening statement; joint session; separate sessions; generating options and negotiation; agreement and closure.
+- **What a mediator does**: opens the session and explains the process and ground rules; ensures each party is heard; identifies issues, positions and underlying interests; facilitates communication; holds joint sessions and separate sessions (caucuses); helps the parties generate and evaluate options; reality-tests proposals ("What happens if this goes to trial?"); and helps draft the settlement. The mediator does not decide or impose a solution, and does not give legal advice to either party.
+- **Stages of mediation**:
+  1. **Introduction and opening statement**: the mediator introduces himself, explains confidentiality, voluntariness and the stages, and obtains the parties' agreement to proceed.
+  2. **Joint session**: each party states its case without interruption; the mediator summarises and identifies issues.
+  3. **Separate sessions**: the mediator meets each party privately to understand interests and constraints. What is said in a separate session is confidential unless the party allows disclosure.
+  4. **Generating options and negotiation**: the parties, helped by the mediator, explore options and move towards agreement.
+  5. **Agreement and closure**: the terms are reduced to writing and signed by the parties (and authenticated by the mediator), or the mediator closes the mediation and records that no settlement was reached.
+- **Under the Mediation Act, 2023**:
+  - the mediation must be completed within 120 days from the first appearance before the mediator, extendable by up to sixty days with the parties' consent (s.18);
+  - a mediated settlement agreement signed by the parties and authenticated by the mediator is final and binding, and enforceable like a judgment or decree of a court (s.27);
+  - it can be challenged only on grounds such as fraud, corruption, impersonation, or that the dispute was not fit for mediation, within ninety days (s.28);
+  - certain matters are not fit for mediation, such as offences (except compoundable ones and matrimonial matters as permitted), claims against minors or persons of unsound mind, and matters affecting third parties' rights (s.6 and First Schedule);
+  - online mediation is recognised (s.30), and a Mediation Council of India regulates mediators.
 
 ## 9.3 Ethics and skills of a mediator
-- **Ethics**: impartiality and neutrality; disclosure of conflicts of interest; confidentiality; respect for party self-determination; competence; not giving legal advice to one party; fairness in fees; and withdrawal where the process is abused. The Mediation Act sets out the mediator's duty to disclose conflicts (s.12) and confidentiality (s.22).
-- **Skills**: active listening, reframing (restating statements in neutral terms), summarising, open questions, managing emotions, building trust, patience, and clear drafting.
+- **Ethics**:
+  - **impartiality and neutrality**: no bias towards either party, in conduct or outcome;
+  - **disclosure**: of any circumstance that may give rise to justifiable doubts about independence or impartiality, before and during the mediation (s.12 Mediation Act); a party may then seek his replacement;
+  - **confidentiality**: of all communications and documents in the mediation; they cannot be used as evidence in any court or arbitration (ss.22 and 23 Mediation Act);
+  - **self-determination**: the parties decide whether and on what terms to settle;
+  - **competence**: the mediator takes on only matters he is trained and qualified to handle;
+  - **no legal advice** to one party, and no use of position to pressure a settlement;
+  - **fairness in fees**, and withdrawal where the process is being abused (for example, to delay or gather information).
+- **Skills**:
+  - **active listening** and **summarising**, so that each party feels heard;
+  - **reframing**: restating a hostile remark in neutral terms ("He never pays on time" becomes "Timely payment matters to you");
+  - **open questions** to explore interests, and closed questions to confirm terms;
+  - **managing emotions** and power imbalances;
+  - **building trust** and momentum through small agreements;
+  - **reality-testing** and **option generation**;
+  - **patience** and **clear drafting** of the settlement, so that it is complete and enforceable.
 
 ## 9.4 Online mediation and artificial intelligence
 - **Online mediation**: by video conference, secure messaging and online platforms. The Mediation Act recognises it (s.30), subject to confidentiality. NITI Aayog's report "Designing the Future of Dispute Resolution: The ODR Policy Plan for India" (2021) recommended a phased adoption of online dispute resolution, beginning with government departments and small claims.
@@ -420,6 +549,7 @@ NOTE: The Mediation Council of India was established by notification on 27 Augus
 * The Mediation Act, 2023 (core provisions awaiting notification): voluntary pre-litigation mediation, 120 plus 60 days, enforceable settlements, challenge within 90 days, online and community mediation, the Mediation Council; Singapore Convention signed, not ratified.
 * Mediator's role, stages, ethics and skills.
 * Online mediation and ODR (NITI Aayog 2021); AI uses and concerns.
+* Mediation Act: 120 days plus 60 (s.18); settlement enforceable as a decree (s.27); challenge only for fraud, corruption, impersonation or unfit subject matter within 90 days (s.28).
 
 QL: What is mediation? Explain the role, ethics and skills of a mediator.
 QL: Discuss the main features of the Mediation Act, 2023.
@@ -431,3 +561,4 @@ QS: Online dispute resolution
 MCQ: Under the Mediation Act, 2023, mediation must ordinarily be completed within || 90 days | *120 days, extendable by 60 days | 180 days | 30 days || s.18.
 MCQ: A mediated settlement agreement can be challenged within || 30 days | *90 days | one year | three months, extendable by 30 days || s.28, on limited grounds.
 MCQ: India's position on the Singapore Convention on Mediation is that it has || ratified it | *signed it but not ratified it | rejected it | not signed it || Signed in August 2019.
+MCQ: A mediated settlement agreement under the Mediation Act, 2023 is || only a contract | *final, binding and enforceable like a decree | appealable to the High Court | valid only if a court approves it || s.27.
