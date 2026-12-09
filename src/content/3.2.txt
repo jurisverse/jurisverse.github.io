@@ -19,10 +19,11 @@
 >> Labour law emerged to correct the inequality between employer and worker. It moved the employment relation from free contract to statutory protection.
 
 ## 1.1 Labour through the ages
-- **Slave labour**: workers owned as property (ancient Greece and Rome; Indian *dasa*); no rights.
-- **Guild system**: medieval associations of craftsmen and merchants (in India, *shrenis*) regulating training, prices and quality.
-- **Caste-based division of labour**: occupations tied to birth, with forced and unpaid labour (*begar*) imposed on lower castes.
-- **Feudal labour**: serfs and tenants bound to land; bonded labour persisted into modern India.
+- **Slave labour**: workers owned as property (ancient Greece and Rome; Indian *dasa*); they had no rights, and their labour and person belonged to the master.
+- **Guild system**: medieval associations of craftsmen and merchants (in India, *shrenis*) regulated training, prices and quality, and settled disputes among members. Masters, journeymen and apprentices worked together in small workshops; the guilds were not trade unions, because masters and workers were in the same body.
+- **Caste-based division of labour**: occupations were tied to birth, with forced and unpaid labour (*begar*) imposed on lower castes. Articles 17 and 23 of the Constitution now abolish untouchability and forbid *begar* and other forced labour.
+- **Feudal labour**: serfs and tenants were bound to the land and owed labour to the lord; bonded labour persisted into modern India and was abolished by the Bonded Labour System (Abolition) Act, 1976 (see *Bandhua Mukti Morcha v Union of India*, 1984).
+- **Industrial revolution and the factory system**: machine production gathered large numbers of wage earners in factories. Long hours, child and women's labour, low wages, unsafe machines and insecurity of employment produced the "labour problem", and with it trade unions and the first factory laws.
 
 ## 1.2 Colonial labour law and policy
 - Early laws protected employers: the **Workmen's Breach of Contract Act, 1859** made breach of contract by workers a criminal offence; indentured labour was exported to plantations abroad; the **Assam Labour and Emigration Act** regulated tea garden labour on harsh terms.
@@ -30,7 +31,18 @@
 - Post-independence: **Industrial Disputes Act, 1947**, **Industrial Employment (Standing Orders) Act, 1946**, Minimum Wages Act, 1948, Factories Act, 1948, ESI Act, 1948, EPF Act, 1952.
 
 ## 1.3 Labour-capital conflicts
-Exploitation, profit motive, poor bargaining power of workers, poor working conditions, unorganised and surplus labour, extreme division of labour and lack of alternative employment produce conflict. Labour law aims to balance this through collective bargaining, minimum standards, social security and dispute resolution.
+- **Causes of conflict**:
+  - **economic**: wages, bonus, allowances, hours of work, leave, and job security;
+  - **managerial**: arbitrary dismissal, refusal to recognise unions, poor working conditions, rationalisation and automation without consultation;
+  - **structural**: the profit motive, the weak bargaining power of individual workers, unorganised and surplus labour, extreme division of labour, and the lack of alternative employment;
+  - **political**: multiple unions tied to political parties, and outside leadership.
+- **Forms of conflict**: strikes, lockouts, go-slow, work to rule, gherao, absenteeism and labour turnover.
+- **How the law responds**:
+  - collective bargaining, to equalise bargaining power (Unit 3);
+  - minimum standards on wages, hours, safety and social security, which cannot be contracted out of;
+  - restraints on the employer's power to dismiss (Units 5 and 6);
+  - machinery for conciliation, arbitration and adjudication, and limits on strikes and lockouts (Unit 7).
+- **Constitutional basis**: Articles 38, 39, 41, 42, 43 and 43A direct the State to secure a living wage, humane conditions of work and workers' participation in management.
 
 ## 1.4 International labour standards
 - The **International Labour Organisation** (1919), with tripartite structure (governments, employers, workers), adopts conventions and recommendations. India is a founding member.
@@ -151,9 +163,11 @@ Charter of demands, negotiation, settlement (bipartite), or failure leading to c
 | Gherao | Physical confinement of management to press demands; illegal, as it involves wrongful confinement (Jay Engineering Works v State of West Bengal, Calcutta HC, 1968) |
 
 ## 3.4 Structure of bargaining
-- **Plant level**: between a single employer and its union (most common in India).
-- **Industry level**: between employers' associations and federations of unions in an industry (textiles, banking: bipartite settlements between the Indian Banks' Association and bank unions).
-- **National level**: for public sector industries (steel, coal) through joint committees.
+- **Plant level**: between a single employer and the union in that establishment. It is the most common level in India and suits local conditions, but it multiplies agreements and leaves workers in small units with weak unions.
+- **Industry level**: between employers' associations and federations of unions in an industry, for example the textile industry, and the banking industry, where the Indian Banks' Association and bank unions sign industry-wide bipartite settlements. It gives uniform wages and avoids wage competition between employers.
+- **National level**: for public sector industries (steel, coal, ports) through joint bipartite committees, whose agreements are then implemented in each enterprise.
+- **Choosing the level**: decentralised bargaining is flexible; centralised bargaining is uniform and gives stronger union power. India has a mix of the two, with plant-level bargaining dominant in the private sector.
+- **Who bargains**: there is no general central law compelling an employer to bargain or to recognise a union under the Industrial Disputes Act. Recognition was left to the voluntary Code of Discipline (1958) and some State laws (Maharashtra, Madhya Pradesh). The IR Code now provides for a negotiating union or council (see 3.6).
 
 ## 3.5 Duration and enforcement of bipartite agreements
 - **Settlement** (s.2(p), IDA): a settlement arrived at in conciliation, or by written agreement between employer and workmen otherwise than in conciliation (signed and copied to the government and conciliation officer).
@@ -164,14 +178,21 @@ Charter of demands, negotiation, settlement (bipartite), or failure leading to c
 CASE: ITC Ltd Workers' Welfare Association v Management of ITC Ltd (2002) :: Facts: ITC reached a settlement on wages with the majority union during conciliation. A minority union, which had not signed, challenged the settlement. || Issue: Does a settlement with the majority union bind all workers? || Held: Yes. A settlement arrived at in conciliation with a recognised majority union binds all workers, including members of a minority union that did not sign it, unless shown to be unfair or arrived at by fraud or mala fides. || Significance: Section 18(3) settlements bind everyone.
 
 ## 3.6 Reforms
-- Statutory recognition of unions (now in the IR Code), compulsory bargaining in good faith, and promoting industry-wide bargaining.
-- Grievance redressal committees (IR Code, establishments with 20 or more workers) and works committees (100 or more) promote bipartite dialogue.
+- **Statutory recognition** (IR Code, s.14):
+  - where there is only one registered union, the employer recognises it as the **sole negotiating union**;
+  - where there are several, the union with the support of **51% or more** of the workers on the muster roll is recognised as the sole negotiating union;
+  - if no union has 51%, a **negotiating council** is formed of unions having at least **20%** support, with one representative for each 20%.
+  - Recognition decides who may sign settlements. This answers one of the main problems of Indian bargaining, the multiplicity of rival unions.
+- **Bipartite bodies**: Grievance Redressal Committees in establishments with 20 or more workers (IR Code), and Works Committees in establishments with 100 or more, encourage dialogue before disputes arise.
+- **Duty to bargain in good faith**: refusal to bargain collectively in good faith with a recognised union is an unfair labour practice (Fifth Schedule IDA; Second Schedule IR Code).
+- **Reforms still discussed**: industry-wide bargaining, secret ballots for verification of union membership, training of union leaders, workers' participation in management (Art. 43A), and limiting outside leadership of unions.
 
 * Collective bargaining is the preferred method of settling disputes (Karnal Leather).
 * Preconditions: strong, recognised unions and good faith.
 * Pressure tactics: strike and lockout are lawful within limits; go-slow and gherao are not protected.
 * Bargaining at plant, industry and national levels.
 * Settlements in conciliation bind all workmen; bipartite settlements bind parties (s.18 IDA; ITC Workers' Welfare Association).
+* IR Code s.14: sole negotiating union (51%) or negotiating council (unions with 20%).
 
 QL: What is collective bargaining? Discuss its preconditions, merits and demerits in India.
 QL: Explain strikes, lockouts, go-slow and gherao as forms of pressure in collective bargaining. Which are legal?
@@ -182,13 +203,20 @@ QS: Industry-level bargaining
 
 MCQ: Gherao was held illegal because it involves || breach of contract | *wrongful confinement | go-slow | lockout || Jay Engineering Works (1968).
 MCQ: A settlement arrived at in conciliation binds || only signatory unions | *all workmen of the establishment, present and future | only the employer | nobody until approved by court || s.18(3) IDA.
+MCQ: Under the IR Code, a union is recognised as the sole negotiating union if it has the support of || 20% | 33% | *51% or more | 66% || Negotiating council at 20%.
 
 # 4 | State regulation of industrial relations
 @topics Theoretical foundations: social justice, welfare, public interest, productivity, industrial peace, price control; Methods: recognition of mutual arrangements, assistance to bipartite settlements (conciliation, voluntary arbitration, standing orders), State machinery (reference, adjudication, awards, judicial review), standards on lay-off, strike, lockout, retrenchment, closure and transfer; The conceptual conundrum: industry, industrial dispute, workman; Unfair labour practices
 >> The State intervenes in industrial relations to secure social justice and industrial peace, through conciliation, arbitration and adjudication, and by laying down standards.
 
 ## 4.1 Theoretical foundations
-Social justice (Preamble; Arts. 38, 39, 43), labour welfare, public interest in uninterrupted production, productivity, industrial peace, economic development, and control of prices. The judiciary has treated industrial adjudication as a means of social justice, not mere contract enforcement.
+- **Social justice**: the Preamble and Articles 38, 39, 41, 42, 43 and 43A direct the State to secure a just social order, a living wage and humane conditions of work. Industrial adjudication is a means of achieving social justice, not mere enforcement of contracts.
+- **Labour welfare**: the worker is the weaker party; the law protects them against exploitation through minimum standards that cannot be waived.
+- **Public interest and industrial peace**: strikes and lockouts harm the community, especially in public utility services; the State intervenes to keep production going.
+- **Productivity and economic development**: industrial peace encourages investment, growth and employment; the State balances workers' claims with the capacity of the industry.
+- **Control of prices**: wage increases are linked to productivity, so that they do not fuel inflation.
+- **The tribunal's creative role**: a tribunal is not bound by the contract between the parties. It may create new rights and obligations, such as new wage scales or allowances, where social justice requires (*Western India Automobile Association v Industrial Tribunal*, 1949).
+- **Minimum wage and capacity to pay**: an employer who cannot pay a minimum wage has no right to carry on the business; capacity to pay matters for fair wages above the minimum, not for the minimum itself (*Crown Aluminium Works v Workmen*, 1958).
 
 ## 4.2 Methods of regulation
 ### Recognition of mutual arrangements and assistance to bipartite settlements
@@ -229,8 +257,24 @@ CASE: Workmen of Dimakuchi Tea Estate v Management of Dimakuchi Tea Estate (1958
 CASE: H.R. Adyanthaya v Sandoz (India) Ltd (1994) :: Facts: Medical representatives of a pharmaceutical company claimed to be "workmen" under the Industrial Disputes Act, so that they could raise disputes. || Issue: Are medical representatives workmen? || Held: No. A Constitution Bench held that they were not "workmen" under the Act as it then stood, since their work was not manual, clerical, technical or supervisory; the dominant nature of the work decides. || Significance: Sales promotion staff are now covered by special law.
 
 ## 4.4 Unfair labour practices
-- Introduced in 1982 (Fifth Schedule, IDA; ss.25T, 25U): practices by employers (interfering with union formation, victimisation, discharge for union activities, refusal to bargain collectively, recruiting strike-breakers) and by workers and unions (coercion, illegal strikes, go-slow, gherao, violence).
-- **IR Code**: prohibits unfair labour practices listed in the Second Schedule, with penalties.
+- **Origin**: inserted in 1982 as the Fifth Schedule to the IDA, with s.25T prohibiting unfair labour practices and s.25U providing punishment (imprisonment up to six months, fine up to ₹1,000, or both). Earlier, the **Maharashtra Recognition of Trade Unions and Prevention of Unfair Labour Practices Act, 1971** provided a separate forum.
+- **By employers**:
+  - interfering with, restraining or coercing workers in forming or joining unions, or threatening discharge for doing so;
+  - dominating or financially supporting a union, or setting up company unions;
+  - discharging or punishing a worker for union activity (victimisation), or by way of a colourable exercise of power;
+  - abolishing permanent work and giving it to contractors to break a strike;
+  - transferring workers mala fide;
+  - employing workers as "badlis", casuals or temporaries for years to deny them permanent status;
+  - recruiting workers during a legal strike;
+  - refusing to bargain collectively in good faith with a recognised union, and failing to implement an award, settlement or agreement.
+- **By workers and unions**:
+  - supporting or instigating an illegal strike;
+  - coercing workers to join or not to join a union;
+  - refusing to bargain collectively in good faith;
+  - staging, encouraging or instigating coercive actions such as wilful go-slow, squatting on the premises after working hours, or gherao of managerial staff;
+  - violence, or damage to the employer's property in connection with a strike.
+- **IR Code**: the Second Schedule lists unfair labour practices on similar lines; employers, workers and unions are prohibited from committing them, and breach is punishable with fine.
+- **Remedy**: a worker aggrieved by an unfair labour practice can raise an industrial dispute, and the tribunal may order reinstatement with back wages. Courts have also held that keeping workers as casuals for long years to deny permanency is an unfair labour practice, and relief may include regularisation where the facts justify it.
 
 * Theoretical basis: social justice, welfare, industrial peace.
 * Conciliation, voluntary arbitration and adjudication; IR Code allows direct approach to the Tribunal.
@@ -238,6 +282,7 @@ CASE: H.R. Adyanthaya v Sandoz (India) Ltd (1994) :: Facts: Medical representati
 * Industrial dispute requires substantial interest (Dimakuchi); individual dismissals deemed disputes (s.2A).
 * Workman depends on dominant nature of work (H.R. Adyanthaya).
 * Unfair labour practices prohibited (Fifth Schedule IDA; Second Schedule IR Code).
+* Tribunals can create new obligations (Western India Automobile Association); minimum wage regardless of capacity to pay (Crown Aluminium).
 
 QL: Discuss the meaning of "industry" with reference to Bangalore Water Supply and the Industrial Relations Code, 2020.
 QL: Define "industrial dispute" and "workman". When does an individual dispute become an industrial dispute?
@@ -256,7 +301,17 @@ MCQ: Under the IR Code, if conciliation fails, a party || must wait for governme
 >> The employer's power to discipline is now subject to fairness: a worker can be punished for misconduct only after a fair domestic inquiry, and only within limits during pending disputes.
 
 ## 5.1 Doctrine of hire and fire
-Under common law, an employer could dismiss a worker at will on notice or payment in lieu. Indian labour law limits this through standing orders, the requirement of a fair inquiry, s.11A IDA (tribunal's power to modify punishment), protection during pending proceedings (s.33), and retrenchment conditions.
+- **Common law position**: employment was a contract terminable at will. An employer could dismiss a worker on notice or wages in lieu, for any reason or none, and the worker's only remedy was damages for the notice period; specific performance of a contract of personal service was not available.
+- **Why it changed**: unequal bargaining power, the importance of job security to workers and their families, and the welfare goals of the Constitution.
+- **Statutory limits in India**:
+  - certified **standing orders** must state the grounds and procedure for termination (Unit 6);
+  - punishment for **misconduct** only after a fair domestic inquiry (5.2);
+  - **s.11A IDA**: the tribunal may set aside or reduce a disproportionate punishment;
+  - **s.2A IDA**: an individual workman can raise a dispute about his own discharge or dismissal;
+  - **s.33 IDA**: protection during pending proceedings;
+  - **retrenchment** only after notice and compensation (s.25F), and with prior permission in large establishments (Chapter VB; Chapter X of the IR Code).
+- **Public employment**: a rule allowing a State instrumentality to terminate a permanent employee merely by notice is arbitrary and violates Article 14 (*Central Inland Water Transport Corporation v Brojo Nath Ganguly*, 1986; *Delhi Transport Corporation v DTC Mazdoor Congress*, 1990).
+- **Result**: dismissal is lawful only for a valid reason, by a fair procedure, and with a proportionate penalty. Reinstatement is the normal remedy for wrongful dismissal, though courts may award compensation instead where reinstatement is not suitable.
 
 ## 5.2 Fairness in the disciplinary process
 ### Misconduct
@@ -297,6 +352,7 @@ TIP: Discipline questions are answered as a checklist: misconduct defined, charg
 * Defective inquiry can be cured by evidence before the tribunal (Ludh Budh Singh).
 * s.11A lets tribunals modify disproportionate punishments (Firestone).
 * s.33: permission or approval during pendency; dismissal without approval is void (Jaipur Zila Sahakari).
+* Termination by mere notice in public employment violates Art. 14 (Brojo Nath Ganguly; DTC Mazdoor Congress).
 
 QL: Discuss the essentials of a fair domestic inquiry in disciplinary proceedings.
 QL: Explain the protection given to workmen during the pendency of proceedings under s.33 of the Industrial Disputes Act.
@@ -313,8 +369,19 @@ MCQ: The tribunal's power to modify punishment was introduced by || s.33 | *s.11
 >> Standing orders codify conditions of service so that workers know their rights and duties, and employers cannot change them unilaterally.
 
 ## Scope and object
-- The Industrial Employment (Standing Orders) Act, 1946 required employers in industrial establishments with 100 or more workmen (reduced by some States) to define conditions of employment precisely and make them known to workmen.
-- Matters in the Schedule: classification of workmen (permanent, temporary, probationer, badli, apprentice); shift working, hours and holidays; attendance and late coming; leave; termination; suspension or dismissal for misconduct and acts constituting misconduct; grievance redressal.
+- **Object**: before 1946, conditions of employment were often unwritten and changed at the employer's will. The Industrial Employment (Standing Orders) Act, 1946 required employers to define the conditions of employment precisely, have them certified, and make them known to workmen. This prevents arbitrary action and avoids disputes.
+- **Scope**: the Act applied to industrial establishments with 100 or more workmen (some States reduced the number), and the appropriate government could extend it to smaller establishments.
+- **Matters in the Schedule**:
+  - classification of workmen (permanent, temporary, probationer, badli, apprentice);
+  - the manner of informing workmen about hours, holidays, paydays and wage rates;
+  - shift working, attendance and late coming;
+  - leave and holidays;
+  - entry and search at gates;
+  - closing and reopening of sections, temporary stoppages;
+  - termination of employment, and notice;
+  - suspension or dismissal for misconduct, and the acts that constitute misconduct;
+  - means of redress against unfair treatment.
+- **Nature**: certified standing orders have statutory force and bind both employer and workmen; a contract of employment cannot override them to the workers' detriment (see *Western India Match*, below).
 
 ## Certification and modification
 - Employer submits draft standing orders to the Certifying Officer (s.3) within six months.
@@ -333,7 +400,17 @@ CASE: Western India Match Co v Workmen (1973) :: Facts: A workman's appointment 
 - Disciplinary process: suspension pending inquiry with subsistence allowance (50% of wages for the first 90 days, 75% thereafter); inquiry to be completed ordinarily within 90 days.
 
 ## Concept of misconduct and punishment
-Misconduct includes acts listed in standing orders; punishments range from warning, fine, suspension, withholding increments to discharge and dismissal. Punishment must be proportionate and follow a fair inquiry.
+- **Misconduct** is conduct that is inconsistent with the faithful discharge of duties or prejudicial to discipline. It covers the acts listed in standing orders, such as wilful insubordination, theft, fraud, habitual absence or late attendance, riotous or disorderly behaviour, taking bribes, and taking part in an illegal strike. Conduct outside the workplace may be misconduct if it has a rational connection with the employment.
+- **Punishments**:
+  - **minor**: warning, censure, fine (subject to the Payment of Wages Act), withholding of increments, and suspension for a short period by way of punishment;
+  - **major**: reduction in rank, discharge, and dismissal.
+- **Suspension pending inquiry** is not a punishment; the worker gets subsistence allowance (see the IR Code rule above).
+- **Conditions for valid punishment**:
+  - the act must be misconduct under the standing orders;
+  - the worker must be charge-sheeted and given a fair inquiry (5.2);
+  - the finding must rest on evidence;
+  - the penalty must be proportionate, considering the gravity of the act and the worker's past record;
+  - the tribunal may interfere under s.11A IDA (and the corresponding IR Code provision) if the punishment is disproportionate.
 
 TIP: Note the key change: standing orders now apply under the IR Code to establishments with 300 or more workers (previously 100), with deemed certification on adoption of the model.
 
@@ -372,13 +449,26 @@ MCQ: Certified standing orders have || no legal force | *statutory force | only 
 - Voluntary arbitration by written agreement.
 
 ## Reference and voluntary arbitration (s.10, s.10A IDA)
-- Government reference is an administrative act; courts may review refusal to refer if based on irrelevant considerations (Telco Convoy Drivers Mazdoor Sangh v State of Bihar, 1989: the government cannot decide the merits of the dispute while refusing reference).
-- Voluntary arbitration under s.10A; award binding.
+### Reference by government (s.10)
+- Where the appropriate government is of opinion that an industrial dispute exists or is apprehended, it may refer it to a Board, Court of Inquiry, Labour Court, Industrial Tribunal or National Tribunal.
+- In **public utility services**, where a strike notice has been given, the government must refer unless it considers the notice frivolous or vexatious, or reference inexpedient.
+- **Nature of the power**: reference is an administrative act, but it must be exercised on relevant considerations. The government may examine whether a dispute exists, but it cannot decide the merits of the dispute while refusing reference (*Telco Convoy Drivers Mazdoor Sangh v State of Bihar*, 1989). A refusal based on irrelevant grounds may be quashed, and the court may direct reference.
+- **Scope of adjudication**: the tribunal must confine itself to the points referred and matters incidental to them.
+
+### Voluntary arbitration (s.10A)
+- Employer and workmen may, before a dispute is referred under s.10, agree in writing to refer it to an arbitrator or arbitrators, including a presiding officer of a Labour Court or tribunal.
+- The agreement is signed by the parties, and a copy is sent to the government and the conciliation officer; the government publishes it.
+- The arbitrator's award is submitted to the government and published, and binds the parties like an award of a tribunal.
+- Once a dispute is referred to arbitration, the government may prohibit the continuance of any strike or lockout connected with it.
+- **IR Code**: voluntary arbitration by written agreement continues; and, unlike the IDA, a party may apply directly to the Industrial Tribunal after conciliation fails.
 
 ## Award: binding nature and judicial review
-- Awards bind the parties and their successors (s.18(3)); remain in force for one year, extendable (s.19).
-- s.11A: power to modify discharge or dismissal.
-- Judicial review by High Courts (Arts. 226, 227) and the Supreme Court (Art. 136), on grounds of jurisdiction, error of law, perversity and natural justice.
+- **Publication and enforcement**: the award is submitted to the government and published within 30 days (s.17). It becomes enforceable 30 days after publication (s.17A). Where the government is a party, or on public grounds affecting the national economy or social justice, the government may declare that the award shall not be enforceable or may modify it, but the declaration must be laid before the legislature.
+- **Who is bound** (s.18(3)): all parties to the dispute, other parties summoned, their heirs, successors and assigns, and, where the party is an employer, all present and future workmen of the establishment.
+- **Duration** (s.19): an award remains in force for one year from the date it becomes enforceable. The government may reduce or extend this, but not beyond three years in all. It continues to bind until either party gives two months' notice of termination.
+- **Enforcement**: money due under an award can be recovered through the government as arrears of land revenue (s.33C(1)), or the Labour Court can compute it (s.33C(2)). Breach of an award is punishable (s.29).
+- **s.11A**: in dismissal cases, the tribunal may set aside the dismissal, direct reinstatement, or award a lesser punishment.
+- **Judicial review**: there is no appeal against an award. High Courts can review under Articles 226 and 227, and the Supreme Court under Article 136. The grounds are lack of jurisdiction, error of law apparent on the record, perversity (findings with no evidence), and violation of natural justice. Courts do not reappreciate evidence as an appellate court.
 
 ## Statutory limits on strikes and lockouts (ss.22 to 31)
 - **Public utility services** (s.22): no strike without notice within six weeks before striking, within fourteen days of giving notice, before the expiry of the date in the notice, or during conciliation and seven days after.
@@ -418,6 +508,7 @@ CASE: Premium Transmission Pvt Ltd v State of Maharashtra (2026) :: Facts: The g
 * Strike notice: public utility under IDA; all establishments under IR Code.
 * Strike wages depend on legality and justification (Crompton Greaves).
 * Lay-off, retrenchment (s.25F) and closure; prior permission threshold 100 (IDA) to 300 (IR Code); re-skilling fund.
+* Award published within 30 days (s.17), enforceable after 30 days (s.17A), in force one year, extendable to three (s.19); recovery under s.33C.
 
 QL: Explain the machinery for settlement of industrial disputes under the Industrial Disputes Act and the Industrial Relations Code.
 QL: Discuss the statutory restrictions on strikes and lockouts.
@@ -431,13 +522,19 @@ QS: Excel Wear v Union of India
 MCQ: Retrenchment compensation is || 30 days' pay per year | *15 days' average pay for every completed year of service | one month's pay in all | three months' pay || s.25F(b).
 MCQ: Under the IR Code, prior permission for retrenchment applies to establishments with || 50 or more | 100 or more | *300 or more workers | 1,000 or more || Chapter X.
 MCQ: The right to close a business was recognised in || Crompton Greaves | *Excel Wear v Union of India | Telco Convoy | Western India Match || 1978.
+MCQ: An award under the IDA ordinarily remains in force for || six months | *one year | two years | five years || s.19(3); extendable to three years in all.
 
 # 8 | Recommendations of the Second National Commission on Labour on industrial disputes
 @topics Recommendations of the Second National Commission on Labour on industrial relations and industrial disputes
 >> The Second National Commission on Labour (2002) proposed a single, simplified law on industrial relations, more flexibility for employers, and stronger protection through recognition and social security. Most of its ideas shape the IR Code.
 
 ## The Commission
-Set up in 1999 under the chairmanship of Ravindra Varma; report submitted in June 2002.
+- **Constitution**: the Second National Commission on Labour was set up by the Government of India in October 1999 under the chairmanship of **Ravindra Varma**. It submitted its report in June 2002. The First National Commission on Labour (1969) was chaired by Justice P.B. Gajendragadkar.
+- **Terms of reference**:
+  - to suggest rationalisation of existing laws relating to labour in the organised sector;
+  - to suggest an umbrella legislation for ensuring a minimum level of protection to workers in the unorganised sector.
+- **Context**: economic liberalisation from 1991, global competition, and the demand of employers for flexibility, set against workers' demands for security.
+- **Approach**: the Commission tried to balance flexibility for employers with social security and recognition of unions for workers.
 
 ## Key recommendations on industrial relations
 - **Consolidation** of central labour laws into a few codes: a Labour Management Relations law combining the Industrial Disputes Act, Trade Unions Act and Standing Orders Act.
@@ -449,8 +546,17 @@ Set up in 1999 under the chairmanship of Ravindra Varma; report submitted in Jun
 - **Grievance redressal committees** in establishments of 20 or more workers.
 
 ## Evaluation
-- Employers welcomed flexibility; unions criticised dilution of job security and restrictions on strikes.
-- The IR Code adopted many proposals: unified law, recognition, Grievance Redressal Committees, higher threshold for Chapter X, re-skilling fund, fixed-term employment, and extended strike notice to all establishments.
+- **Employers' view**: the Commission's flexibility recommendations, such as higher thresholds for prior permission, fixed-term employment and easier contract labour rules, were welcomed as necessary for competitiveness.
+- **Unions' view**: the central trade unions opposed the report, criticising dilution of job security, wider restrictions on strikes, and the higher thresholds that leave most workers outside protection.
+- **Implementation in the IR Code, 2020**:
+  - a single law in place of the Trade Unions Act, the Standing Orders Act and the Industrial Disputes Act;
+  - recognition of a negotiating union (51%) or council (20%), lower than the Commission's 66% and 25%;
+  - Grievance Redressal Committees;
+  - a threshold of 300 workers for standing orders and for prior permission (Chapter X);
+  - a Worker Re-skilling Fund on retrenchment, and fixed-term employment;
+  - strike notice extended to all establishments.
+- **Not adopted, or adopted differently**: separate Labour Relations Commissions; a secret ballot before a strike; and Labour Courts have been abolished, their work going to two-member Industrial Tribunals.
+- **Assessment**: the Codes simplify the law and implement much of the Commission's agenda on flexibility; whether they also deliver the social security and protection it recommended depends on the Code on Social Security, 2020 and its implementation.
 
 * Second National Commission on Labour (Ravindra Varma, 2002) recommended consolidation into codes.
 * Proposed recognition of negotiating agents, Labour Relations Commissions, and flexibility thresholds of 300.
