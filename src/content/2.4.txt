@@ -87,7 +87,12 @@ MCQ: "Marriage" and "company" are examples of || descriptive concepts | *institu
 >> A norm is a standard that guides conduct by saying what ought to be done. Law is a system of norms, structured, as Hart showed, by rules about rules.
 
 ## Norms
-A norm is a statement of what ought to be done or not done, as opposed to what is. Kelsen: the law is a system of norms whose validity derives from a higher norm.
+- A **norm** is a statement of what ought to be done or not done (an "ought"), as opposed to a statement of what is (an "is"). "Whoever steals shall be punished" is a norm; "many people steal" is a fact.
+- **Kelsen's pure theory of law**: law is a hierarchy of norms. Each norm is valid because it was created in the way a higher norm authorises: a court order is valid because a statute authorises it; the statute because the Constitution authorises it; the Constitution because of a basic presupposition.
+- **The basic norm (Grundnorm)**: the presupposed norm at the top that the historically first constitution ought to be obeyed. It is not posited by anyone; it is assumed by those who treat the legal order as valid. It changes when a revolution succeeds and a new constitution is effectively obeyed.
+- **Validity and efficacy**: a norm is valid if created in accordance with a higher norm; the legal order as a whole must be by and large effective for its basic norm to be presupposed.
+- **Purity**: Kelsen excluded morality, politics and sociology from the science of law, to describe law as it is.
+- **Criticism**: the basic norm is a fiction; the theory cannot explain why people obey law; and it gives no guidance when a constitution is overthrown (courts in Pakistan and elsewhere used it to validate coups, as in *State v Dosso*, 1958).
 
 ## 3.1 Maxims, rules, principles and customary rules
 | Type | Nature | Example |
@@ -101,12 +106,14 @@ A norm is a statement of what ought to be done or not done, as opposed to what i
 Ronald Dworkin (Taking Rights Seriously, 1977) argued against Hart that law consists not only of rules but also of principles, which judges must apply in hard cases. In **Riggs v Palmer (1889)**, a grandson who murdered his grandfather could not inherit under the will, though the statute of wills had no exception, because of the principle that no one may profit from his own wrong.
 
 ## 3.2 Primary and secondary rules (Hart)
-- **Primary rules** impose duties: they require people to do or abstain from actions (criminal law, tort).
-- **Secondary rules** are rules about primary rules:
-  1. **Rule of recognition**: identifies which rules are valid law (in India, roughly: what the Constitution, statutes and binding precedents lay down).
-  2. **Rules of change**: empower persons to introduce, alter or repeal rules (legislative power, Art. 368).
-  3. **Rules of adjudication**: empower persons to decide whether rules have been broken (courts' jurisdiction).
-- Hart: a legal system is the union of primary and secondary rules. A pre-legal society with only primary rules suffers from uncertainty, static character and inefficiency.
+- **Primary rules** impose duties: they require people to do or abstain from actions, whether they wish to or not (criminal law, tort).
+- **Secondary rules** are rules about primary rules; they confer powers:
+  1. **Rule of recognition**: specifies the criteria by which rules are identified as valid law. It exists as a social practice among officials, especially judges, who accept it from an internal point of view. In India, roughly: whatever the Constitution, statutes made under it, and binding precedents lay down.
+  2. **Rules of change**: empower persons to introduce, alter or repeal primary rules (legislative power; Art. 368 for constitutional amendment; private powers to make contracts and wills).
+  3. **Rules of adjudication**: empower persons to decide authoritatively whether a primary rule has been broken, and to impose sanctions (courts' jurisdiction).
+- **Why secondary rules are needed**: a pre-legal society with only primary rules suffers from three defects: **uncertainty** (no way to settle what the rules are), the **static** character of rules (no way to change them deliberately), and **inefficiency** (no authority to settle disputes). Each secondary rule cures one defect.
+- **A legal system** is the union of primary and secondary rules. It exists where the primary rules are generally obeyed and officials accept the secondary rules as common public standards of official behaviour.
+- **Internal and external points of view**: a person with the internal point of view treats a rule as a reason and standard for conduct and criticism; an observer with the external point of view only records regularities of behaviour. Law cannot be understood without the internal point of view.
 
 ## 3.3 What is a normative system?
 A set of norms related to one another so that the validity of each can be traced to a common source.
@@ -158,7 +165,15 @@ MCQ: The Grundnorm is || a statute | *the presupposed basic norm from which vali
 - **Indian tradition**: law as dharma, which binds the king as well as the subject.
 
 ## 4.1 Laws of obligation
-Laws that impose obligations (duty-imposing rules) differ from power-conferring rules (contracts, wills, legislation). Hart criticised Austin for reducing all law to commands, ignoring power-conferring rules and the continuity of legal authority. Laws of obligation are characterised by serious social pressure, importance to social life, and potential conflict with self-interest.
+- **Austin's command theory**: law is the command of a sovereign, backed by a sanction, addressed to persons in a habit of obedience to that sovereign, who is not himself in a habit of obedience to anyone. Duty means liability to a sanction.
+- **Hart's criticisms**:
+  - **Variety of laws**: not all laws are commands. Laws conferring powers (to make contracts, wills, marriages, legislation) do not impose duties; failing to follow them results in nullity, not a sanction. Treating nullity as a sanction distorts their social function.
+  - **Range of application**: legislation binds the legislators themselves, which a command addressed to others does not explain.
+  - **Mode of origin**: customary law is not commanded by anyone.
+  - **Continuity and persistence**: a habit of obedience to a particular person cannot explain how a new ruler's laws are valid from the start, or why old laws remain valid after the sovereign who made them is gone; only accepted rules can.
+  - **Limits on the sovereign**: in constitutional systems the legislature is limited by law, which an unlimited sovereign cannot be.
+- **Being obliged and having an obligation**: the gunman who demands money obliges the victim, but does not create an obligation. An obligation exists where there is a rule, accepted from the internal point of view, under which deviation attracts criticism.
+- **Features of rules of obligation**: they are backed by serious social pressure; they are thought necessary to maintain social life or some highly valued feature of it; and they may require sacrifice of one's own interests.
 
 * Scientific laws describe; legal laws prescribe.
 * Definitions vary by school: command (Austin), rules (Hart), norms (Kelsen), Volksgeist (Savigny), social engineering (Pound), prediction (Holmes), morality (natural law), dharma.
@@ -255,7 +270,13 @@ MCQ: The "general will" theory is associated with || Hobbes | Locke | *Rousseau 
 | Judicial | Law declared in judgments | Art. 141: law declared by the Supreme Court binds all courts; High Court decisions bind subordinate courts in the State |
 | Customary | Long-standing practice accepted as law | Binding if ancient, certain, reasonable, continuous, not opposed to law or public policy; recognised by statutes (s.29(2) HMA) |
 
-- Other authorities: juristic writings (persuasive), foreign judgments (persuasive), international law (through Art. 51(c) and judicial incorporation where not inconsistent with domestic law).
+- **Legislation**:
+  - **supreme legislation** comes from the sovereign legislature (Parliament and State legislatures within their spheres, subject to the Constitution);
+  - **subordinate legislation** is made by bodies to which power is delegated (executive rules, municipal bye-laws, autonomous bodies); it is valid only within the limits of the parent Act, and the legislature cannot delegate its essential legislative function (*In re Delhi Laws Act*, 1951).
+  - Advantages: deliberate, prospective, clear, and democratically made. Disadvantages: rigid, general, and sometimes poorly drafted.
+- **Precedent**: binding authority comes from the ratio decidendi of a superior court's decision; persuasive authority from obiter, foreign decisions and lower courts' decisions. Precedent gives certainty and develops the law case by case, but can become rigid and is retrospective in effect.
+- **Custom**: to be valid law, a custom must be ancient (immemorial, though Indian courts do not require proof from a fixed date), certain, reasonable, continuous, peacefully enjoyed, consistent with other customs, and not opposed to public policy or a statute. Custom is proved by evidence of instances; once judicially recognised it need not be proved again.
+- **Other authorities**: juristic writings (persuasive), foreign judgments (persuasive), and international law (through Art. 51(c) and judicial incorporation where not inconsistent with domestic law, as in *Vishaka*, 1997).
 
 ## 6.2 Precedent and the ratio decidendi
 - **Stare decisis**: courts stand by decided cases. Only the **ratio decidendi** (the reason for the decision, the principle of law necessary to decide the case) binds; **obiter dicta** (statements not necessary to the decision) are only persuasive, though obiter of the Supreme Court is given great weight in India.
@@ -324,9 +345,13 @@ MCQ: Law declared by the Supreme Court binds all courts under || Art. 136 | *Art
 - **Natural justice** in India: *audi alteram partem* and *nemo judex in causa sua* are read into statutes and constitutional rights (Maneka Gandhi, 1978).
 
 ## 7.3 The rationalist view: limits of rational principles of justice
-- **Kant**: law must be consistent with the principle that each person's freedom is compatible with the freedom of all under a universal law; persons must be treated as ends, not means.
-- **Rawls**: a just constitution protects equal basic liberties that cannot be traded for social advantage; legislation must fit the principles of justice.
-- In India, the doctrine of arbitrariness under Art. 14 (Royappa, 1974; Shayara Bano, 2017) embodies a requirement of rationality in legislation.
+- **Kant**: the universal principle of right is that an action is right if it can coexist with everyone's freedom under a universal law. Law secures external freedom; it cannot compel virtue. Persons must always be treated as ends in themselves, never merely as means. Legislation is legitimate if it could have been agreed to by all rational persons.
+- **Rawls** (*A Theory of Justice*, 1971): principles of justice are those that free and equal persons would choose behind a **veil of ignorance**, not knowing their place in society:
+  1. each person has an equal right to the most extensive basic liberties compatible with the same liberties for others;
+  2. social and economic inequalities are permitted only if they are attached to positions open to all under fair equality of opportunity, and are to the greatest benefit of the least advantaged (the **difference principle**).
+  The first principle has priority: basic liberties cannot be traded for economic gains.
+- **Limits on legislation**: on the rationalist view, laws that are arbitrary, treat people as mere means, or sacrifice basic liberties for aggregate gain, fail the test of justice even if validly enacted.
+- **India**: the doctrine of arbitrariness under Art. 14 (*E.P. Royappa*, 1974; *Shayara Bano*, 2017: manifest arbitrariness can invalidate legislation) and the requirement of proportionality in restricting rights (*Modern Dental College*, 2016; *Puttaswamy*, 2017) embody a demand for rationality in law.
 
 ## 7.4 The basic structure doctrine
 CASE: Kesavananda Bharati v State of Kerala (1973) :: Facts: The head of a Kerala mutt challenged land reform laws and the amendments passed to protect them. Thirteen judges considered whether Parliament's amending power had limits. || Issue: Is the legislature's power to change the Constitution unlimited? || Held: Parliament may amend any part of the Constitution but cannot alter its basic structure; an amendment destroying the basic structure is not a valid law. || Significance: A uniquely Indian answer to the limits of sovereignty: the limit comes from the Constitution's own identity, neither from external morality nor from an unlimited sovereign.
@@ -372,9 +397,14 @@ MCQ: Termination of air hostesses on first pregnancy was struck down in || V.G. 
 >> Law maintains order, upholds morality, promotes welfare, resolves disputes and changes society. Different schools emphasise different functions.
 
 ## 8.1 Law as upholder of the moral order
-- **Devlin** (The Enforcement of Morals, 1959): society is held together by a shared morality; the law may enforce it to prevent disintegration, as with treason.
-- **Hart** (Law, Liberty and Morality, 1963): following Mill's harm principle, law should restrict liberty only to prevent harm to others, not to enforce private morality.
-- The Hart-Devlin debate followed the Wolfenden Report (1957) on homosexuality and prostitution. In India, **Navtej Singh Johar (2018)** preferred "constitutional morality" over popular or social morality in decriminalising consensual same-sex relations.
+- **Background**: the **Wolfenden Report** (1957) recommended that private homosexual conduct between consenting adults should no longer be a crime, because it is not the function of the law to intervene in private life beyond what is necessary to preserve public order and protect citizens from harm.
+- **Devlin** (*The Enforcement of Morals*, 1959): society is held together by a shared morality, which is as necessary to it as a recognised government. An attack on that morality threatens society, as treason does. The law may therefore enforce shared morality. The test is the feeling of the "reasonable man" (the man on the Clapham omnibus): if conduct provokes intolerance, indignation and disgust, society may punish it. But there should be toleration of the maximum individual freedom consistent with the integrity of society, and privacy should be respected as far as possible.
+- **Hart** (*Law, Liberty and Morality*, 1963), building on Mill's harm principle:
+  - the only purpose for which power may be exercised over a person against his will is to prevent harm to others;
+  - there is no evidence that deviation from sexual morality threatens society's existence; Devlin confuses a change in a society's morality with its destruction;
+  - Hart accepts legal **paternalism** (protecting people from harming themselves, as in drug laws) but rejects **legal moralism** (punishing conduct merely because it is thought immoral);
+  - popular disgust is not a sufficient reason for coercion.
+- **India**: *Navtej Singh Johar v Union of India* (2018) held that **constitutional morality** (the values of the Constitution: liberty, equality, dignity, privacy, non-discrimination), not popular or social morality, is the test for limiting rights, and decriminalised consensual same-sex relations between adults. Earlier, *Naz Foundation* (Delhi High Court, 2009) had taken the same view, reversed in *Suresh Kumar Koushal* (2013).
 
 ## 8.2 Dharma and the link between law and morality
 - In classical Indian thought, *dharma* includes law, duty, righteousness and the order sustaining society. The king (*raja*) was bound to uphold dharma and was himself subject to it.
@@ -383,10 +413,14 @@ MCQ: Termination of air hostesses on first pregnancy was struck down in || V.G. 
 - The Supreme Court has referred to dharma as a concept of duty and righteousness in constitutional interpretation, while constitutional morality, not religious dharma, is the touchstone of validity.
 
 ## 8.3 Utilitarian views: efficiency and stability
-- **Bentham**: law should aim at "the greatest happiness of the greatest number"; pain and pleasure are the sovereign masters; punishment is justified only if it prevents greater mischief.
-- **J.S. Mill**: liberty and the harm principle.
-- **Law and economics** (Posner): legal rules should promote efficiency, minimising transaction costs and maximising wealth.
-- Criticism: utilitarianism may sacrifice minority rights; rights theories (Dworkin, Rawls) set side constraints.
+- **Bentham**: "Nature has placed mankind under the governance of two sovereign masters, pain and pleasure." The right action, and the right law, is the one that produces the greatest happiness of the greatest number.
+  - Laws should be judged by their consequences (the **principle of utility**), using the "felicific calculus" (intensity, duration, certainty, propinquity, fecundity, purity and extent of pleasure and pain).
+  - Every punishment is itself an evil, justified only if it prevents a greater evil; hence punishment must be proportionate and not excessive.
+  - He attacked natural rights as "nonsense upon stilts" and urged codification and law reform.
+- **J.S. Mill**: refined utilitarianism by distinguishing higher and lower pleasures, and in *On Liberty* (1859) set out the **harm principle** as a limit on coercion.
+- **Law and economics** (Posner, Coase): legal rules should promote efficiency, minimising transaction costs and maximising social wealth. The Coase theorem: where transaction costs are low, parties will bargain to the efficient outcome whatever the initial allocation of rights; the law should allocate rights where bargaining is costly.
+- **Stability**: utilitarian reasoning favours certainty and predictability in law, because they let people plan and reduce disputes.
+- **Criticisms**: utilitarianism may sacrifice minorities for the majority's benefit; happiness cannot be measured or compared across persons; and it ignores the separateness of persons. Rights theorists (Rawls, Dworkin: "rights as trumps") set side-constraints that cannot be overridden for aggregate welfare.
 
 ## 8.4 Legal, political and religious orders
 | Order | Ends | Means |
@@ -398,9 +432,19 @@ MCQ: Termination of air hostesses on first pregnancy was struck down in || V.G. 
 - **Dialectics of law**: law develops through conflict and resolution of opposing forces: Hegel's thesis, antithesis and synthesis; Marx's material dialectic of class struggle; and in practice, the tension between stability and change, individual and community, rights and duties.
 
 ## 8.5 Law as a means of social control
-- **Roscoe Pound**: law is social engineering; the task is to reconcile and balance conflicting individual, public and social interests with minimum friction and waste. He classified interests and set out "jural postulates" of civilised society.
-- **Social control** works through formal sanctions and through law's educative and expressive effect.
-- **Law as an instrument of social change** in India: abolition of untouchability, land reform, Hindu Code reforms, reservation, Right to Education.
+- **Roscoe Pound** (sociological jurisprudence): law is a form of **social engineering**. Its task is to recognise, define and secure interests, reconciling and balancing conflicting interests so as to satisfy as many as possible with the least friction and waste.
+- **Pound's classification of interests**:
+
+| Kind | Meaning | Examples |
+|---|---|---|
+| Individual interests | Claims of individuals in their own right | Personality (life, body, reputation, privacy), domestic relations (marriage, parents and children), substance (property, contract, business) |
+| Public interests | Claims of the State as a juristic person | Integrity of the State, its property and dignity |
+| Social interests | Claims of society as a whole | General security, security of social institutions (family, religion, government), general morals, conservation of resources, general progress, and individual life (each person living a full human life) |
+
+- **Jural postulates**: the assumptions of a civilised society that the law must secure, for example that people will not intentionally harm others, that they may control what they create or acquire, and that those who undertake obligations will perform them in good faith.
+- **Social control** works through formal sanctions, and through law's educative and expressive effect: law can change attitudes over time, not only punish.
+- **Law as an instrument of social change in India**: abolition of untouchability (Art. 17; Protection of Civil Rights Act, 1955), land reforms and abolition of zamindari, Hindu Code reforms (1955 to 1956), reservations, dowry and domestic violence laws, the Right to Education Act, 2009, and the decriminalisation of same-sex relations.
+- **Limits**: law cannot change social behaviour on its own where it lacks legitimacy or enforcement (child marriage and dowry persisted after prohibition); it works best when supported by education, economic change and social movements.
 
 ## 8.6 Law as Volksgeist
 - **Savigny** (historical school): law is not made by legislators but grows organically from the common consciousness or spirit of the people (*Volksgeist*), like language. He opposed a hasty codification of German law (1814).
