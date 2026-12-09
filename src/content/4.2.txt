@@ -45,10 +45,19 @@ CASE: Arshnoor Singh v Harpal Kaur (2019) :: Facts: A grandson challenged a sale
 | Area | Most of India | Bengal and Assam |
 
 ## 1.4 The Karta
-- The senior-most male member, or since 2005 the senior-most coparcener, which may be a daughter: the Delhi High Court held in *Sujata Sharma v Manu Gupta* (2016) that the eldest female coparcener can be Karta.
-- **Position**: sui generis; not an agent or trustee; manages the family with wide discretion; not liable to account except on partition (unless fraud or misappropriation).
-- **Powers**: management, income and expenditure, representing the family in suits, compromising disputes, contracting debts for family purposes, and alienating joint property for legal necessity, benefit of the estate or indispensable duties.
-- **Obligations**: maintain members, arrange marriages of unmarried daughters, perform religious duties, account on partition.
+- **Who**: the senior-most male member traditionally, and since the 2005 amendment the senior-most coparcener, who may be a daughter. The Delhi High Court held in *Sujata Sharma v Manu Gupta* (2016) that the eldest female coparcener can be Karta. A junior member may be Karta with the consent of all, or where the senior is absent.
+- **Position**: *sui generis*; not an agent, partner or trustee. He manages the family with wide discretion and is not liable to account for past transactions except on partition, or where there is fraud, misappropriation or conversion.
+- **Powers**:
+  - managing the family property and business, and receiving and spending income;
+  - representing the family in suits and compromising disputes in good faith;
+  - contracting debts for family purposes, which bind the joint family property;
+  - **alienating joint family property** (sale, mortgage, gift within limits) only for:
+    1. **legal necessity**: payment of government revenue and debts binding on the family; maintenance of members; marriage of coparceners and daughters; funeral and religious ceremonies; costs of litigation to protect the estate; and the needs of the family business;
+    2. **benefit of the estate**: a transaction a prudent owner would enter into for the estate's benefit (once confined to defensive acts, now read more broadly to include beneficial acquisitions and improvements); or
+    3. **indispensable duties**: pious and charitable acts, such as gifts of a small portion for religious purposes.
+- **Protection of the alienee** (*Hanooman Persaud Panday*, 1856): the burden is on the alienee to prove legal necessity or benefit, or that he made a bona fide and reasonable inquiry and was satisfied that it existed. If he did, the alienation stands even if the necessity was in fact not genuine; he need not see that the money is properly applied.
+- **Effect of an unauthorised alienation**: it is not void but **voidable** at the option of the other coparceners, who may sue to set it aside (and recover possession) within the period of limitation. A coparcener who consented is bound.
+- **Obligations**: to maintain members and dependants, to arrange the marriages of unmarried daughters, to perform religious duties, and to account on partition.
 
 ## 1.5 Alienation of property
 - Joint family property may be alienated by the Karta for: (1) **legal necessity**, (2) **benefit of the estate**, or (3) **indispensable duties** (shraddha, marriage).
@@ -84,6 +93,7 @@ CASE: Bhagwan Dayal v Mst Reoti Devi (1962) :: Facts: After a partition, family 
 * The Karta alienates for legal necessity or benefit (Hunoomanpersaud); a coparcener cannot get an injunction (Sunil Kumar).
 * Pious obligation and antecedent debt (Brij Narain), abolished for debts after 2005.
 * Partition by unequivocal declaration (Raghavamma); reunion needs a clear agreement (Bhagwan Dayal).
+* Karta may alienate only for legal necessity, benefit of the estate or indispensable duties; alienee protected by bona fide inquiry (Hanooman Persaud Panday); unauthorised alienation voidable by other coparceners.
 
 QL: What is a Mitakshara coparcenary? Discuss the changes made by the Hindu Succession (Amendment) Act, 2005 with reference to Vineeta Sharma.
 QL: Discuss the position and powers of the Karta, particularly regarding alienation of joint family property.
@@ -92,10 +102,12 @@ QL: Distinguish between Mitakshara and Dayabhaga schools.
 QS: Severance of status
 QS: Reunion
 QS: Blending of separate property
+QS: Powers of the Karta to alienate joint family property
 
 MCQ: A daughter's coparcenary right does not depend on the father being alive on 9 September 2005, as held in || Prakash v Phulavati | *Vineeta Sharma v Rakesh Sharma | Danamma v Amar | Chander Sen || 2020.
 MCQ: The five propositions on antecedent debt were laid down in || Hunoomanpersaud | *Brij Narain v Mangla Prasad | Raghavamma | Bhagwan Dayal || 1923.
 MCQ: Under the Dayabhaga school, a son acquires interest in ancestral property || by birth | *on the father's death | on marriage | on attaining majority || No right by birth.
+MCQ: The alienee of joint family property from a Karta is protected if he || paid full price only | *made a bona fide inquiry and was satisfied about legal necessity | obtained a registered deed | was a relative || Hanooman Persaud Panday (1856).
 
 # 2 | Joint Hindu family as a social security institution; gains of learning; tax
 @topics Joint Hindu family as a social security institution; Hindu Gains of Learning Act, 1930; Tax laws and the HUF
@@ -158,12 +170,20 @@ CASE: V. Tulasamma v Sesha Reddy (1977) :: Facts: A widow was given property und
 CASE: Omprakash v Radhacharan (2009) :: Facts: A widow, thrown out of her matrimonial home after her husband's death, built up her own property and died intestate without children. Both her mother's family and her husband's family claimed it. || Issue: Who inherits her self-acquired property? || Held: Under s.15(1)(b), her property went to her husband's heirs, not to her mother's family. The Court applied the statute despite sympathy, noting it was for Parliament to amend. || Significance: Highlights the need to reform s.15.
 
 ## 3.5 Disqualifications
-- **Murderer** (s.25): a person who commits murder or abets it is disqualified from inheriting from the victim.
-- **Convert's descendants** (s.26): children born to a convert after conversion, and their descendants, are disqualified unless they are Hindus when succession opens. The convert himself is not disqualified.
-- Omitted provisions: s.23 (dwelling house restriction on females) and s.24 (remarriage of certain widows) were omitted by the 2005 amendment. Disease, defect or deformity is not a disqualification (s.28).
+- **Murderer** (s.25): a person who commits murder or abets its commission is disqualified from inheriting the property of the person murdered, or any other property in furtherance of whose succession he committed or abetted the murder. The rule rests on public policy: no one should profit from his own crime.
+- **Convert's descendants** (s.26): where a Hindu has ceased or ceases to be a Hindu by conversion, the children born to him after the conversion, and their descendants, are disqualified from inheriting from any of their Hindu relatives, unless they are Hindus when the succession opens. The **convert himself is not disqualified** (Caste Disabilities Removal Act, 1850).
+- **Effect of disqualification** (s.27): the property devolves as if the disqualified person had died before the intestate. So his heirs cannot claim through him.
+- **No disqualification for disease, defect or deformity** (s.28): no person is disqualified on the ground of any disease, defect or deformity, or (except as the Act provides) on any ground whatever. This reversed classical rules excluding the blind, deaf, insane and others.
+- **Omitted provisions** (2005): s.23 (which prevented female heirs from claiming partition of a dwelling house occupied wholly by the family until the male heirs chose to divide it) and s.24 (which disqualified certain widows on remarriage) were omitted.
+- **Unchastity** is not a ground of disqualification under the Act.
 
 ## 3.6 General rules of succession
-- Full blood preferred to half blood (s.18); heirs succeed as tenants-in-common (s.19); a child in the womb inherits (s.20); presumption in cases of simultaneous death that the younger survived the elder (s.21); preferential right of acquisition by co-heirs (s.22); escheat to the government if there is no heir (s.29).
+- **Full blood preferred to half blood** (s.18): heirs related to the intestate by full blood are preferred to those related by half blood, if the nature of the relationship is the same in every other respect. Example: a full brother excludes a half brother (same father, different mother), because both are "brothers" in Entry II of Class II.
+- **Mode of succession of two or more heirs** (s.19): where two or more heirs succeed together, they take per capita (not per stirpes) unless the Act provides otherwise, and as **tenants-in-common**, not as joint tenants. So on the death of one, his share passes to his own heirs, not to the surviving co-heirs.
+- **Child in the womb** (s.20): a child who was in the womb at the time of the intestate's death and is subsequently born alive has the same right to inherit as if born before the death, with effect from the date of death.
+- **Simultaneous deaths** (s.21): where two persons die in circumstances making it uncertain who survived the other, it is presumed, until the contrary is proved, that the younger survived the elder.
+- **Preferential right to acquire** (s.22): where an interest in immovable property or a business devolves on two or more Class I heirs, and one of them proposes to transfer his interest, the other heirs have a preferential right to acquire it; the consideration is fixed by the court if they cannot agree. This keeps family property within the family.
+- **Escheat** (s.29): if the intestate leaves no heir qualified to succeed, the property devolves on the government, subject to all obligations and liabilities of an heir.
 
 ## 3.7 Marumakkattayam and Aliyasantana
 - Matrilineal systems in Kerala (Marumakkattayam, among the Nairs) and South Canara (Aliyasantana, among the Bunts and others). Descent is traced through females; property is held by the tarwad or kutumba, managed by the senior male (karnavan) or female.
@@ -183,6 +203,8 @@ CASE: Darubai v Kamalabai (2026) :: Facts: Heirs of a son who had inherited prop
 * Section 15: special order for females (Omprakash).
 * Disqualifications: murderer, convert's descendants; ss.23 and 24 omitted.
 * Matrilineal systems abolished in Kerala (1975).
+* Disqualified heir treated as having predeceased (s.27); no disqualification for disease or defect (s.28).
+* Full blood over half blood (s.18); tenants-in-common (s.19); younger presumed to survive (s.21); preferential right of co-heirs (s.22).
 
 QL: Discuss the scheme of succession to the property of a Hindu male dying intestate under the Hindu Succession Act, 1956.
 QL: Explain the rules of succession to the property of a Hindu female dying intestate. Discuss Omprakash v Radhacharan.
@@ -266,12 +288,19 @@ MCQ: S.R. Batra v Taruna Batra on shared household was overruled in || Rajnesh v
 - **Radd (return)**: if shares are less than unity and there are no residuaries, the surplus returns to sharers other than the spouse (the spouse takes return only if there is no other heir).
 
 ## 6.3 Shia (Ithna Ashari) law
-- Heirs are grouped in **three classes** by nearness, each with sharers and residuaries:
-  1. parents, and children and lower descendants;
-  2. grandparents (how high soever), and brothers and sisters and their descendants;
-  3. paternal and maternal uncles and aunts and their descendants.
-- The spouse inherits along with any class.
-- No distinction between agnates and cognates; representation applies (the descendants take the share of the person through whom they claim).
+- **Principle**: Shia law treats heirs by nearness of blood, without the Sunni preference for agnates over cognates. Heirs of a nearer class wholly exclude those of a more remote class.
+- **Three classes**, each with sharers and residuaries:
+  1. **Class I**: parents, and children and lower descendants (how low soever);
+  2. **Class II**: grandparents (how high soever), and brothers and sisters and their descendants;
+  3. **Class III**: paternal and maternal uncles and aunts (of the deceased and of his parents and grandparents), and their descendants.
+- **Spouses**: the husband or wife inherits with any class and is never excluded.
+- **Representation**: descendants take the share of the person through whom they claim (per stirpes), so grandchildren of a predeceased son take his share.
+- **Distinctive rules**:
+  - no distinction between agnates and cognates; a daughter's son can exclude more remote agnates;
+  - a childless widow does not inherit land, only its value in buildings and trees (classical rule);
+  - the doctrine of **return** (radd) applies, but not to the spouse (except a husband where there is no other heir);
+  - there is no doctrine of increase (aul) in the same way as Sunni law; deficits are borne by certain heirs (daughters and sisters).
+- **Contrast with Sunni (Hanafi) law**: Sunni law has three main categories (sharers, residuaries, distant kindred), prefers agnates, and applies aul and radd differently.
 
 ## 6.4 Differences between Sunni and Shia law
 | Point | Sunni | Shia |
@@ -286,9 +315,13 @@ MCQ: S.R. Batra v Taruna Batra on shared household was overruled in || Rajnesh v
 | Bequest to heir | Needs consent of other heirs | Valid within one-third without consent |
 
 ## 6.5 Administration of estates
-- On death, the estate vests immediately in the heirs in their specific shares, subject to debts. The heirs are liable for debts only to the extent of the estate they receive.
-- An executor (wasi) may be appointed by will. Letters of administration and probate under the Indian Succession Act are available but not compulsory for Muslims.
-- A creditor may sue the heirs, and the heirs may sell their shares; a sale by one heir to pay debts binds others only if the heir is in possession and acts bona fide.
+- **Vesting**: on death, the estate vests immediately in the heirs in their specific shares, subject to the payment of funeral expenses, debts, and legacies (within one-third). There is no joint family or survivorship; each heir is entitled to his share as a tenant-in-common.
+- **Order of payment**: funeral expenses, then debts (including unpaid dower, which is a debt), then legacies up to one-third of what remains, then distribution to heirs.
+- **Liability for debts**: heirs are liable for the deceased's debts only to the extent of the share of the estate they receive; they are not personally liable. Each heir is liable proportionately to his share.
+- **Executor (wasi)**: may be appointed by will. Probate or letters of administration under the Indian Succession Act are available but not compulsory for Muslims.
+- **Creditors**: a creditor may sue the heirs in possession; a decree against heirs who represent the estate binds the estate.
+- **Alienation by an heir**: an heir may sell his own share even before the debts are paid; a sale by one heir to pay the deceased's debts binds the other heirs only if he is in management and acts bona fide for the estate.
+- **Dower**: a widow who is in possession of her husband's property in lieu of unpaid dower may retain it until the dower is paid (right of retention), but she does not become owner.
 
 * The 1937 Shariat Act applies; no right by birth; the estate goes to funeral costs, debts, legacies (one-third), then heirs.
 * Sunni: 12 sharers, residuaries, distant kindred; aul and radd.
@@ -312,10 +345,18 @@ MCQ: Under Shia law, heirs are grouped into || two classes | *three classes | sh
 >> A Muslim may bequeath only one-third of the estate (after funeral costs and debts). Bequests beyond one-third, or to an heir (under Sunni law), need the heirs' consent.
 
 ## 7.1 Essentials
-- **Testator**: a Muslim of sound mind who has attained majority. Under Shia law, a will made by a person who has taken poison or wounded himself with intent to commit suicide is invalid.
-- **Legatee**: any person capable of holding property, including a non-Muslim, an institution, and (under Sunni law) a child in the womb if born within six months.
-- **Subject**: property existing at the testator's death.
-- **Form**: no formalities. A will may be oral or written; a written will need not be signed or attested, but the intention must be clear.
+- **Testator**: a Muslim of sound mind who has attained majority (eighteen, under the Indian Majority Act for wills). Under Shia law, a will made by a person who has taken poison or wounded himself with intent to commit suicide is invalid.
+- **Legatee**: any person capable of holding property, including a non-Muslim and an institution; under Sunni law, a child in the womb if born within six months of the will. A bequest to the testator's murderer is invalid in Sunni law (Shia law allows it if the killing was accidental).
+- **Subject**: property existing at the testator's death, which must be transferable.
+- **Limit of one-third**: a Muslim may bequeath only one-third of the net estate (after funeral expenses and debts). A bequest exceeding one-third is valid beyond that only with the consent of the heirs:
+  - under **Sunni** law, the consent must be given after the testator's death;
+  - under **Shia** law, consent may be given before or after death.
+  If the heirs do not consent, the bequests abate rateably (Sunni) or in the order they were made (Shia).
+- **Bequest to an heir**:
+  - under **Sunni** law, invalid unless the other heirs consent after death;
+  - under **Shia** law, valid without consent within the one-third limit.
+- **Form**: no formalities. A will may be oral or written; a written will need not be signed or attested, but the intention to make a will must be clear and the terms certain.
+- **Revocation**: a will may be revoked at any time, expressly or by conduct (for example, by selling or gifting the bequeathed property).
 
 ## 7.2 Limits on testamentary power
 - **One-third rule**: a bequest beyond one-third of the net estate is valid only if the heirs consent after the testator's death (Sunni), or before or after death (Shia).
@@ -325,18 +366,28 @@ MCQ: Under Shia law, heirs are grouped into || two classes | *three classes | sh
 - **Death-bed gift (marz-ul-maut)**: a gift during the last illness, made under apprehension of death, operates as a will and is limited to one-third.
 
 ## 7.3 Comparison with gift (hiba)
-- A hiba transfers present ownership and requires delivery of possession; a will operates only on death.
-- Hiba has no one-third limit; a will has.
+| Point | Hiba (gift) | Wasiyat (will) |
+|---|---|---|
+| When it takes effect | Immediately, during the donor's life | Only on the testator's death |
+| Possession | Delivery of possession is essential (actual or constructive) | No delivery needed |
+| Limit | No limit; the whole property may be given | One-third of the net estate, unless heirs consent |
+| To heirs | Valid without restriction | Sunni: needs other heirs' consent; Shia: valid within one-third |
+| Revocation | Revocable only in limited cases after delivery (and only by court decree, or with consent) | Freely revocable until death |
+| Form | Declaration, acceptance and delivery; writing not required | No formalities; oral or written |
+
+- **Death-bed gift** (marz-ul-maut): a gift made by a person during an illness from which he dies, under apprehension of death, takes effect only as a will: it is limited to one-third and, under Sunni law, invalid in favour of an heir without the other heirs' consent.
 
 * Muslims may bequeath one-third; more requires heirs' consent.
 * A bequest to an heir needs consent (Sunni), not within one-third (Shia).
 * No formalities; revocable; death-bed gifts are treated as wills.
+* Muslim will: one-third limit; Sunni consent after death, Shia before or after; bequest to heir needs consent in Sunni law, valid within one-third in Shia law; death-bed gift treated as a will.
 
 QL: Discuss the essentials and limitations of a will under Muslim law. How does the Shia law differ?
 QS: Marz-ul-maut
 QS: Bequest to an heir
 
 MCQ: A Muslim can bequeath, without the heirs' consent, up to || one-half | *one-third | one-fourth | the whole || After funeral costs and debts.
+MCQ: Under Shia law, a bequest to an heir within one-third of the estate is || void | *valid without the other heirs' consent | valid only with consent after death | valid only if registered || Contrast Sunni law.
 
 # 8 | Indian succession law: domicile and intestate succession
 @topics Domicile; Intestate succession
@@ -400,10 +451,14 @@ CASE: Navneet Lal v Gokul (1976) :: Facts: The meaning of a will was disputed be
 CASE: John Vallamattom v Union of India (2003) :: Facts: A Catholic priest challenged s.118 of the Indian Succession Act, which restricted Christians who had a nephew or niece from bequeathing property for religious or charitable purposes. || Issue: Was s.118 valid? || Held: No. It was struck down as violating Article 14, being arbitrary and discriminatory against Christians. || Significance: Removes a disability on Christian testators.
 
 ## 9.4 Legacies
-- **Specific legacy**: a particular thing, distinguished from the rest of the estate (s.142).
-- **Demonstrative legacy**: payable out of a specified fund (s.150).
-- **General legacy**: payable out of the general estate.
-- **Ademption** (s.152): a specific legacy fails if the subject is not part of the estate at death. Abatement of general legacies happens when assets are insufficient.
+- **Specific legacy** (s.142): a bequest of a particular thing, or a specified part of the estate, distinguished from all other parts (for example, "my gold watch", "my house at Nellore").
+- **Demonstrative legacy** (s.150): a bequest of a sum payable out of a specified fund or part of the estate (for example, "₹1 lakh out of my account in X bank"). If the fund is insufficient, the balance is paid out of the general estate.
+- **General legacy**: a bequest payable out of the general assets (for example, "₹50,000 to A").
+- **Ademption** (s.152): a specific legacy is adeemed (fails) if the thing does not belong to the testator at his death, or has been converted into something else (for example, the house was sold). A demonstrative legacy is not adeemed by the failure of the fund.
+- **Abatement**: if the assets are insufficient to pay all legacies after debts, general legacies abate rateably; specific legacies abate only after general legacies are exhausted.
+- **Lapse** (s.105): if the legatee does not survive the testator, the legacy lapses and falls into the residue, unless the will provides otherwise or the bequest is to a child or lineal descendant who leaves a lineal descendant (s.109).
+- **Onerous bequests** (s.122): a legatee cannot accept the benefit of a bequest and reject a burden attached to it.
+- **Conditional bequests** (ss.126 to 134): a bequest on an impossible or illegal condition is void; a condition precedent must be substantially fulfilled.
 
 ## 9.5 Probate and letters of administration
 - **Probate** (s.2(f)): a copy of the will certified by a competent court, granting administration of the estate to the executor named in it.
@@ -414,12 +469,30 @@ CASE: John Vallamattom v Union of India (2003) :: Facts: A Catholic priest chall
 NOTE: Current law. Section 213 was omitted by the Repealing and Amending Act, 2025, which received assent on 20 December 2025. Probate is no longer a precondition to enforcing rights under a will anywhere in India. The probate and letters of administration procedure remains available, and is often still demanded in practice by banks and registrars. Earlier, *Clarence Pais v Union of India* (2001) had upheld s.213 against an Art. 14 challenge.
 
 ## 9.6 Executors and administrators
-- An executor is appointed by the will; an administrator by the court. The estate vests in the executor or administrator (s.211).
-- Duties: funeral expenses, collecting assets, paying debts, distributing legacies, filing inventory and accounts within prescribed time (s.317).
+- **Executor**: a person appointed by the will to carry out its terms. **Administrator**: a person appointed by the court to administer the estate where there is no will, no executor, or the executor will not act.
+- **Probate** (s.222 onwards): the copy of a will certified under the court's seal, with a grant of administration to the executor; it can be granted only to an executor appointed by the will. It is conclusive as to the due execution and validity of the will until revoked, and binds everyone (a judgment in rem).
+- **Letters of administration**: granted to the person entitled to the estate (where there is no will) or with the will annexed (where there is a will but no executor).
+- **Vesting** (s.211): the estate vests in the executor or administrator as legal representative, from the date of death (for an executor) or of the grant (for an administrator).
+- **Procedure**: a petition is filed in the District Court (or High Court) with the will, details of assets and heirs; citations are issued to relatives; if contested, it proceeds as a suit; the court grants probate or letters on proof of due execution.
+- **Revocation** (s.263): a grant may be revoked for just cause, such as defective proceedings, a grant obtained by fraud or concealment, or a later will being found.
+- **Duties**:
+  - performing the funeral and paying its reasonable expenses;
+  - collecting the assets and debts due to the estate;
+  - paying the debts before legacies;
+  - filing an **inventory** within six months and an **account** within one year of the grant (s.317);
+  - distributing legacies and the residue according to the will or the law;
+  - acting with care: he is liable for loss caused by wilful neglect or misappropriation (devastavit).
 
 ## 9.7 Succession certificate (ss.370 to 390)
-- A succession certificate is issued by the District Judge to collect **debts and securities** of the deceased (not immovable property). It protects debtors who pay the certificate holder, and the inquiry is summary; it does not decide title finally.
-- The 2025 amendment also changed s.370 to remove references to s.213.
+- **Purpose**: to enable the holder to collect the **debts and securities** of a deceased person (money in bank accounts, shares, government securities, debts owed to him). It does not deal with immovable property.
+- **Who grants it**: the District Judge within whose jurisdiction the deceased ordinarily resided or had property (s.371).
+- **Application** (s.372): by petition stating the time of death, residence, family and relatives, the right of the petitioner, and the debts and securities for which the certificate is sought.
+- **Procedure** (s.373): the judge issues notice to persons interested and decides the right to the certificate **summarily**; if a complicated question of law or fact arises, he may decide it, but the decision does not finally settle title.
+- **Security** (s.375): the judge may require the grantee to give security for any loss to those who may be entitled.
+- **Effect** (s.381): the certificate is conclusive as against the persons owing the debts or liable on the securities, and protects them when they pay the certificate holder in good faith, even if the holder is not entitled.
+- **Not a bar to a suit** (s.387): a decision under this part does not bar a later suit on the question of title between the same parties.
+- **Revocation** (s.383): for defective proceedings, fraud, untrue allegations, or the certificate becoming useless.
+- **Relationship with probate**: where probate or letters of administration have been granted, a succession certificate is not needed for the debts covered by them. The 2025 amendment omitted s.213 and adjusted s.370 accordingly.
 
 ## 9.8 Recent judgments (2025–26)
 
@@ -436,6 +509,7 @@ CASE: Dhiraj Dutta v Anirban Sen (2026) :: Facts: An application was filed to re
 * Legacies: specific, demonstrative, general; ademption and abatement.
 * Probate and letters of administration; s.213 omitted in December 2025.
 * Succession certificates cover debts and securities.
+* Probate only to an executor, conclusive until revoked (s.263); inventory in six months, account in a year (s.317); succession certificate for debts and securities, summary, protects payers (ss.372, 373, 381), no bar to a suit (s.387).
 
 QL: What are the essentials of a valid will? How is a will proved? Discuss Venkatachala Iyengar.
 QL: Explain the different kinds of legacies and the doctrine of ademption.
