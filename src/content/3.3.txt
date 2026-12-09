@@ -47,8 +47,16 @@ Courts disregard separate personality where:
 CASE: Tata Engineering and Locomotive Co v State of Bihar (1965) :: Facts: TELCO challenged a sales tax law under Article 19, arguing that since all its shareholders were Indian citizens, the corporate veil should be lifted to let it claim their rights. || Issue: Can a company claim fundamental rights available only to citizens? || Held: No. A company, though composed of citizens, is not itself a citizen for the purpose of Article 19; the veil cannot be lifted to let a company claim citizens' rights. || Significance: Shareholders may sue instead, as in R.C. Cooper and Bennett Coleman.
 
 ## Creation and extinction
-- **Creation**: incorporation by registration under the Companies Act (s.7), by special statute (LIC, SBI), or by Royal Charter (historic).
-- **Extinction**: by winding up (by the Tribunal or voluntary) or dissolution under the IBC, or striking off the register by the Registrar (s.248), or amalgamation (s.232).
+- **Creation**:
+  - **registration** under the Companies Act (s.7): filing the memorandum and articles, declarations and particulars of subscribers and first directors with the Registrar, who issues a certificate of incorporation. The certificate is conclusive evidence that all requirements of registration have been complied with (s.7(7) read with the principle in *Moosa Goolam Ariff*). From the date in the certificate, the company is a body corporate with perpetual succession (s.9);
+  - **special statute**: statutory corporations such as the LIC, SBI or FCI;
+  - **Royal Charter**: historically, in England.
+- **Extinction**: a company does not die with its members; it ends only by legal process:
+  - **winding up by the Tribunal** on the grounds in s.271, followed by an order of dissolution;
+  - **liquidation under the IBC** after a failed resolution process, or **voluntary liquidation** (s.59 IBC), followed by dissolution by the NCLT;
+  - **striking off** by the Registrar (s.248);
+  - **amalgamation or merger** under a scheme (ss.230 to 232), where the transferor company is dissolved without winding up.
+- **Dissolution** ends the company's legal existence; property not otherwise disposed of passes to the government as *bona vacantia*, subject to restoration where the law allows.
 
 * A company is a separate legal person (Salomon); shareholders do not own its property (Bacha Guzdar).
 * Theories: fiction, concession, realist, bracket, purpose.
@@ -415,22 +423,47 @@ MCQ: Removal of a director was held not to be oppression by itself in || Shanti 
 >> The Act contains special rules for private, foreign, government and group companies, powers to investigate their affairs, and procedures for mergers and removal of defunct companies.
 
 ## Private companies
-- Features: restriction on transfer, up to 200 members, no public invitation (s.2(68)).
-- Advantages (exemptions notified in 2015 and later): fewer directors, no independent directors, relaxed rules on related party transactions, managerial remuneration and loans to directors, less onerous meeting requirements.
-- **Conversion** into public (s.14): alteration of articles by special resolution; the private company becomes public on removal of the restrictions; public to private needs Tribunal (now Regional Director) approval.
+- **Definition** (s.2(68)): a company that, by its articles:
+  1. restricts the right to transfer its shares;
+  2. limits the number of members to two hundred (excluding present and former employees who are members);
+  3. prohibits any invitation to the public to subscribe to its securities.
+  The former minimum paid-up capital of ₹1 lakh was removed in 2015. A private company needs at least two members and two directors.
+- **One Person Company** (s.2(62)): a private company with only one member, with a nominee named to take over on the member's death or incapacity.
+- **Small company** (s.2(85)): a private company with paid-up capital and turnover below thresholds notified by the government; it enjoys lighter compliance.
+- **Privileges and exemptions** (notified in 2015 and later): no requirement of independent directors; relaxed rules on related party transactions, loans to directors, managerial remuneration, issue of further shares, and meetings; fewer filings.
+- **Consequences of default**: if a private company breaches any of the three restrictions, it loses its privileges and exemptions, and may be treated as a public company for the purposes of the Act.
+- **Conversion**:
+  - **private to public** (s.14): alter the articles by special resolution to remove the restrictions; file with the Registrar; the company becomes public from the date of alteration;
+  - **public to private**: special resolution and approval of the Central government (delegated to the Regional Director), which considers objections from creditors and members.
 
 ## Foreign companies (Chapter XXII, ss.379 to 393)
-- Must file documents with the Registrar within thirty days of establishing a place of business in India, keep accounts, and comply with provisions on prospectus, charges and audit.
-- Government approval under FEMA for branch, liaison or project offices.
+- **Definition** (s.2(42)): a company or body corporate incorporated outside India that has a place of business in India, whether by itself or through an agent, physically or electronically, or conducts any business activity in India in any other manner.
+- **Documents to be filed** (s.380): within thirty days of establishing a place of business in India, a foreign company must file with the Registrar: a certified copy of its charter and constitution, the address of its principal office, a list of its directors and secretary, the name and address of a person resident in India authorised to accept service, and the address of its principal place of business in India.
+- **Accounts** (s.381): it must prepare financial statements of its Indian business each year and file them with the Registrar, with a list of its places of business in India.
+- **Display of name** (s.382): its name and country of incorporation must be displayed at every place of business in India and on its documents, and it must state whether the liability of members is limited.
+- **Other provisions**: on prospectuses for securities offered in India (ss.387 to 391), registration of charges, and audit.
+- **Consequences of default** (s.393): contracts entered into by the foreign company remain valid, but it cannot sue in India on them until it complies; it and its officers are liable to penalties.
+- **Entry routes under FEMA**: a foreign company may set up a branch, liaison or project office with RBI or government approval, or operate through an Indian subsidiary or joint venture under the FDI policy (automatic or government approval route).
 
 ## Government companies (s.2(45), ss.394, 395)
-- Annual reports laid before Parliament or State legislature; audit by auditors appointed by the CAG, and supplementary audit by the CAG (s.143(5), (6)).
-- Many exemptions notified by the Central Government.
+- **Definition** (s.2(45)): a company in which not less than fifty-one per cent of the paid-up share capital is held by the Central government, one or more State governments, or both together; it includes a subsidiary of a government company.
+- **Accountability**:
+  - **audit**: the Comptroller and Auditor-General (CAG) appoints the statutory auditor (s.139(5)), may direct how the audit is to be done, and may conduct a supplementary audit and comment on the auditor's report (s.143(5) to (7));
+  - **annual reports**: for a Central government company, the annual report on its working, with the audit report and the CAG's comments, is laid before both Houses of Parliament (s.394); for State government companies, before the State legislature (s.395).
+- **Status under the Constitution**: a government company that is financially, functionally and administratively controlled by the government is "State" under Article 12 and must respect Fundamental Rights (*Ajay Hasia v Khalid Mujib*, 1981; *Pradeep Kumar Biswas v Indian Institute of Chemical Biology*, 2002). But its employees are not government servants with the protection of Article 311.
+- **Exemptions**: the Central government may notify exemptions for government companies from certain provisions of the Act (s.462), for example on the appointment of directors and on related party transactions.
+- **Separate personality**: a government company remains a separate legal entity from the government; it is not a department of the State.
 
 ## Holding and subsidiary companies
-- A company is a subsidiary of another if the other controls the composition of its board or exercises or controls more than one-half of the total voting power (s.2(87)).
-- Restrictions on layers of subsidiaries (two layers for certain companies, subject to exceptions).
-- Consolidated financial statements (s.129(3)).
+- **Subsidiary** (s.2(87)): a company in which the holding company (a) controls the composition of the board of directors, or (b) exercises or controls more than one-half of the total voting power, either on its own or together with one or more of its subsidiaries. A subsidiary of a subsidiary is also a subsidiary of the holding company.
+- **Holding company** (s.2(46)): a company of which another company is a subsidiary.
+- **Associate company** (s.2(6)): a company in which another has significant influence (control of at least twenty per cent of voting power or business decisions under an agreement), but which is not a subsidiary.
+- **Restrictions**:
+  - a subsidiary cannot hold shares in its holding company, except as a legal representative or trustee, or shares held before it became a subsidiary (s.19);
+  - certain classes of holding companies may not have more than two layers of subsidiaries (s.2(87) proviso and the Companies (Restriction on Number of Layers) Rules, 2017), to prevent the use of layered structures to divert funds;
+  - loans and investments by a company in other bodies corporate are limited (s.186).
+- **Accounts**: a holding company must prepare consolidated financial statements of itself and all its subsidiaries, associates and joint ventures, in addition to its own (s.129(3)), and attach a statement of the salient features of their financial statements.
+- **Separate personality**: each company in a group is a separate legal person (*Salomon*), so the holding company is not liable for the subsidiary's debts merely because it owns its shares. Courts may lift the veil where the subsidiary is a sham or a mere agent, or the group is used to defeat a statute or commit fraud (*Vodafone International Holdings v Union of India*, 2012, on looking at the transaction as a whole).
 
 ## Investigations: ss.206 to 229
 - **Inspection and inquiry** by the Registrar (s.206, s.207).
@@ -450,10 +483,17 @@ CASE: Barium Chemicals Ltd v Company Law Board (1966) :: Facts: The Company Law 
 CASE: Miheer H. Mafatlal v Mafatlal Industries Ltd (1997) :: Facts: A shareholder objected to a scheme of amalgamation between two Mafatlal group companies, approved by the required majority. || Issue: What is the court's role in sanctioning a scheme? || Held: The role is supervisory: the court must see that statutory procedure was followed, the majority acted bona fide, the scheme is just and fair and not against public interest; it cannot sit in appeal over the commercial wisdom of the majority. The scheme was sanctioned. || Significance: The leading case on schemes of arrangement.
 
 ## Defunct companies: striking off (ss.248 to 252)
-- The Registrar may strike off the name of a company that has failed to commence business within one year of incorporation, or is not carrying on business or operations for two financial years and has not applied for dormant status.
-- A company may itself apply for removal after extinguishing liabilities.
-- Restoration by the Tribunal within twenty years if just (s.252).
-- **Dormant companies** (s.455).
+- **Grounds for striking off by the Registrar** (s.248(1)), where he has reasonable cause to believe that:
+  - the company has failed to commence business within one year of incorporation;
+  - it has not carried on business or operations for two immediately preceding financial years and has not applied for the status of a dormant company (s.455);
+  - the subscribers have not paid their subscription and the declaration of commencement of business has not been filed within 180 days (s.10A); or
+  - on physical verification, the company is not carrying on business.
+- **Procedure**: notice to the company and its directors, inviting representations within thirty days, and a public notice. After the period, unless cause is shown, the Registrar strikes the name off and publishes a notice in the Official Gazette; the company stands dissolved (s.248(5)).
+- **Voluntary removal** (s.248(2)): a company may itself apply, after extinguishing all liabilities, by a special resolution or with the consent of seventy-five per cent of members by paid-up capital.
+- **Effect** (s.250): the company ceases to operate, and its certificate of incorporation is deemed cancelled, except for realising amounts due and discharging liabilities. The liability of directors, officers and members continues and may be enforced as if the company had not been dissolved (s.248(7)).
+- **Fraudulent applications** (s.251): persons who apply for removal to evade liabilities or defraud creditors are jointly and severally liable and may be punished for fraud.
+- **Restoration** (s.252): any person aggrieved may appeal to the Tribunal within three years; and the company, a member, creditor or workman may apply to the Tribunal within twenty years of the publication of the notice. The Tribunal may restore the name if it is just to do so, for example if the company was carrying on business or in operation.
+- **Dormant companies** (s.455): a company formed for a future project or to hold an asset or intellectual property, with no significant accounting transaction, may apply for dormant status and file minimal returns.
 
 ## Recent judgments (2025–26)
 
@@ -500,21 +540,72 @@ MCQ: The court's limited role in sanctioning schemes was explained in || Barium 
 CASE: Hind Overseas Pvt Ltd v Raghunath Prasad Jhunjhunwalla (1976) :: Facts: In a private company controlled by two family groups, one group sought winding up on the just and equitable ground because of disagreements. || Issue: When is winding up just and equitable? || Held: It may be ordered where there is a deadlock or a complete breakdown of trust in a company that is in substance a partnership, but not merely because of disagreement or the majority's lawful exercise of power. Winding up was refused. || Significance: Winding up as a last resort.
 
 ## Who may apply: s.272
-The company; contributories; the Registrar; a person authorised by the Central Government; the Central or State Government (for ground 2); and, for fraud-related grounds, the Registrar with government sanction.
+| Petitioner | On which grounds | Note |
+|---|---|---|
+| The company | Any ground in s.271 | Usually after passing a special resolution |
+| A contributory or contributories | Any ground | A contributory may petition even if he holds fully paid-up shares and the company has no surplus assets to distribute (s.272(2)) |
+| All or any of the above together | Any ground | |
+| The Registrar | Any ground except that the company itself resolved to be wound up | Needs the previous sanction of the Central government, which must give the company an opportunity to be heard (s.272(3) and (4)) |
+| A person authorised by the Central government | Fraud and unlawful purpose ground | After an investigation report |
+| The Central or a State government | Acts against the sovereignty, integrity or security of India, friendly relations, public order, decency or morality | |
+
+- **Statement of affairs**: where the petition is by anyone other than the company, the company must file its statement of affairs within thirty days of the Tribunal's order (s.274).
+- **Creditors**: since 2016, creditors seeking to wind up a company for unpaid debts must go to the IBC (corporate insolvency resolution, then liquidation), not to s.272.
 
 ## Procedure and powers of the court (Tribunal)
-- Petition, admission, advertisement, appointment of a provisional liquidator (s.275), hearing, and winding-up order (s.273).
-- The Tribunal may dismiss, make an interim order, appoint a provisional liquidator, or order winding up with costs.
-- **Consequences of winding-up order** (s.278, s.279): operates in favour of all creditors and contributories; suits against the company stayed except with leave; the company's employees are discharged (save where continued); the liquidator takes custody of assets; the company ceases business except as necessary for winding up.
+- **Steps**:
+  1. **petition** in the prescribed form, verified by affidavit;
+  2. **admission** and direction to the company to file objections and its statement of affairs (s.274);
+  3. **advertisement** of the petition, so that creditors and contributories may support or oppose it;
+  4. **provisional liquidator** may be appointed at any time after the petition (s.275);
+  5. **hearing** and **order** (s.273): the Tribunal may dismiss the petition with or without costs, make any interim order, appoint a provisional liquidator, order winding up with or without costs, or make any other order it thinks fit. It must dispose of the petition within ninety days of its presentation.
+- **Consequences of a winding-up order**:
+  - it operates in favour of all creditors and contributories, as if they had all petitioned (s.278);
+  - no suit or legal proceeding may be started or continued against the company except with the Tribunal's leave (s.279);
+  - the Tribunal has jurisdiction over all claims by or against the company, including claims about priority (s.280);
+  - the company's officers and employees are discharged, except where continued by the liquidator for the winding up;
+  - the liquidator takes custody and control of all property and actionable claims (s.283), and the company ceases to carry on business except as needed for beneficial winding up;
+  - any disposition of property or transfer of shares after the commencement of winding up (the date of the petition) is void unless the Tribunal orders otherwise (s.334).
+- **Liquidator's report** (s.281): within sixty days of the order, on the nature and details of assets, capital, debts, guarantees, and whether there was any fraud in the company's promotion, formation or management.
+- **Public examination** of promoters, directors and officers (s.300), and **liability for fraudulent conduct of business** (s.339) and **misfeasance** (s.340): persons knowingly party to carrying on business with intent to defraud creditors may be made personally liable without limit, and officers who misapplied money or property may be ordered to repay it.
 
 ## Powers of the liquidator (s.290)
-Carry on the business so far as necessary; sell property; draw and endorse negotiable instruments; take out letters of administration; institute and defend suits; settle claims; invite and settle claims of creditors and contributories; apply to the Tribunal for directions; and do all acts necessary for winding up. Liquidators are appointed from a panel of insolvency professionals.
+- **Appointment** (s.275): the Tribunal appoints the official liquidator or a liquidator from a panel of insolvency professionals and other qualified persons maintained by the Central government; the liquidator must declare any conflict of interest.
+- **Powers** (s.290), subject to the Tribunal's control:
+  - to carry on the company's business so far as necessary for its beneficial winding up;
+  - to do all acts and execute documents in the company's name, using its seal;
+  - to sell the company's movable and immovable property and actionable claims, by public auction or private contract;
+  - to raise money on the security of the company's assets;
+  - to institute or defend suits and legal proceedings;
+  - to invite and settle claims of creditors, employees and contributories;
+  - to inspect the records and returns of the company;
+  - to draw, accept and endorse negotiable instruments;
+  - to take out letters of administration and recover money due from deceased contributories;
+  - to apply to the Tribunal for directions;
+  - to do all other things necessary for winding up and distributing the assets.
+- **Duties**: to keep proper books and accounts, make reports to the Tribunal, deposit the company's money as the rules require, and conduct the winding up with care and diligence. The Tribunal may remove him for misconduct, fraud, negligence or failure to act (s.276).
+- **Order of distribution**: workmen's dues and secured creditors rank pari passu as overriding preferential payments (s.326); then the preferential payments in s.327 (government dues, wages, and so on); then unsecured creditors; then members. Where the IBC applies, the waterfall in s.53 IBC governs.
 
 ## Voluntary winding up
-Under the 1956 Act there were members' voluntary winding up (solvent company, declaration of solvency) and creditors' voluntary winding up (insolvent company, creditors' meeting). These provisions were omitted from the 2013 Act in 2016; voluntary liquidation of solvent corporate persons is now under s.59 of the IBC: declaration of solvency by directors, special resolution, approval by two-thirds in value of creditors, appointment of a liquidator, and dissolution order by the NCLT.
+- **Under the 1956 Act** there were two kinds: members' voluntary winding up (solvent company, with a declaration of solvency by directors) and creditors' voluntary winding up (insolvent company, with a creditors' meeting). The 2013 Act's provisions on voluntary winding up were omitted in 2016.
+- **Now: voluntary liquidation under s.59 IBC** (for solvent corporate persons):
+  1. **declaration of solvency** by a majority of the directors, on affidavit, that the company has no debt or will be able to pay its debts in full from the proceeds of its assets, and that it is not being liquidated to defraud anyone; with audited financial statements for the last two years (or since incorporation) and a valuation report of its assets;
+  2. **special resolution** of members within four weeks of the declaration (or an ordinary resolution where the articles provide for dissolution on the expiry of a period or an event), appointing an insolvency professional as liquidator;
+  3. **approval of creditors** representing two-thirds in value of the debt, within seven days, where the company owes any debt;
+  4. the liquidator collects and realises the assets, settles claims and distributes the proceeds;
+  5. on completion, the liquidator applies to the National Company Law Tribunal, which orders the company **dissolved** (s.59(8)).
+- **Insolvent companies**: liquidation follows a failed corporate insolvency resolution process (IBC ss.33 to 54), not voluntary winding up.
 
 ## Liability of past members
-A past member who ceased to be a member within one year before the commencement of winding up is liable to contribute, for debts contracted while he was a member, if present members cannot satisfy the contributions (s.285 read with the 1956 Act principles).
+- **Who are contributories**: every present and past member liable to contribute to the assets of the company in the event of its winding up (s.2(26)).
+- **Limits on a past member's liability**:
+  1. he is not liable if he ceased to be a member **one year or more before the commencement of the winding up**;
+  2. he is not liable for any debt contracted **after he ceased to be a member**;
+  3. he is not liable unless it appears to the Tribunal that the **present members are unable to satisfy** the contributions required of them;
+  4. in a company limited by shares, he cannot be required to contribute more than the amount (if any) **unpaid on the shares** for which he was liable as a member;
+  5. in a company limited by guarantee, not more than the amount he undertook to contribute.
+- **Rationale**: a member who transfers partly paid shares should not escape liability for debts incurred while he was a member, but his exposure is limited in time and amount.
+- **Unlimited companies**: past members remain liable within the same time limits, but without the amount limit.
 
 ## Payment of liabilities: preferential payments
 - **Overriding preferential payments** (s.326): workmen's dues and debts due to secured creditors (to the extent of security relinquished) rank pari passu, ahead of all other debts; workmen's dues limited to the prescribed period.
