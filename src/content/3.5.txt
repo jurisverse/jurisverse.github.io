@@ -167,12 +167,20 @@ CASE: Divisional Manager, Aravali Golf Course v Chander Hass (2008) :: Facts: Ga
 - **Responses**: activism has usually filled gaps left by legislative inaction, protecting those without political voice; and courts have shown restraint in economic and policy matters (*Balco Employees Union v Union of India*, 2002).
 
 ## 3.4 Juristic restraint
-Restraint exercised by jurists and courts in developing legal doctrine: adherence to precedent, incremental development, respect for legislative text, avoiding broad pronouncements beyond the case, and self-discipline in using canons of construction (Cardozo's view that the judge legislates only between gaps, "from molar to molecular motions").
+- **Meaning**: restraint exercised by jurists and courts in developing legal doctrine, as distinct from restraint in reviewing the other branches (3.2). It includes:
+  - adherence to precedent and incremental development of the law;
+  - respect for the legislative text and for the choices it embodies;
+  - avoiding broad pronouncements beyond what the case requires;
+  - self-discipline in using canons of construction, so that they are not used to reach a result chosen in advance.
+- **Cardozo's view**: in *The Nature of the Judicial Process* (1921), Cardozo accepted that judges make law, but only to fill gaps, "interstitially", within limits set by precedent, statute and the traditions of the law.
+- **Constitutional avoidance**: courts decide constitutional questions only when necessary, and if a statute can reasonably be read in a way that avoids a constitutional doubt, they adopt that reading. These ideas were set out in Justice Brandeis's concurrence in *Ashwander v Tennessee Valley Authority* (1936) and are followed by Indian courts.
+- **Why it matters**: restraint protects certainty, the legitimacy of courts, and the separation of powers; too much restraint, however, can leave injustice unremedied. The balance is the subject of the activism debate (3.3).
 
 * Approaches: textualism, intentionalism, purposivism, originalism, living constitutionalism.
 * Restraint: defer to legislature, presume constitutionality (Aravali Golf Course).
 * Activism: expand rights and remedies (Maneka, Vishaka, Puttaswamy); criticised for overreach.
 * Juristic restraint: incremental, precedent-respecting development.
+* Juristic restraint: interstitial law-making (Cardozo) and constitutional avoidance (Ashwander).
 
 QL: Discuss judicial restraint and judicial activism as approaches to interpretation, with Indian examples.
 QL: Explain the major theories of statutory interpretation.
@@ -485,8 +493,14 @@ CASE: I.C. Golak Nath v State of Punjab (1967) :: Facts: The Golak Nath family c
 - Later used in other contexts (for example, **Ashok Kumar Gupta v State of UP, 1997**; **Somaiya Organics v State of UP, 2001**), and the Court has applied it to statutory interpretation as well.
 
 ## 8.6 Objections to judicial review as anti-majoritarian
-- **Counter-majoritarian difficulty** (Alexander Bickel, 1962): unelected judges invalidate decisions of elected representatives.
-- Responses: the Constitution itself is the supreme expression of the people's will; courts protect minorities and fundamental rights from majorities; judicial review is a basic feature (L. Chandra Kumar); the people can amend the Constitution (subject to basic structure).
+- **The objection**: the **counter-majoritarian difficulty** (Alexander Bickel, *The Least Dangerous Branch*, 1962): when unelected judges invalidate laws made by elected representatives, they thwart the will of the present majority. Critics add that judges are not accountable, that they lack expertise in policy, and that wide review encourages governments to leave hard decisions to courts.
+- **Responses**:
+  - the Constitution is the supreme expression of the people's will, and judges enforce it against temporary majorities;
+  - courts protect minorities and fundamental rights, which majorities may disregard;
+  - **representation-reinforcement** (John Hart Ely, *Democracy and Distrust*, 1980): judicial review strengthens democracy when it protects free speech, voting rights and fair representation;
+  - judicial review is a basic feature of the Indian Constitution (*Kesavananda*, 1973; *L. Chandra Kumar*, 1997), so it was chosen by the people, not usurped;
+  - the people, through Parliament, can amend the Constitution (subject to the basic structure) and respond to decisions, creating a "dialogue" between courts and legislatures.
+- **Indian concerns**: PIL and wide review of policy have raised questions about judicial overreach, and about courts running administration through continuing mandamus. Courts themselves have warned against entering the domain of the executive (*Divisional Manager, Aravali Golf Club v Chander Hass*, 2008).
 
 ## 8.7 Recent judgments (2025–26)
 
@@ -503,6 +517,7 @@ CASE: Rejanish K.V. v K. Deepa (2025) :: Facts: Serving judicial officers sought
 * Prospective overruling (Golak Nath).
 * Counter-majoritarian objection and its answers.
 * Ratio binds, obiter persuades; per incuriam and sub silentio exceptions; bench strength rules (Dawoodi Bohra, 2005).
+* Counter-majoritarian difficulty (Bickel) answered by representation-reinforcement (Ely) and basic structure (L. Chandra Kumar).
 
 QL: Explain the doctrine of stare decisis as applied in India. Can the Supreme Court overrule its own decisions?
 QL: What is prospective overruling? Discuss its application in India.
@@ -522,16 +537,39 @@ MCQ: The "counter-majoritarian difficulty" was coined by || Dworkin | *Alexander
 >> The rules of interpretation are not statutes but judicial practices. They balance legalism and creativity, and reflect the values judges bring to the text.
 
 ## 9.1 Judge-made character of the rules
-The canons of construction were developed by courts over centuries; they are aids, not rules of law, and may conflict with one another. The General Clauses Act codifies some, but most remain judicial.
+- **Origin**: the canons of construction were developed by courts over centuries, in English law and then in India. Parliament has codified only a few, mainly in the **General Clauses Act, 1897** (definitions, the effect of repeal, gender and number).
+- **Nature**: the canons are aids, not rules of law. They guide the judge towards the meaning the legislature intended, but none is binding in every case.
+- **Conflicting canons**: Karl Llewellyn showed (1950) that for almost every canon there is an opposite one ("thrust and parry"): for example, a statute in derogation of the common law is strictly construed, but a remedial statute is liberally construed. The judge must choose which canon fits the case.
+- **Consequences**:
+  - interpretation involves judgment, not mechanical application;
+  - the choice of canon may reflect the judge's view of the purpose of the statute and of justice;
+  - the modern approach is to read the statute as a whole, in its context and with its purpose, using canons as tools to reach that meaning (the purposive approach, Unit 1).
 
 ## 9.2 Legalism and literal interpretation
-Legalism values certainty, predictability and separation of powers; the literal rule embodies it. Criticism: words have no fixed meaning; literalism can produce absurd or unjust results.
+- **Legalism**: the view that law is a system of rules to be applied by their words, without reference to policy or morality. It values certainty, predictability and the separation of powers: the legislature makes law, and judges apply it.
+- **The literal rule** embodies legalism: if the words are clear, they must be applied, even if the result seems harsh (Lord Esher in *R v Judge of the City of London Court*, 1892). In India, the Supreme Court has said that the literal rule is the first rule, and other rules are used only when it leads to absurdity or ambiguity (*B. Premanand v Mohan Koikal*, 2011).
+- **Merits**: it respects the legislature's words, makes the law predictable, and limits judicial discretion.
+- **Criticism**:
+  - words have no fixed meaning apart from context;
+  - the legislature cannot foresee every situation;
+  - literalism can produce absurd or unjust results, for example *Whiteley v Chappell* (1868), where a person who voted by impersonating a dead voter was held not to have impersonated a "person entitled to vote";
+  - judges inevitably choose among meanings, so literalism hides rather than removes judicial choice.
+- **Modern position**: the literal meaning is the starting point, read in context and with the purpose of the statute, and departures are allowed to avoid absurdity, injustice or conflict with the Constitution (9.3).
 
 ## 9.3 Creativity: mischief and golden rules
 The mischief and golden rules, and purposive construction, give judges room to adapt the law to its purpose. Lord Denning in **Seaford Court Estates v Asher (1949)** said a judge should "iron out the creases" when a defect appears, asking how the makers would have dealt with it; the House of Lords in **Magor and St Mellons RDC v Newport Corporation (1952)** rejected this as "a naked usurpation of the legislative function", but the purposive approach has since gained acceptance.
 
 ## 9.4 Self-discipline: fiscal and criminal statutes
-Strict construction of taxing and penal statutes (Unit 5) is an example of judicial self-discipline: courts do not extend burdens or offences by analogy.
+- **Principle**: strict construction of taxing and penal statutes is an example of judicial self-discipline: courts do not extend burdens or offences by analogy or by reading in words.
+- **Taxing statutes**:
+  - "in a taxing Act one has to look merely at what is clearly said"; there is no room for intendment or equity, and nothing is to be read in or implied (Rowlatt J in *Cape Brandy Syndicate v IRC*, 1921);
+  - if the words are ambiguous, the benefit goes to the subject;
+  - but **exemption** provisions are construed strictly against the person claiming them, and any ambiguity in an exemption notification is resolved in favour of the revenue (*Commissioner of Customs v Dilip Kumar and Co*, 2018, Constitution Bench).
+- **Penal statutes**:
+  - a penal provision is construed strictly; if two reasonable readings are possible, the one favourable to the accused is adopted (the **rule of lenity**) (*Tolaram Relumal v State of Bombay*, 1954);
+  - a person is not to be punished unless the act clearly falls within the words of the offence;
+  - Art. 20(1) forbids retrospective criminal liability and greater penalties.
+- **Limits**: strict construction does not mean that the court should defeat the obvious purpose of the statute; for socio-economic offences and public welfare statutes, courts adopt a purposive reading to prevent evasion (Unit 2).
 
 ## 9.5 Technical rules
 ### Necessary and implied repeal
@@ -546,7 +584,12 @@ CASE: Municipal Council, Palai v T.J. Joseph (1963) :: Facts: A later law dealin
 - **Amending statute**: read with the principal Act as a whole.
 
 ## 9.6 Values and interpretation
-Interpretation is guided by constitutional values (equality, liberty, dignity, social justice, secularism, federalism). Courts read statutes to conform to the Constitution (reading down: R.M.D. Chamarbaugwalla; Navtej Johar), and use the Directive Principles and international conventions to give content to vague words.
+- **Constitutional values guide interpretation**: equality, liberty, dignity, social justice, secularism, federalism and the rule of law shape how courts read statutes.
+- **Reading down**: where a statute is capable of two meanings, one of which is constitutional, courts adopt the constitutional meaning, and may read general words narrowly to save the law (*R.M.D. Chamarbaugwalla v Union of India*, 1957; s.377 IPC was read down to exclude consensual adult relations in *Navtej Singh Johar*, 2018).
+- **Directive Principles**: courts use them to give content to vague words, for example "public purpose" and "reasonable restrictions", and to prefer readings that advance social justice.
+- **International law**: international conventions not inconsistent with domestic law may be read into vague statutory and constitutional provisions to enlarge rights (*Vishaka v State of Rajasthan*, 1997).
+- **Dignity and privacy**: after *K.S. Puttaswamy* (2017), statutes affecting personal information and bodily integrity are read in light of the right to privacy.
+- **The danger**: value-based interpretation can become a cover for judges' personal preferences, so the values used must be those found in the Constitution and statutes, applied with reasons.
 
 ## 9.7 Recent judgments (2025–26)
 
@@ -559,6 +602,7 @@ CASE: State of UP v Jai Bir Singh (2026) :: Facts: The Industrial Disputes Act w
 * Presumption against implied repeal (Palai v Joseph); generalia specialibus non derogant; s.6 General Clauses Act.
 * Codifying statutes read on their own terms (Vagliano).
 * Constitutional values shape interpretation.
+* Taxing statutes: nothing read in (Cape Brandy); exemptions strictly against the claimant (Dilip Kumar, 2018); penal statutes: rule of lenity (Tolaram Relumal, 1954).
 
 QL: "The rules of statutory interpretation are judge-made." Discuss.
 QL: Explain the doctrine of implied repeal and the effect of repeal under s.6 of the General Clauses Act.
@@ -569,6 +613,7 @@ QS: Reading down
 
 MCQ: There is a presumption against implied repeal, as held in || Vagliano | *Municipal Council, Palai v T.J. Joseph | Seaford Court | Magor and St Mellons || 1963.
 MCQ: A codifying statute is to be interpreted || by first examining the prior law | *by its own language, without first referring to the prior law | only by Hansard | by the mischief rule || Bank of England v Vagliano (1891).
+MCQ: Ambiguity in an exemption notification is resolved in favour of the revenue, as held in || Cape Brandy Syndicate | *Commissioner of Customs v Dilip Kumar and Co | Tolaram Relumal | B. Premanand || 2018, Constitution Bench.
 
 # 10 | Constitutional interpretation
 @topics Difference from statutory interpretation (Queen v Burah); Literal interpretation; Harmonious construction; Reference to Constituent Assembly debates; Pith and substance; Occupied field; Residuary power; Repugnancy; Amending power; Directive Principles as sources
@@ -592,7 +637,15 @@ Provisions of the Constitution are read together so that each is given effect.
 CASE: Venkataramana Devaru v State of Mysore (1958) :: Facts: A temple belonging to the Gowda Saraswath Brahmin denomination resisted a law throwing open Hindu temples to all classes of Hindus, relying on its right under Article 26(b) to manage its own religious affairs. || Issue: How are Articles 25(2)(b) and 26(b) to be reconciled? || Held: They were harmonised: the temple had to be opened to all Hindus, but the denomination could exclude the public from certain special ceremonies. || Significance: The leading example of harmonious construction.
 
 ## 10.4 Reference to Constituent Assembly debates
-Initially, courts were reluctant (A.K. Gopalan, 1950: debates are not admissible to construe the Constitution, though they show the background). Later, debates were used extensively as aids to understand the purpose of provisions (Kesavananda, 1973; S.R. Bommai, 1994; Puttaswamy, 2017; Supreme Court AoR Association, 2015).
+- **Early reluctance**: in *A.K. Gopalan v State of Madras* (1950), the Supreme Court held that speeches in the Constituent Assembly are not admissible to construe the Constitution, though the history of a provision and reports of committees may show the background and the mischief it addressed.
+- **Later use**: debates have since been used extensively as aids to understand the purpose of provisions:
+  - *Kesavananda Bharati* (1973), on the scope of the amending power;
+  - *Indra Sawhney* (1992), on the meaning of "backward class of citizens" in Art. 16(4), relying on Dr Ambedkar's explanation;
+  - *S.R. Bommai* (1994), on Art. 356 and Ambedkar's assurance that it would be a "dead letter";
+  - *Supreme Court Advocates-on-Record Association* (2015), on judicial appointments;
+  - *K.S. Puttaswamy* (2017), on why privacy was not expressly included.
+- **Weight**: debates are a relevant aid, not conclusive. Speeches of individual members do not bind the court; the text controls, and a living Constitution may be read in ways the framers did not foresee.
+- **Other historical aids**: the reports of the Drafting Committee and other committees, earlier drafts, and the Government of India Act, 1935 help explain the meaning of provisions taken from it.
 
 ## 10.5 Pith and substance
 To decide whether a law falls within a legislative entry, the court examines its true nature and character (pith and substance); incidental encroachment on another list does not invalidate it.
@@ -652,6 +705,7 @@ TIP: In any constitutional interpretation question, contrast the narrow approach
 * Amending power subject to basic structure; Directive Principles guide interpretation.
 * Repugnancy tests: direct conflict, exhaustive code, same field (Deep Chand); Art. 254(2) assent; only within the Concurrent List (Karunanidhi).
 * Amending power: Shankari Prasad to Kesavananda, Minerva Mills, Waman Rao and I.R. Coelho.
+* Constituent Assembly debates: inadmissible in Gopalan (1950), now relevant but not conclusive aids (Indra Sawhney, Bommai, Puttaswamy).
 
 QL: How does constitutional interpretation differ from statutory interpretation? Refer to Queen v Burah.
 QL: Explain the doctrines of pith and substance, occupied field and repugnancy.
