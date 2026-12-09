@@ -39,12 +39,28 @@ CASE: Express Newspapers (Private) Ltd v Union of India (1958) :: Facts: The Wor
 CASE: Workmen v Reptakos Brett and Co Ltd (1992) :: Facts: In a wage revision dispute between a company and its workmen, the question arose of how the minimum wage should be fixed. || Issue: What components make up the minimum wage? || Held: The Court added a sixth component to the 1957 Indian Labour Conference norms: a further 25% of the minimum wage covering children's education, medical needs, recreation, festivals, old-age provision and marriage. || Significance: The norms now reflected in the Code on Wages.
 
 ## 1.3 Components of wages
-- Basic wage, dearness allowance (DA), house rent allowance, other allowances, and overtime.
-- **DA** neutralises the rise in the cost of living. It may be linked to the Consumer Price Index (a variable DA) or fixed.
-- Principles for fixing DA: full neutralisation only at the lowest levels, a graded scale above that, and regard to the industry's capacity and the region.
+- **Basic wage**: the fixed part of pay for the work done, usually the base for computing DA, overtime, bonus, PF and gratuity.
+- **Dearness allowance (DA)**: neutralises the rise in the cost of living. It may be linked to the Consumer Price Index (variable DA, revised periodically) or fixed.
+  - Principles for fixing DA: full neutralisation only at the lowest wage levels, a graded scale above that, and regard to the industry's capacity to pay and the region.
+- **Other allowances**: house rent, conveyance, city compensatory, shift and hazard allowances.
+- **Overtime**: payable at twice the ordinary rate of wages for work beyond the daily or weekly limits.
+- **Bonus and incentives**: a share in profits or productivity (1.6).
+- **Components of a minimum wage**: the needs of a family of three consumption units, covering food, clothing, housing, fuel, lighting, and a further 25% for children's education, medical needs, recreation, festivals and old age (the 15th Indian Labour Conference, 1957, as extended in *Workmen v Reptakos Brett*, 1992; see 1.2).
+- **Code on Wages, 2019**: "wages" includes basic pay, DA and retaining allowance, but excludes items such as HRA, conveyance, overtime, bonus, employer's PF contribution and gratuity. If the excluded items exceed 50% of total remuneration, the excess is treated as wages. This raises the base for PF and gratuity and prevents employers from keeping basic pay artificially low.
 
 ## 1.4 Disparity in wages
-Wages differ widely across sectors: organised and unorganised, public and private, urban and rural, and between men and women. This is why a national approach is needed. The **national floor wage** (s.9, Code on Wages) is meant to stop State minimum wages from falling too low.
+- **Where disparities arise**:
+  - between the organised and unorganised sectors, where most workers are outside collective bargaining;
+  - between the public and private sectors;
+  - between urban and rural workers, and between States, because each State fixes its own minimum wages;
+  - between men and women doing the same or similar work;
+  - between permanent and contract or casual workers doing the same work.
+- **Legal responses**:
+  - **equal pay for equal work** is a constitutional goal (Art. 39(d)) enforceable through Arts. 14 and 16 where work is identical (*Randhir Singh*, 1982; see 3.6);
+  - the **Code on Wages** prohibits discrimination on the ground of gender in wages and recruitment for the same or similar work (s.3);
+  - contract workers doing the same work as regular workers must get the same wages and conditions (Contract Labour Rules; OSH Code);
+  - the **national floor wage** (s.9, Code on Wages) is a minimum below which no State may fix its minimum wage, to stop States competing by keeping wages low.
+- **Why a national approach is needed**: without a floor, industry moves to low-wage States, and migrant workers bear the disparity.
 
 ## 1.5 Wage-determining process
 - **Unilateral fixation** by the employer, subject to the statutory minimum.
@@ -54,11 +70,24 @@ Wages differ widely across sectors: organised and unorganised, public and privat
 - **Principles of wage fixation**: industry-cum-region, capacity to pay, comparison with similar work, cost of living, productivity, and social justice.
 
 ## 1.6 Bonus
-- Bonus was first a gratuitous payment. It became a claim under industrial adjudication: the **Full Bench Formula** of the Labour Appellate Tribunal (1950), approved in *Associated Cement Companies Ltd v Workmen* (1959), treated bonus as a share in available surplus.
-- Computation: allocable surplus is worked out from gross profit after "prior charges"; bonus is paid between a minimum and a maximum percentage (Unit 5).
+- **Stages of development**:
+  - **gratuitous payment**: a festival or ex gratia payment at the employer's will;
+  - **industrial claim**: when profits rose during the Second World War, workers claimed a share. The **Full Bench Formula** of the Labour Appellate Tribunal (1950), approved by the Supreme Court in *Associated Cement Companies Ltd v Workmen* (1959), treated bonus as a share of the **available surplus**, worked out from gross profits after deducting **prior charges** (depreciation, rehabilitation, return on capital and taxes);
+  - **statutory right**: the Bonus Commission (1964) led to the **Payment of Bonus Act, 1965**, which made a minimum bonus payable even without profit, and fixed a maximum.
+- **Nature**: bonus was held to be neither a gift nor deferred wage, but a claim to a share in profits to which labour contributed (*Muir Mills*, 1955; see 5.3). The minimum bonus under the Act has features of a deferred wage, since it is payable irrespective of profit.
+- **Computation**: allocable surplus is worked out from gross profit after prior charges; bonus is paid between a minimum (8.33%) and a maximum (20%), with set-on and set-off over four years (Unit 5).
+- **Code on Wages, 2019**: Chapter IV carries forward the bonus scheme, with eligibility and calculation ceilings fixed by notification.
 
 ## 1.7 Protection of wages
-Wages must be paid within fixed time limits, only authorised deductions may be made, and there are remedies for non-payment, late payment and unauthorised deductions (Unit 5).
+- **Why protection is needed**: delay in payment, payment in kind, arbitrary fines and deductions, and withholding of wages on leaving were common abuses.
+- **Payment of Wages Act, 1936** (Unit 5): fixes responsibility for payment, wage periods, time of payment, authorised deductions only, limits on fines, and a quick remedy before the authority.
+- **Code on Wages, 2019**:
+  - **time of payment**: daily wages at the end of the shift; weekly wages on the last working day of the week; fortnightly wages before the end of the second day after the fortnight; monthly wages before the seventh day of the next month;
+  - on **removal, dismissal, retrenchment or resignation**, wages are due within two working days;
+  - **deductions** only as authorised, and not exceeding 50% of wages in total;
+  - **fines** only for acts and omissions notified in advance, after giving the worker a chance to be heard, and not exceeding 3% of the wages for the period;
+  - **claims** for unpaid wages and unauthorised deductions go to the authority, and an Inspector-cum-Facilitator advises employers and workers on compliance.
+- **Priority**: unpaid wages and other dues to workers have priority in the winding up of a company and under the Insolvency and Bankruptcy Code.
 
 NOTE: Current law. The Code on Wages, 2019 now governs minimum wages, payment of wages, bonus and equal remuneration in one statute. It has a single definition of "wages": if excluded allowances exceed 50% of total pay, the excess is added back into wages. It also has a national floor wage.
 
@@ -66,6 +95,7 @@ NOTE: Current law. The Code on Wages, 2019 now governs minimum wages, payment of
 * Minimum, fair and living wages (Express Newspapers); the need-based minimum (1957) plus 25% (Reptakos Brett).
 * Wages are fixed unilaterally, by agreement, by adjudication, by Wage Boards and by Pay Commissions.
 * Bonus moved from gratuity to a statutory right; the Code on Wages is now the governing law.
+* Code on Wages: wages paid within set times and within two working days on exit; deductions up to 50%; fines up to 3%.
 
 QL: Explain the concepts of minimum wage, fair wage, living wage and need-based minimum wage with reference to decided cases.
 QL: Discuss the various theories of wages.
@@ -96,8 +126,17 @@ MCQ: The wages fund theory is associated with || Ricardo | *J.S. Mill | J.B. Cla
 NOTE: Current law. The OSH Code, 2020 now governs health, safety and welfare in factories, mines, plantations, docks and construction. Factory thresholds rose to 20 workers with power and 40 without. It provides for safety committees, free annual health check-ups for workers over a prescribed age, and appointment letters for every worker.
 
 ## 2.2 Employer's liability
-- **Workmen's (Employees') Compensation**: no-fault compensation for personal injury by accident arising out of and in the course of employment (Unit 6).
-- **Employees' State Insurance**: social insurance for sickness, maternity, disablement and death, funded by contributions (Unit 6).
+- **Common law**: a worker injured at work had to sue in tort and prove negligence. The employer could rely on three defences:
+  - **common employment**: no liability for injury caused by a fellow worker;
+  - **volenti non fit injuria**: the worker accepted the risk;
+  - **contributory negligence**: the worker's own fault defeated the claim.
+- **Statutory reform**:
+  - the **Employers' Liability Act, 1938** bars the defence of common employment and the plea that the worker accepted the risk in certain cases;
+  - the **Employees' (Workmen's) Compensation Act, 1923** introduced **no-fault compensation** for personal injury by accident arising out of and in the course of employment, and for occupational diseases (Unit 6);
+  - the **Employees' State Insurance Act, 1948** replaced the employer's individual liability with social insurance for sickness, maternity, disablement and death, funded by contributions (Unit 6).
+- **Duties under the Factories Act and OSH Code**: the occupier must ensure, so far as is reasonably practicable, the health, safety and welfare of workers; breach is an offence, and the occupier and manager are liable.
+- **Hazardous industries**: absolute liability without exceptions (*M.C. Mehta*, Oleum Gas Leak, 1987; see 2.3), and compulsory insurance under the Public Liability Insurance Act, 1991.
+- **Code on Social Security, 2020**: carries forward employee's compensation (Chapter on Employee's Compensation) and ESI, and extends ESI to more establishments.
 
 ## 2.3 Hazardous and inherently dangerous industries
 CASE: M.C. Mehta v Union of India (Oleum Gas Leak) (1987) :: Facts: Oleum gas leaked from a unit of Shriram Foods and Fertilisers in Delhi in December 1985, affecting workers and residents. || Issue: What is the liability of an enterprise carrying on a hazardous activity? || Held: Such an enterprise is under an absolute and non-delegable duty to ensure no harm results. It is absolutely liable for any harm, with none of the exceptions allowed under Rylands v Fletcher, and compensation must be related to the magnitude and capacity of the enterprise. || Significance: The rule of absolute liability, central to industrial safety.
@@ -109,6 +148,7 @@ CASE: Consumer Education and Research Centre v Union of India (1995) :: Facts: A
 * Factories Act: health, safety, hazardous processes and welfare; mines and plantations have their own laws, all now in the OSH Code.
 * Employer liability through compensation (no fault) and ESI (insurance).
 * Absolute liability for hazardous industries (Oleum); right to health of workers (CERC).
+* Common law defences (common employment, volenti, contributory negligence) displaced by no-fault compensation and social insurance.
 
 QL: Discuss the provisions for health and safety of workers under the Factories Act, 1948 and the changes made by the OSH Code, 2020.
 QL: Explain the principle of absolute liability for hazardous industries with reference to the Oleum Gas Leak case.
@@ -123,13 +163,22 @@ MCQ: Workers' right to health under Art. 21 was recognised for asbestos workers 
 >> Welfare law goes beyond wages: it provides for old age, regulates hours, protects women and migrants, and keeps children out of work.
 
 ## 3.1 Sources of welfare
-Welfare comes from three sources:
-- **Employers** voluntarily: housing, transport, schools and recreation.
-- **Bipartite agreements**: settlements under collective bargaining.
-- **Statute**: canteens, crèches, rest rooms, first aid, welfare officers, and welfare funds such as those for mines, beedi workers and building workers.
+- **Meaning**: labour welfare covers facilities and services, inside and outside the workplace, that improve workers' health, efficiency and standard of living beyond wages.
+- **Sources**:
+  - **voluntary welfare by employers**: housing, transport, schools, medical care and recreation;
+  - **bipartite agreements**: welfare benefits secured through settlements;
+  - **statute**:
+    - **Factories Act, 1948**: washing facilities, first aid (s.45), canteens in factories with more than 250 workers (s.46), shelters and lunch rooms where more than 150 workers are employed (s.47), crèches where more than 30 women are employed (s.48), and welfare officers where 500 or more workers are employed (s.49);
+    - **Maternity Benefit Act**: a crèche in establishments with 50 or more employees (2017 amendment);
+    - the **OSH Code** continues these duties, with thresholds fixed by the Code and rules.
+  - **welfare funds** financed by cess, for example the Mica Mines Labour Welfare Fund Act, 1946, the Beedi Workers Welfare Fund Act, 1976, and the Building and Other Construction Workers' Welfare Cess Act, 1996, now under the Code on Social Security.
+- **Purpose**: welfare reduces absenteeism and turnover, improves productivity, and reflects the directive principles on humane conditions of work (Art. 42) and a decent standard of life (Art. 43).
 
 ## 3.2 and 3.3 Provident fund, pension and gratuity
-These are covered in detail in Unit 7.
+- **Provident fund**: a compulsory savings scheme under the EPF Act, 1952, to which employer and employee each contribute 12% of wages. Part of the employer's share goes to the pension fund. Details are in 7.1.
+- **Pension**: the Employees' Pension Scheme, 1995 provides a monthly pension after ten years of service, funded by 8.33% of the employer's contribution and a government subsidy (7.1.1).
+- **Gratuity**: a lump sum on leaving service, at 15 days' wages for each completed year, after at least five years of continuous service (not needed on death or disablement), subject to a ceiling of ₹20 lakh (7.2). Under the Code on Social Security, fixed-term employees get gratuity pro rata without the five-year condition.
+- **Why these are welfare measures**: they protect workers in old age and on death or disablement, and Article 41 directs the State to provide public assistance in old age.
 
 ## 3.4 Inter-State migrant workmen
 - The Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Act, 1979 required registration of establishments, licensing of contractors, a displacement allowance, journey allowance, equal wages and suitable residential accommodation.
@@ -185,7 +234,17 @@ MCQ: The Child Labour Rehabilitation-cum-Welfare Fund contribution fixed per chi
 >> The most vulnerable workers (tribal, home-based, domestic, bonded and contract labour) fall outside the ordinary employer-employee model, so the law protects them through special statutes and the Constitution.
 
 ## 4.1 Tribal labour
-Tribal workers face land alienation, forced migration, debt bondage and exploitation by contractors in forestry, mining and construction. Protective laws include the Fifth Schedule, PESA 1996, the Forest Rights Act 2006 and State land transfer regulations. The need is for regulation of recruitment, minimum wages and protection of traditional livelihoods.
+- **Problems**: land alienation, displacement by dams and mines, forced migration, debt bondage, and exploitation by contractors and moneylenders in forestry, mining, plantations and construction. Wages are often below the minimum and paid in kind.
+- **Constitutional protection**:
+  - the **Fifth Schedule** gives the Governor power to regulate land transfer and moneylending in Scheduled Areas;
+  - Article 46 directs the State to protect Scheduled Tribes from social injustice and exploitation;
+  - Articles 23 and 24 forbid forced labour and child labour.
+- **Statutes**:
+  - **PESA, 1996** gives Gram Sabhas in Scheduled Areas power over minor forest produce, moneylending and land alienation;
+  - the **Forest Rights Act, 2006** recognises individual and community rights over forest land and produce;
+  - State laws on land transfer, such as the **Andhra Pradesh Scheduled Areas Land Transfer Regulation, 1959**, prohibit transfer of land to non-tribals.
+- **Leading case**: *Samatha v State of Andhra Pradesh* (1997): the lease of tribal land in a Scheduled Area to private mining companies was void, as the Regulation forbade transfer to non-tribals.
+- **Needs**: regulation of recruitment through contractors, enforcement of minimum wages, protection of traditional livelihoods, and rehabilitation on displacement.
 
 ## 4.2 Beedi workers
 - Beedi rolling is largely home-based and done by women, through contractors ("gharkhata" system), which makes the employer-employee relationship hard to prove.
@@ -196,9 +255,15 @@ CASE: Mangalore Ganesh Beedi Works v Union of India (1974) :: Facts: Beedi manuf
 NOTE: Current law. The Beedi and Cigar Workers Act is now subsumed in the OSH Code. The beedi welfare cess was subsumed into GST in 2017.
 
 ## 4.3 Unorganised labour: domestic workers
-- Domestic workers have no comprehensive central law. Some States (Kerala, Tamil Nadu, Maharashtra and others) have included them in minimum wage notifications or welfare boards.
-- India has not ratified ILO Convention 189 (Domestic Workers, 2011).
-- Domestic workers can register on the e-Shram portal (2021) and are covered by social security schemes for unorganised workers (Unit 9).
+- **Problems**: long and uncertain hours, low wages, no weekly rest, no social security, abuse and isolation in private homes, trafficking through placement agencies, and exclusion from most labour laws because a home is not an "establishment".
+- **Law at present**:
+  - no comprehensive central law;
+  - some States include domestic work in minimum wage notifications or have welfare boards (Kerala, Tamil Nadu, Maharashtra and others);
+  - domestic workers are unorganised workers under the Code on Social Security and can register on the **e-Shram** portal (2021) for social security schemes (Unit 9);
+  - the Sexual Harassment of Women at Workplace Act, 2013 covers domestic workers, with complaints to the Local Committee;
+  - employing children as domestic help is prohibited under the Child and Adolescent Labour Act (as amended in 2016).
+- **ILO Convention 189** (Domestic Workers, 2011) provides for decent work, written terms, rest and minimum wages. India voted for it but has not ratified it.
+- **Recent development**: in *Ajay Malik v State of Uttarakhand* (2025), the Supreme Court noted the absence of legal protection for domestic workers and directed the Union to set up an expert committee to consider a legal framework for their rights.
 
 ## 4.4 Bonded labour
 - Art. 23 prohibits begar and forced labour. The Bonded Labour System (Abolition) Act, 1976 extinguishes bonded debts, frees bonded labourers, and requires Vigilance Committees and rehabilitation.
@@ -212,7 +277,11 @@ CASE: Neerja Chaudhary v State of Madhya Pradesh (1984) :: Facts: A journalist b
 - The Central Sector Scheme for Rehabilitation of Bonded Labourers (2016, revised 2021) provides cash assistance to released labourers.
 
 ## 4.5 Contract labour
-Contract labour is regulated and, in some cases, abolished (Unit 8).
+- **Meaning**: workers hired through a contractor for work of the principal employer; the principal employer is not their direct employer.
+- **Regulation**: the Contract Labour (Regulation and Abolition) Act, 1970 requires registration of principal employers and licensing of contractors, gives welfare amenities, and makes the principal employer liable if the contractor fails to pay wages or provide amenities. It is now replaced by Chapter XI of the OSH Code.
+- **Abolition**: the government may prohibit contract labour in a process or work of a perennial nature. Prohibition does not automatically make the workers employees of the principal employer (*SAIL*, 2001).
+- **Sham contracts**: if the contract is a camouflage and the principal employer has real control and economic dependence, the workers are its employees (*Hussainbhai v Alath Factory Thozhilali Union*, 1978).
+- Full treatment is in Unit 8.
 
 ## 4.6 Constitutional dimensions of labour standards
 - Fundamental Rights: Arts. 14 and 16 (equal pay), 19(1)(c) (association), 21 (livelihood, health), 23 (forced labour), 24 (child labour).
@@ -223,6 +292,7 @@ Contract labour is regulated and, in some cases, abolished (Unit 8).
 * Domestic workers have no central law; e-Shram registration and welfare schemes apply.
 * Bonded labour is abolished; below-minimum wages are forced labour (PUDR); identification and rehabilitation are required (Bandhua Mukti Morcha; Neerja Chaudhary).
 * Labour standards rest on Arts. 14, 21, 23, 24 and the Directive Principles.
+* Tribal land in Scheduled Areas cannot be leased to non-tribal companies (Samatha, 1997).
 
 QL: Discuss the constitutional and statutory measures for abolition of bonded labour and rehabilitation of bonded labourers.
 QL: "Payment of less than the minimum wage amounts to forced labour." Discuss with reference to the Asiad workers' case.
@@ -233,6 +303,7 @@ QS: Neerja Chaudhary v State of MP
 
 MCQ: Payment of less than minimum wages was held to be forced labour under Art. 23 in || Bandhua Mukti Morcha | *PUDR v Union of India (Asiad, 1982) | Olga Tellis | Neerja Chaudhary || Economic compulsion.
 MCQ: The Beedi and Cigar Workers Act, 1966 was upheld in || Express Newspapers | *Mangalore Ganesh Beedi Works v Union of India | Randhir Singh | Royal Talkies || 1974.
+MCQ: The lease of tribal land in a Scheduled Area to private mining companies was held void in || Olga Tellis | *Samatha v State of Andhra Pradesh | Bandhua Mukti Morcha | Neerja Chaudhary || 1997.
 
 # 5 | Law relating to wages and bonus
 @topics Minimum Wages Act, 1948: objectives, validity, fixation and revision, exemptions; Payment of Wages Act, 1936: payment, authorised deductions; Payment of Bonus Act, 1965: background, present position, exemptions, 2007 amendment
@@ -295,7 +366,14 @@ MCQ: The Minimum Wages Act was upheld as a reasonable restriction in || Unichoyi
 >> Employment injury is compensated without proof of fault under the Employees' Compensation Act. For covered workers, the ESI scheme replaces individual employer liability with social insurance.
 
 ## 6.1 Concept of social security
-ILO Convention 102 (1952) lists nine branches: medical care, sickness, unemployment, old age, employment injury, family, maternity, invalidity and survivors' benefit. Social security may be **social insurance** (contributory, such as ESI and EPF) or **social assistance** (non-contributory, such as old-age pensions). The Constitution links this to Arts. 38, 39, 41 and 42.
+- **Meaning**: protection that society provides, through public measures, against economic and social distress caused by stoppage or reduction of earnings from sickness, maternity, employment injury, unemployment, invalidity, old age and death, and the provision of medical care and help for families with children.
+- **ILO Convention 102** (Social Security (Minimum Standards), 1952) lists nine branches: medical care, sickness, unemployment, old age, employment injury, family, maternity, invalidity and survivors' benefit.
+- **Forms**:
+  - **social insurance**: contributory, by employer and employee (ESI, EPF, EPS);
+  - **social assistance**: non-contributory, funded by the State (old-age, widow and disability pensions);
+  - **employer's liability**: compensation and gratuity paid directly by the employer.
+- **Constitutional basis**: Articles 38, 39(e), 41 (public assistance in unemployment, old age, sickness and disablement), 42 (maternity relief) and 43; and Article 21, which includes the right to health and medical care of workers (*Consumer Education and Research Centre*, 1995).
+- **Code on Social Security, 2020**: consolidates nine laws, including the EPF, ESI, Employee's Compensation, Maternity Benefit and Gratuity Acts, the Building Workers' Cess Act and the Unorganised Workers' Social Security Act. It extends coverage to gig and platform workers through schemes, and allows social security funds for unorganised workers.
 
 ## 6.2 Employees' (Workmen's) Compensation Act, 1923
 - Renamed the Employees' Compensation Act in 2009.
@@ -433,7 +511,14 @@ MCQ: Forfeiture of gratuity requires conduct constituting an offence, as held in
 >> Contract labour lets employers avoid permanent liabilities, often at the cost of wages and security. The 1970 Act regulates it and allows abolition, but the Supreme Court has held that abolition does not mean automatic absorption.
 
 ## 8.1 Problems of contract labour
-Contract workers face lower wages for the same work, no job security, denial of social security, sham contracts used to avoid labour laws, and difficulty in unionising. The process of contractualisation intensified after 1991 with outsourcing and flexible labour practices.
+- **Lower wages** for the same work as regular workers, and delayed or short payment by contractors.
+- **No job security**: contracts are short and renewed at will, and a change of contractor means a change of employer.
+- **Denial of benefits**: PF, ESI, gratuity, bonus and leave are often not paid, or are paid only on paper.
+- **Sham and camouflage contracts**: employers use contractors to avoid labour laws, keeping the real control over the work (see *Hussainbhai*, 1978: the true employer is the one with economic control over the workers' subsistence, skill and continued employment).
+- **Difficulty in unionising**: workers are scattered across contractors, fear losing work, and are excluded from bargaining by permanent workers' unions.
+- **Unsafe work**: contract workers are often placed in hazardous jobs without training or safety equipment.
+- **Contractualisation after 1991**: outsourcing, flexible labour practices and public sector downsizing increased the share of contract workers even in perennial and core work.
+- **Response**: regulation and abolition under the 1970 Act and now the OSH Code (8.2 and 8.3), and judicial scrutiny of sham arrangements.
 
 ## 8.2 Contract Labour (Regulation and Abolition) Act, 1970
 - Applies to establishments and contractors employing 20 or more contract workers.
@@ -455,6 +540,7 @@ NOTE: Current law. The OSH Code (Chapter XI) now regulates contract labour. A si
 * The 1970 Act: registration, licensing, welfare, principal employer's liability, abolition under s.10 (Standard Vacuum criteria).
 * Air India (1997): automatic absorption; overruled by SAIL (2001): no automatic absorption, but sham contracts can be exposed.
 * OSH Code: 50-worker threshold, single licence, prohibition in core activities with exceptions.
+* Sham contracts: the real employer is the one with economic control (Hussainbhai, 1978).
 
 QL: Discuss the provisions of the Contract Labour (Regulation and Abolition) Act, 1970. Does abolition of contract labour lead to automatic absorption? Discuss the Air India and SAIL cases.
 QL: Examine the changes made in contract labour law by the OSH Code, 2020.
@@ -508,8 +594,14 @@ MCQ: The NCEUS was chaired by || Ela Bhatt | *Arjun Sengupta | V.V. Giri | Ravin
 >> The four Labour Codes, in force from 21 November 2025, are the largest reform of Indian labour law since independence. They consolidate 29 central laws and change definitions, thresholds and enforcement.
 
 ## 10.1 Background
-- The Second National Commission on Labour (2002) recommended grouping labour laws into a few codes.
-- Parliament passed the Code on Wages (2019) and three Codes in 2020: the Industrial Relations Code, the Code on Social Security and the OSH Code. Rules were framed by the Centre and the States, and the Codes came into force on 21 November 2025.
+- **Why codes were needed**: there were more than forty central labour laws and many State laws, with different definitions of "wages", "worker" and "establishment", different thresholds, and multiple registers and returns. This made compliance hard and left many workers outside protection.
+- **Second National Commission on Labour (2002)** recommended grouping labour laws into a few codes.
+- **The four Codes**:
+  - the **Code on Wages, 2019** (minimum wages, payment of wages, bonus and equal remuneration);
+  - the **Industrial Relations Code, 2020** (trade unions, standing orders, industrial disputes);
+  - the **Code on Social Security, 2020** (EPF, ESI, compensation, maternity, gratuity, unorganised workers and others);
+  - the **Occupational Safety, Health and Working Conditions Code, 2020** (factories, mines, plantations, contract labour, migrant workers and others).
+- Together they replace **29 central laws**. Rules were framed by the Centre and the States, and the Codes came into force on 21 November 2025.
 
 ## 10.2 Main features
 | Area | Change |
