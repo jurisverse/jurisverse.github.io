@@ -21,8 +21,15 @@
 - Today, land is held by private owners, the State (government land, porambokes and assigned lands) and communities (commons, forests). Title is recorded in revenue records (pattas, adangals, 1-B registers in AP), which are evidence of possession but are not conclusive title.
 
 ## 1.2 Eminent domain
-- **Meaning**: the power of the sovereign to take private property for public use, without the owner's consent, on payment of compensation. The term comes from Grotius (dominium eminens).
-- Two conditions: **public purpose** and **compensation**.
+- **Meaning**: the power of the sovereign to take private property for public use, without the owner's consent, on payment of compensation. The term comes from Grotius (*dominium eminens*): the State has a superior right over all property within it.
+- **Two conditions**: **public purpose** and **compensation**. Some writers add a third: the taking must be by **authority of law**, following a fair procedure.
+- **How it differs from other powers over property**:
+  - **police power**: regulation of the use of property for health, safety and morals, without compensation (zoning, building rules);
+  - **taxation**: a compulsory levy for public revenue, not a taking of specific property;
+  - **escheat**: the State takes property only when there is no owner or heir (Unit 2).
+- **Public purpose**: whether a purpose is public is primarily for the government to decide; the courts interfere only if the power is used colourably or for a purpose that cannot be public (*Somawanti v State of Punjab*, 1963). The 2013 Act now lists public purposes and limits acquisition for private companies (Unit 4).
+- **Compensation after the 44th Amendment**: Article 300A does not expressly require compensation. But the law depriving property must be just, fair and reasonable, and a law providing illusory compensation may be struck down as arbitrary (*K.T. Plantation*, 2011; see 1.3). Compensation remains mandatory where Art. 30(1A) (minority institutions) or the second proviso to Art. 31A (land within the ceiling under personal cultivation) applies.
+- **Procedure**: the State must follow the procedure the law lays down; taking land without it violates Art. 300A, and delay does not defeat the owner's claim (*Vidya Devi*, 2020; *Kolkata Municipal Corporation*, 2024).
 
 ## 1.3 Constitutional history
 - **Original Constitution**: Art. 19(1)(f) (right to acquire, hold and dispose of property) and Art. 31 (no deprivation except by authority of law; compulsory acquisition only for a public purpose and with compensation).
@@ -53,6 +60,7 @@ CASE: Pawan Garg v State (2026) :: Facts: A party relied on entries in municipal
 * Constitutional history: Art. 31 to Art. 300A (44th Amendment); property is a constitutional right, not basic structure (Jilubhai).
 * Art. 300A requires a just law and public purpose; compensation is inbuilt (K.T. Plantation); seven sub-rights (Bimal Kumar Shah); no adverse possession by the State (Vidya Devi).
 * Not every private resource is a material resource of the community (Property Owners Association, 2024).
+* Public purpose is for the government, subject to review for colourable use (Somawanti, 1963).
 
 QL: Explain the doctrine of eminent domain. Trace the constitutional history of the right to property in India.
 QL: "Article 300A is not merely procedural." Discuss with reference to K.T. Plantation and Kolkata Municipal Corporation v Bimal Kumar Shah.
@@ -69,9 +77,15 @@ MCQ: The State cannot claim adverse possession against its citizen, as held in |
 >> Property without an owner goes to the State. Escheat (where a person dies without heirs) and bona vacantia (ownerless goods) are the two forms; they ensure property is never without an owner.
 
 ## 2.1 Meaning
-- **Escheat**: the reversion of property to the State when an owner dies intestate without heirs, or (historically) when the tenure ended for felony.
-- **Bona vacantia**: ownerless goods, such as property of a dissolved company or unclaimed property.
-- **Art. 296**: property in India that would accrue to the Crown or a Ruler by escheat, lapse or bona vacantia vests in the State if the property is in a State, and in the Union otherwise.
+- **Escheat**: the reversion of property to the State when an owner dies intestate without heirs. Historically, in English law, land also escheated to the lord when a tenant was convicted of felony.
+- **Lapse**: historically, the taking over of a ruler's territory or a grant on failure of heirs (the doctrine of lapse used by the East India Company). Article 296 preserves the State's right to property by lapse.
+- **Bona vacantia**: ownerless goods, such as the property of a dissolved company or unclaimed property.
+- **Art. 296**: property in India that would have accrued to the Crown or a Ruler by escheat, lapse or bona vacantia vests in the **State** if the property is in a State, and in the **Union** otherwise.
+- **Nature of the State's right**:
+  - the State takes as a last resort, only when no heir or rightful claimant exists;
+  - it takes the property subject to the debts and liabilities attached to it, like an heir;
+  - the State must prove that there is no heir; a person who later proves title can recover the property.
+- **Purpose**: to ensure that property is never without an owner, and that it is used for public benefit rather than taken by whoever seizes it first.
 
 ## 2.2 Statutory provisions
 - **Section 29 HSA**: if an intestate leaves no qualified heir, the property devolves on the government, subject to all the obligations and liabilities to which an heir would be subject.
@@ -139,8 +153,18 @@ MCQ: Ninth Schedule laws added after 24 April 1973 are subject to basic structur
 >> The 2013 Act replaced the Land Acquisition Act, 1894. It adds social impact assessment, consent for private projects, higher compensation and mandatory rehabilitation and resettlement.
 
 ## 4.1 From 1894 to 2013
-- The **Land Acquisition Act, 1894** allowed acquisition for a "public purpose" with compensation at market value plus 30% solatium. It was criticised for vague public purpose, urgency clauses, low compensation and no rehabilitation.
-- Movements in Singur and Nandigram (2006 to 2007) and others led to the 2013 Act (in force from 1 January 2014).
+- **Land Acquisition Act, 1894**: the colonial law used for over a century.
+  - **Procedure**: preliminary notification (s.4); objections and hearing (s.5A); declaration of public purpose (s.6); notice to persons interested (s.9); the Collector's award (s.11); possession (s.16).
+  - **Urgency** (s.17): in urgent cases the government could take possession before the award and dispense with the s.5A inquiry. This was widely misused.
+  - **Compensation**: market value on the date of the s.4 notification (s.23), plus 30% solatium for compulsory acquisition and an additional 12% a year from notification to award; a reference to the civil court for higher compensation (s.18).
+- **Criticisms**:
+  - the meaning of "public purpose" was vague and was used to acquire land for private companies;
+  - the urgency clause was used routinely;
+  - compensation was low and paid late;
+  - no rehabilitation and resettlement for those who lost their livelihoods, such as tenants, agricultural labourers and forest dwellers;
+  - no consent or social impact assessment.
+- **Resistance**: protests in Singur and Nandigram (West Bengal, 2006 to 2007) and elsewhere showed the need for a new law.
+- **The 2013 Act**: the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 came into force on 1 January 2014, with higher compensation, consent requirements, social impact assessment, and rehabilitation and resettlement (4.2).
 
 ## 4.2 Main features of the 2013 Act
 - **Public purpose** (s.2(1)): strategic purposes (defence), infrastructure, projects for project-affected families, housing, planned development, and others. It applies to acquisition for government, PPP projects and private companies for public purpose.
@@ -186,7 +210,13 @@ MCQ: Pune Municipal Corporation (2014) was overruled in || K.T. Plantation | *In
 >> Ceiling laws limit how much agricultural land a family may hold. Surplus land vests in the State and is distributed to the landless.
 
 ## 5.1 Background
-- The Planning Commission and the national guidelines of 1972 recommended lower ceilings (10 to 18 acres of irrigated land, 54 acres of dry land) with the family as the unit, and few exemptions.
+- **Why ceilings**: to reduce concentration of land, provide land to the landless, and increase production through owner cultivation. Article 39(b) and (c) direct that ownership of material resources be distributed to serve the common good and prevent concentration of wealth.
+- **First phase (1950s and 1960s)**: State laws fixed high ceilings, took the individual (not the family) as the unit, allowed many exemptions, and gave time for landowners to make benami and fictitious transfers. Very little surplus land was found.
+- **National guidelines (1972)**: after a conference of Chief Ministers, the Centre recommended:
+  - lower ceilings: 10 to 18 acres of land with assured irrigation for two crops, up to 27 acres for one-crop irrigated land, and up to 54 acres of dry land;
+  - the **family** (husband, wife and minor children) as the unit, with additional land for larger families;
+  - few exemptions, and retrospective effect to defeat transfers made in anticipation.
+- **Second phase**: States enacted new laws on these lines, including the AP Ceiling Act, 1973 (5.2).
 
 ## 5.2 Andhra Pradesh Land Reforms (Ceiling on Agricultural Holdings) Act, 1973
 - Replaced the 1961 Act. In force from 1 January 1975 (the "notified date").
@@ -198,18 +228,25 @@ MCQ: Pune Municipal Corporation (2014) was overruled in || K.T. Plantation | *In
 - Surplus lands were assigned to landless poor persons, with a bar on further transfer under the **AP Assigned Lands (Prohibition of Transfers) Act, 1977**.
 
 ## 5.3 Constitutional validity
-- Ceiling laws are protected by Art. 31A (second proviso requires market-value compensation for land within the ceiling under personal cultivation) and the Ninth Schedule.
+- **Article 31A**: a law providing for the acquisition of an estate, or of rights in it, cannot be challenged for violating Articles 14 or 19. The **second proviso** requires that where land within the ceiling limit under the personal cultivation of a person is acquired, compensation must be at least the market value.
+- **Ninth Schedule (Art. 31B)**: ceiling laws, including the AP Ceiling Act, 1973, were placed in the Ninth Schedule, protecting them from challenge for violation of fundamental rights.
+- **Limits of protection**:
+  - in *Waman Rao v Union of India* (1981), the Supreme Court upheld Article 31A, but held that laws placed in the Ninth Schedule after 24 April 1973 (the date of *Kesavananda Bharati*) can be tested against the basic structure;
+  - *I.R. Coelho v State of Tamil Nadu* (2007) confirmed this: a post-1973 Ninth Schedule law that abrogates fundamental rights forming part of the basic structure can be struck down.
+- **Common challenges**: the family as the unit, the treatment of major sons, retrospective cut-off dates, the low compensation for surplus land, and exemptions. Courts have generally upheld these as reasonable measures of agrarian reform.
 
 * National guidelines (1972); the family as the unit.
 * AP Ceiling Act 1973: notified date 1 January 1975, family unit of five, standard holding, declarations and tribunals.
 * Surplus vests in the State and is assigned to the landless; assigned lands may not be transferred (1977 Act).
 * Protection under Art. 31A and the Ninth Schedule.
+* Art. 31A upheld; post-24 April 1973 Ninth Schedule laws open to basic structure review (Waman Rao, 1981; I.R. Coelho, 2007).
 
 QL: Explain the main provisions of the AP Land Reforms (Ceiling on Agricultural Holdings) Act, 1973.
 QS: Family unit under the ceiling law
 QS: AP Assigned Lands (Prohibition of Transfers) Act, 1977
 
 MCQ: The notified date under the AP Ceiling Act, 1973 is || 1 January 1973 | *1 January 1975 | 26 January 1950 | 1 April 1976 || Holdings are computed as on this date.
+MCQ: Laws placed in the Ninth Schedule after 24 April 1973 can be tested against the basic structure, as held in || Kameshwar Singh | *Waman Rao v Union of India | Bhim Singhji | Samatha || 1981; confirmed in I.R. Coelho (2007).
 
 # 6 | Urban land ceiling and agricultural land ceiling
 @topics Urban land ceiling; Agricultural land ceiling
@@ -227,7 +264,17 @@ CASE: Bhim Singhji v Union of India (1981) :: Facts: Landowners challenged the U
 CASE: State of Uttar Pradesh v Hari Ram (2013) :: Facts: After the Urban Land Ceiling Act was repealed in 1999, the State claimed land declared surplus, arguing that it had already vested in the State. || Issue: Did "deemed vesting" mean the State had taken possession? || Held: No. "Deemed vesting" under s.10(3) does not mean actual possession. Unless the State had taken de facto possession (peaceful surrender or forcible dispossession after notice), the owner benefits from the Repeal Act. || Significance: Protects owners after repeal.
 
 ## 6.3 Agricultural land ceiling
-- Continues under State laws (Unit 5). Issues include weak implementation, large areas declared surplus but not distributed, litigation, and calls to relax ceilings to allow consolidation and corporate farming.
+- **Position today**: agricultural ceiling laws continue under State laws (Unit 5); the repeal of the Urban Land Ceiling Act did not affect them.
+- **Problems in implementation**:
+  - large areas declared surplus but not taken over or distributed, because of litigation and stays;
+  - benami and fictitious transfers, and false partitions made before cut-off dates;
+  - exemptions for plantations, religious and charitable institutions, and cooperative societies;
+  - poor quality of surplus land given to beneficiaries, without credit or inputs;
+  - assigned lands later lost to the original holders or others through illegal transfers.
+- **Debates**:
+  - some States have relaxed ceilings for industry, aquaculture and plantations, or allowed companies to hold land above the ceiling for specified purposes with government permission;
+  - arguments for relaxation: consolidation, mechanisation and investment in agriculture;
+  - arguments against: concentration of land, displacement of small farmers, and the constitutional goal of equitable distribution under Article 39(b) and (c).
 
 * ULCRA 1976: ceilings on vacant urban land; upheld except s.27(1) (Bhim Singhji).
 * Repealed in 1999 (adopted by AP in 2008); land not actually possessed reverts (Hari Ram).
@@ -254,10 +301,17 @@ MCQ: Section 27(1) of the Urban Land Ceiling Act was struck down in || Hari Ram 
 - The **NITI Aayog Model Agricultural Land Leasing Act, 2016** proposes legalising leases with full security of the owner's title, so that leasing can be open.
 
 ## 7.2 Land to the tiller
-- The principle that the person who cultivates the land should own it.
-- **Kerala Land Reforms Act, 1963** (as amended in 1969): abolished landlordism and vested ownership in cultivating tenants from 1 January 1970.
-- **West Bengal Operation Barga (1978)**: recorded sharecroppers (bargadars), giving them heritable tenancy and a share of the crop.
-- In AP, the conferment of ownership on tenants was limited; protected tenants in Telangana could purchase land.
+- **Principle**: the person who actually cultivates the land should own it, so that rent is not taken by absentee landlords and the cultivator has an incentive to invest.
+- **Methods used by States**:
+  - **vesting by law**: ownership of tenanted land vests in tenants on a fixed date, with compensation to landlords payable in instalments;
+  - **right of purchase**: tenants may buy the land at a fixed price;
+  - **recording of tenants**, so that they cannot be evicted.
+- **Examples**:
+  - **Kerala Land Reforms Act, 1963** (as amended in 1969): abolished landlordism and vested ownership in cultivating tenants from 1 January 1970;
+  - **Karnataka Land Reforms (Amendment) Act, 1974**: tenanted land vested in the State, and tenants could get occupancy rights by applying to Land Tribunals;
+  - **West Bengal Operation Barga (1978)**: recorded sharecroppers (bargadars), giving them heritable tenancy and a share of the crop.
+- **Andhra Pradesh**: the conferment of ownership on tenants was limited; protected tenants in Telangana could purchase land, but in the Andhra area tenancy laws only regulated rent and eviction.
+- **Why results were uneven**: landlords resumed land for "personal cultivation", obtained "voluntary surrenders", and turned to oral leases, so that tenants were not recorded and gained nothing.
 
 ## 7.3 Rent control and protection against eviction
 - **AP Buildings (Lease, Rent and Eviction) Control Act, 1960**: fair rent fixed by the Rent Controller; eviction only on specified grounds (s.10): wilful default in paying rent, sub-letting without consent, conduct causing nuisance or damage, use for other purposes, bona fide requirement of the landlord, and demolition and reconstruction.
@@ -301,7 +355,17 @@ CASE: Samatha v State of Andhra Pradesh (1997) :: Facts: The Andhra Pradesh gove
 - Subsequent cases have read Samatha narrowly in parts; the Supreme Court in *Orissa Mining Corporation v Ministry of Environment and Forests* (2013, Niyamgiri) required the consent of Gram Sabhas under PESA and the Forest Rights Act for mining in tribal areas.
 
 ## 8.3 Assigned lands
-- Government land assigned to landless poor persons (including SC and ST families) cannot be transferred (AP Assigned Lands (Prohibition of Transfers) Act, 1977). Transfers are void and the land may be resumed. In late 2025, the Act was amended to permit specified uses of assigned lands for renewable energy projects under the AP Integrated Clean Energy Policy.
+- **Meaning**: government land, including surplus ceiling land, given to landless poor persons (including SC and ST families) for cultivation or house sites, usually on condition that it will not be transferred (DKT pattas in AP).
+- **AP Assigned Lands (Prohibition of Transfers) Act, 1977**:
+  - no person may transfer, and no person may acquire, assigned land by sale, gift, mortgage, exchange, lease or otherwise;
+  - any such transfer is void, whether made before or after the Act;
+  - the Collector may, after notice, evict the transferee and restore the land to the original assignee or their heirs, or assign it to another landless poor person;
+  - transfers are punishable.
+- **Leading case**: transfers of granted land in breach of the condition against alienation are void, and the State may resume the land; the transferee acquires no title (*Manchegowda v State of Karnataka*, 1984, upholding a similar Karnataka law).
+- **Amendments**:
+  - the **2023 amendment** (Act 35 of 2023) limits the bar on alienation to 20 years from the date of assignment for agricultural land and 10 years for house sites, so that assignees (or their heirs) holding beyond that period get full rights;
+  - an ordinance of 1 December 2025, replaced by an amending Act in 2026, permits specified uses of assigned lands for renewable energy projects under the AP Integrated Clean Energy Policy, 2024.
+- **Problems**: illegal sales on stamp paper, encroachment by the powerful, and loss of land by assignees in debt.
 
 ## 8.4 Recent judgments (2025–26)
 
@@ -314,6 +378,7 @@ CASE: M. Appa Rao v State of Andhra Pradesh (AP HC, 2026) :: Facts: An elderly e
 * AP Regulation 1 of 1959, amended in 1970: transfers to non-tribals void; presumption against non-tribals.
 * Samatha (1997): leases by government to private mining companies void; Niyamgiri (2013): Gram Sabha consent.
 * Assigned lands are inalienable (1977 Act), with a 2025 amendment for clean energy projects; pre-1977 bona fide purchasers by landless poor persons are protected (s.3(5); D. Venugopal, AP HC Full Bench, 2026).
+* Transfers of assigned land are void; the Collector may resume and restore (1977 Act; Manchegowda, 1984).
 
 QL: Discuss the law relating to prohibition of transfer of land in Scheduled Areas of Andhra Pradesh. What was decided in Samatha?
 QL: Explain the role of the Gram Sabha under PESA and the Forest Rights Act in protecting tribal land.
@@ -356,8 +421,14 @@ MCQ: Mens rea was held necessary for being a "land grabber" in || Samatha | *Kon
 >> Forest law has moved from colonial control of timber to conservation and, with the Forest Rights Act, recognition of forest dwellers' rights. The 1980 Act requires central approval before forest land is diverted to non-forest use.
 
 ## 10.1 Indian Forest Act, 1927 and State laws
-- Classifies forests as **reserved**, **protected** and **village** forests. Reservation is done by notification, inquiry into rights by a Forest Settlement Officer, and final notification. Transit of forest produce is regulated, and forest offences are listed.
-- Andhra Pradesh has its own **AP Forest Act, 1967**.
+- **Classes of forest**:
+  - **reserved forests** (ss.3 to 27): the most protected. The government issues a notification of intention (s.4), a **Forest Settlement Officer** inquires into claims and rights, settles or extinguishes them (with compensation), and a final notification (s.20) declares the forest reserved. Most acts, such as clearing, grazing, felling and hunting, are offences in a reserved forest (s.26);
+  - **village forests** (s.28): reserved forest assigned to a village community for its use;
+  - **protected forests** (s.29): forests over which the government has rights, where specified acts are prohibited, but rights of people are recorded rather than settled.
+- **Other provisions**: control over timber and forest produce in transit (s.41), duty on timber, powers of forest officers to arrest, seize and confiscate, and compounding of offences.
+- **Criticism**: the Act treated forests mainly as a source of revenue and timber, and extinguished the customary rights of forest dwellers, which the Forest Rights Act, 2006 tried to correct (10.4).
+- **Andhra Pradesh Forest Act, 1967**: the State's own law on similar lines, with provisions for reserved forests, confiscation of vehicles and produce used in forest offences, and penalties.
+- **Meaning of "forest"**: for the Forest (Conservation) Act, "forest" includes any area recorded as forest in government records and forests in the dictionary sense, whatever the ownership (*T.N. Godavarman*, 1996; see 10.2).
 
 ## 10.2 Forest (Conservation) Act, 1980
 - **Section 2**: no State Government or authority shall, without the prior approval of the Central Government, (i) de-reserve a reserved forest, (ii) use forest land for non-forest purposes, (iii) assign forest land by lease to a private person or corporation, or (iv) clear naturally grown trees for reafforestation.
