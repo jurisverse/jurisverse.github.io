@@ -66,9 +66,20 @@ MCQ: The incentive theory of IP is associated with || Locke | *utilitarian think
 - India acceded in 1998.
 
 ## 2.2 Berne Convention for the Protection of Literary and Artistic Works (1886)
-- **National treatment**; **automatic protection** (no formalities); **independence of protection** from protection in the country of origin.
-- Minimum term: life plus 50 years; moral rights (Art. 6bis); the three-step test for exceptions (Art. 9(2)).
-- India has been a member since 1928.
+- **History**: adopted in 1886 at Berne, on the initiative of Victor Hugo's association of authors; revised several times, most importantly at Berlin (1908), Rome (1928), Brussels (1948), Stockholm (1967) and Paris (1971). It is administered by WIPO.
+- **Basic principles**:
+  - **national treatment**: works originating in one member State must be given the same protection in other member States as those States give their own nationals' works;
+  - **automatic protection**: protection must not depend on any formality, such as registration or a copyright notice;
+  - **independence of protection** from protection in the country of origin.
+- **Minimum standards**:
+  - protected works include every production in the literary, scientific and artistic domain;
+  - exclusive economic rights of translation, reproduction, public performance, broadcasting, adaptation and others;
+  - **moral rights** (Art. 6bis): the right to claim authorship and to object to distortion or mutilation that would prejudice the author's honour or reputation;
+  - minimum term: life plus 50 years for most works;
+  - exceptions allowed only under the **three-step test** (Art. 9(2)): certain special cases, which do not conflict with normal exploitation of the work, and do not unreasonably prejudice the author's legitimate interests;
+  - an Appendix (1971) allows developing countries compulsory licences for translation and reproduction.
+- **India**: a member since 1928. The Copyright Act, 1957 follows Berne, protecting works without registration (registration is optional and only evidentiary) and giving life plus 60 years for literary works, more than the Berne minimum.
+- **TRIPS**: incorporates Berne's substantive provisions (except moral rights) and makes them enforceable through WTO dispute settlement.
 
 ## 2.3 Universal Copyright Convention (1952)
 - Administered by **UNESCO**, as an alternative for countries (notably the USA) unwilling to accept Berne's lack of formalities. It allowed the © symbol to satisfy formalities and a shorter minimum term (life plus 25). It became less important after the USA joined Berne (1989) and TRIPS.
@@ -84,12 +95,21 @@ MCQ: The incentive theory of IP is associated with || Locke | *utilitarian think
 - India had a transition period until 2005 and amended its patent law in 1999, 2002 and 2005 to comply.
 
 ## 2.6 TRIMS and the WTO
-- **TRIMS** (Agreement on Trade-Related Investment Measures) prohibits investment measures inconsistent with national treatment and quantitative restrictions under GATT, such as local content requirements.
-- **WTO** (1995): the institutional framework, with the Dispute Settlement Understanding. India–Patent Protection (1997) was an early case against India over the "mailbox" for pharmaceutical patent applications.
+- **TRIMS** (Agreement on Trade-Related Investment Measures, 1994): members may not apply investment measures that are inconsistent with the GATT obligations of **national treatment** (Art. III) and the prohibition of **quantitative restrictions** (Art. XI). An Illustrative List includes:
+  - **local content requirements**: requiring an enterprise to buy or use domestic products;
+  - **trade-balancing requirements**: limiting imports to an amount related to the enterprise's exports.
+- **Relevance to IPR**: TRIMS, TRIPS and GATS together made investment, intellectual property and services part of the WTO system.
+- **WTO** (1995): the institutional framework, with the **Dispute Settlement Understanding** (panels and the Appellate Body), which gives binding force to TRIPS and TRIMS.
+- **Cases involving India**:
+  - *India – Patent Protection for Pharmaceutical and Agricultural Chemical Products* (1997): India was found not to have provided a proper "mailbox" for pharmaceutical patent applications and exclusive marketing rights during the transition period, leading to the Patents (Amendment) Act, 1999;
+  - *India – Solar Cells and Solar Modules* (2016): domestic content requirements in India's National Solar Mission were held inconsistent with GATT national treatment and TRIMS.
+- **Current position**: the Appellate Body has not functioned since December 2019, because appointments have been blocked, which weakens enforcement of WTO rules.
 
 * Paris: national treatment, priority, unfair competition; Berne: automatic protection, moral rights; UCC administered by UNESCO.
 * WIPO administers most treaties; the 2024 treaty on genetic resources and traditional knowledge.
 * TRIPS: minimum standards and enforcement, with flexibilities (Doha, Art. 31bis); TRIMS; WTO dispute settlement.
+* Berne: national treatment, no formalities, moral rights (Art. 6bis), three-step test (Art. 9(2)); India member since 1928.
+* India lost the Solar Cells dispute (2016) over domestic content requirements under TRIMS.
 
 QL: Discuss the main features of the TRIPS Agreement and its impact on Indian IP law.
 QL: Compare the Berne Convention and the Universal Copyright Convention.
@@ -107,8 +127,18 @@ MCQ: Compulsory licences under TRIPS are governed by || Art. 27 | *Art. 31 | Art
 >> Copyright protects original expression, not ideas. It gives authors exclusive economic rights for a limited term and moral rights that cannot be assigned, subject to fair dealing in the public interest.
 
 ## 3.1 Historical evolution
-- The Statute of Anne (1710) in England; the Indian Copyright Act 1847; the UK Copyright Act 1911 extended to India, with the Indian Copyright Act 1914; the **Copyright Act, 1957**.
-- Major amendments: 1983, 1984 (piracy), 1994 (computer programs, performers' rights), 1999, and 2012 (WCT and WPPT compliance, authors' royalties, disability exception, technological protection measures, safe harbour).
+- **Origins**: copyright arose after the printing press, first as printing privileges granted by the Crown. The **Statute of Anne (1710)** in England was the first copyright statute, giving authors (not printers) the exclusive right to print their books for a limited term.
+- **In India**:
+  - the **Indian Copyright Act, 1847**, enacted by the Governor-General, extended English copyright principles to India, with registration at the Home Office;
+  - the **UK Copyright Act, 1911** was extended to India, and the **Indian Copyright Act, 1914** modified it for Indian conditions;
+  - the **Copyright Act, 1957**, after independence, established the Copyright Office and Copyright Board, and provided for copyright societies and international copyright.
+- **Major amendments**:
+  - 1983 (compulsory licences for translations and reproductions under the Berne Appendix);
+  - 1984 (stronger measures against piracy, especially of cinematograph films and sound recordings);
+  - 1994 (computer programs, performers' rights and copyright societies);
+  - 1999 (to meet TRIPS obligations);
+  - 2012 (compliance with the WIPO Copyright Treaty and Performances and Phonograms Treaty: authors' royalty rights for underlying works in films and sound recordings, a disability exception, technological protection measures, rights management information, safe harbour for intermediaries, and statutory licences for broadcasting).
+- **Institutional changes**: the Tribunals Reforms Act, 2021 abolished the Intellectual Property Appellate Board and transferred its copyright functions to the High Courts.
 
 ## 3.2 Meaning of copyright (s.14)
 - Copyright is the exclusive right to do or authorise acts in respect of a work: reproduction, issue of copies, performance or communication to the public, making a film or sound recording, translation and adaptation.
@@ -169,7 +199,14 @@ CASE: The Chancellor, Masters and Scholars of the University of Oxford v Rameshw
 CASE: UTV Software Communication Ltd v 1337x.to (2019) :: Facts: Film producers sued websites that hosted pirated films and kept reappearing under new domain names after being blocked. || Issue: How can courts deal with mirror and redirect websites? || Held: The Delhi High Court laid down tests for "flagrantly infringing online locations" and granted a dynamic injunction, allowing plaintiffs to extend blocking orders to mirror and redirect websites through the Joint Registrar without a fresh suit. || Significance: Introduced dynamic injunctions in India.
 
 ## 3.14 Aspects of copyright justice
-- Balancing access to knowledge (education, libraries, persons with disabilities: the Marrakesh Treaty 2013, which India was the first to ratify) with authors' rights; fair remuneration for creators (royalty rights after 2012); and community and traditional cultural expressions.
+- **The balance**: copyright rewards creators and encourages creation, but it also restricts access to knowledge and culture. "Copyright justice" asks how the law balances these interests fairly.
+- **Access to knowledge**:
+  - **education**: s.52 of the Copyright Act permits reproduction of works by a teacher or pupil in the course of instruction. In the Delhi University photocopying case (*University of Oxford v Rameshwari Photocopy Services*), the Delhi High Court (2016) held that course packs prepared for instruction can fall within the educational exception, the test being whether the copying is justified by the purpose of instruction; the publishers later withdrew their suit;
+  - **libraries** and archives, and non-commercial research;
+  - **persons with disabilities**: s.52(1)(zb) allows accessible formats; India was the first country to ratify the **Marrakesh Treaty** (2013) for visually impaired persons.
+- **Fair remuneration for creators**: the 2012 amendment gave lyricists and composers an inalienable right to royalties for the exploitation of their works, other than in cinema halls, and regulated copyright societies.
+- **Communities**: traditional cultural expressions and folklore are not well protected by copyright, which requires an identifiable author and a fixed term; communities seek recognition and benefit-sharing.
+- **Digital issues**: piracy, safe harbour for platforms, website-blocking orders, and the use of copyrighted works to train artificial intelligence systems, which raises new questions about fair dealing and remuneration.
 
 ## 3.15 Artificial intelligence and copyright
 - **Authorship of AI output**: the Act requires a "person" who causes a computer-generated work to be created (s.2(d)(vi)) as author. Most jurisdictions require human authorship. In *Thaler v Perlmutter* (2025), the US Court of Appeals for the D.C. Circuit upheld refusal of registration for a work generated autonomously by AI.
@@ -194,6 +231,7 @@ CASE: Sujoy Ghosh v State of Jharkhand (2026) :: Facts: A writer filed a crimina
 * Infringement requires copying of expression (R.G. Anand); importation (Penguin); fair dealing (Rameshwari Photocopy).
 * Piracy: offences and dynamic injunctions (UTV v 1337x).
 * AI: authorship requires a person; training held prima facie fair dealing (ANI v OpenAI, 2026); DPIIT hybrid licensing proposal.
+* Educational exception covered course packs (Rameshwari Photocopy, Delhi HC 2016); India first to ratify the Marrakesh Treaty.
 
 QL: "There is no copyright in an idea." Discuss with reference to R.G. Anand v Delux Films.
 QL: Who is the first owner of copyright? Discuss the exceptions and the 2012 amendments on authors' royalties.

@@ -35,8 +35,20 @@
 | Public accountability | Confidentiality |
 
 ## 1.3 Advantages and disadvantages
-- **Advantages**: authority and legitimacy, procedural safeguards, uniformity, appeals, development of law, and protection of public interest.
-- **Disadvantages**: delay (more than five crore cases pending across Indian courts, according to the National Judicial Data Grid), cost, formality, win-lose outcomes, damaged relationships, and limited access for the poor.
+- **Advantages of adjudication by courts**:
+  - authority and legitimacy, backed by the coercive power of the State;
+  - procedural safeguards: notice, hearing, evidence, reasons and appeal;
+  - uniformity and predictability through precedent;
+  - development of the law on new questions;
+  - protection of weaker parties and of the public interest, and public accountability through open hearings.
+- **Disadvantages**:
+  - **delay**: more than five crore cases are pending across Indian courts, according to the National Judicial Data Grid;
+  - **cost**: court fees, lawyers' fees and lost time;
+  - **formality** and technical procedure, which ordinary litigants find hard to understand;
+  - **win-lose outcomes** that may not meet the real interests of either party;
+  - **damaged relationships**, especially in family, commercial and neighbourhood disputes;
+  - limited access for the poor, and lack of confidentiality.
+- **Why ADR**: ADR methods aim to keep the strengths of courts where they matter (fairness, enforceability) while reducing delay, cost and hostility. Section 89 CPC, the Arbitration and Conciliation Act, 1996, the Legal Services Authorities Act, 1987 and the Mediation Act, 2023 give them a statutory basis.
 
 * Courts: public, coercive, adversarial, issue-focused, reasoned and final.
 * Strengths: rights, precedent, enforcement; weaknesses: delay, cost, relationships.
@@ -101,7 +113,19 @@ MCQ: A conciliator may make proposals for settlement under || s.36 | *s.67(4) AC
 - Marc Galanter's work shows that "repeat players" (large institutions) benefit most from formal litigation, while "one-shotters" often lump grievances.
 
 ## 3.2 Negotiation
-- Two approaches: **positional bargaining** (each side takes and concedes positions) and **principled negotiation** (Fisher and Ury, *Getting to Yes*): separate the people from the problem; focus on interests, not positions; invent options for mutual gain; insist on objective criteria; and know your **BATNA** (best alternative to a negotiated agreement).
+- **Meaning**: a voluntary process in which the parties themselves, with or without lawyers, try to reach an agreement, without a neutral third party.
+- **Two approaches**:
+  - **positional bargaining**: each side takes a position and makes concessions; it tends to produce compromise in the middle, can damage relationships, and can deadlock;
+  - **principled negotiation** (Fisher and Ury, *Getting to Yes*, 1981):
+    1. separate the people from the problem;
+    2. focus on interests, not positions;
+    3. invent options for mutual gain;
+    4. insist on objective criteria (market value, precedent, expert opinion);
+    5. know your **BATNA** (best alternative to a negotiated agreement), which sets the point below which a party should not settle.
+- **Distributive and integrative bargaining**: distributive negotiation divides a fixed amount ("win-lose"); integrative negotiation looks for gains for both sides by trading on different priorities ("win-win").
+- **Stages**: preparation (facts, interests, BATNA), opening, exploration of interests, bargaining and problem-solving, agreement, and recording it in writing.
+- **Legal status**: a negotiated settlement is a contract, enforceable like any other; in court proceedings it may be recorded as a compromise decree (Order XXIII, Rule 3 CPC).
+- **Role of lawyers**: advising on legal rights and BATNA, drafting, and maintaining honesty: lawyers must not mislead the other side (BCI Rules on duty to the opponent).
 
 ## 3.3 Mediation, conciliation and arbitration
 These three processes form a spectrum, from the parties keeping full control of the outcome to a third party deciding it. They are dealt with in detail in Units 4 to 6 and 9.
