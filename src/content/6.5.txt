@@ -24,10 +24,22 @@
 - **Self-report studies** ask people whether they have committed offences; they reveal hidden delinquency, especially among the young and the middle class.
 
 ## 1.3 Costs of crime
-- Direct costs (property loss, medical care, lost earnings), costs of the criminal justice system, private security costs, and intangible costs (fear, trauma, loss of trust). White collar crime and corruption impose larger economic costs than street crime.
+- **Direct costs to victims**: loss of or damage to property, medical expenses, lost earnings, and in serious cases loss of life or permanent disability.
+- **Costs of the criminal justice system**: police, prosecution, courts, prisons, legal aid and victim compensation, all paid by the public.
+- **Private costs of prevention**: security guards, locks, CCTV, insurance premiums and cyber-security.
+- **Intangible costs**: fear, trauma, loss of trust, changes in behaviour (avoiding public places at night), and damage to the social fabric, which fall most heavily on women and vulnerable groups.
+- **Economic costs**: lost investment and tourism, especially where organised crime, terrorism or corruption are high.
+- **White collar crime and corruption** impose larger economic costs than street crime: bank frauds, tax evasion and scams take far more money than theft and robbery, and they damage confidence in markets and institutions, though they are less visible and less feared.
+- **Why measure costs**: to set priorities for policing and prevention, to justify spending on alternatives to prison, and to assess compensation for victims.
 
 ## 1.4 Factors affecting crime rates
-- **Territory** (urban versus rural; border and conflict areas), **population** (density, migration, youth bulge), **heterogeneity** (social diversity and conflict, inequality), and **human values** (social norms, family structures, consumerism, the erosion of traditional controls).
+- **Territory**: urban areas record more property crime, because of anonymity, wealth and opportunity; rural areas record more crimes linked to land, caste and family disputes; border and conflict areas see smuggling, insurgency and trafficking.
+- **Population**: density, migration and a large proportion of young men are associated with higher crime; rapid urbanisation creates slums with weak social control.
+- **Heterogeneity**: social diversity combined with inequality, caste and communal tensions, and competition for resources can produce conflict and crime.
+- **Human values**: changing social norms, weakening of the joint family and community control, consumerism, and the erosion of respect for law.
+- **Economic factors**: poverty and unemployment are linked to some crimes, while affluence creates opportunities for others (cybercrime, fraud).
+- **Effectiveness of criminal justice**: certainty of detection and punishment affects crime more than severity of punishment.
+- **Recording practices**: crime rates in NCRB data also reflect willingness to report and police readiness to register FIRs. States with higher literacy and better registration practices (for example, through online FIRs) may show higher recorded crime without having more actual crime.
 
 ## 1.5 to 1.7 Approaches to crime control
 - **Classical** (deterrence through certain and proportionate punishment: Beccaria, Bentham); **positivist** (treatment of the offender according to causes: Lombroso, Ferri); and **sociological** (addressing social causes: Durkheim's anomie, Merton's strain theory, Sutherland's differential association).
@@ -35,8 +47,14 @@
 - **Crime prevention**: social prevention (education, employment, youth programmes), situational prevention (reducing opportunities through design, lighting, surveillance, CCTV), and community policing.
 
 ## 1.8 Crimes of the powerful and organised crime
-- Organised crime: smuggling, drug trafficking, arms trafficking, extortion, contract killing, human trafficking, cybercrime and money laundering.
-- **Law**: the NDPS Act, 1985; COFEPOSA, 1974; PMLA, 2002; State laws such as the Maharashtra Control of Organised Crime Act, 1999. The BNS now defines **organised crime** (s.111) and **petty organised crime** (s.112), with severe punishment, and terrorist acts (s.113).
+- **Crimes of the powerful**: crimes committed by persons with political, economic or social power, who are able to avoid detection and punishment: political corruption, corporate fraud, environmental crimes, misuse of office, and violence by dominant groups.
+- **Criminalisation of politics**: the Supreme Court has required candidates to disclose criminal antecedents (*Union of India v Association for Democratic Reforms*, 2002), and to publicise pending cases, with parties explaining why they chose such candidates (*Public Interest Foundation v Union of India*, 2018). Legislators convicted and sentenced to two years or more are disqualified immediately (*Lily Thomas v Union of India*, 2013).
+- **Organised crime**: smuggling, drug trafficking, arms trafficking, extortion, contract killing, human trafficking, cybercrime and money laundering, by continuing groups using violence, intimidation and corruption.
+- **Law**:
+  - the NDPS Act, 1985; COFEPOSA, 1974; PMLA, 2002;
+  - State laws such as the Maharashtra Control of Organised Crime Act, 1999 (upheld in *State of Maharashtra v Bharat Shanti Lal Shah*, 2008);
+  - the BNS now defines **organised crime** (s.111) and **petty organised crime** (s.112), with severe punishment, and terrorist acts (s.113).
+- **Why it is hard to control**: hierarchical organisation insulates leaders, witnesses are intimidated, proceeds are laundered, and political protection may exist. Asset confiscation, witness protection and specialised agencies are key responses.
 
 ## 1.9 White collar and socio-economic crime
 - **White collar crime** (Sutherland, 1939 and 1949): a crime committed by a person of respectability and high social status in the course of his occupation. Examples include corporate fraud, tax evasion, insider trading, bribery and cartels.
@@ -47,9 +65,12 @@ CASE: Neeraj Dutta v State (Government of NCT of Delhi) (2022) :: Facts: In brib
 - **Socio-economic crimes**: adulteration of food and drugs (the Food Safety and Standards Act, 2006, which replaced the Prevention of Food Adulteration Act, 1954; the Drugs and Cosmetics Act, 1940), black marketing and hoarding (the Essential Commodities Act, 1955), and fraudulent trade practices (the Consumer Protection Act, 2019). The Santhanam Committee recommended that such offences carry strict liability and severe punishment because they harm society at large.
 
 ## 1.10 Crimes in the professions
-- **Medical**: negligence, organ trade, illegal sex-determination tests (PCPNDT Act, 1994), fraudulent certificates. Criminal liability requires gross negligence (*Jacob Mathew v State of Punjab*, 2005).
-- **Legal**: misappropriation of client funds, fabrication of evidence, bribery of officials.
-- **Engineering**: substandard construction causing building collapses, fraud in public works.
+- **Medical**: negligence, organ trade (Transplantation of Human Organs and Tissues Act, 1994), illegal sex-determination tests (PCPNDT Act, 1994), fraudulent certificates, and unnecessary procedures for profit. Criminal liability for negligence requires gross negligence (*Jacob Mathew v State of Punjab*, 2005).
+- **Legal**: misappropriation of client funds, fabrication of evidence, bribery of officials, and abuse of process; these attract both criminal liability and disciplinary action by Bar Councils.
+- **Engineering and construction**: substandard construction causing building and bridge collapses, fraud in public works, and violation of safety norms; deaths may lead to prosecution for culpable homicide or causing death by negligence.
+- **Accountancy and finance**: falsified accounts and audits concealing corporate frauds; the National Financial Reporting Authority now oversees auditors of large companies.
+- **Education and examinations**: paper leaks, impersonation and fake degrees; the **Public Examinations (Prevention of Unfair Means) Act, 2024** punishes unfair means in central public examinations.
+- **Why professional crime matters**: professionals are trusted, their wrongs are hard for laypersons to detect, and professional bodies tend to protect their members. Effective regulation needs both criminal law and independent professional discipline.
 
 ## 1.11 State criminality
 - Crimes committed by State agents: custodial torture and deaths, fake encounters, enforced disappearances, illegal detention, and communal violence with State complicity.
@@ -73,6 +94,7 @@ CASE: People's Union for Civil Liberties v State of Maharashtra (2014) :: Facts:
 * Approaches: classical, positivist, sociological; social defence (Ancel); prevention.
 * Organised crime (BNS ss.111 and 112), white collar crime (Sutherland), corruption (PC Act; Neeraj Dutta), socio-economic crimes.
 * Crimes in professions; State criminality (PUCL encounter guidelines); types of offenders; crimes of the marginalised (Harsh Mander; Budhadev Karmaskar).
+* Crimes of the powerful and criminalisation of politics (ADR, 2002; Public Interest Foundation, 2018; Lily Thomas, 2013).
 
 QL: Discuss the problems in the measurement and reporting of crime in India.
 QL: What is white collar crime? Discuss its forms and the legal measures to control it in India.
@@ -100,23 +122,53 @@ MCQ: Organised crime is defined in || s.103 BNS | *s.111 BNS | s.113 BNS | s.152
 - Problems: large vacancies, a low police-population ratio, poor training in scientific investigation and human rights, long working hours, and poor housing.
 
 ## 2.4 and 2.5 Powers and duties
-- Under the Police Acts: preventing crime, maintaining order, executing warrants, collecting intelligence, regulating traffic and assemblies.
-- Under the BNSS: registering FIRs (s.173), investigating (ss.175 to 193), arrest (s.35), search and seizure (ss.96 to 107, 185), and preventive action (ss.148 to 172).
-- Under special laws: NDPS, UAPA, PMLA, POCSO, and others.
+- **Under the Police Acts**: preventing crime, maintaining order, executing warrants and orders, collecting intelligence, regulating traffic and assemblies, and keeping order on public roads.
+- **Under the BNSS**:
+  - registering FIRs, including zero FIRs and e-FIRs (s.173), and investigating (ss.175 to 193);
+  - **arrest** without warrant only in the cases listed in s.35; for offences punishable with up to seven years, the police must record reasons and may instead issue a **notice of appearance** (s.35(3)); a person arrested must be told the grounds of arrest and his right to bail, and a relative must be informed (ss.47, 48);
+  - designating a police officer in every district and police station to maintain and display information about arrested persons (s.37);
+  - search and seizure (ss.96 to 107, 185), with audio-video recording (s.105);
+  - production before a Magistrate within 24 hours of arrest (s.58);
+  - preventive action (ss.148 to 172).
+- **Under special laws**: NDPS, UAPA, PMLA, POCSO and others.
+- **Duties**: to protect life, liberty and property; to uphold the rule of law and human rights; to help persons in distress, especially women, children and the elderly; to prevent and detect crime; and to cooperate with other agencies. The **Model Police Act, 2006** (Soli Sorabjee Committee) proposed a modern statement of duties.
+- **Accountability**: Police Complaints Authorities (*Prakash Singh*, 2006), magisterial inquiries into custodial deaths, and the NHRC and State Human Rights Commissions.
 
 ## 2.6 Arrest, search and seizure: constitutional imperatives
-- Arts. 20(3), 21 and 22; *Joginder Kumar* (1994), *D.K. Basu* (1997), *Arnesh Kumar* (2014), and *Prabir Purkayastha* (2024). These are covered in detail in the BNSS book (Unit 2).
+- **Constitutional basis**: Art. 21 (fair procedure), Art. 22(1) and (2) (grounds of arrest, right to consult a lawyer, production before a Magistrate within 24 hours), and Art. 20(3) (protection against self-incrimination).
+- **Key decisions**:
+  - *Joginder Kumar v State of UP* (1994): arrest is not to be made routinely; the officer must be satisfied that arrest is necessary and justified, and the arrested person may have a friend or relative informed;
+  - *D.K. Basu v State of West Bengal* (1997): guidelines including a memo of arrest attested by a witness, informing a relative, medical examination, entries in a diary, and access to a lawyer during interrogation;
+  - *Arnesh Kumar v State of Bihar* (2014): for offences punishable with up to seven years, the police must justify the need for arrest by a checklist, and Magistrates must not authorise detention mechanically; now reflected in s.35(3) BNSS;
+  - *Prabir Purkayastha v State (NCT of Delhi)* (2024): the grounds of arrest must be supplied in writing; failure vitiates the arrest and remand;
+  - *Selvi v State of Karnataka* (2010): involuntary narco-analysis, polygraph and brain-mapping tests violate Arts. 20(3) and 21.
+- **Search and seizure**: searches must follow the BNSS procedure, with reasons recorded where the police search without a warrant (s.185), independent witnesses, a list of seized items, and audio-video recording (s.105). Illegally obtained evidence is not automatically excluded in India, but illegality affects the weight of the evidence and may expose officers to liability.
+- Detailed treatment is in the BNSS book (Unit 2).
 
 ## 2.7 Methods of investigation
-- Scene of crime examination, collection of physical evidence, forensic science (DNA, fingerprints, ballistics, digital forensics), interrogation, informants, surveillance, CCTV and call data analysis.
-- The BNSS makes forensic examination mandatory for offences punishable with seven years or more (s.176(3)), and requires audio-video recording of searches (s.105).
+- **Stages**: proceeding to the spot, ascertaining facts and circumstances, discovery and arrest of the suspected offender, collection of evidence (examination of persons, searches and seizures), forming an opinion whether there is a case for trial, and filing the police report (charge sheet).
+- **Techniques**:
+  - scene of crime examination and preservation of evidence;
+  - **forensic science**: DNA profiling, fingerprints, ballistics, toxicology, document examination and **digital forensics** (phones, computers, cloud data);
+  - interrogation of suspects and examination of witnesses;
+  - informants, surveillance, CCTV footage and call data records;
+  - identification of suspects (test identification parades) and collection of measurements under the **Criminal Procedure (Identification) Act, 2022**.
+- **BNSS changes**: forensic examination at the scene is mandatory for offences punishable with seven years or more (s.176(3)); searches must be audio-video recorded (s.105); statements and other steps may be recorded electronically; and the police must inform the victim of the progress of investigation within ninety days.
+- **Limits**: involuntary narco-analysis, polygraph and brain-mapping tests are not allowed (*Selvi*, 2010); confessions to police are inadmissible (s.23 BSA), though facts discovered in consequence of information from an accused in custody are admissible (s.23 proviso BSA).
 
 ## 2.8 Third degree methods and corruption
 - **Third degree**: torture to extract confessions. It is prohibited by Arts. 20(3) and 21; confessions to police are inadmissible (s.23 BSA). India signed the UN Convention against Torture in 1997 but has not ratified it; the Prevention of Torture Bill, 2010 lapsed.
 - **Corruption**: in registration of cases, investigation and bail. Causes include low pay, political interference and weak accountability.
 
 ## 2.9 Relationship between police and prosecution
-- Prosecution should be independent of the police. The BNSS creates a **Directorate of Prosecution** in each State (s.20). In *S.B. Shahane v State of Maharashtra* (1995), the Court directed the separation of the prosecution wing from the police department.
+- **Why separation matters**: the police investigate; the prosecutor decides, as an officer of the court, whether the evidence justifies prosecution and presents it fairly. A prosecutor who is part of the police may become an advocate of the investigation rather than of justice.
+- **BNSS framework**:
+  - Public Prosecutors for the High Court and districts, and Assistant Public Prosecutors for Magistrates' courts (ss.18, 19);
+  - a **Directorate of Prosecution** in each State, headed by a Director of Prosecution, to monitor cases and advise the police (s.20);
+  - police officers who took part in the investigation of a case cannot be appointed to prosecute it.
+- **Judicial view**: the separation of the prosecution wing from the police department was directed in *S.B. Shahane v State of Maharashtra* (1995). A Public Prosecutor must act fairly, not as a counsel for the police or the complainant, and must place all relevant evidence before the court (*Shiv Kumar v Hukam Chand*, 1999).
+- **Withdrawal from prosecution** (s.360 BNSS [s.321 CrPC]): only the Public Prosecutor, with the court's consent, may withdraw a case, and must apply his own mind, not merely follow government instructions.
+- **Problems**: poor coordination, delays in sanction and charge-sheet scrutiny, and inadequate numbers of prosecutors, which contribute to low conviction rates.
 
 ## 2.10 Liability of police for custodial violence
 CASE: Nilabati Behera v State of Orissa (1993) :: Facts: Suman Behera, a young man taken into police custody, was found dead on a railway track the next day with multiple injuries. His mother wrote to the Supreme Court. || Issue: Is the State liable to pay compensation? || Held: Yes. Monetary compensation is a public law remedy for violation of fundamental rights by the State, and sovereign immunity is not a defence; it is distinct from a private law claim in tort. || Significance: Compensation for custodial deaths.
@@ -145,6 +197,7 @@ CASE: G. Ganesh v State of Tamil Nadu (2026) :: Facts: Police did not register F
 * Independent prosecution (s.20 BNSS; S.B. Shahane).
 * Compensation for custodial violence (Nilabati Behera; Rudul Sah).
 * National Police Commission and Prakash Singh directions; Model Police Act.
+* Arrest safeguards: Joginder Kumar, D.K. Basu, Arnesh Kumar, Prabir Purkayastha; no involuntary narco tests (Selvi, 2010); prosecutor as officer of court (Shiv Kumar, 1999).
 
 QL: Describe the organisation of the police in India at the Centre and in the States. What reforms are needed?
 QL: Discuss the liability of the State and the police for custodial violence, with reference to decided cases.
@@ -171,7 +224,15 @@ MCQ: The National Police Commission (1977 to 1981) was chaired by || Soli Sorabj
 CASE: Attorney General of India v Lachma Devi (1986) :: Facts: The Rajasthan High Court, while confirming a death sentence for a brutal murder, directed that the execution be carried out in public. || Issue: Is a public hanging lawful? || Held: No. The Supreme Court set aside the direction, holding that a barbaric public execution violates Article 21 and is a shame on a civilised society, even though the death sentence itself was lawful. || Significance: Dignity in punishment.
 
 ## 3.5 Appraisal
-- These modes were abandoned because they were cruel and degrading, brutalised society, and did not deter crime effectively. Modern penology emphasises human dignity, proportionality and reformation.
+- **Discarded modes**: flogging and whipping, mutilation, branding, stoning, the pillory, transportation, and public executions.
+- **Why they were abandoned**:
+  - they were cruel, degrading and inconsistent with human dignity;
+  - public spectacles brutalised society rather than deterring crime;
+  - punishments such as branding made reformation and re-entry into society impossible;
+  - their severity often led juries and judges to acquit, reducing certainty of punishment;
+  - the classical school (Beccaria) argued that certainty, not severity, deters.
+- **In India**: transportation was replaced by imprisonment for life in 1955; whipping was abolished by the Abolition of Whipping Act, 1955.
+- **Modern position**: Art. 21 forbids punishment that is torturous or degrading, and courts insist on proportionality and humane execution of sentences (for example, the restrictions on public hanging and on solitary confinement in *Sunil Batra*). Modern penology emphasises human dignity, proportionality and reformation, while retaining imprisonment and fines.
 
 ## 3.6 Punishments under Indian criminal law
 - **Section 4 BNS** (s.53 IPC) lists the punishments: (a) death; (b) imprisonment for life; (c) imprisonment, which is rigorous (with hard labour) or simple; (d) forfeiture of property; (e) fine; and (f) **community service** (new in 2023).
@@ -270,8 +331,16 @@ CASE: Sukanya Shantha v Union of India (2024) :: Facts: A journalist's investiga
 - Other directions: *Charles Sobhraj v Superintendent, Central Jail, Tihar* (1978: prison conditions and rights); *Rama Murthy v State of Karnataka* (1996: nine major problems of prisons, including overcrowding, delay in trial, torture, neglect of health and hygiene, and the need for open prisons); and *In re Inhuman Conditions in 1382 Prisons* (2016 onwards: overcrowding, unnatural deaths, undertrial review committees).
 
 ## 4.6 Open prisons
-- Minimum-security institutions where selected prisoners (usually convicts with good conduct who have served part of their sentence) live with limited supervision, work outside, and sometimes live with families. Examples include the Sanganer open camp in Rajasthan.
-- Advantages: reformation, reduced cost, preparation for release, reduced overcrowding. The Supreme Court has repeatedly encouraged States to expand open prisons.
+- **Meaning**: minimum-security institutions where selected prisoners, usually convicts with good conduct who have served part of their sentence, live with limited supervision, work outside or on the campus, and sometimes live with their families.
+- **Selection**: based on conduct, the nature of the offence (prisoners convicted of certain grave offences are often excluded), the period already served, and an assessment that they will not escape.
+- **Examples**: the Sanganer open camp in Rajasthan, where prisoners live with families and work in the city; Rajasthan has the largest number of open camps.
+- **Advantages**:
+  - reformation through work, responsibility and family life;
+  - reduced cost and overcrowding;
+  - preparation for release and reduced stigma;
+  - better discipline, since prisoners value the privilege.
+- **Policy**: the Model Prison Manual, 2016 and the Model Prisons and Correctional Services Act, 2023 (a model law prepared by the Ministry of Home Affairs for States) encourage open and semi-open institutions. The Supreme Court has repeatedly encouraged States to expand open prisons as part of prison reform.
+- **Problems**: few open prisons, under-use of available capacity, strict eligibility, and public fear.
 
 ## 4.7 Violation of prison rules
 - **Prison offences** (s.45 Prisons Act, 1894) include wilful disobedience of rules, assault or criminal force, use of insulting or threatening language, immoral or indecent conduct, wilfully disabling himself from labour, conspiring to escape, possessing prohibited articles, and wilfully damaging prison property.
@@ -280,8 +349,19 @@ CASE: Sukanya Shantha v Union of India (2024) :: Facts: A journalist's investiga
 - **Escape** from lawful custody is an offence under s.262 BNS.
 
 ## 4.8 Appraisal of imprisonment
-- **Arguments for**: incapacitation, deterrence, retribution, and the possibility of reformation.
-- **Arguments against**: prisons as "schools of crime"; contamination of first offenders; stigma and loss of employment; family breakdown; overcrowding and violence; cost; and the long detention of undertrials. Hence the search for alternatives: probation, community service, fines, electronic monitoring and restorative justice.
+- **Arguments for**: incapacitation of dangerous offenders, deterrence, retribution proportionate to the crime, and the possibility of reformation through programmes in prison.
+- **Arguments against**:
+  - prisons as "schools of crime", where first offenders learn from hardened criminals;
+  - stigma, loss of employment and family breakdown;
+  - overcrowding: Indian prisons often hold more prisoners than their capacity;
+  - about three-fourths of prisoners are **undertrials**, many poor and unable to furnish bail;
+  - violence, poor health care and custodial deaths;
+  - high cost to the State.
+- **Responses**:
+  - bail reform, including release of first-time undertrials after one-third of the maximum sentence (s.479 BNSS) and of others after half;
+  - **alternatives**: probation, community service (BNS), fines and compensation, suspended sentences, and plea bargaining;
+  - open prisons and better programmes inside prisons.
+- **Conclusion**: imprisonment remains necessary for serious offenders, but should be the last resort for minor and first offenders.
 
 ## 4.9 Recent judgments (2025–26)
 
@@ -296,6 +376,7 @@ CASE: Sathyan Naravoor v Union of India (2026) :: Facts: Prisoners with disabili
 * Open prisons; prison offences; appraisal of imprisonment.
 * Undertrials: release after half the maximum term, first offenders after one-third (s.479 BNSS); speedy trial and legal aid (Hussainara Khatoon).
 * Prison offences and punishments (ss.45 to 47 Prisons Act); safeguards (Sunil Batra).
+* About three-fourths of prisoners are undertrials; s.479 BNSS release after one-third of maximum for first offenders.
 
 QL: Discuss the rights of prisoners as developed by the Supreme Court.
 QL: Critically appraise imprisonment as a mode of punishment. What are the alternatives?
@@ -322,19 +403,44 @@ MCQ: "Prisons" is a subject in || List I | *List II (State) | List III | the Nin
 - **Psychiatrists and psychologists** diagnose mental illness and personality disorders, provide therapy, and assess risk. **Social workers** maintain family links, prepare social histories, and plan release. The Mental Healthcare Act, 2017 guarantees mental health care to prisoners (s.103).
 
 ## 5.4 and 5.5 Education, work and counselling
-- Literacy and formal education (including distance education through IGNOU and open universities), vocational training (carpentry, weaving, tailoring, computer skills), prison industries with wages, and apprenticeship programmes.
-- Religious and moral education, meditation (for example, Vipassana courses in Tihar Jail).
-- Group counselling, therapeutic communities, de-addiction programmes, and life skills training.
+- **Education**: literacy classes and formal education, including distance education through IGNOU and open universities; libraries; and examinations conducted inside prisons.
+- **Work and vocational training**: carpentry, weaving, tailoring, agriculture, bakery, computer skills and other trades, prison industries producing goods for sale, and apprenticeship programmes linked to employment.
+- **Wages**: prisoners made to do hard labour must be paid equitable wages; part of the wages may be set apart for compensating victims (*State of Gujarat v High Court of Gujarat*, 1998). States fix wage rates for skilled, semi-skilled and unskilled work.
+- **Moral and spiritual programmes**: religious instruction and meditation, for example Vipassana courses in Tihar Jail.
+- **Counselling and therapy**: individual and group counselling, therapeutic communities, de-addiction programmes, mental health care, and life-skills training.
+- **Family contact**: interviews, phone and video calls, which help resocialisation.
+- **Problems**: overcrowding, few trained staff, low wages, outdated trades, and little link between training and jobs after release.
 
 ## 5.6 and 5.7 Self-government and community service
-- **Prisoners' self-government**: panchayats or committees of inmates for discipline, welfare and recreation, giving a sense of responsibility.
-- **Community service by inmates**: work outside the prison in public projects, under supervision; preparation for release.
+- **Prisoners' self-government**: panchayats or committees of inmates for discipline, welfare, food, recreation and cultural activities. It gives prisoners a sense of responsibility and prepares them for life in the community, though it must be supervised to prevent dominance by powerful inmates.
+- **Community service by inmates**: work outside the prison on public projects under supervision, which builds skills and reduces stigma.
+- **Community service as a punishment (BNS)**: s.4(f) BNS introduces **community service** as a punishment. The BNSS (Explanation to s.23) defines it as work that the court may order a convict to perform as a form of punishment that benefits the community, for which he is not entitled to remuneration. It is provided for six offences:
+  - attempt to commit suicide to compel or restrain a public servant (s.226);
+  - a public servant unlawfully engaging in trade (s.202);
+  - non-appearance in response to a proclamation (s.209);
+  - theft of property worth less than ₹5,000 by a first-time offender, where the property is returned or its value restored (s.303(2));
+  - misconduct in public by a drunken person (s.355);
+  - defamation (s.356(2)).
+- **Assessment**: community service avoids the harm of short prison terms, but its success depends on clear rules for supervision, which States and courts are still developing.
 
 ## 5.7.1 The IPC (Amendment) Bill, 1972
-- Based on the Law Commission's 42nd Report (1971), the Bill proposed new forms of punishment: **community service**, **externment**, **public censure**, **disqualification from office**, and compensation to victims. It lapsed in 1979. The BNS, 2023 has now introduced community service.
+- **Background**: the Law Commission's **42nd Report** (1971) reviewed the IPC and recommended new forms of punishment to reduce reliance on imprisonment.
+- **Proposals**: the Bill proposed **community service**, **externment** (an order to stay out of a specified area), **public censure**, **disqualification from office**, and compensation to victims. It also proposed other changes to offences.
+- **Fate**: it was passed by the Rajya Sabha in 1978 but lapsed when the Lok Sabha was dissolved in 1979.
+- **Significance**: it was the first serious attempt to bring non-custodial sentences into Indian criminal law. The BNS, 2023 has now introduced community service (5.6 and 5.7), though not the other forms proposed.
 
 ## 5.7.2 Efficacy of imprisonment and substitutes
-- High recidivism suggests imprisonment does not reform many offenders. Substitutes include probation, fines, community service, compensation orders, suspended sentences, house arrest and electronic monitoring, restorative justice (victim-offender mediation), and diversion for juveniles and drug users.
+- **Is imprisonment effective?** High recidivism suggests that imprisonment does not reform many offenders, especially those serving short sentences, who lose jobs and family ties without benefiting from programmes. Long imprisonment protects society from dangerous offenders but may make reintegration harder.
+- **Substitutes**:
+  - **probation** with supervision (Unit 7);
+  - **fines** and **compensation orders** to victims;
+  - **community service** (BNS);
+  - **admonition** and release on good conduct;
+  - **suspended sentences**;
+  - house arrest and **electronic monitoring** in some systems;
+  - **restorative justice**: victim-offender mediation, and plea bargaining with victim compensation (ss.289 to 300 BNSS);
+  - **diversion** for juveniles (JJ Act) and treatment for drug users (NDPS Act, s.64A immunity for addicts who volunteer for treatment).
+- **Choosing a sentence**: substitutes suit first and minor offenders, while serious and repeat offenders need custody. Sentencing should consider the offender's background, the victim's interests and the risk to society.
 
 * Reformative theory (Mohammad Giasuddin).
 * Diagnosis and classification; psychiatrists, psychologists and social workers; mental health rights.
@@ -342,6 +448,7 @@ MCQ: "Prisons" is a subject in || List I | *List II (State) | List III | the Nin
 * Prisoners' self-government; inmates in community service.
 * The IPC (Amendment) Bill, 1972 proposed alternatives; community service now in the BNS.
 * Substitutes for imprisonment.
+* Community service in six BNS offences (ss.202, 209, 226, 303(2), 355, 356(2)); prisoners must get equitable wages (State of Gujarat v High Court of Gujarat, 1998).
 
 QL: Discuss the reformative techniques used in the treatment of offenders in prisons.
 QL: What forms of punishment were proposed in the IPC (Amendment) Bill, 1972? How far are they reflected in the BNS?
@@ -350,6 +457,7 @@ QS: Mohammad Giasuddin v State of AP
 
 MCQ: "Criminals should be treated as patients needing cure" was emphasised in || Bachan Singh | *Mohammad Giasuddin v State of Andhra Pradesh | Sunil Batra | Lachma Devi || 1977.
 MCQ: The IPC (Amendment) Bill, 1972 was based on the Law Commission's || 262nd Report | *42nd Report | 14th Report | 177th Report || 1971.
+MCQ: Community service as a punishment was introduced in Indian law by || the IPC (Amendment) Act, 1972 | the Probation of Offenders Act, 1958 | *the Bharatiya Nyaya Sanhita, 2023 | the BNSS, 2023 || s.4(f) BNS.
 
 # 6 | Resocialisation processes
 @topics Resocialisation processes
@@ -362,10 +470,26 @@ MCQ: The IPC (Amendment) Bill, 1972 was based on the Law Commission's || 262nd R
 - **After release**: aftercare homes, halfway houses, supervision, self-help groups, and job placement.
 
 ## 6.2 Barriers
-- Stigma, unemployment, loss of family support, criminal records, and police harassment of ex-offenders. Laws that bar ex-convicts from employment add to these barriers.
+- **Social barriers**: stigma attached to ex-prisoners, rejection by family and community, and loss of social networks.
+- **Economic barriers**: unemployment, as employers ask for police verification or criminal records; loss of skills during imprisonment; debts and homelessness.
+- **Legal barriers**:
+  - disqualification from elections for six years after release for those sentenced to two years or more (s.8, Representation of the People Act, 1951);
+  - bars on government employment and licences for persons with convictions;
+  - continued police surveillance and "history sheets", and being rounded up after crimes in the area.
+- **Personal barriers**: addiction, mental health problems, institutionalisation (dependence on prison routine), and lack of documents (identity cards, bank accounts).
+- **Effect**: these barriers push ex-offenders back to crime, increasing recidivism.
 
 ## 6.3 Measures
-- Aftercare services under State schemes; prisoner aid societies and NGOs; skill training linked to employment; restorative justice processes; and expungement of records for minor and juvenile offences (s.24 JJ Act).
+- **Aftercare services**: State aftercare homes and schemes for released prisoners, especially women and juveniles; halfway houses that provide shelter and support for the transition.
+- **Prisoner aid societies and NGOs**: help with shelter, jobs, documents, legal aid and counselling.
+- **Skill training linked to employment**, certification of skills learned in prison, and placement drives.
+- **Legal measures to remove disqualifications**:
+  - an offender released on probation or admonition under ss.3 or 4 of the Probation of Offenders Act suffers no disqualification attaching to a conviction (s.12);
+  - a child in conflict with law suffers no disqualification, and records are to be destroyed after the specified period (s.24, JJ Act, 2015);
+  - expungement of records for minor offences has been recommended more generally.
+- **Restorative justice**: processes that involve victims and the community help ex-offenders make amends and be accepted.
+- **Community involvement**: public education, involvement of employers, and support from religious and community groups.
+- **Policy**: the Model Prison Manual, 2016 provides for aftercare and rehabilitation as part of correctional administration.
 
 * Resocialisation inside prison, at release and after release.
 * Barriers: stigma, unemployment, family loss, records.
@@ -414,12 +538,29 @@ CASE: Ishar Das v State of Punjab (1972) :: Facts: A young offender convicted un
 - But courts have refused probation in socio-economic offences and serious crimes where deterrence is important. Overall, Indian courts use probation sparingly, often because probation services are inadequate.
 
 ## 7.3 Mechanism and standards of probation services
-- Probation officers prepare pre-sentence reports (social history, character, home circumstances), supervise probationers, assist them with jobs and counselling, and report breaches.
-- Standards: adequate numbers, training in social work, manageable caseloads, coordination with courts, police and NGOs.
+- **Probation officers** (s.13, Probation of Offenders Act): appointed by the State Government, or persons appointed by it in special cases, or representatives of recognised societies.
+- **Duties** (s.14), subject to the court's directions:
+  - inquire into the circumstances or home surroundings of an accused person, to help the court decide the most suitable method of dealing with him, and submit reports;
+  - supervise probationers and other persons placed under their supervision;
+  - advise and assist offenders in the payment of compensation or costs;
+  - advise and assist probationers, where necessary, to find suitable employment;
+  - perform other duties as prescribed.
+- **Pre-sentence report**: the court must call for the report of the probation officer before releasing an offender under 21 for an offence punishable with imprisonment (s.6); the report is confidential, but the court may communicate its substance to the offender (s.7).
+- **Standards**: adequate numbers of officers, training in social work and counselling, manageable caseloads, regular contact with probationers, coordination with courts, police and NGOs, and periodic review.
 
 ## 7.4 Problems and prospects
-- Problems: too few probation officers (often combined with other duties), lack of training, limited awareness among judges and lawyers, public perception of leniency, and absence of community resources.
-- Prospects: expanding probation for first offenders and petty crimes, combining it with community service under the BNS, and using technology for supervision.
+- **Problems**:
+  - too few probation officers, often given probation as an additional charge along with other welfare work;
+  - lack of training in social work and counselling;
+  - courts calling for pre-sentence reports only rarely, and limited awareness among judges and lawyers;
+  - public perception that probation is a "let-off";
+  - absence of community resources (jobs, de-addiction centres) for probationers;
+  - States not bringing the Act into force uniformly or not framing rules.
+- **Prospects**:
+  - expanding probation for first offenders, young adults and petty crimes, as the Supreme Court has urged in decisions such as *Jugal Kishore Prasad* (1972) and *Ishar Das* (1972);
+  - combining probation with community service under the BNS;
+  - using technology for supervision and record-keeping;
+  - involving NGOs and volunteers as auxiliary probation officers.
 
 ## 7.5 The suspended sentence
 - In a suspended sentence the court fixes the punishment but suspends its execution on conditions (usually good behaviour for a period). If the offender breaks the conditions or reoffends, the suspended term is put into effect, often with the new sentence. It is common in the UK and Europe.
@@ -433,6 +574,7 @@ CASE: Ishar Das v State of Punjab (1972) :: Facts: A young offender convicted un
 * Suspended sentences are not generally available in India.
 * Admonition (s.3), probation of good conduct up to three years (s.4), supervision order of at least a year, breach (s.9), no disqualification (s.12).
 * s.401 BNSS: adults for offences up to seven years; under-21s and women for offences not punishable with death or life; special reasons if not used (s.402).
+* Probation officers' duties (s.14); pre-sentence report confidential (s.7).
 
 QL: Explain the main provisions of the Probation of Offenders Act, 1958. Why is probation not widely used in India?
 QL: Discuss the role of probation officers and the standards of probation services.
@@ -476,7 +618,11 @@ MCQ: If a probationer breaks the bond for the first time, the court may impose a
 - **Challenge**: a refusal can be challenged in the High Court under Article 226 if it is arbitrary, ignores relevant material, or is made without reasons.
 
 ## 8.3 Supervision
-- The parolee reports to a police station or probation officer, stays within an area, and may not commit any offence. Violation leads to cancellation and re-arrest, and may affect remission.
+- **Conditions of parole**: the parolee must report to a specified police station or officer at fixed intervals, stay within a specified area, keep the peace and not commit any offence, and return to prison at the end of the parole period. A surety or bond may be required.
+- **Who supervises**: usually the police of the area, sometimes probation or welfare officers; in practice, supervision is often limited to reporting.
+- **Violation**: breach of conditions or failure to return leads to cancellation, re-arrest and prosecution under the State's prison or parole rules, and may affect remission and future parole.
+- **Counting of parole period**: under many State rules, the period spent on parole is not counted towards the sentence, while furlough is (*State of Haryana v Mohinder Singh*, 2000, and later decisions).
+- **Better practice**: supervision should support the parolee (family counselling, help with work) rather than merely police him.
 
 ## 8.4 Parole and conditional release
 ### Premature release by remission
@@ -491,9 +637,11 @@ MCQ: If a probationer breaks the bond for the first time, the court may impose a
 - The President (Art. 72) and Governor (Art. 161) may grant pardon, reprieve, respite or remission, or suspend or commute a sentence. The power is exercised on the advice of the Council of Ministers (*Maru Ram*).
 
 ## 8.5 to 8.7 Release and its problems
-- Problems of released offenders: stigma, unemployment, homelessness, family rejection, police surveillance, and lack of skills.
-- **Community attitudes**: suspicion and rejection; public education and community involvement are needed.
-- **Prisoner aid societies** and voluntary organisations: help with shelter, jobs, documents and counselling.
+- **Problems of released offenders**: stigma, unemployment, homelessness, family rejection, police surveillance, lack of skills, and addiction.
+- **Community attitudes**: suspicion and rejection; neighbours and employers fear re-offending. Public education, media sensitivity and community involvement are needed.
+- **Prisoner aid societies** and voluntary organisations help with shelter, jobs, documents and counselling, and with contacting families before release.
+- **Pre-release planning**: identifying work and housing, obtaining documents, and arranging continued treatment (for example, de-addiction) should start before release.
+- **Women and young offenders** face particular problems, such as rejection by families and the risk of exploitation, and need special aftercare.
 
 ## 8.8 Government action
 - **Aftercare schemes**: State aftercare homes and departments of social welfare provide shelter, training and help with jobs for released prisoners and for women and juveniles leaving institutions.
@@ -502,7 +650,10 @@ MCQ: If a probationer breaks the bond for the first time, the court may impose a
 - **Legal aid** for prisoners through District Legal Services Authorities and prison legal aid clinics.
 
 ## 8.9 Appraisal
-- Parole helps maintain family ties, rewards good behaviour, and eases the transition to freedom. But it is often granted inconsistently, sometimes to influential prisoners, and abuse (absconding, committing offences) undermines public trust. Clear rules, reasons for decisions and effective supervision are needed.
+- **Benefits**: parole helps maintain family ties, rewards good behaviour, reduces the harm of long imprisonment, and eases the transition to freedom.
+- **Parole and furlough distinguished**: parole is granted for a specific reason (illness or death in the family, marriage) and is not a right; the period is ordinarily not counted towards the sentence. Furlough is granted after a period of imprisonment as a matter of good conduct, to break the monotony of imprisonment, and the period counts as part of the sentence (*Asfaq v State of Rajasthan*, 2017).
+- **Problems**: grants are inconsistent; influential prisoners sometimes get parole repeatedly; poor prisoners lack sureties; and abuse (absconding, committing offences) undermines public trust.
+- **Reforms**: clear rules, reasons for decisions, time limits for deciding applications, effective but supportive supervision, and equal treatment for all prisoners.
 
 ## 8.10 Recent judgments (2025–26)
 
@@ -519,6 +670,7 @@ CASE: NALSA v Union of India (2026) :: Facts: NALSA sought a framework for relea
 * Problems of released offenders; community attitudes; prisoner aid societies; government action.
 * Appraisal: benefits and risks; the need for consistent rules.
 * Remission (s.473 BNSS), commutation (s.474), fourteen-year rule (s.475; Maru Ram), central consultation (ss.476 and 477); a right to be considered, not to be released (Mahender Singh; Laxman Naskar factors).
+* Parole is for a specific reason and usually not counted towards sentence; furlough is for good conduct and counts (Asfaq, 2017).
 
 QL: Explain the nature of parole and distinguish it from probation and furlough. Who grants parole?
 QL: Discuss the problems of released offenders and the role of prisoner aid societies.
@@ -573,7 +725,15 @@ CASE: Delhi Domestic Working Women's Forum v Union of India (1995) :: Facts: Six
 - The **Malimath Committee** (2003) recommended a victim-oriented criminal justice system, with participation rights and a victim compensation fund.
 
 ## 9.4 Emerging trends and policies
-- Restorative justice (victim-offender mediation, plea bargaining with victim compensation under ss.289 to 300 BNSS), specialised courts (POCSO and fast-track courts), one-stop centres for women (Sakhi centres), support for cybercrime victims, and calls for a comprehensive victims' rights law.
+- **Victims' participation**:
+  - the victim's right to appeal against acquittal, conviction for a lesser offence or inadequate compensation (proviso to s.413 BNSS), without needing leave (*Mallikarjun Kodagali v State of Karnataka*, 2018);
+  - the right to be informed of the progress of investigation, and to receive free copies of the police report and documents;
+  - the right to engage an advocate to assist the prosecution.
+- **Restorative justice**: victim-offender mediation, compounding of offences, and plea bargaining with victim compensation (ss.289 to 300 BNSS).
+- **Witness and victim protection**: the Witness Protection Scheme, 2018 approved in *Mahender Chawla v Union of India* (2018), and the BNSS provision for State witness protection schemes.
+- **Specialised support**: special courts for POCSO and sexual offences, one-stop centres for women (Sakhi centres), support for victims of cybercrime, and free medical treatment of victims by all hospitals.
+- **Compensation**: victim compensation schemes in every State (s.396 BNSS) and NALSA's compensation scheme for women victims of sexual assault and acid attacks.
+- **Need**: a comprehensive victims' rights law, as recommended by the Malimath Committee (2003).
 
 ## 9.5 Recent judgments (2025–26)
 
@@ -587,6 +747,7 @@ CASE: Lahra Bai Tamre v State (2026) :: Facts: A man died in police custody, and
 * Public law compensation under Arts. 21 and 300A (Rudul Sah; Delhi Domestic Working Women's Forum; Bodhisattwa Gautam; Vidya Devi).
 * Victims' rights under the BNSS: information, documents, counsel, appeal; witness protection (Mahender Chawla).
 * Trends: restorative justice, special courts, one-stop centres.
+* Victim may appeal without leave (Mallikarjun Kodagali, 2018); Witness Protection Scheme (Mahender Chawla, 2018).
 
 QL: What is victimology? Discuss the typology of victims.
 QL: Discuss the law relating to compensation to victims of crime in India, including compensation under Arts. 21 and 300A.
