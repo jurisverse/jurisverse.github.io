@@ -95,7 +95,20 @@ NOTE: Current law. Under the Income-tax Act, 2025, "previous year" and "assessme
 CASE: Vodafone International Holdings BV v Union of India (2012) :: Facts: Vodafone, a non-resident, bought from Hutchison, another non-resident, the shares of a Cayman Islands company which indirectly controlled an Indian telecom company. The tax department demanded capital gains tax from Vodafone. || Issue: Was the transfer taxable in India? || Held: No. The transfer of shares between two non-residents, which only indirectly transferred control of an Indian company, was not taxable under s.9 as it then stood. || Significance: Parliament then amended s.9 retrospectively in 2012 (indirect transfers); the Taxation Laws (Amendment) Act, 2021 withdrew the retrospective demands for transfers before 28 May 2012.
 
 ## 2.4 Statutory exemptions (ss.10 to 13A)
-- Agricultural income; share of profit from a firm; certain allowances; gratuity and leave encashment within limits; scholarships; income of local authorities, educational and medical institutions, and charitable trusts (ss.11 to 13, subject to conditions); income of political parties (s.13A, subject to accounts and audit).
+Exempt income is not included in total income at all, unlike deductions, which are subtracted from gross total income (Chapter VI-A).
+
+- **Agricultural income** (s.10(1); definition in s.2(1A)): (a) rent or revenue from land in India used for agricultural purposes; (b) income from agriculture on such land, or from a process that makes the produce fit for the market, or from selling it; and (c) income from a farm building used in connection with such land. Agriculture means basic operations on the land (tilling, sowing, irrigating), not merely processing bought produce.
+  - **Partial integration**: although exempt, agricultural income above ₹5,000 is added to non-agricultural income to fix the rate of tax on the non-agricultural income, where the latter exceeds the basic exemption limit.
+  - Parliament cannot tax it, because taxes on agricultural income belong to the States (Entry 46, List II).
+- **Share of profit from a firm** (s.10(2A)): exempt in the partner's hands, because the firm has already paid tax.
+- **Allowances and retirement benefits** within limits: house rent allowance (s.10(13A)), leave travel concession, gratuity (s.10(10)), commuted pension, leave encashment on retirement, and voluntary retirement compensation.
+- **Scholarships** for education (s.10(16)), and income of a minor child up to ₹1,500 per child where clubbed (s.10(32)).
+- **Charitable and religious trusts** (ss.11 to 13):
+  - income from property held under trust wholly for charitable or religious purposes is exempt to the extent it is applied to those purposes in India; at least eighty-five per cent must be applied in the year, and the rest may be accumulated for a specified purpose for up to five years;
+  - the trust must be registered (s.12AB) and its accounts audited;
+  - the exemption is lost if any part of the income or property is used for the benefit of the author, trustees or their relatives (s.13(1)(c)), or if funds are invested outside the permitted modes (s.13(1)(d));
+  - "charitable purpose" (s.2(15)) includes relief of the poor, education, yoga, medical relief, preservation of the environment and monuments, and the advancement of any other object of general public utility (with limits on receipts from trade or business).
+- **Political parties** (s.13A): income from house property, other sources, capital gains and voluntary contributions is exempt if the party keeps books of account, has them audited, records contributions above ₹20,000, files its contribution report with the Election Commission, and files its return. Cash donations above ₹2,000 are not allowed. The electoral bond scheme was struck down in *Association for Democratic Reforms v Union of India* (2024).
 
 ## 2.5 Heads of income (s.14)
 | Head | Sections (1961 Act) | Key ideas |
@@ -107,13 +120,31 @@ CASE: Vodafone International Holdings BV v Union of India (2012) :: Facts: Vodaf
 | Income from other sources | 56 to 59 | Residuary head; gifts above ₹50,000 |
 
 ## 2.6 Clubbing of income (ss.60 to 64)
-- Income of another person is included in the assessee's income to prevent avoidance: transfer of income without transfer of the asset (s.60); revocable transfers (s.61); income of a spouse from the assessee's concern, from assets transferred without adequate consideration, and income of a minor child (s.64).
+The clubbing provisions include in the assessee's income the income of another person, to prevent avoidance by diverting income to family members who pay little or no tax.
+
+| Section | Situation | Whose income it becomes |
+|---|---|---|
+| s.60 | Income transferred without transferring the asset that produces it | The transferor |
+| ss.61 to 63 | Revocable transfer of assets (the transferor can take back the asset or income) | The transferor, as long as the transfer is revocable |
+| s.64(1)(ii) | Salary, commission or fees paid to the spouse by a concern in which the individual has a substantial interest (twenty per cent or more) | The individual, unless the spouse's income is solely due to his or her own technical or professional qualifications |
+| s.64(1)(iv) | Income from assets transferred to the spouse without adequate consideration | The transferor, unless the transfer was in connection with an agreement to live apart |
+| s.64(1)(vi) | Income from assets transferred to the son's wife without adequate consideration | The transferor |
+| s.64(1A) | Income of a minor child | The parent whose total income is greater (or, if the marriage has ended, the parent who maintains the child) |
+
+- **Exceptions for minors**: income from manual work or from activity involving the child's own skill, talent or specialised knowledge, and income of a child with a disability of the kind specified in s.80U, are not clubbed. An exemption of up to ₹1,500 per child is allowed (s.10(32)).
+- **Income from accretions**: income from the accumulated income of a transferred asset (income on income) is not clubbed.
+- **Why the law looks at substance**: courts read these provisions to defeat sham transfers, but a genuine transfer for adequate consideration is not caught.
 
 ## 2.7 Assessment
-- **Return of income** (s.139): due dates; belated and revised returns; updated return (s.139(8A)).
-- **Kinds of assessment**: summary processing (s.143(1)); scrutiny assessment (s.143(3)); **faceless assessment** (s.144B, since 2020); best judgment assessment (s.144); income escaping assessment and reassessment (ss.147 to 151, overhauled in 2021); search assessment (s.153A, later replaced by block assessment provisions).
-
-CASE: Union of India v Ashish Agarwal (2022) :: Facts: After a new reassessment regime took effect on 1 April 2021, the department issued about 90,000 reassessment notices under the old s.148. High Courts quashed them. || Issue: What should happen to these notices? || Held: The Supreme Court treated them as show-cause notices under the new s.148A, to be dealt with under the new procedure, using Article 142 to balance the revenue's interest with taxpayers' rights. || Significance: Shaped reassessment litigation.
+- **Return of income** (s.139): due dates vary by the type of assessee (individuals not needing audit, those needing audit, and those with transfer pricing reports). Belated returns (s.139(4)) and revised returns (s.139(5)) may be filed within the time allowed; an **updated return** (s.139(8A)) may be filed within a longer period on payment of additional tax, but not to reduce income or claim a refund.
+- **Kinds of assessment**:
+  - **summary processing** (s.143(1)): the return is processed electronically for arithmetical errors, incorrect claims apparent from the return, and mismatches with information on record; the assessee is told of any adjustment and may respond;
+  - **scrutiny assessment** (s.143(3)): after notice under s.143(2), the officer examines the return in detail and may call for evidence;
+  - **faceless assessment** (s.144B, since 2020): scrutiny is conducted electronically through the National Faceless Assessment Centre, with no physical interface and dynamic allocation of cases; a draft order is sent to the assessee, who may seek a personal hearing by video;
+  - **best judgment assessment** (s.144): where the assessee fails to file a return, comply with notices, or get his accounts audited as directed, after giving a show-cause notice;
+  - **income escaping assessment** (ss.147 to 151, overhauled in 2021): the officer must first conduct an inquiry and give the assessee a show-cause notice with the information suggesting that income has escaped assessment (s.148A), and pass an order deciding whether it is a fit case, before issuing a notice under s.148. The time limit is three years from the end of the assessment year, extended to five years where the escaped income is ₹50 lakh or more (as amended in 2024), with sanction from a higher authority (s.151);
+  - **search assessments**: block assessment of undisclosed income found in a search (Chapter XIV-B, restored from 2024).
+- **Under the Income-tax Act, 2025**: the same scheme continues with a single tax year and renumbered provisions.
 
 ## 2.8 Collection and recovery
 - Tax is collected by deduction at source (TDS, ss.192 to 206), collection at source (TCS, s.206C), advance tax (ss.207 to 219), and self-assessment tax (s.140A).
@@ -138,6 +169,9 @@ CASE: MEPCO Industries Ltd v CIT (2026) :: Facts: A company received a subsidy o
 * Five heads of income; clubbing (ss.60 to 64).
 * Assessment: summary, scrutiny, faceless, best judgment, reassessment (Ashish Agarwal).
 * Collection: TDS, TCS, advance tax; recovery; DTAA relief (Azadi Bachao).
+* Agricultural income exempt (s.10(1)) but used for rate purposes; trusts must apply 85% and not benefit interested persons (ss.11 to 13); political parties must keep audited accounts (s.13A).
+* Clubbing: spouse's remuneration (unless professional qualification), assets transferred to spouse or daughter-in-law, minor's income to the higher-income parent (s.64).
+* Reassessment: inquiry and show-cause under s.148A before s.148 notice; three years, five if escaped income is ₹50 lakh or more.
 
 QL: Explain how the residential status of an individual is determined and how it affects the incidence of tax.
 QL: Define "agricultural income". Is it taxable under the Income-tax Act?
@@ -146,31 +180,50 @@ QL: What are the provisions for relief from double taxation?
 QS: Clubbing of income
 QS: Tax year under the Income-tax Act, 2025
 QS: Vodafone case
+QS: Agricultural income
+QS: Clubbing of a minor's income
+QS: Faceless assessment
 
 MCQ: The Income-tax Act, 2025 came into force on || 1 April 2025 | *1 April 2026 | 1 July 2026 | 1 October 2025 || Replaces the 1961 Act.
 MCQ: Basic operations on land are essential for agricultural income, as held in || Kettlewell Bullen | *CIT v Raja Benoy Kumar Sahas Roy | Azadi Bachao | Ashish Agarwal || 1957.
 MCQ: Relief under a DTAA is provided by || s.91 | *s.90 | s.10 | s.143 || s.91 is unilateral relief.
 MCQ: In Tiger Global (2026), the Supreme Court held that a Tax Residency Certificate || is conclusive proof of treaty entitlement | *does not by itself secure treaty benefits where the structure lacks substance | is irrelevant to residence | overrides GAAR || Overturning the Delhi High Court.
+MCQ: A minor child's income from his own skill or talent is || clubbed with the father | clubbed with the mother | *not clubbed | taxed at a special rate || s.64(1A) proviso.
+MCQ: Before issuing a reassessment notice under s.148, the officer must || simply record reasons | *conduct an inquiry and give a show-cause notice under s.148A | obtain the assessee's consent | seek the ITAT's permission || 2021 regime.
 
 # 3 | Income tax authorities, settlement, appeals and penalties
 @topics Income tax authorities; Settlement of cases; Appeals and revisions; Penalties, offences and prosecution
 >> Tax disputes pass through a hierarchy of authorities and appeals ending in the Supreme Court. Penalties and prosecution enforce compliance; settlement was offered as an alternative route.
 
 ## 3.1 Income tax authorities (s.116)
-- The Central Board of Direct Taxes (CBDT, under the Central Boards of Revenue Act 1963), Principal Chief Commissioners and Chief Commissioners, Principal Commissioners and Commissioners, Commissioners (Appeals), Joint and Additional Commissioners, Deputy and Assistant Commissioners, Income Tax Officers, Tax Recovery Officers and Inspectors.
-- Powers include discovery, production of evidence, search and seizure (s.132), requisition (s.132A), survey (s.133A), and calling for information (s.133).
+- **Hierarchy** (s.116): the Central Board of Direct Taxes (CBDT, constituted under the Central Boards of Revenue Act, 1963); Principal Directors General and Directors General; Principal Chief Commissioners and Chief Commissioners; Principal Commissioners and Commissioners; Commissioners (Appeals); Joint and Additional Commissioners; Deputy and Assistant Commissioners; Income Tax Officers; Tax Recovery Officers; and Inspectors.
+- **The CBDT** (s.119) can issue instructions and circulars to the authorities; circulars that benefit the assessee bind the department, though not the courts or the assessee.
+- **Powers**:
+  - **civil court powers** (s.131): discovery and inspection, enforcing attendance and examining on oath, compelling production of books, and issuing commissions;
+  - **search and seizure** (s.132): authorised by senior officers on information leading them to have **reason to believe** that a person has not complied with a notice, will not comply, or is in possession of undisclosed money, bullion, jewellery or other assets; the reasons must be recorded, and an unauthorised or arbitrary search is open to challenge;
+  - **requisition** (s.132A) of assets held by another authority;
+  - **survey** (s.133A): entry into business premises during working hours to inspect books, verify cash and stock, and record statements; statements recorded in a survey are not by themselves conclusive evidence;
+  - **calling for information** (s.133) and **verifying information** received from third parties (s.133C).
+- **Faceless regime**: assessments, appeals and penalties are largely carried out through faceless centres, reducing direct contact between officers and taxpayers.
 
 ## 3.2 Settlement of cases (s.245A onwards)
 - The **Income Tax Settlement Commission** allowed an assessee to make full and true disclosure of undisclosed income and settle the case once in a lifetime, with immunity from penalty and prosecution.
 - It was wound up from 1 February 2021 by the Finance Act, 2021, and pending cases were transferred to **Interim Boards for Settlement**. The **Dispute Resolution Committee** (s.245MA) for small taxpayers and the **Vivad se Vishwas** schemes (2020 and 2024) are alternative routes.
 
 ## 3.3 Appeals and revisions (ss.246 to 269)
-- **First appeal** to the Commissioner (Appeals), or to the Joint Commissioner (Appeals) for smaller cases, under s.246A; faceless appeals since 2020.
-- **Second appeal** to the **Income Tax Appellate Tribunal** (s.253), the final fact-finding authority.
-- **Appeal to the High Court** (s.260A) on a substantial question of law; **appeal to the Supreme Court** (s.261).
-- **Revision** by the Commissioner: s.263 (orders erroneous and prejudicial to the revenue) and s.264 (on the assessee's application or suo motu, in favour of the assessee).
+| Stage | Forum | Section | Time limit | Nature |
+|---|---|---|---|---|
+| First appeal | Commissioner (Appeals), or Joint Commissioner (Appeals) for smaller cases | ss.246, 246A | Thirty days from the order (s.249); delay may be condoned | Faceless since 2020; admitted tax on the return must be paid first (s.249(4)) |
+| Second appeal | Income Tax Appellate Tribunal | s.253 | Sixty days (s.253(3)) | Final fact-finding authority; both the assessee and the department may appeal |
+| Third appeal | High Court | s.260A | 120 days | Only on a substantial question of law |
+| Final appeal | Supreme Court | s.261 | As allowed | Against the High Court's judgment, with a certificate or by special leave |
 
-CASE: Malabar Industrial Co Ltd v Commissioner of Income Tax (2000) :: Facts: The Commissioner used his revisional power under s.263 to set aside an assessment order that he considered wrong and harmful to the revenue. || Issue: When can the Commissioner revise an order under s.263? || Held: Only if it is both erroneous and prejudicial to the interests of the revenue. Where the officer adopts one of two possible views and the Commissioner disagrees, the order cannot be treated as erroneous unless the view taken is unsustainable in law. || Significance: The standard test under s.263.
+- **Powers of the Commissioner (Appeals)** (s.251): may confirm, reduce, enhance (after notice) or annul the assessment; cannot set aside and remand in most cases.
+- **Department's appeals**: the CBDT sets monetary limits below which the department does not appeal.
+- **Revision by the Commissioner**:
+  - **s.263**: he may revise an order that is both **erroneous** and **prejudicial to the interests of the revenue**, after hearing the assessee, within two years from the end of the financial year in which the order was passed (*Malabar Industrial*, 2000);
+  - **s.264**: he may revise any order (other than one under s.263) on the assessee's application or on his own motion, but not to the assessee's prejudice; the application must be made within one year.
+- **Rectification** (s.154): any authority may correct a mistake apparent from the record within four years.
 
 ## 3.4 Penalties, offences and prosecution (ss.270 to 280)
 - **Penalty for under-reporting and misreporting income** (s.270A, from 2017): 50% of the tax on under-reported income, and 200% for misreporting (such as misrepresentation or suppression of facts). Immunity is possible under s.270AA if tax is paid and no appeal is filed.
@@ -181,6 +234,8 @@ CASE: Malabar Industrial Co Ltd v Commissioner of Income Tax (2000) :: Facts: Th
 * The Settlement Commission was wound up in 2021; Interim Boards, DRC and Vivad se Vishwas replaced it.
 * Appeals: CIT(A), ITAT, High Court (substantial question of law), Supreme Court; revisions under ss.263 and 264 (Malabar Industrial).
 * Penalties: s.270A (50% and 200%); prosecution for wilful evasion, with a presumption of mens rea.
+* Appeals: CIT(A) within 30 days, ITAT within 60, High Court within 120 on a substantial question of law; s.263 revision within two years; s.264 for the assessee.
+* Search needs recorded reason to believe (s.132); survey statements are not conclusive (s.133A).
 
 QL: Discuss the appellate structure under the Income-tax Act, including revision powers of the Commissioner.
 QL: Explain the provisions relating to penalties and prosecution for tax evasion.
@@ -191,6 +246,7 @@ QS: Faceless assessment
 MCQ: The Income Tax Settlement Commission was wound up with effect from || 1 April 2020 | *1 February 2021 | 1 April 2026 | 1 July 2017 || Finance Act, 2021.
 MCQ: The penalty for misreporting of income under s.270A is || 50% | *200% | 100% | 300% || Of tax on misreported income.
 MCQ: An order is revisable under s.263 only if it is both erroneous and prejudicial to the revenue, as held in || Ashish Agarwal | *Malabar Industrial Co v CIT | Vodafone | Azadi Bachao || 2000.
+MCQ: An appeal to the High Court under s.260A lies only on || any question of fact | *a substantial question of law | penalty matters | revision orders || Within 120 days.
 
 # 4 | Wealth Tax Act
 @topics Definitions: asset, net wealth; Valuation date; Deemed assets; Exempted assets
@@ -229,8 +285,20 @@ MCQ: Wealth tax was abolished with effect from assessment year || 2010-11 | *201
 >> Indirect taxes are levied on goods and services and passed on to the consumer. India moved from a cascade of Central and State levies to a unified GST in 2017.
 
 ## 5.1 Direct and indirect taxes
-- A **direct tax** falls on the person who pays it and cannot be shifted (income tax).
-- An **indirect tax** is collected from one person but passed on to another, ultimately the consumer (customs, excise, sales tax, service tax, GST).
+- **Direct tax**: the person on whom it is imposed bears it and cannot shift it to someone else. Examples: income tax, corporation tax, and the former wealth tax.
+- **Indirect tax**: imposed on one person (usually the supplier or manufacturer) but passed on to another, ultimately the consumer, through the price. Examples: customs duty, central excise, and GST (which subsumed sales tax and service tax).
+- **Points of difference**:
+
+| | Direct tax | Indirect tax |
+|---|---|---|
+| Incidence and impact | On the same person | On different persons |
+| Progression | Can be progressive (higher rates on higher incomes) | Generally regressive (everyone pays the same rate on a purchase) |
+| Evasion | Easier to evade by concealing income | Harder, as it is collected at each transaction |
+| Collection cost | Higher | Lower, collected through businesses |
+| Effect on prices | Little direct effect | Raises prices; may be inflationary |
+
+- **Constitutional basis**: Parliament taxes income other than agricultural income (Entry 82, List I), customs (Entry 83), and, with the States, goods and services under Article 246A (since 2016).
+- **The test courts use**: in deciding whether a levy is a tax on goods (sales tax) or something else (such as a tax on income or property), courts look at its "pith and substance" and the taxable event, not merely its name.
 
 ## 5.2 The pre-GST structure
 - **Union**: customs duty (Entry 83, List I), central excise (Entry 84), service tax (Entry 92C, 2003), and Central Sales Tax on inter-State sales (Entry 92A).
@@ -273,8 +341,13 @@ MCQ: The 46th Amendment, which created deemed sales, followed || BSNL | *State o
 CASE: Tata Iron and Steel Co Ltd v S.R. Sarkar (1960) :: Facts: TISCO sold steel which moved from its works in Bihar to buyers in other States, and two States claimed to tax the sales under the Central Sales Tax Act. || Issue: How are inter-State sales classified, and which State collects the tax? || Held: Clauses (a) and (b) of s.3 are mutually exclusive. A sale that occasions the movement of goods falls under clause (a); a later sale effected by transfer of documents of title during the movement falls under clause (b). Under s.9, the tax is collected by the State from which the movement of goods commences. || Significance: The leading case on inter-State sales.
 
 ## 6.4 Registration of dealers (s.7)
-- A dealer liable to tax must register; a dealer may also voluntarily register. The certificate of registration specifies the classes of goods that may be purchased at the concessional rate against Form C.
-- Rates: 2% against Form C for sales to registered dealers (reduced from 4% by 2008); otherwise the local VAT rate.
+- **Compulsory registration** (s.7(1)): every dealer liable to pay tax under the CST Act must apply for registration to the authority in the appropriate State.
+- **Voluntary registration** (s.7(2)): a dealer liable to tax under the State sales tax law may apply for registration under the CST Act even if he is not yet liable under it.
+- **Contents of the certificate** (s.7(3) and (4)): the certificate specifies the classes of goods that the dealer may purchase from other States at the concessional rate against Form C, for resale, use in manufacture, telecommunications, mining, power generation, or packing.
+- **Cancellation** (s.7(4)): for ceasing business, failure to pay tax, or misuse of the certificate.
+- **Rates** (s.8): two per cent on inter-State sales to registered dealers against Form C (reduced from four per cent by 2008); otherwise the local VAT rate. Exports and sales in the course of import are exempt (s.5).
+- **Misuse** (s.10): false declarations or use of Form C for goods not covered by the certificate are offences; a penalty may be imposed instead of prosecution (s.10A).
+- **After GST**: since 2017, the CST Act applies only to the goods still outside GST (petroleum crude, high-speed diesel, motor spirit, natural gas, aviation turbine fuel, and alcoholic liquor for human consumption).
 
 ## 6.5 Liability in special cases
 The Act makes special provision for liability on transfer of business, of companies in liquidation, of directors of private companies in liquidation, of partners of firms, and of guardians, trustees and agents. These make the relevant persons jointly and severally liable for unpaid tax.
@@ -377,14 +450,28 @@ MCQ: The functionality test for "plant" under s.17(5)(d) CGST was applied in || 
 - Appeals lay to the Appellate Deputy Commissioner, then to the Sales Tax Appellate Tribunal, and then to the High Court on a question of law (revision).
 
 ## 9.2 Authorities under GST
-- Central tax officers under the CGST Act (s.3: Principal Chief Commissioners, Chief Commissioners, Commissioners and others) and State tax officers under the SGST Acts. Cross-empowerment allows both to act, but a taxpayer is assigned to one administration.
-- **Appellate structure**: Appellate Authority (s.107), GSTAT (s.109 and s.112), High Court (s.117) and Supreme Court (s.118).
-- **Advance Ruling Authorities** (s.95 onwards) give binding rulings on questions referred by applicants.
+- **Officers**: central tax officers under the CGST Act (s.3: Principal Chief Commissioners, Chief Commissioners, Commissioners and others) and State tax officers under the SGST Acts. Cross-empowerment allows both to act, but each taxpayer is assigned to one administration for audit and assessment.
+- **GST Council** (Article 279A): the Union Finance Minister and State Finance Ministers recommend rates, exemptions, thresholds and model laws. Its recommendations are persuasive, not binding, on Parliament and the State legislatures (*Union of India v Mohit Minerals*, 2022).
+- **Appeals**:
+
+| Stage | Forum | Section | Time limit | Pre-deposit |
+|---|---|---|---|---|
+| First appeal | Appellate Authority | s.107 | Three months from the order (one more month on sufficient cause) | Admitted tax plus ten per cent of the disputed tax, subject to a ceiling |
+| Second appeal | GST Appellate Tribunal (GSTAT), functioning from late 2025 | ss.109 and 112 | Three months | A further percentage of the remaining disputed tax, subject to a ceiling |
+| Third appeal | High Court | s.117 | 180 days | On a substantial question of law |
+| Final appeal | Supreme Court | s.118 | As allowed | From the High Court or GSTAT's national bench |
+
+- **Stay of recovery**: on payment of the pre-deposit, recovery of the balance is stayed while the appeal is pending (s.107(7)).
+- **Revision** (s.108): the revisional authority may revise an order that is erroneous and prejudicial to the revenue.
+- **Advance rulings** (ss.95 to 106): an applicant may seek a ruling on classification, valuation, applicability of a notification, input tax credit, liability to register, and whether a transaction is a supply. The ruling is binding only on the applicant and the jurisdictional officer (s.103), and may be appealed to the Appellate Authority for Advance Ruling (s.100).
+- **Arrest and safeguards**: arrest powers (s.69) are subject to the safeguards of the BNSS and Article 22, including written grounds of arrest (*Radhika Agarwal*, 2025).
 
 * APGST: Commissioner and subordinate officers (ss.3 and 4); appeals to the Deputy Commissioner, Tribunal and High Court.
 * GST: Central and State officers; Appellate Authority, GSTAT, High Court, Supreme Court; Advance Rulings.
+* GST appeals: Appellate Authority (three months, pre-deposit), GSTAT, High Court (180 days), Supreme Court; advance rulings bind only the applicant and jurisdictional officer (s.103); GST Council recommendations not binding (Mohit Minerals).
 
 QL: Describe the hierarchy of sales tax authorities and the appellate structure under the APGST Act and under GST.
 QS: Advance ruling under GST
 
 MCQ: The second appellate forum under GST is || the Appellate Authority | *GSTAT | the High Court | the GST Council || ss.109 and 112 CGST Act.
+MCQ: The recommendations of the GST Council were held to be persuasive and not binding in || Safari Retreats | *Union of India v Mohit Minerals | Radhika Agarwal | Ashish Agarwal || 2022.
