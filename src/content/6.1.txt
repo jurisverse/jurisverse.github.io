@@ -19,7 +19,16 @@
 >> Good drafting says exactly what is intended, once, in plain words, so that it cannot be misunderstood. Every legal document should be accurate, complete, consistent and readable.
 
 ## 1.1 What drafting is
-- Drafting is the art of putting legal transactions, claims and rules into writing so that they have the intended legal effect. It covers **pleadings** (documents filed in court), **conveyancing** (deeds transferring or creating interests in property), and **legislative drafting** (statutes and rules).
+- **Meaning**: drafting is the art of putting legal transactions, claims and rules into writing so that they have the intended legal effect, and no other.
+- **Three branches**:
+  - **pleadings**: documents filed in court (plaints, written statements, petitions, applications, complaints, appeals), governed by the CPC (Order VI to VIII) and the BNSS;
+  - **conveyancing**: deeds that transfer or create interests in property (sale, mortgage, lease, gift, will, power of attorney), governed by the TPA, the Registration Act and the Stamp Act;
+  - **legislative drafting**: statutes, rules, regulations and bye-laws.
+- **Why it matters**:
+  - in pleadings, a party is bound by its pleadings; facts not pleaded cannot ordinarily be proved, and material facts must be stated concisely (Order VI, Rule 2 CPC);
+  - in conveyancing, when the terms of a transaction are reduced to writing, oral evidence cannot generally be given to contradict or vary them (ss.94 and 95 BSA), so the document is the transaction;
+  - in legislation, the words of the statute are the law, and ambiguity leads to litigation.
+- **Skills required**: knowledge of the substantive law and procedure, clear thinking about the client's purpose, precise and plain language, and careful checking.
 
 ## 1.2 Core principles
 1. **Know the facts and the law first.** Interview the client, collect documents, identify the cause of action and the relief, and check limitation, jurisdiction, stamp duty and registration requirements.
@@ -59,11 +68,16 @@ MCQ: Compulsory registration of documents is governed by || s.49 Registration Ac
 >> Legislative drafting turns a policy decision into enforceable rules. Plain language makes those rules understandable to the citizens and institutions who must follow them.
 
 ## 2.1 Stages of legislative drafting (Thornton)
-1. **Understanding the proposal**: what problem the policy is meant to solve, and what the existing law is.
-2. **Analysis**: consistency with the Constitution (legislative competence, fundamental rights), existing laws, international obligations and practical enforcement.
-3. **Design**: choose the structure, the legal mechanisms (prohibitions, licences, duties, rights, offences, institutions) and the enforcement machinery.
-4. **Composition**: write the text.
+G.C. Thornton, *Legislative Drafting*, describes five stages:
+1. **Understanding the proposal**: what problem the policy is meant to solve, who is affected, and what the existing law is. The drafter must get clear instructions from the department.
+2. **Analysis**: consistency with the Constitution (legislative competence under the Seventh Schedule, fundamental rights), existing laws (which must be amended or repealed), international obligations and practical enforcement.
+3. **Design**: choose the structure, the legal mechanisms (prohibitions, licences, duties, rights, offences, institutions) and the enforcement machinery, and prepare an outline.
+4. **Composition**: write the text, using consistent terms, definitions and a logical order.
 5. **Scrutiny and testing**: check the draft against the policy, test it on hypothetical cases, and revise.
+- **Indian practice**:
+  - Government Bills of the Union are drafted by the **Legislative Department** of the Ministry of Law and Justice, on instructions from the administrative ministry; States have their own law departments;
+  - the **Pre-Legislative Consultation Policy (2014)** asks ministries to publish draft Bills, with a brief justification and estimated financial implications, for public comments for at least 30 days;
+  - Bills may be referred to Department-related Standing Committees or Select Committees of Parliament for detailed scrutiny.
 
 ## 2.2 Structure of a Bill
 | Part | Content |
@@ -79,9 +93,16 @@ MCQ: Compulsory registration of documents is governed by || s.49 Registration Ac
 | Schedules | Lists, forms, details |
 
 ## 2.3 Primary and subordinate legislation
-- **Primary legislation**: Acts of Parliament or the State legislature.
-- **Subordinate legislation**: rules, regulations, bye-laws and notifications made under an Act. They must stay within the parent Act (not ultra vires), must not delegate essential legislative functions, and are laid before the legislature for scrutiny.
-- Drafting rules: cite the enabling section, follow the Act's definitions, and do not create offences or taxes unless authorised.
+- **Primary legislation**: Acts of Parliament or the State legislatures, and Ordinances (Arts. 123 and 213), which have the same force while they last.
+- **Subordinate (delegated) legislation**: rules, regulations, bye-laws, schemes and notifications made by the executive or other bodies under powers given by an Act.
+- **Why delegation is needed**: Parliament lacks time and technical expertise, details need flexibility, and emergencies require quick action.
+- **Limits on delegation**:
+  - the legislature cannot delegate its **essential legislative function**: it must lay down the policy and guidelines, leaving only details to the delegate (*In re Delhi Laws Act*, 1951);
+  - delegated legislation must be within the powers conferred by the parent Act and consistent with it and the Constitution;
+  - a "Henry VIII clause", allowing the executive to amend the parent Act, is viewed with suspicion and allowed only narrowly (usually a power to remove difficulties for a limited period).
+- **Legislative control**: rules are usually required to be **laid before each House** of Parliament (commonly for thirty days), which may modify or annul them; the **Committees on Subordinate Legislation** of both Houses scrutinise them.
+- **Judicial control**: delegated legislation may be struck down if it is beyond the parent Act, violates fundamental rights or other constitutional provisions, or is manifestly arbitrary or unreasonable (*Indian Express Newspapers v Union of India*, 1985).
+- **Drafting rules**: cite the enabling section; follow the Act's definitions; do not create offences, taxes or retrospective effect unless the Act expressly authorises it; and ensure publication in the Official Gazette.
 
 ## 2.4 Plain language techniques
 - Write for the reader: identify who must act, and address them directly where possible.
@@ -106,6 +127,8 @@ END
 * Structure of a Bill: titles, commencement, definitions, substantive, administrative, offences, miscellaneous, repeal and savings, schedules.
 * Subordinate legislation must stay within the parent Act.
 * Plain language: active voice, "must" and "may", short sentences, consistent terms, no archaic words.
+* Essential legislative function cannot be delegated (In re Delhi Laws Act, 1951); rules are laid before Parliament and reviewed by courts (Indian Express Newspapers, 1985).
+* Pre-Legislative Consultation Policy (2014): draft Bills published for at least 30 days.
 
 QL: Explain the stages of legislative drafting and the structure of a Bill.
 QL: What is plain language drafting? Illustrate with examples how a legal provision can be redrafted in plain language.
