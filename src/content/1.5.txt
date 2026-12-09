@@ -565,7 +565,7 @@ MCQ: Under s.24 HMA, interim maintenance can be claimed by || only the wife | *e
 MCQ: Divorced Muslim women can claim maintenance under s.125 CrPC, as held in || Shah Bano only | Danial Latifi only | *Mohd. Abdul Samad v State of Telangana | Shamim Ara || 2024.
 
 # 6 | The child and the family
-@topics Legitimacy; Adoption; Custody, maintenance and education; Guardianship
+@topics Legitimacy; Adoption; Custody, maintenance and education; Guardianship: natural, testamentary, court-appointed and de facto guardians, powers and removal
 >> Family law treats the welfare of the child as paramount: in deciding legitimacy, adoption, custody and guardianship, the child's interest prevails over the claims of parents.
 
 ## 6.1 Legitimacy
@@ -621,18 +621,105 @@ CASE: Roxann Sharma v Arun Sharma (2015) :: Facts: A father obtained interim cus
 - Education: Art. 21A (free and compulsory education for 6 to 14), Art. 51A(k), and the Right of Children to Free and Compulsory Education Act, 2009.
 
 ## 6.4 Guardianship
-### Hindu Minority and Guardianship Act, 1956
-- **Kinds of guardians**: natural guardian (s.6), testamentary guardian appointed by will (s.9), guardian appointed or declared by court (under the Guardians and Wards Act), and de facto guardian (who cannot deal with the minor's property, s.11).
+A guardian is a person with legal authority over a minor's person, property, or both. The law asks four questions about every guardian: who qualifies, on what conditions, with what powers, and who can remove or displace them. The Hindu Minority and Guardianship Act, 1956 (HMGA) is supplemental to the Guardians and Wards Act, 1890 (GWA) (s.2 HMGA); the GWA is the secular, procedural law that applies to every community and contains the court's powers of appointment and removal.
+
+### Who is a minor and who is a guardian
+- **Minor** (s.4(a) HMGA): a person who has not completed eighteen years (the age of majority under the Indian Majority Act, 1875).
+- **Guardian** (s.4(b) HMGA): a person having the care of the person of a minor or of his property, or of both, and includes (i) a natural guardian, (ii) a guardian appointed by the will of the minor's father or mother, (iii) a guardian appointed or declared by a court, and (iv) a person empowered to act as such by or under any enactment relating to any court of wards.
+- **De facto guardian** is not in this list. That omission is deliberate (see s.11 below).
+
+| Kind | Source of authority | Main section | Can deal with immovable property? |
+|---|---|---|---|
+| Natural guardian | Relationship (father, mother, husband) | s.6, s.7 HMGA | Only with the court's previous permission (s.8) |
+| Testamentary guardian | Will of the father or mother | s.9 HMGA | Same limits as a natural guardian, plus any limits in the will |
+| Court-appointed or declared guardian | Order of the District Court or Family Court | ss.7 to 19 GWA | Only with the court's permission (s.29 GWA) |
+| De facto guardian | None; a person who simply looks after the minor | s.11 HMGA | No. Any disposal is void |
+
+### 1. Natural guardian (ss.6, 7, 8 HMGA)
 SEC: s.6, HMGA :: The natural guardians of a Hindu minor, in respect of the minor's person and property (excluding his undivided interest in joint family property), are: (a) in the case of a boy or an unmarried girl, the father, and after him, the mother; provided that the custody of a minor who has not completed five years shall ordinarily be with the mother; (b) in the case of an illegitimate boy or unmarried girl, the mother, and after her, the father; (c) in the case of a married girl, the husband.
+
+- **Conditions and disqualifications** (proviso to s.6): no person is entitled to act as natural guardian if he or she (a) has ceased to be a Hindu, or (b) has completely and finally renounced the world by becoming a hermit (vanaprastha) or an ascetic (yati or sanyasi).
+- "Father" and "mother" do **not** include a step-father or step-mother (Explanation to s.6).
+- **Adopted son** (s.7): natural guardianship passes on adoption to the adoptive father and after him to the adoptive mother.
+- **Undivided interest in joint family property** is excluded. Where that property is managed by an adult member of the family (the karta), no guardian may be appointed for the minor's undivided interest, though the High Court may still appoint one (s.12).
+- **A minor cannot be guardian of another minor's property** (s.10).
+- **"After him"** means "in the absence of" the father, not "after his death" (Githa Hariharan). So the mother acts as natural guardian whenever the father is absent, uninterested or unable to act.
 
 CASE: Githa Hariharan v Reserve Bank of India (1999) :: Facts: The RBI refused to accept an application for investment signed by the mother as guardian of her minor son, insisting that the father sign. || Issue: Can the mother be the natural guardian while the father is alive? || Held: Yes. The word "after" in s.6(a) does not mean "after the lifetime of the father" but "in the absence of the father", which includes his indifference or inability to look after the minor. So read, the provision does not discriminate against mothers. || Significance: Advances gender equality in guardianship.
 
-- **Powers of a natural guardian** (s.8): may do all acts necessary or reasonable for the benefit of the minor or the realisation, protection or benefit of the minor's estate; but cannot, without the court's permission, mortgage, charge, sell, gift, exchange or otherwise transfer immovable property, or lease it for more than five years or beyond one year after the minor attains majority. A transfer in breach is voidable at the instance of the minor.
-- **Welfare paramount** (s.13).
+### 1A. Powers of the natural guardian (s.8 HMGA)
+- **General power** (s.8(1)): may do all acts which are necessary or reasonable and proper for the benefit of the minor or for the realisation, protection or benefit of the minor's estate. But the guardian can **never bind the minor by a personal covenant** (for example, a promise that makes the minor personally liable).
+- **Acts needing the court's previous permission** (s.8(2)):
+  - mortgaging, charging, or transferring by sale, gift, exchange or otherwise any part of the minor's immovable property;
+  - leasing any part of it for more than five years, or for a term extending more than one year beyond the date on which the minor will attain majority.
+- **Effect of breach** (s.8(3)): a disposal in contravention of s.8(1) or (2) is **voidable** (not void) at the instance of the minor or any person claiming under him.
+- **When permission is given** (s.8(4)): only in case of necessity or for an evident advantage to the minor.
+- **Procedure** (s.8(5)): the application is made to the court under the GWA as if it were an application under s.29 of that Act, and an appeal lies from the order.
+- **How the minor avoids the transfer**: within three years of attaining majority (Art. 60, Limitation Act, 1963), either by a suit to set it aside or, since 2025, by clear conduct such as selling the property himself (K.S. Shivappa).
 
-### Muslim law
-- **Guardianship of the person** (for custody, see hizanat).
-- **Guardianship of property**: the father; the executor appointed by the father's will; the paternal grandfather; the executor of the paternal grandfather. The mother is not a natural guardian of property, though she may be appointed by the court.
+CASE: Vishambhar v Laxminarayana (2001) :: Facts: A mother, acting as natural guardian of her minor children, sold two parcels of their land in 1967 and 1974 without the court's permission and, it was alleged, without legal necessity. Years later the children sued to recover the land. || Issue: Is a sale by a natural guardian without the court's permission void or voidable, and must the minor sue to set it aside? || Held: It is voidable under s.8(3), not void. The minor must have it set aside, and the suit must be brought within the period allowed by Art. 60 of the Limitation Act (three years from attaining majority). The suit, filed out of time, failed. || Significance: The leading case on s.8(3): a voidable sale stands until the minor avoids it in time.
+
+CASE: K.S. Shivappa v K. Neelamma (2025) :: Facts: In 1971 a father, as natural guardian, sold two plots that had been bought in the names of his minor sons, without the District Court's permission. After attaining majority, the sons themselves sold the plots to another buyer. A later purchaser claiming through the father's sale challenged that title. || Issue: Must a minor, on attaining majority, file a suit to set aside the guardian's voidable sale, or can he repudiate it by conduct? || Held: A suit is not the only way. Within limitation, the former minor may repudiate the guardian's voidable transfer by clear and unequivocal conduct, such as executing a fresh sale of the same property. The trial court's decree was restored. || Significance: Explains Vishambhar: what s.8(3) requires is a timely repudiation, not necessarily a suit.
+
+### 2. Testamentary guardian (s.9 HMGA)
+- **Who may appoint**: a Hindu father entitled to act as natural guardian of his minor legitimate children may, by will, appoint a guardian of the minor's person, property (other than an undivided interest in joint family property) or both (s.9(1)).
+- **Father's appointment and a surviving mother** (s.9(2)): the father's appointment has **no effect** if he dies before the mother, but it **revives** if the mother then dies without appointing a guardian by her own will.
+- **Mother's power** (s.9(3)): a Hindu widow, or a mother entitled to act as natural guardian because the father is disqualified, may appoint a guardian by will for her minor legitimate children.
+- **Illegitimate children** (s.9(4)): the mother may appoint by will; the father cannot.
+- **Powers** (s.9(5)): the testamentary guardian acts after the death of the parent who appointed him and has the rights of a natural guardian, subject to the limits in the Act (including s.8) and in the will.
+- **When the office ends** (s.9(6)): where the minor is a girl, the testamentary guardian's rights cease on her marriage.
+
+TIP: The order of priority among parents: while the father lives, he is natural guardian (the mother in his absence, Githa Hariharan). If he dies first, the mother becomes natural guardian, and his testamentary appointment is suspended. If she dies without appointing anyone by will, his appointment revives. If she does appoint, her appointee prevails.
+
+### 3. Guardian appointed or declared by the court (Guardians and Wards Act, 1890)
+- **Which court**: the District Court (s.4(4) GWA), or the Family Court where one has been set up (s.7 Family Courts Act, 1984), having jurisdiction where the minor ordinarily resides (s.9 GWA).
+- **Power to appoint or declare** (s.7): where the court is satisfied that it is for the welfare of the minor, it may appoint a guardian of the minor's person, property or both, or declare a person to be such guardian.
+- **Who may apply** (s.8): the person who wants to be guardian, any relative or friend of the minor, or the Collector.
+- **Notice** (s.11): the court fixes a date for hearing and gives notice to the parents and others. This is procedural: notice to an uninvolved putative father is not mandatory where the mother applies (ABC v State, NCT of Delhi).
+- **What the court considers** (s.17): the welfare of the minor, in the light of the law to which the minor is subject, and the minor's age, sex and religion, the character and capacity of the proposed guardian and nearness of kin, any wishes of a deceased parent, any existing or previous relations with the minor, and the minor's own preference if old enough to form an intelligent one. Section 13 HMGA makes the welfare of the minor the paramount consideration for Hindus.
+- **When the court cannot appoint** (s.19): a guardian of the person of a married female minor whose husband is not, in the court's opinion, unfit; or of a minor whose father or mother is living and is not, in the court's opinion, unfit (the reference to "mother" was added in 2010).
+- **Powers** (ss.24 to 31): a guardian of the person must look after the ward's support, health and education (s.24). A guardian of property must deal with it as carefully as a man of ordinary prudence would deal with his own (s.27), and needs the court's previous permission to mortgage, charge, sell, gift or exchange immovable property, or to lease it for more than five years or beyond one year after majority (s.29). A transfer in breach is voidable at the instance of any other person affected by it (s.30). Permission is granted only for necessity or evident advantage (s.31).
+
+CASE: ABC v State (NCT of Delhi) (2015) :: Facts: An unmarried Christian mother, who had brought up her son alone, wanted to make him her nominee in her savings and insurance and was told she needed either to name the father or to obtain a guardianship certificate. She applied under s.7 GWA to be declared sole guardian, but refused to name the father. The lower courts insisted on notice to him under s.11. || Issue: Must an unwed mother give notice to the child's putative father before she can be appointed guardian? || Held: No. Section 11 is procedural and must be read in the light of the Act's object, the welfare of the child. Where the father has not been involved in the child's life, notice to him is not mandatory, and the mother's application must be decided on the child's welfare. The Court also directed that an unwed mother may obtain a birth certificate for her child on an affidavit. || Significance: Places the child's welfare over procedural rights of an absent father.
+
+### 4. De facto guardian (s.11 HMGA)
+- A de facto guardian is a person who, without any legal authority, takes charge of a minor's person or property (for example, an uncle, elder sibling or grandmother looking after an orphan).
+- Before 1956, Hindu law allowed such a person to alienate the minor's property for legal necessity or benefit of the estate (Hanooman Persaud Panday, 1856).
+SEC: s.11, HMGA :: After the commencement of this Act, no person shall be entitled to dispose of, or deal with, the property of a Hindu minor merely on the ground of his or her being the de facto guardian of the minor.
+- **Effect**: a transfer by a de facto guardian is **void** from the start. It need not be set aside by suit, and the transferee acquires nothing (Madhegowda). Contrast the natural guardian's unauthorised sale, which is only voidable (s.8(3)).
+- A de facto guardian may still look after the minor's person and do day-to-day acts of care; the bar is on dealing with property.
+
+CASE: Madhegowda v Ankegowda (2002) :: Facts: After the owner of some land died, the elder of two sisters took charge of the younger, minor sister and sold the minor's share of the property. The minor later claimed the land. || Issue: Can a person acting as de facto guardian alienate a Hindu minor's property after the HMGA? || Held: No. There is, strictly, no such thing in law as a de facto guardian; such a person is at most a de facto manager. Section 11 applies to all kinds of a minor's property, and a transfer by a de facto guardian is void ab initio, not merely voidable, so the minor need not sue to set it aside. || Significance: The leading case on s.11.
+
+### 5. Muslim law of guardianship
+- **Guardianship of the person and custody (hizanat)**: the mother has custody of a young child (Hanafi law: a son until seven, a daughter until puberty), but the father remains the natural guardian of the person. See 6.3.
+- **Guardianship of property (legal or de jure guardians)**, in order: (i) the father; (ii) the executor appointed by the father's will; (iii) the paternal grandfather; (iv) the executor appointed by the paternal grandfather's will. The mother, brother or uncle is not a legal guardian of property, though any of them may be appointed by the court under the GWA.
+- **Powers of a legal guardian**: may deal with movables for the minor's benefit; may sell immovable property only in limited cases of necessity or clear advantage (classical texts list cases such as payment of the deceased's debts, the minor's maintenance where there is no other means, or the property falling into decay).
+- **Court-appointed (certified) guardian**: governed by the GWA (s.29 permission).
+- **De facto guardian**: has no power to sell or mortgage the minor's immovable property; such a transfer is void (Imambandi).
+
+CASE: Imambandi v Mutsaddi (1918) :: Facts: After a Muslim man died, his widow took charge of their minor children and their property. Acting as their guardian, she sold the children's shares in his immovable property. The buyers later sought to enforce the sale. || Issue: Can a de facto guardian of a Muslim minor sell the minor's immovable property? || Held: No. The Privy Council held that under Muslim law only a legal (de jure) guardian can deal with a minor's immovable property. A mother who merely has charge of the minor is a de facto guardian with no power to convey it, and the transferee acquires no title enforceable against the minor. || Significance: The leading case on de facto guardians in Muslim law; followed by the Supreme Court in Mohd. Amin v Vakil Ahmad (1952).
+
+### 6. Who can remove a guardian, and when guardianship ends
+Removal depends on the kind of guardian.
+
+| Guardian | How the office ends or is taken away | Authority |
+|---|---|---|
+| Natural guardian | Loses the right automatically on ceasing to be a Hindu or renouncing the world (s.6 proviso). Can be displaced by the court when the court appoints another guardian for the minor's welfare: an appointment under s.7 GWA implies removal of any guardian not appointed by will or by the court (s.7(2) GWA). Under s.13 HMGA, no one is entitled to guardianship if the court thinks it is not for the minor's welfare | District Court or Family Court |
+| Testamentary guardian | Removed by the court under s.39 GWA on the grounds below; rights over a girl end on her marriage (s.9(6)) | District Court or Family Court |
+| Court-appointed or declared guardian | Removed by the court under s.39 GWA; may also apply to be discharged (s.40) | The court that appointed him |
+| De facto guardian | Has no legal office to remove; any person can apply under s.7 GWA for appointment of a proper guardian, and transfers by the de facto guardian are void (s.11) | District Court or Family Court |
+
+SEC: s.39, Guardians and Wards Act, 1890 (in substance) :: The court may, on the application of any person interested or on its own motion, remove a guardian appointed or declared by the court, or a guardian appointed by will or other instrument, for any of these causes: (a) abuse of his trust; (b) continued failure to perform the duties of his trust; (c) incapacity to perform those duties; (d) ill-treatment, or neglect to take proper care, of the ward; (e) contumacious disregard of any provision of the Act or any order of the court; (f) conviction of an offence implying, in the court's opinion, a defect of character which unfits him to be guardian; (g) having an interest adverse to the faithful performance of his duties; (h) ceasing to reside within the local limits of the court's jurisdiction; (i) in the case of a guardian of property, bankruptcy or insolvency; (j) ceasing to be guardian, or to be entitled to act as guardian, under the law to which the minor is subject.
+
+- **Protection for a guardian appointed by will** (proviso to s.39): he cannot be removed (i) for adverse interest under (g), unless the adverse interest arose after the death of the person who appointed him, or that person appointed him without knowing of it; or (ii) for residence outside the jurisdiction under (h), unless his residence makes it impracticable for him to carry out his duties.
+- **Discharge** (s.40): a guardian appointed or declared by the court may apply to be discharged; the court discharges him if there is sufficient reason.
+- **Successor** (s.42): when a guardian dies, is removed or discharged, the court may appoint or declare another.
+- **Cessation of authority** (s.41):
+  - a guardian of the person ceases on death, removal or discharge; when a Court of Wards takes charge of the ward's person; when the ward ceases to be a minor; when a female ward marries a husband who is not unfit to be her guardian; and, where the guardian was appointed because the parent was unfit, when the parent ceases to be unfit;
+  - a guardian of property ceases on death, removal or discharge; when a Court of Wards takes charge of the property; and when the ward ceases to be a minor.
+
+TIP: For a problem question, take each guardian in turn and ask four things: (1) is he a guardian at all (natural, testamentary, court, or only de facto)? (2) is he disqualified (s.6 proviso, s.10, s.19 GWA)? (3) did he act within his powers (s.8 HMGA or s.29 GWA, with the court's permission)? (4) is the transaction void (s.11) or voidable (s.8(3), s.30 GWA), and has the minor avoided it in time? Finish with s.13 HMGA: the minor's welfare is paramount.
 
 TIP: Guardianship and custody are separate: guardianship is about legal authority over person and property, custody is about physical care. In every custody question, start and end with "welfare of the child is paramount".
 
@@ -646,6 +733,12 @@ CASE: R. Rajendran v Kamar Nisha (2025) :: Facts: A man sought a DNA test to sho
 * HAMA ss.6 to 12 govern Hindu adoption; JJ Act provides a secular route (Shabnam Hashmi).
 * Custody: welfare paramount (Gaurav Nagpal); child under five ordinarily with mother.
 * Natural guardian: father, and "after" him (in his absence) mother (Githa Hariharan); court permission needed to transfer immovable property (s.8).
+* Four kinds of guardian: natural (s.6), testamentary (s.9), court-appointed under the GWA, and de facto (no power over property, s.11).
+* Natural guardian disqualified on ceasing to be a Hindu or renouncing the world (s.6 proviso); a step-parent is not a natural guardian.
+* Sale by a natural guardian without court permission is voidable (s.8(3), Vishambhar); the minor may avoid it within three years of majority by suit or by clear conduct (K.S. Shivappa, 2025).
+* Sale by a de facto guardian is void (s.11, Madhegowda; in Muslim law, Imambandi).
+* Father's testamentary appointment has no effect if the mother survives him, but revives if she dies without appointing one (s.9(2)).
+* The court may remove a testamentary or court-appointed guardian on the grounds in s.39 GWA; a natural guardian is displaced when the court appoints another for the minor's welfare (s.7(2) GWA, s.13 HMGA).
 
 QL: Discuss the law relating to legitimacy of children under Hindu and Muslim law.
 QL: Explain the requisites of a valid adoption under the Hindu Adoptions and Maintenance Act, 1956. Can a non-Hindu adopt a child in India?
@@ -655,11 +748,22 @@ QS: Presumption of legitimacy
 QS: Acknowledgement of paternity
 QS: Hizanat
 QS: Section 16 of the HMA
+QL: Who are the natural, testamentary and de facto guardians of a Hindu minor? Explain their powers over the minor's property and the effect of transactions entered into beyond those powers.
+QL: On what grounds, and by whom, can a guardian of a minor be removed? Distinguish between natural, testamentary and court-appointed guardians.
 QS: Powers of a natural guardian
+QS: De facto guardian (s.11 HMGA)
+QS: Testamentary guardian
+QS: Removal of guardian under s.39 GWA
+QS: Guardianship of property under Muslim law
 
 MCQ: In Githa Hariharan, the word "after" in s.6(a) HMGA was interpreted to mean || after the father's death | *in the absence of the father | after the child turns five | after divorce || 1999.
 MCQ: Under HAMA, the minimum age difference when adopting a child of the opposite sex is || 15 years | 18 years | *21 years | 25 years || s.11.
 MCQ: Children of void marriages under s.16 HMA are || illegitimate | *legitimate, with rights in parents' property | coparceners by birth | entitled to the property of all relatives || Revanasiddappa (2023).
+MCQ: A sale of a Hindu minor's land by a de facto guardian after 1956 is || valid if for legal necessity | voidable at the minor's option | *void | valid if the court later approves || s.11 HMGA; Madhegowda.
+MCQ: A natural guardian sells the minor's land without the court's permission. The sale is || void | *voidable at the instance of the minor | valid if for the minor's benefit | valid after five years || s.8(3) HMGA; Vishambhar.
+MCQ: A Hindu father appoints a testamentary guardian and dies, leaving the mother alive. The appointment || takes effect at once | *has no effect while she lives, but revives if she dies without appointing one | is void for ever | is shared with the mother || s.9(2) HMGA.
+MCQ: Which of these is NOT a ground for removal of a guardian under s.39 GWA? || Abuse of trust | Ill-treatment of the ward | Insolvency of a guardian of property | *Remarriage of the guardian || s.39 lists the grounds.
+MCQ: Under Hanafi law, the first legal guardian of a minor's property is || the mother | *the father | the paternal grandfather | the elder brother || Order: father, his executor, paternal grandfather, his executor.
 MCQ: Custody of a Hindu child below five years is ordinarily with || the father | *the mother | the grandparents | the court || s.6(a) proviso, HMGA.
 
 # 7 | Family and its changing patterns
