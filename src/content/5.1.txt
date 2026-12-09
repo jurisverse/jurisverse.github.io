@@ -55,8 +55,12 @@ MCQ: The 90-day limit for filing a written statement in ordinary suits was held 
 >> A suit begins with a plaint presented in the right court, against the right parties, for the whole of the claim. Res sub judice and res judicata prevent parallel and repeated litigation.
 
 ## 2.1 Concept of a suit
-- A suit is a civil proceeding instituted by presenting a plaint (s.26). Every suit must have opposing parties, a cause of action, a subject matter and relief claimed.
-- **Jurisdiction of civil courts** (s.9): courts try all suits of a civil nature unless their cognizance is expressly or impliedly barred. Suits about caste or religious questions are civil if they involve a right to property or office.
+- **Meaning**: a suit is a civil proceeding instituted by presenting a plaint (s.26). It has four elements: opposing parties, a cause of action, a subject matter, and the relief claimed. It ends in a decree.
+- **Jurisdiction of civil courts** (s.9): civil courts try all suits of a civil nature, except those whose cognisance is expressly or impliedly barred.
+  - **"Civil nature"**: a suit in which the principal question relates to a civil right (a right to property, office, status or contract). A suit about rights to a religious office or caste is civil if a right to property or office is involved (Explanation I), even if religious rites must be decided along the way (Explanation II).
+  - **Express bar**: a statute says civil courts shall not entertain the matter (for example, matters for which a tribunal is set up with an exclusive jurisdiction clause).
+  - **Implied bar**: the statute creates a new right and provides a complete remedy before a special forum. Even then, civil courts can examine cases where the special authority did not act in conformity with the fundamental principles of judicial procedure, or acted outside the Act (*Dhulabhai v State of Madhya Pradesh*, 1968).
+  - **Presumption**: exclusion of civil courts is not readily inferred; the bar must be clear.
 
 ## 2.2 Parties (Order I)
 - **Joinder of plaintiffs** (rule 1) and **defendants** (rule 3): where the right to relief arises from the same act or transaction and a common question of law or fact arises.
@@ -72,7 +76,16 @@ CASE: Kasturi v Iyyamperumal (2005) :: Facts: In a suit for specific performance
 CASE: Gurbux Singh v Bhooralal (1964) :: Facts: The plaintiff had earlier sued only for mesne profits in respect of property, and later sued for possession of the same property. The defendant pleaded that the second suit was barred by Order II rule 2, but did not produce the pleadings of the first suit. || Issue: What must be proved to bar a later suit under Order II rule 2? || Held: The defendant must prove the identity of the cause of action in both suits, that the plaintiff omitted the relief, and that leave was not obtained. The pleadings of the earlier suit must be produced to establish the bar, so the plea failed. || Significance: The leading case on Order II rule 2.
 
 ## 2.4 Institution of suit (Order IV)
-- By presenting a plaint, in duplicate, to the court or an officer appointed. Particulars are entered in the register of civil suits.
+- **How**: every suit is instituted by presenting a plaint, in duplicate, to the court or an officer appointed by it (Order IV rule 1). A plaint is not duly instituted unless it complies with Orders VI and VII (rule 1(3)).
+- **Registration**: the particulars are entered in the register of civil suits and numbered in order of presentation (rule 2).
+- **Before filing, the plaintiff must check**:
+  - **jurisdiction**: pecuniary (by valuation), territorial (ss.16 to 20) and subject matter;
+  - **court fees and valuation** under the Court Fees Act and State Suits Valuation Acts;
+  - **notice**: s.80 notice to the government (two months), or any statutory or contractual notice;
+  - **limitation** under the Limitation Act;
+  - **pre-institution mediation** for commercial suits not seeking urgent interim relief (s.12A Commercial Courts Act).
+- **Scrutiny**: the court examines the plaint and may return it for filing in the proper court (Order VII rule 10) or reject it (rule 11). See 4.4 to 4.5.
+- **Electronic filing**: most High Courts and district courts now accept e-filing of plaints and documents under their rules.
 
 ## 2.5 Bars: res sub judice and res judicata
 ### Res sub judice (s.10)
@@ -97,12 +110,27 @@ CASE: Patel Roadways Ltd v Prasad Trading Co (1991) :: Facts: Goods entrusted to
 - **Section 21**: objections to territorial and pecuniary jurisdiction must be taken at the earliest opportunity, and an appellate court will not allow them unless there has been a consequent failure of justice.
 
 ## 2.7 Cause of action and jurisdictional bars
-- A cause of action is the bundle of facts that the plaintiff must prove to obtain relief.
-- Bars include statutory bars (express or implied, Dhulabhai), res judicata, limitation, the requirement of notice under s.80, and arbitration agreements (s.8 of the Arbitration and Conciliation Act).
+- **Cause of action**: every fact that the plaintiff would have to prove, if traversed, to support his right to a judgment. It does not include the evidence needed to prove those facts. The test: assuming every averment in the plaint is true, would the plaintiff be entitled to the relief?
+- **Why it matters**: it decides territorial jurisdiction (s.20(c): where the cause of action arises wholly or in part), whether the plaint discloses a cause of action (Order VII rule 11(a)), joinder of causes (Order II rule 3), and the bar on splitting claims (Order II rule 2).
+- **Order II rule 2**: a suit must include the whole claim the plaintiff is entitled to make in respect of the cause of action. A portion omitted or relinquished cannot be sued for later; a relief omitted without the court's leave cannot be sued for later.
+- **Jurisdictional bars**:
+  - **statutory bars** under s.9 (express or implied; *Dhulabhai*);
+  - **res judicata** (s.11) and **res sub judice** (s.10);
+  - **limitation** (s.3 Limitation Act);
+  - **notice** to the government or a public officer (s.80): two months' notice is required; a suit for urgent relief may be filed without it with the court's leave, but no relief is granted until the government has had a reasonable opportunity to answer (s.80(2)); and a suit is not dismissed for a defect in the notice if the name, address, cause of action and relief are sufficiently indicated (s.80(3));
+  - **arbitration agreements**: the court must refer the parties to arbitration if a party applies no later than the date of his first statement on the substance of the dispute (s.8 Arbitration and Conciliation Act).
 
 ## 2.8 Summons (ss.27 and 28, 31; Order V)
-- The defendant must be summoned to appear and file a written statement within 30 days of service (s.27). Service may be personal, by post, by courier, by email or by other approved means, by affixation, or by substituted service (Order V rule 20).
-- Summons to witnesses (s.31, Order XVI).
+- **Purpose**: to tell the defendant that a suit has been filed and to require him to appear and answer (s.27).
+- **Time for the written statement**: thirty days from service, which the court may extend up to ninety days for reasons recorded (Order VIII rule 1). In ordinary suits the outer limit is directory and may be extended in exceptional cases (*Kailash v Nanhku*, 2005); in commercial suits the limit of 120 days is mandatory (*SCG Contracts India v K.S. Chamankar Infrastructure*, 2019).
+- **Modes of service** (Order V):
+  - by the court, through registered post, speed post, courier, fax or e-mail (rule 9);
+  - by the plaintiff himself, with the court's permission (rule 9A);
+  - personally, on the defendant or his authorised agent, or on an adult family member residing with him if the defendant cannot be found (rules 12 and 15);
+  - by **affixing** a copy on the outer door of the house where he ordinarily resides, if he refuses to sign or cannot be found after due diligence (rule 17);
+  - by **substituted service** ordered by the court, such as publication in a newspaper, if it is satisfied there is reason to believe the defendant is keeping out of the way or cannot be served in the ordinary way (rule 20); the court fixes the time for appearance.
+- **Presumption of service**: where the summons is sent by registered post to the correct address and is returned refused, service is presumed.
+- **Summons to witnesses** (s.31; Order XVI): see 5.4.
 
 ## 2.9 and 2.10 Foreign summons; power to order discovery
 - **Section 29**: summonses issued by foreign courts may be served in India as if issued by Indian courts, where the Central Government has so provided.
@@ -114,6 +142,8 @@ CASE: Patel Roadways Ltd v Prasad Trading Co (1991) :: Facts: Goods entrusted to
 * Res sub judice (s.10) stays the later suit; res judicata (s.11), including constructive res judicata, applies at different stages (Satyadhyan Ghosal) and to writs (Daryao).
 * Place of suing: ss.15, 16 and 20 (Patel Roadways); s.21 objections.
 * Summons within 30 days; foreign summons; discovery.
+* Summons: modes of service (Order V rr.9, 9A, 17, 20); written statement in 30 days, up to 90 (directory, Kailash v Nanhku), 120 days mandatory in commercial suits (SCG Contracts).
+* Order II rule 2: whole claim must be included; s.80 notice: two months, leave for urgent relief, defects not fatal if substance given.
 
 QL: Explain the doctrine of res judicata. How does it differ from res sub judice? Discuss constructive res judicata.
 QL: Discuss the rules relating to the place of suing under the CPC with reference to decided cases.
@@ -121,6 +151,8 @@ QL: Explain the rule in Order II rule 2 with reference to Gurbux Singh v Bhooral
 QS: Representative suit
 QS: Necessary and proper parties
 QS: Section 9 CPC
+QS: Substituted service
+QS: Order II rule 2 CPC
 
 MCQ: Res judicata applies to writ petitions, as held in || Satyadhyan Ghosal | *Daryao v State of UP | Kasturi | Patel Roadways || 1961.
 MCQ: Where a corporation has a subordinate office at the place where the cause of action arises, jurisdiction lies at || its principal office | *the place of the subordinate office | any place the plaintiff chooses | the registered office || Patel Roadways (1991).
@@ -136,11 +168,18 @@ MCQ: A suit stayed under s.10 CPC is || dismissed | *stayed, not dismissed | dec
 - A party cannot lead evidence on a case not pleaded, nor can the court grant relief on a case not set up (*Ram Sarup Gupta v Bishun Narain Inter College*, 1987, notes that pleadings should be read as a whole and liberally).
 
 ## 3.2 Forms of pleading
-- The plaint and the written statement are the main pleadings; replication and additional written statements require leave (Order VIII rule 9). Pleadings must be signed and verified (rules 14 and 15), with an affidavit in support (rule 15(4), added in 2002).
+- **Pleadings** are the plaint and the written statement (Order VI rule 1). A replication (the plaintiff's reply) or any further pleading needs the court's leave (Order VIII rule 9).
+- **Basic rules** (Order VI rule 2): pleadings must state material facts, not evidence or law; facts must be stated concisely, in numbered paragraphs, with dates, sums and numbers in figures.
+- **Particulars** must be given where a party relies on misrepresentation, fraud, breach of trust, wilful default or undue influence (rule 4). A bare allegation of fraud is not enough.
+- **Signing and verification** (rules 14 and 15): the party (or his authorised agent) signs; verification states which paragraphs are true to his knowledge and which on information believed to be true; and an affidavit in support is required (rule 15(4)). In commercial suits, a statement of truth in the prescribed form (rule 15A).
+- **Striking out** (rule 16): the court may strike out any matter that is unnecessary, scandalous, frivolous or vexatious, tends to prejudice or delay the fair trial, or is an abuse of process.
+- **Amendment** (rule 17): see 3.5.
 
 ## 3.3 and 3.4 Condition precedent; presumptions of law
-- Performance of a condition precedent is implied in every pleading; the opposite party must specifically deny it (rule 6).
-- **Presumptions of law** need not be pleaded (rule 13), such as the presumption of consideration for a negotiable instrument.
+- **Condition precedent** (Order VI rule 6): the performance of any condition precedent (such as giving notice, or a demand before suit) is implied in every pleading. If the other party wants to contest it, he must specifically state which condition was not performed; a general denial is not enough.
+- **Presumptions of law** (rule 13): a party need not plead a fact which the law presumes in his favour, or as to which the burden of proof lies on the other side, unless the other side has specifically denied it. Examples: consideration for a negotiable instrument (s.118 NI Act); legitimacy of a child born during marriage.
+- **Notice** (rule 11): where it is material to allege notice to a person, it is enough to allege the fact of notice, without setting out its form.
+- **Implied contract or relation** (rule 12): may be alleged as a fact, with the letters, conversations or circumstances from which it is to be inferred stated generally.
 
 ## 3.5 Striking out and amendment
 - **Striking out** (rule 16): the court may strike out pleadings that are unnecessary, scandalous, frivolous or vexatious, or that may delay a fair trial, or that are otherwise an abuse of process.
@@ -170,10 +209,22 @@ MCQ: After trial has commenced, an amendment is allowed only if the party shows 
 >> The plaint sets out the plaintiff's case and relief; the written statement answers it. The court may return a plaint filed in the wrong court or reject a plaint that is fatally defective. Issues are then framed from the pleadings.
 
 ## 4.1 to 4.3 Particulars of the plaint (Order VII rules 1 to 8)
-- Name of the court; names, descriptions and residence of the parties; the facts constituting the cause of action and when it arose; facts showing the court has jurisdiction; the relief claimed; the value of the subject matter for jurisdiction and court fees.
-- **Money suits**: the precise amount claimed (rule 2). **Immovable property**: a description sufficient to identify it, such as boundaries or survey numbers (rule 3).
-- **Defendant's interest and liability** must be shown (rule 5 and rule 6).
-- **Grounds of exemption from limitation** must be shown where the suit is filed after the period (rule 6).
+A plaint must contain (rule 1):
+1. the name of the court;
+2. the name, description and place of residence of the plaintiff and the defendant;
+3. where a party is a minor or of unsound mind, a statement to that effect;
+4. the facts constituting the cause of action and when it arose;
+5. the facts showing that the court has jurisdiction;
+6. the relief claimed;
+7. any set-off or relinquishment of part of the claim, and the amount allowed or relinquished;
+8. a statement of the value of the subject matter, for jurisdiction and court fees.
+
+- **Money suits** (rule 2): the precise amount claimed must be stated; where the amount cannot be fixed exactly (mesne profits, an account), the approximate amount.
+- **Immovable property** (rule 3): a description sufficient to identify it, such as boundaries or survey numbers.
+- **Representative capacity** (rule 4): the plaintiff must show that he has an actual existing interest and has taken the steps needed to sue.
+- **Defendant's interest and liability** (rule 5): must be shown.
+- **Exemption from limitation** (rule 6): where the suit is filed after the ordinary period, the grounds on which exemption is claimed must be stated.
+- **Relief** (rules 7 and 8): reliefs must be specifically stated, and reliefs founded on separate grounds stated separately. The court may grant general or other relief that is just, even if not specifically asked.
 
 ## 4.4 Return of plaint (rule 10)
 - The plaint is returned to be presented in the proper court if the court lacks jurisdiction. The court must endorse the date of presentation and return and the reasons.
@@ -188,7 +239,12 @@ CASE: EXL Careers v Frankfinn Aviation Services Pvt Ltd (2020) :: Facts: A plain
 CASE: T. Arivandandam v T.V. Satyapal (1977) :: Facts: A plaintiff, as part of repeated litigation over the same premises, filed a suit cleverly drafted to appear to disclose a cause of action. || Issue: When should a plaint be rejected at the threshold? || Held: Krishna Iyer J said that if, on a meaningful (not formal) reading, the plaint is manifestly vexatious and without merit, and does not disclose a clear right to sue, the trial court should reject it under Order VII rule 11. Clever drafting creating the illusion of a cause of action must be nipped in the bud at the first hearing. || Significance: Frequently cited on rejection of plaints.
 
 ## 4.6 Documents (rules 14 to 17)
-- The plaintiff must produce documents on which he sues or relies along with the plaint, with a list. Documents not produced cannot be received in evidence later without leave (rule 14(3)).
+- **Documents sued on or relied on** (Order VII rule 14): the plaintiff must enter them in a list and produce them in court with the plaint, and deliver copies. If a document is not in his possession, he must state in whose possession it is.
+- **Effect of not producing** (rule 14(3)): a document that ought to have been produced with the plaint, or entered in the list, cannot be received in evidence at the hearing without the court's leave. The court grants leave only for good cause.
+- **Exceptions** (rule 14(4)): documents produced for cross-examining the defendant's witnesses, or handed to a witness merely to refresh his memory.
+- **Shop-books** (rule 17): a certified copy of the entry may be filed, and the original returned after the court marks it.
+- **The defendant** has a matching duty to produce documents with the written statement (Order VIII rule 1A).
+- **Commercial suits**: stricter rules on disclosure, with a declaration on oath that all documents in the party's power have been disclosed (Order XI as amended by the Commercial Courts Act).
 
 ## 4.7 Written statement (Order VIII)
 - To be filed within 30 days of service of summons, extendable by the court up to 90 days for reasons recorded (rule 1). In ordinary suits, the 90-day limit is directory (*Kailash v Nanhku*, 2005). In **commercial suits**, the outer limit of 120 days is mandatory, and the right to file is forfeited thereafter (*SCG Contracts India Pvt Ltd v K.S. Chamankar Infrastructure Pvt Ltd*, 2019).
@@ -196,21 +252,39 @@ CASE: T. Arivandandam v T.V. Satyapal (1977) :: Facts: A plaintiff, as part of r
 - New facts must be specifically pleaded (rule 2), such as fraud, limitation or release.
 
 ## 4.8 Counter-claim (rule 6A)
-- The defendant may set up a counter-claim against the plaintiff for any right or claim, whether a claim for damages or not, accruing before or after the suit was filed but before the written statement or the time for it expired. It is treated as a plaint and has the effect of a cross-suit.
+- **Meaning**: a claim by the defendant against the plaintiff, made in the same suit, which could have been the subject of a separate suit.
+- **Scope** (Order VIII rule 6A): the defendant may set up any right or claim against the plaintiff, whether for damages or not, which accrued to him before or after the filing of the suit but before he delivered his written statement or before the time for it expired. It must be within the pecuniary limits of the court.
+- **Nature**: a counter-claim is treated as a plaint and governed by the rules for plaints (rule 6G). It has the effect of a cross-suit, so the court can pass a final judgment on both the original claim and the counter-claim in the same suit (rule 6A(2)).
+- **Plaintiff's options**: file a written statement in answer to the counter-claim (rule 6A(3)); or apply, before issues are settled, for the counter-claim to be excluded and tried in a separate suit (rule 6C).
+- **Survival** (rule 6D): if the suit is stayed, discontinued or dismissed, the counter-claim may still be proceeded with.
+- **Default** (rule 6E): if the plaintiff does not reply to the counter-claim, the court may pronounce judgment against him on it.
+- **Difference from set-off**: a counter-claim need not arise from the same transaction and need not be for money; set-off is a defence in a money suit (see 4.9).
 
 ## 4.9 Set-off (rule 6)
-- **Legal set-off**: in a suit for recovery of money, the defendant may claim set-off of an ascertained sum of money legally recoverable from the plaintiff, within the pecuniary limits of the court.
-- **Equitable set-off**: for unascertained sums arising from the same transaction, allowed by the court on equitable grounds.
+- **Legal set-off** (Order VIII rule 6): in a suit for recovery of money, the defendant may claim to set off against the plaintiff's demand any ascertained sum of money legally recoverable by him from the plaintiff. Conditions:
+  1. the suit is for recovery of money;
+  2. the sum claimed is ascertained;
+  3. it is legally recoverable (not time-barred) on the date of the suit;
+  4. it is recoverable from the plaintiff by the defendant, both in the same character as they fill in the suit;
+  5. it does not exceed the pecuniary limits of the court.
+- **Effect**: the written statement has the effect of a plaint in a cross-suit, so the court can pass a final judgment on both claims.
+- **Equitable set-off**: for an unascertained sum, or one not meeting rule 6, which arises out of the same transaction as the plaintiff's claim (for example, a claim for damages for defective goods against a claim for their price). It is allowed as a matter of equity and is not a matter of right.
+- **Contrast** with counter-claim (4.8), which is broader.
 
 ## 4.10 Framing of issues (Order XIV)
-- Issues arise when a material proposition of fact or law is affirmed by one party and denied by the other (rule 1). They are framed after reading the pleadings and examining the parties.
-- Issues of law relating to jurisdiction or a bar created by law may be tried first as preliminary issues (rule 2(2)), but the court should normally decide all issues together.
+- **When issues arise** (rule 1): when a material proposition of fact or law is affirmed by one party and denied by the other. Material propositions are those the plaintiff must allege to show a right to sue, or the defendant must allege to make out his defence.
+- **Sources** (rule 3): the allegations on oath by the parties, statements in the pleadings or answers to interrogatories, and the contents of documents produced.
+- **Procedure**: at the first hearing, after reading the pleadings and examining the parties (Order X), the court ascertains on what material propositions they are at variance and frames the issues. Each issue should be a single, precise question.
+- **Kinds**: issues of fact and issues of law. The court must pronounce judgment on all issues (rule 2(1)), but where an issue of law relates to the jurisdiction of the court or a bar created by law and the case can be disposed of on it, the court may try it first (rule 2(2)).
+- **Amendment** (rule 5): the court may amend or frame additional issues at any time before passing the decree, and strike out issues wrongly framed.
+- **Why it matters**: issues fix the points the parties must prove and on which evidence is led. A party cannot generally be given relief on a case not pleaded and not put in issue, unless the parties knowingly went to trial on it.
 
 * Plaint particulars (Order VII rules 1 to 8).
 * Return of plaint: the case starts afresh (EXL Careers); rejection under rule 11 on the plaint alone (Saleem Bhai; Arivandandam).
 * Written statement: 30 to 90 days, directory in ordinary suits (Kailash), mandatory 120 days in commercial suits (SCG Contracts); specific denial.
 * Counter-claim (rule 6A); legal and equitable set-off (rule 6).
 * Issues under Order XIV; preliminary issues of law only.
+* Counter-claim is a cross-suit and survives dismissal of the suit (Order VIII rr.6A to 6G); legal set-off needs an ascertained, legally recoverable sum; equitable set-off arises from the same transaction.
 
 QL: Explain the grounds on which a plaint may be rejected under Order VII rule 11. How does rejection differ from return of a plaint?
 QL: Distinguish between set-off and counter-claim.
@@ -222,21 +296,42 @@ QS: T. Arivandandam v T.V. Satyapal
 MCQ: Rejection of a plaint under Order VII rule 11 is decided on || the written statement | *the averments in the plaint alone | the evidence | the issues framed || Saleem Bhai (2003).
 MCQ: In commercial suits, the outer limit for filing a written statement is || 30 days | *120 days, which is mandatory | 90 days, directory | no limit || SCG Contracts (2019).
 MCQ: A counter-claim is provided for in || Order VIII rule 6 | *Order VIII rule 6A | Order VII rule 11 | Order XIV || It has the effect of a cross-suit.
+MCQ: Legal set-off under Order VIII rule 6 requires the sum claimed to be || unascertained | *ascertained and legally recoverable | arising from a different suit | above the court's pecuniary limit || Equitable set-off may cover unascertained sums from the same transaction.
 
 # 5 | Appearance, examination and adjournment
 @topics Appearance; Ex parte procedure; Default; Witnesses; Examination; Admissions; Documents; Hearing; Affidavit; Order XVII; Adjournments and arrears
 >> Once the case is at issue, the parties must appear, produce evidence and argue. The CPC provides consequences for non-appearance, tools for narrowing disputes, and limits on adjournments to reduce delay.
 
 ## 5.1 to 5.3 Appearance and default (Order IX)
-- If neither party appears, the suit may be dismissed (rule 3). If the plaintiff does not appear, the suit is dismissed unless the defendant admits the claim (rule 8). A fresh suit on the same cause of action is barred, but the plaintiff can apply to restore the suit on showing sufficient cause (rule 9).
-- If the defendant does not appear after due service, the court may proceed **ex parte** (rule 6). The defendant may apply to set aside an ex parte decree by showing that the summons was not duly served, or that he was prevented by sufficient cause from appearing (rule 13).
+| Situation | Rule | Consequence | Remedy |
+|---|---|---|---|
+| Summons not served because plaintiff did not pay costs or take steps | r.2, r.5 | Suit may be dismissed | Fresh suit if not time-barred (r.4) |
+| Neither party appears | r.3 | Suit may be dismissed | Fresh suit (subject to limitation), or restoration on sufficient cause (r.4) |
+| Plaintiff appears, defendant does not, and was duly served | r.6(1)(a) | Court may proceed ex parte | Defendant may later appear and, before the decree, show good cause for his absence (r.7) |
+| Defendant appears, plaintiff does not | r.8 | Suit dismissed, unless the defendant admits all or part of the claim | Application to restore on sufficient cause (r.9); a fresh suit on the same cause of action is barred (r.9(1)) |
+| Ex parte decree passed | r.13 | Decree binds the defendant | Application to set aside |
+
+- **Setting aside an ex parte decree** (rule 13): the defendant must satisfy the court that (a) the summons was not duly served, or (b) he was prevented by sufficient cause from appearing when the suit was called. A decree is not set aside merely for an irregularity in service, if the defendant had notice of the date and enough time to appear and answer (proviso). Limitation: thirty days from the decree or, where summons was not duly served, from when the defendant knew of the decree (Art. 123, Limitation Act).
+- **Other remedies against an ex parte decree**: an appeal under s.96(2), in which the defendant may challenge the decree on the merits on the existing record (*Bhanu Kumar Jain v Archana Kumar*, 2005), or a review. He may pursue both an application under rule 13 and an appeal, but not to the same end at the same time.
+- **"Sufficient cause"** is interpreted liberally where the party is not negligent, since courts prefer decisions on the merits.
 
 ## 5.4 Summoning and attendance of witnesses (Order XVI)
-- Parties file a list of witnesses; the court issues summonses and may compel attendance by warrant, attachment of property and fine. The court may summon any person as a witness on its own (rule 14).
+- **List of witnesses** (rule 1): within fifteen days after the issues are settled (or such other time as the court fixes), each party files a list of the witnesses he proposes to call and obtains summonses. A party may call a witness not on the list only with the court's leave, for good cause.
+- **Expenses** (rule 2): the party applying must pay into court the travelling and other expenses of the witness.
+- **Summons to produce documents** (rule 6): a person may be summoned only to produce a document, without being examined; he may send it instead of attending (rule 7).
+- **Failure to attend** (rule 10): if a summoned witness fails to attend without lawful excuse, the court may issue a proclamation requiring him to attend, issue a warrant for his arrest with or without bail, attach and sell his property, and impose a fine (rule 12).
+- **Court witnesses** (rule 14): the court may, on its own, summon as a witness any person, including a party, whose evidence it considers necessary.
+- **Exemptions**: certain persons are exempt from personal appearance (s.133), and persons outside the local limits may be examined on commission (Order XXVI).
+- **Party fails to produce evidence** (Order XVII rule 3): where a party to whom time was given fails to produce evidence or the attendance of witnesses, the court may decide the suit at once.
 
 ## 5.5 Examination
-- Order X: the court examines the parties at the first hearing to clarify the controversy, and may refer the dispute to ADR under s.89 (rule 1A).
-- **Order XVIII rule 4**: the examination-in-chief of every witness is given on affidavit; cross-examination and re-examination take place in court or before a commissioner.
+- **Examination of parties at the first hearing** (Order X): the court ascertains from each party or his pleader whether he admits or denies the allegations of fact in the pleadings, and records the admissions and denials (rule 1). It may orally examine any party or companion of a party to clarify the matters in controversy (rule 2).
+- **ADR** (Order X rules 1A to 1C; s.89): after recording admissions and denials, the court directs the parties to opt for arbitration, conciliation, judicial settlement (including Lok Adalat) or mediation, where there appear to be elements of a settlement (*Afcons Infrastructure*, 2010). If the effort fails, the matter returns to the court.
+- **Recording of evidence** (Order XVIII):
+  - **examination-in-chief on affidavit** (rule 4(1)), with copies supplied to the opposite party; documents filed with the affidavit are subject to the court's decision on admissibility;
+  - **cross-examination and re-examination** are taken by the court or by a commissioner appointed by it (rule 4(2)); the commissioner records the evidence and any objections, which the court decides at the stage of arguments (*Salem Advocate Bar Association*, 2005);
+  - **evidence is recorded** in writing in the language of the court, under the judge's superintendence, or typed directly (rule 5);
+  - **recall of witnesses** (rule 17): the court may recall any witness at any stage and put questions to him.
 
 ## 5.6 Admissions (Order XII)
 - Admissions may be made in pleadings, by notice, or otherwise. The court may pass **judgment on admissions** at any stage (rule 6), where the admission is clear and unambiguous.
@@ -244,31 +339,55 @@ MCQ: A counter-claim is provided for in || Order VIII rule 6 | *Order VIII rule 
 CASE: Uttam Singh Duggal and Co Ltd v United Bank of India (2000) :: Facts: A bank sued a company for money due, and the company had admitted the liability in correspondence and other documents. The bank sought judgment on the admissions. || Issue: Can a court pass judgment under Order XII rule 6 on admissions outside the pleadings? || Held: Yes. Order XII rule 6 enables a speedy judgment on admissions, at least to the extent of the relief admitted. Admissions may be in pleadings or otherwise, such as in correspondence, and a technical approach should not be adopted. || Significance: Judgment on admissions.
 
 ## 5.7 Production, impounding and return of documents (Order XIII)
-- Original documents must be produced at or before the settlement of issues; documents admitted in evidence are endorsed and may be impounded if forged, or returned after the appeal period.
+- **Original documents** (rule 1): the parties or their pleaders must produce, on or before the settlement of issues, all original documents of which copies were filed with the plaint or written statement. The court receives them if accompanied by an accurate list.
+- **Exceptions**: documents produced for cross-examination, or to refresh a witness's memory.
+- **Rejection** (rule 3): the court may at any stage reject any document it considers irrelevant or otherwise inadmissible, recording the grounds.
+- **Endorsement** (rule 4): every document admitted in evidence is endorsed with the number and title of the suit, the name of the party producing it, the date of production, and a statement that it has been admitted, signed or initialled by the judge.
+- **Impounding** (rule 8): the court may direct that a document produced before it be impounded and kept in the custody of an officer of the court, for example where it appears forged or insufficiently stamped.
+- **Return** (rule 9): any person may apply for the return of a document produced by him, after the time for appeal has passed or the appeal is disposed of; a certified copy is kept on record.
+- **Court's power to send for papers** (rule 10): the court may send for records from its own files or from other courts.
 
 ## 5.8 Hearing (Order XVIII)
-- The plaintiff begins (unless the defendant admits the facts and contends that the plaintiff is not entitled to relief). Evidence and arguments follow; written arguments may be filed (rule 3A).
+- **Right to begin** (rule 1): the plaintiff has the right to begin, unless the defendant admits the facts alleged by the plaintiff and contends that, on points of law or additional facts he alleges, the plaintiff is not entitled to any part of the relief. Then the defendant begins.
+- **Order of hearing** (rule 2): the party with the right to begin states his case and produces his evidence; the other party then states his case and produces his evidence; and the first party may reply generally.
+- **Several issues** (rule 3): where there are several issues and the burden of proving some of them lies on the other party, the party beginning may produce evidence on those issues or reserve it to answer the evidence of the other party.
+- **Party to appear before other witnesses** (rule 3A): a party who wishes to appear as a witness must do so before any other witness on his behalf, unless the court permits otherwise for reasons recorded.
+- **Oral and written arguments** (rule 2(3A) to (3D)): a party may submit concise written arguments before concluding oral arguments, with copies to the other side; the court may fix time limits for oral arguments.
+- **Inspection** (rule 18): the court may inspect any property or thing about which a question arises.
 
 ## 5.9 Affidavits (Order XIX)
-- The court may order any fact to be proved by affidavit. Affidavits must be confined to facts within the deponent's knowledge, except in interlocutory applications where statements of belief may be admitted if grounds are stated.
+- **Power to order proof by affidavit** (rule 1): the court may at any time, for sufficient reason, order that any particular fact or facts be proved by affidavit, or that the affidavit of any witness be read at the hearing, on reasonable conditions. But if a party genuinely wants to cross-examine a witness and the witness can be produced, the order cannot be made.
+- **Cross-examination of the deponent** (rule 2): on any application, the court may order the attendance of the deponent for cross-examination.
+- **Contents** (rule 3): affidavits must be confined to facts the deponent can prove from his own knowledge. In interlocutory applications, statements of his belief may be admitted, provided the grounds for the belief are stated. A false affidavit is the offence of false evidence (ss.227 and 229 BNS).
+- **Evidence in chief by affidavit** is now the normal method in civil trials (Order XVIII rule 4).
+- **Verification**: the affidavit must state which paragraphs are true to knowledge and which are based on information received or legal advice, with the source of information.
 
 ## 5.10 and 5.11 Adjournments (Order XVII)
-- No adjournment may be granted more than **three times** to a party during the hearing (proviso to rule 1), and costs must be awarded for adjournments. When the hearing has begun, it should continue day to day.
-- Arrears: case management hearings, strict timelines in commercial suits, and directions on adjournments (Salem Advocate Bar). National Judicial Data Grid figures show millions of pending civil cases.
+- **Power to adjourn** (rule 1): the court may adjourn the hearing if sufficient cause is shown, recording reasons, and must award costs occasioned by the adjournment (or higher costs).
+- **Limits** (proviso): no adjournment shall be granted more than **three times** to a party during the hearing of the suit. When the hearing of evidence has begun, it must continue from day to day until all witnesses in attendance have been examined, unless the court finds an adjournment necessary for special reasons recorded. An adjournment is not to be granted because a pleader is engaged in another court, or for a party's convenience, except where the circumstances are beyond his control.
+- **Party fails to appear on the adjourned date** (rule 2): the court may proceed under Order IX (dismissal or ex parte), or, where evidence of the defaulting party has already been substantially recorded, decide the suit on the merits.
+- **Party fails to produce evidence** (rule 3): the court may decide the suit at once, even if the party is present.
+- **The three-adjournment rule is not absolute**: it applies with discretion in circumstances beyond a party's control (*Salem Advocate Bar Association*, 2005), but courts must use case management and costs to curb delay.
+- **Arrears**: case management hearings, strict timelines in commercial suits (Order XV-A), and the National Judicial Data Grid, which shows millions of pending civil cases.
 
 * Non-appearance: dismissal, restoration (Order IX rule 9), ex parte decree and setting aside (rule 13).
 * Witnesses; examination-in-chief by affidavit (Order XVIII rule 4).
 * Judgment on admissions (Order XII rule 6; Uttam Singh Duggal).
 * Documents (Order XIII); affidavits (Order XIX).
 * No more than three adjournments (Order XVII).
+* Ex parte decree set aside if summons not duly served or sufficient cause shown; not for mere irregularity where defendant had notice (Order IX r.13); 30 days (Art. 123).
+* Recall of witnesses (Order XVIII r.17); proof by affidavit unless genuine cross-examination is sought (Order XIX r.1).
 
 QL: What are the consequences of non-appearance of parties? How may an ex parte decree be set aside?
 QL: Discuss the provisions for judgment on admissions and for adjournments under the CPC.
 QS: Order IX rule 13
 QS: Affidavit evidence under Order XVIII rule 4
+QS: Setting aside an ex parte decree
+QS: Court witness under Order XVI rule 14
 
 MCQ: An ex parte decree may be set aside under || Order IX rule 9 | *Order IX rule 13 | Order XVII rule 1 | Order XII rule 6 || On showing non-service or sufficient cause.
 MCQ: Adjournments to a party during hearing are limited to || two | *three | five | unlimited || Proviso to Order XVII rule 1.
+MCQ: The limitation for an application to set aside an ex parte decree is || 90 days | *30 days | 60 days | 3 years || Art. 123, Limitation Act.
 
 # 6 | Judgment and decree
 @topics Judgment, decree and interim orders, stay; Injunctions; Commissions and receivers; Costs
@@ -293,14 +412,34 @@ CASE: Dalpat Kumar v Prahlad Singh (1992) :: Facts: In a dispute over property, 
 CASE: Wander Ltd v Antox India Pvt Ltd (1990) :: Facts: In a trade mark dispute between two pharmaceutical firms, the trial court refused an interim injunction, and the High Court in appeal reversed the order on its own view of the evidence. || Issue: When can an appellate court interfere with a discretionary interim order? || Held: Only if the discretion was exercised arbitrarily, capriciously or perversely, or the court ignored settled principles. The appellate court cannot substitute its own view merely because it would have decided differently. || Significance: The standard for appeals against interim orders.
 
 ## 6.3 Commissions and receivers
-- **Commissions** (Order XXVI): see Unit 9.
-- **Receivers** (Order XL): the court may appoint a receiver of property where it appears just and convenient, remove a person from possession, and commit the property to the receiver's custody and management.
+### Commissions (s.75; Order XXVI)
+The court may issue a commission to a person (often an advocate) to do something the court cannot conveniently do itself:
+
+| Purpose | Rules |
+|---|---|
+| To examine witnesses who are exempt from attendance, too ill, or outside the jurisdiction | rules 1 to 8 |
+| To make a local investigation (to elucidate a matter in dispute, ascertain the market value of property, or mesne profits) | rule 9 |
+| To hold a scientific investigation | rule 10A |
+| To perform a ministerial act | rule 10B |
+| To sell movable property that is subject to speedy decay | rule 10C |
+| To examine or adjust accounts | rule 11 |
+| To make a partition of immovable property | rule 13 |
+| To record evidence in a suit (cross-examination before a commissioner) | Order XVIII rule 4(2) |
+
+- The commissioner's report and the evidence taken by him become part of the record; a party may examine the commissioner in court about the report (rule 10(2)).
+
+### Receivers (Order XL)
+- **Power** (rule 1): where it appears just and convenient, the court may appoint a receiver of any property, before or after decree; remove any person from its possession or custody; commit it to the receiver's custody or management; and confer on him powers of bringing and defending suits, realising, managing, protecting and preserving the property.
+- **When appointed**: where the property is in danger of being wasted or misappropriated, and the plaintiff has a good prima facie case; it is a protective, discretionary remedy.
+- **Limits**: the court cannot remove from possession a person whom no party has a present right to remove (rule 1(2)).
+- **Duties** (rule 3): furnish security, submit accounts, pay amounts due, and be responsible for loss caused by wilful default or gross negligence (rule 4).
 
 ## 6.4 Costs
-- **Section 35**: costs are in the court's discretion, but they follow the event, and the court must record reasons for not awarding costs to the successful party. The Commercial Courts Act substituted a detailed s.35 for commercial disputes.
-- **Section 35A**: compensatory costs for false or vexatious claims or defences.
-- **Section 35B**: costs for causing delay.
-- In *Salem Advocate Bar Association* (2005), the Court said that costs should be realistic, to deter frivolous litigation.
+- **General costs** (s.35): costs are in the court's discretion, but the general rule is that they follow the event; if the court does not award costs to the successful party, it must record reasons. For commercial disputes, the Commercial Courts Act substituted a detailed s.35, listing factors such as the conduct of the parties, frivolous claims, unreasonable refusal to settle, and payment into court.
+- **Compensatory costs for false or vexatious claims** (s.35A): where a claim or defence is false or vexatious to the knowledge of the party, the court may award compensatory costs (subject to a statutory ceiling). An award does not exempt the party from criminal liability.
+- **Costs for causing delay** (s.35B): where a party fails to take a step on the date fixed, or obtains an adjournment, the court may order costs; payment is a condition precedent to further prosecution of the suit or defence.
+- **Realistic costs**: costs should be realistic, so as to deter frivolous litigation (*Salem Advocate Bar Association*, 2005).
+- **Interest** (s.34): in a decree for payment of money, the court may award interest from the date of the suit to the date of decree, and further interest up to six per cent from the decree to payment (or the contractual rate in commercial transactions).
 
 ## 6.5 Recent judgments (2025–26)
 
@@ -334,8 +473,13 @@ MCQ: Rejection of a plaint is || an order | *a deemed decree | a judgment only |
 CASE: Rahul S. Shah v Jinendra Kumar Gandhi (2021) :: Facts: A decree-holder had been unable to execute his decree for years because of repeated objections and delays in execution proceedings. || Issue: How can execution be speeded up? || Held: The Supreme Court issued directions: courts should examine the parties about the property at the trial stage, appoint commissioners, and ensure that execution proceedings are completed within six months from filing, extendable only for recorded reasons. || Significance: The leading guidelines on execution.
 
 ## 7.3 Courts that execute decrees (ss.38 to 46)
-- A decree may be executed by the court that passed it, or by the court to which it is sent for execution (s.38). The court may transfer a decree to another court where the judgment-debtor resides or has property (s.39). The transferee court has the same powers (s.42).
-- Decrees of courts in reciprocating territories outside India may be executed as if passed by Indian courts (s.44A).
+- **Which court** (s.38): a decree may be executed by the court that passed it, or by the court to which it is sent for execution.
+- **"Court which passed the decree"** (s.37) includes the court of first instance where the decree was passed in appeal, and, where that court has ceased to exist or lost jurisdiction, the court that would now have jurisdiction to try the suit.
+- **Transfer** (s.39): the court that passed the decree may, on application, send it for execution to another court if the judgment-debtor resides or carries on business there, or has property there, or for other reasons recorded. A court may execute a decree against a person or property outside its local limits only through transfer.
+- **Powers of the transferee court** (s.42): the same powers as if it had passed the decree, including sending it to another court, attaching debts, and punishing obstruction.
+- **Questions to be decided by the executing court** (s.47): all questions between the parties to the suit (or their representatives) relating to the execution, discharge or satisfaction of the decree must be decided by the executing court, not by a separate suit. The executing court cannot go behind the decree, unless it is a nullity (for example, passed without jurisdiction).
+- **Decrees of foreign courts** (s.44A): decrees of superior courts of reciprocating territories notified by the Central government may be executed in India as if passed by a district court, subject to the defences in s.13 (no jurisdiction, not on merits, fraud, and so on).
+- **Timely execution**: the Supreme Court has directed executing courts to dispose of execution proceedings within six months, and to curb obstruction (*Rahul S. Shah v Jinendra Kumar Gandhi*, 2021).
 
 ## 7.4 Procedure (ss.51 to 54)
 - **Modes of execution** (s.51): delivery of specific property; attachment and sale (or sale without attachment); arrest and detention in civil prison (with restrictions); appointment of a receiver; or other mode as the relief requires.
@@ -345,8 +489,13 @@ CASE: Rahul S. Shah v Jinendra Kumar Gandhi (2021) :: Facts: A decree-holder had
 CASE: Jolly George Varghese v Bank of Cochin (1980) :: Facts: In execution of a money decree, warrants were issued for the arrest of the judgment-debtors without any inquiry into their means. || Issue: When can a judgment-debtor be detained in civil prison? || Held: Krishna Iyer J held that a judgment-debtor cannot be detained merely for failure to pay a money decree. There must be some element of bad faith beyond mere indifference: the ability to pay and wilful refusal. This reading of s.51 accords with Article 21 and Article 11 of the ICCPR. || Significance: Humanises civil imprisonment.
 
 ## 7.5 Arrest and detention (ss.55 to 59)
-- Arrest cannot be made in a dwelling house after sunset and before sunrise, and the outer door may not be broken open except in limited cases (s.55). Women cannot be arrested in execution of a money decree (s.56).
-- Detention: up to three months for a decree above ₹5,000, and up to six weeks for a decree between ₹2,000 and ₹5,000; no detention for decrees of ₹2,000 or less (s.58). Release on grounds of illness (s.59).
+- **Limits on arrest** (s.55): a judgment-debtor may be arrested at any hour on any day, but not in a dwelling house after sunset and before sunrise, and the outer door of a dwelling house may not be broken open unless he is inside and the officer has been refused access. A room occupied by a woman who does not appear in public by custom may be entered only after notice.
+- **Women** (s.56): cannot be arrested or detained in execution of a decree for payment of money.
+- **Show-cause notice first** (Order XXI rule 37): before ordering arrest in execution of a money decree, the court must issue a notice to the judgment-debtor to show cause why he should not be committed to civil prison (unless it is satisfied that he is likely to abscond to delay execution).
+- **Conditions for detention** (s.51 proviso; rule 40): detention can be ordered only if the court, after inquiry, is satisfied that the judgment-debtor (a) is likely to abscond or leave the jurisdiction with intent to obstruct execution; (b) has dishonestly transferred or concealed property after the suit; or (c) has, or has had since the decree, the means to pay the decree, or a substantial part of it, and refuses or neglects to pay. Mere inability to pay is not enough (*Jolly George Varghese v Bank of Cochin*, 1980, read with Art. 21 and Art. 11 of the ICCPR).
+- **Period of detention** (s.58): up to three months where the decree is for more than ₹5,000; up to six weeks where it is for more than ₹2,000 but not more than ₹5,000; no detention where it is for ₹2,000 or less.
+- **Release** (ss.58 and 59): on payment of the amount, on the decree being otherwise satisfied, on the decree-holder's request, or on grounds of serious illness. Release does not discharge the debt, but he cannot be re-arrested under the same decree.
+- **Exempted persons** (ss.135 and 135A): judicial officers going to or returning from court, and members of legislatures during sessions and committee meetings.
 
 ## 7.6 Attachment (ss.60 to 64)
 - **Section 60**: property liable to attachment includes lands, houses, goods, money, bank notes, cheques, bills, hundis, promissory notes, government securities, bonds, debts, shares and other saleable property.
@@ -354,9 +503,16 @@ CASE: Jolly George Varghese v Bank of Cochin (1980) :: Facts: In execution of a 
 - **Section 64**: a private transfer or delivery of attached property, or of any interest in it, is void against all claims enforceable under the attachment.
 
 ## 7.7 Sale (ss.65 to 67)
-- When immovable property is sold in execution and the sale becomes absolute, it is deemed to vest in the purchaser from the time of sale (s.65).
-- Sales are by public auction, with a proclamation of sale (Order XXI rule 66).
-- Setting aside sales: on deposit by the judgment-debtor of the amount plus 5% compensation (rule 89), or for material irregularity or fraud causing substantial injury (rule 90).
+- **Proclamation** (Order XXI rule 66): before a sale, the court issues a proclamation in the language of the court stating the time and place of sale, the property, the revenue assessed, any encumbrances, the amount to be recovered, and other material facts. The judgment-debtor and decree-holder are given notice.
+- **Mode**: sale by public auction, conducted by an officer of the court (rules 64 and 65).
+- **Payment** (rules 84 and 85): in a sale of immovable property, the purchaser must deposit twenty-five per cent of the price immediately and the balance within fifteen days; if he defaults, the property is resold and the deposit may be forfeited (rule 86).
+- **Setting aside the sale**:
+  - **on deposit** (rule 89): any person claiming an interest in the property may apply to set it aside by depositing the amount specified in the proclamation for recovery, plus five per cent of the purchase money as compensation for the purchaser;
+  - **for irregularity or fraud** (rule 90): the decree-holder, the purchaser or any person entitled to share in the proceeds or whose interests are affected may apply, but the sale is set aside only if the applicant proves substantial injury caused by a material irregularity or fraud in publishing or conducting it;
+  - **no saleable interest** (rule 91): the purchaser may apply on the ground that the judgment-debtor had no saleable interest in the property.
+  - Limitation: sixty days from the date of sale (Art. 127, Limitation Act).
+- **Confirmation** (rule 92): if no application is made, or applications are rejected, the court confirms the sale and it becomes absolute. A sale certificate is issued (rule 94), and the property vests in the purchaser from the date of sale (s.65).
+- **Delivery** (rules 95 and 96): the court puts the purchaser in possession.
 
 ## 7.8 Recent judgments (2025–26)
 
@@ -369,16 +525,21 @@ CASE: Maurice W. Innis v State (2026) :: Facts: An executing court modified the 
 * Arrest restrictions; detention limits (s.58).
 * Attachment and exemptions (s.60); private transfers void (s.64).
 * Sale vests from date of sale (s.65); setting aside under rules 89 and 90.
+* Arrest only after show-cause notice and finding of means and refusal to pay (Order XXI rr.37, 40; Jolly George Varghese).
+* Sale: 25% deposit at once, balance in 15 days; set aside on deposit plus 5% (r.89), substantial injury from irregularity or fraud (r.90), or no saleable interest (r.91); 60 days.
 
 QL: Discuss the scope of s.47 CPC. What questions must be determined by the executing court?
 QL: When can a judgment-debtor be arrested and detained in civil prison? Discuss Jolly George Varghese.
 QL: What property is liable to attachment and what is exempt under s.60?
 QS: Transfer of decree for execution
 QS: Section 64 CPC
+QS: Jolly George Varghese v Bank of Cochin
+QS: Setting aside a sale in execution
 
 MCQ: Detention for mere failure to pay a money decree without bad faith was held contrary to Art. 21 in || Rahul S. Shah | *Jolly George Varghese v Bank of Cochin | Dalpat Kumar | Salem Advocate Bar || 1980.
 MCQ: A private transfer of attached property is void against claims under the attachment under || s.60 | *s.64 | s.65 | s.47 || CPC.
 MCQ: Execution proceedings should be completed within six months, as directed in || Jolly George Varghese | *Rahul S. Shah v Jinendra Kumar Gandhi | Wander v Antox | Patel Roadways || 2021.
+MCQ: Mere inability to pay a money decree does not justify civil detention, as held in || Rahul S. Shah | *Jolly George Varghese v Bank of Cochin | Salem Advocate Bar | Dhulabhai || 1980.
 
 # 8 | Suits in particular cases
 @topics Suits by or against Government (ss.79 to 82); Aliens and foreign rulers (ss.83 to 87A); Public matters (ss.91 to 93); Incidental and supplementary proceedings (ss.75 to 78, 94 and 95); Minors, persons of unsound mind and indigent persons; Interpleader suits
@@ -454,10 +615,25 @@ CASE: Santosh Hazari v Purushottam Tiwari (2001) :: Facts: In a property dispute
 - **Section 103**: the High Court may decide an issue of fact in a second appeal if the evidence is sufficient and the issue was not decided, or was wrongly decided, by the lower courts on a question of law.
 
 ## 9.3 Appeals from orders (ss.104 to 106; Order XLIII)
-- Only the orders listed in s.104 and Order XLIII rule 1 are appealable (for example, orders returning a plaint, rejecting an application to set aside an ex parte decree, granting or refusing temporary injunctions, appointing receivers). No second appeal from an appellate order (s.104(2)).
+- **Only listed orders are appealable**: an appeal lies only from the orders listed in s.104(1) and Order XLIII rule 1. Examples:
+  - an order returning a plaint for presentation to the proper court (Order VII rule 10);
+  - an order rejecting an application to set aside the dismissal of a suit or an ex parte decree (Order IX rules 9 and 13);
+  - an order under Order XXI rules 72, 92 or 106 (in execution);
+  - an order granting or refusing a temporary injunction (Order XXXIX rules 1, 2, 2A, 4 and 10);
+  - an order appointing a receiver or refusing to do so (Order XL rule 1);
+  - orders imposing fines or directing arrest or detention, other than in execution (s.104(1)(ff) to (i)).
+- **No second appeal** from an order passed in appeal under s.104 (s.104(2)). A revision under s.115 may still lie.
+- **Other orders** (s.105): no appeal lies from any other order, but any error, defect or irregularity in it affecting the decision of the case may be raised as a ground in the appeal against the final decree. An order of remand, if appealable and not appealed, cannot be challenged later (s.105(2)).
+- **Forum** (s.106): the appeal lies to the court to which an appeal would lie from the decree in the suit.
+- **Commercial suits**: appeals lie only from the orders listed in Order XLIII and s.37 of the Arbitration Act (s.13 Commercial Courts Act).
 
 ## 9.4 General provisions (ss.107 and 108)
-- The appellate court has the same powers as the original court: to decide the case finally, remand it, frame issues and refer them for trial, and take additional evidence (s.107).
+- **Powers of the appellate court** (s.107): subject to the conditions prescribed, the appellate court has power (a) to determine a case finally; (b) to remand a case; (c) to frame issues and refer them for trial; and (d) to take additional evidence or require it to be taken. It also has the same powers and duties as the original court.
+- **Final determination** (Order XLI rule 24): where the evidence on record is sufficient, the appellate court may finally decide the case, even if the trial court decided it on a different ground.
+- **Remand** (rules 23 and 23A): the appellate court may remand where the trial court decided the suit on a preliminary point and the decree is reversed, or where a retrial is necessary. Remand is not to be ordered as a matter of course where the evidence is enough to decide the case.
+- **Additional evidence** (rule 27): parties are not entitled to produce additional evidence in appeal, except where (a) the trial court refused to admit evidence that ought to have been admitted; (aa) the party shows that, despite due diligence, the evidence was not within his knowledge or could not be produced at trial; or (b) the appellate court itself requires a document or witness to enable it to pronounce judgment, or for any other substantial cause. Reasons must be recorded.
+- **Power to pass any decree** (rule 33): the appellate court may pass any decree that ought to have been passed, in favour of all or any of the parties, even if they have not appealed, to do complete justice.
+- **Section 108**: these provisions apply, so far as may be, to appeals from orders.
 
 ## 9.5 Appeals to the Supreme Court (s.109)
 - An appeal lies to the Supreme Court from a judgment, decree or final order of a High Court if the High Court certifies that the case involves a substantial question of law of general importance that needs to be decided by the Supreme Court (s.109, Art. 133). Special leave under Art. 136 is the more common route.
@@ -485,6 +661,8 @@ CASE: Basudev v Sanjay Kumar (2026) :: Facts: A suit and a counterclaim were dec
 * Appeals from orders (s.104, Order XLIII); powers of appellate court (s.107); Supreme Court (s.109).
 * Reference, review and revision (ss.113 to 115).
 * Commissions under Order XXVI and in PIL (Bandhua Mukti Morcha; Sheela Barse).
+* Appeals from orders only as listed (s.104; Order XLIII r.1); other errors raised in appeal from the decree (s.105).
+* Additional evidence in appeal only on the grounds in Order XLI r.27; power to pass any decree for complete justice (r.33).
 
 QL: Explain the scope of a second appeal under s.100 CPC. What is a "substantial question of law"?
 QL: Distinguish between appeal, review and revision.
@@ -492,6 +670,7 @@ QL: Discuss the different kinds of commissions under Order XXVI and their use in
 QS: Cross-objections
 QS: Additional evidence in appeal
 QS: Section 115 CPC
+QS: Additional evidence in appeal (Order XLI rule 27)
 
 MCQ: A second appeal lies to the High Court only on || any question of law | *a substantial question of law | questions of fact | questions of mixed fact and law || s.100 after 1976.
 MCQ: The first appellate court must deal with the trial court's reasons when reversing, as held in || Wander v Antox | *Santosh Hazari v Purushottam Tiwari | Dalpat Kumar | Daryao || 2001.
@@ -502,8 +681,16 @@ MCQ: Local investigation by a commissioner is under || Order XXVI rule 1 | *Orde
 >> Limitation law fixes the period within which legal proceedings must be brought. It bars the remedy, not the right (except for property, where s.27 extinguishes the right), and is based on public policy and certainty.
 
 ## 10.1 Why limitation?
-- Rationales: *interest reipublicae ut sit finis litium* (public interest in ending litigation); *vigilantibus non dormientibus jura subveniunt* (the law helps the vigilant, not those who sleep on their rights); evidence becomes stale; and long-standing positions should not be disturbed.
-- The Limitation Act, 1963 (replacing the 1908 Act) has 32 sections and a Schedule of 137 articles prescribing periods for suits, appeals and applications.
+- **Rationales**:
+  - *interest reipublicae ut sit finis litium*: it is in the public interest that litigation should end;
+  - *vigilantibus non dormientibus jura subveniunt*: the law helps the vigilant, not those who sleep on their rights;
+  - evidence becomes stale and witnesses die or forget;
+  - long-standing positions, on which people have arranged their affairs, should not be disturbed.
+- **The Limitation Act, 1963** (replacing the Act of 1908) has 32 sections and a Schedule of 137 articles, prescribing periods for suits (Arts. 1 to 113), appeals (Arts. 114 to 117) and applications (Arts. 118 to 137).
+- **Limitation bars the remedy, not the right**, as a rule: a time-barred debt still exists and can be paid or acknowledged in a fresh written promise (s.25(3) Contract Act). The exception is s.27: on the expiry of the period for a suit for possession of property, the right to the property itself is extinguished.
+- **Duty of the court** (s.3): every suit, appeal or application filed after the prescribed period shall be dismissed, even if limitation has not been set up as a defence.
+- **How periods are computed**: the day from which the period runs is excluded (s.12(1)); the time needed to obtain copies of the judgment is excluded for appeals (s.12(2) to (4)); and if the period expires on a day the court is closed, the suit may be filed on the day it reopens (s.4).
+- **Main tools for extension or exclusion**: condonation of delay in appeals and applications for sufficient cause (s.5, not for suits); legal disability (ss.6 to 8); time spent in good faith in a court without jurisdiction (s.14); fraud or mistake (s.17); acknowledgment in writing (s.18); and part-payment (s.19).
 
 ## 10.2 General principles
 - **Section 3**: every suit, appeal or application filed after the prescribed period shall be dismissed, even if limitation has not been set up as a defence. The court must examine limitation on its own.
@@ -529,9 +716,14 @@ CASE: Esha Bhattacharjee v Managing Committee of Raghunathpur Nafar Academy (201
 - **Part payment** of a debt or interest, made before expiry by the person liable, starts a fresh period from the date of payment (s.19). The payment itself must be acknowledged in the handwriting of, or in a writing signed by, the person making it (proviso to s.19).
 
 ## 10.4 Legal disability (ss.6 to 8)
-- A person entitled to sue who is a **minor**, **insane** or an **idiot** at the time from which the period is to be reckoned may sue within the same period after the disability ceases (s.6).
-- If two disabilities co-exist, or one follows immediately on another, time runs from when both cease. If the disability continues until death, the legal representative may sue within the same period after death.
-- **Section 8**: these extensions do not extend the period beyond three years from the cessation of the disability or death, and do not apply to suits to enforce rights of pre-emption.
+- **Rule** (s.6(1)): where a person entitled to sue or to apply for execution of a decree is, at the time from which the period is to be reckoned, a **minor**, **insane** or an **idiot**, he may sue or apply within the same period after the disability ceases, as would otherwise have been allowed from the time specified in the Schedule.
+- **Disability must exist when time begins to run**: a disability arising later does not stop time (s.9: once time has begun to run, no subsequent disability or inability stops it).
+- **Two disabilities** (s.6(2)): if a person is affected by two disabilities at the same time, or one disability follows immediately on another, he may sue within the same period after both have ceased.
+- **Death during disability** (s.6(3)): if the disability continues until his death, his legal representative may sue within the same period after the death.
+- **Legal representative under disability** (s.6(4)): if the legal representative is himself under a disability at the date of death, the same rules apply.
+- **Joint claimants** (s.7): where one of several persons jointly entitled to sue is under a disability, and a discharge can be given without his concurrence, time runs against all of them; if not, time does not run against any until one of them becomes capable of giving a discharge without the concurrence of the others, or the disability ceases.
+- **Outer limit** (s.8): these sections do not extend the period beyond three years from the cessation of the disability or the death, and do not apply to suits to enforce rights of pre-emption.
+- **Illustration**: the right to sue for possession of land accrues to A when he is ten. The period is twelve years (Art. 65). Read with s.8, A may sue within the ordinary period counted from the accrual (until he is twenty-two) or within three years after attaining majority (until he is twenty-one), whichever ends later. So he has until twenty-two. If the right had accrued when he was two, the ordinary period would end at fourteen, while he is still a minor, and s.6 with s.8 would allow him until twenty-one.
 
 ## 10.5 Other provisions of the Limitation Act, 1963
 - **Section 17**: where the suit is based on fraud, or the right is concealed by fraud, or a document has been fraudulently concealed, or the suit is for relief from the consequences of a mistake, time runs only from when the plaintiff discovered the fraud or mistake or could, with reasonable diligence, have discovered it.
@@ -557,6 +749,8 @@ CASE: Dhiraj Dutta v Anirban Sen (2026) :: Facts: An application to revoke a pro
 * Exclusions: ss.12, 14 and 15; acknowledgment (s.18) and part payment (s.19) before expiry.
 * Legal disability (ss.6 to 8).
 * Fraud and mistake (s.17), continuing wrongs (s.22), easements (s.25), adverse possession (s.27; Ravinder Kaur Grewal), special laws (s.29(2)).
+* Limitation bars the remedy, not the right, except s.27 (property); s.3 obliges dismissal even if not pleaded.
+* Disability must exist when time starts (s.9); joint claimants (s.7); outer limit three years from cessation (s.8).
 
 QL: "The law of limitation bars the remedy, not the right." Discuss with exceptions.
 QL: Explain the principles governing condonation of delay under s.5 of the Limitation Act with reference to decided cases.
