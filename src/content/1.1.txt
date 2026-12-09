@@ -438,7 +438,12 @@ SEC: s.11 :: Every person is competent to contract who is of the age of majority
 SEC: s.12 :: A person is of sound mind for contracting if, at the time he makes the contract, he is capable of understanding it and of forming a rational judgment as to its effect upon his interests. A person usually of unsound mind but occasionally of sound mind may contract when of sound mind; a person usually of sound mind but occasionally of unsound mind may not contract when of unsound mind.
 
 ## Who is a minor?
-Under s.3 of the **Indian Majority Act, 1875**, a person domiciled in India attains majority on completing eighteen years. The Act applies irrespective of religion for purposes of contract, though it does not affect capacity in matters of marriage, dower, divorce and adoption.
+- **Indian Majority Act, 1875, s.3**: every person domiciled in India attains majority on completing **eighteen years** of age.
+  - Earlier, a minor for whose person or property a guardian had been appointed by a court, or whose property was under a Court of Wards, attained majority only at twenty-one. The **Indian Majority (Amendment) Act, 1999** removed this, so the age is now eighteen in all cases.
+  - In computing age, the day of birth is included as a whole day, and majority is attained at the beginning of the eighteenth anniversary of that day.
+- **Scope**: the Act applies irrespective of religion for purposes of contract and property, but does not affect capacity to act in matters of **marriage, dower, divorce and adoption**, which are governed by personal laws and special Acts (for example, the age of marriage under the Prohibition of Child Marriage Act, 2006).
+- **Proof of age**: birth certificate, school records or medical opinion; the burden of proving minority lies on the person who pleads it.
+- **Other statutes using different ages**: some laws fix their own age limits, for example the Juvenile Justice Act (18), and the Partnership Act, s.30 (a minor may be admitted to the benefits of a partnership).
 
 ## Nature of a minor's agreement: void ab initio
 The Act did not say expressly whether a minor's agreement was void or voidable. The Privy Council settled it.
@@ -482,9 +487,13 @@ A minor can be a promisee or beneficiary: nothing prevents him from receiving a 
 - Modern problems: minors contracting online (app purchases, gaming, e-commerce); these are void but platforms rely on parental consent mechanisms.
 
 ## Persons of unsound mind
-- Idiots, lunatics, drunkards and persons under the influence of drugs, at the time of contracting, are incapable.
-- An agreement by a person of unsound mind is void (as with minors), though he is liable for necessaries out of his property under s.68.
-- A lunatic may contract in a lucid interval.
+SEC: s.12 :: A person is said to be of sound mind for the purpose of making a contract if, at the time when he makes it, he is capable of understanding it and of forming a rational judgment as to its effect upon his interests.
+- **Test**: capacity is judged **at the time of contracting**. The question is whether the person could understand the contract and form a rational judgment about its effect on his interests, not whether he made a wise bargain.
+- **Usually of unsound mind, occasionally sound**: such a person may make a contract when he is of sound mind (s.12, para 2). Illustration: a patient in a mental hospital who is at intervals of sound mind may contract during those intervals.
+- **Usually of sound mind, occasionally unsound**: such a person may not make a contract when he is of unsound mind (s.12, para 3). Illustrations: a sane man who is delirious from fever, or so drunk that he cannot understand the terms of a contract or form a rational judgment about its effect, cannot contract while that state lasts.
+- **Effect**: an agreement by a person of unsound mind is **void** (s.11 read with s.10), as with a minor. But a person of unsound mind, or one he is legally bound to support, who is supplied with **necessaries** suited to his condition in life, is liable to reimburse the supplier out of his property (s.68).
+- **Burden of proof**: a person is presumed sane; whoever alleges unsoundness of mind at the time of contracting must prove it. If a person is shown to be usually of unsound mind, the burden shifts to the party relying on the contract to show that it was made in a lucid interval.
+- **English law contrasted**: in English law the contract of a mentally disordered person is voidable if the other party knew of the disorder; in India it is void.
 
 ## Other persons disqualified by law
 - **Alien enemies**: during war, an alien enemy cannot contract with Indian citizens except with government licence.
@@ -501,6 +510,7 @@ TIP: For a problem on a minor's agreement, cover five points in order: void ab i
 * Necessaries: supplier is reimbursed from the minor's property only (s.68; Nash v Inman).
 * A minor may be a beneficiary, promisee, agent or admitted partner.
 * A person of unsound mind can contract only during sound mind (s.12).
+* Majority at 18 in all cases since the 1999 amendment; s.12 test of sound mind at the time of contracting, with lucid intervals.
 
 QL: Discuss the nature and effect of a minor's agreement under the Indian Contract Act with reference to Mohori Bibee v Dharmodas Ghose.
 QL: "There is no estoppel against a minor." Discuss. Is a minor bound to restore benefits received by misrepresenting his age?
@@ -847,12 +857,16 @@ MCQ: Under s.27, a partial restraint of trade is || valid if reasonable | *void 
 >> A contract ends when its obligations are performed, excused, broken, released by agreement or barred by time.
 
 ## Modes of discharge
-1. Performance (actual or attempted)
-2. Agreement (novation, rescission, alteration, remission, waiver)
-3. Impossibility (frustration)
-4. Lapse of time (limitation)
-5. Operation of law (death in personal contracts, insolvency, merger, unauthorised material alteration)
-6. Breach (actual or anticipatory)
+1. **Performance**: actual performance discharges the contract; an offer to perform (tender) that is refused also discharges the promisor and gives him the right to sue (ss.37, 38). See 8.1.
+2. **Agreement**: the parties may agree to substitute a new contract (novation), rescind or alter it (s.62), or the promisee may dispense with or remit performance, extend time, or accept any satisfaction he thinks fit (s.63). See 8.5.
+3. **Impossibility (frustration)**: an agreement to do an act impossible in itself is void; a contract becomes void when performance becomes impossible or unlawful after it is made (s.56). See 8.3.
+4. **Lapse of time**: the remedy is barred if no suit is brought within the limitation period. See 8.4.
+5. **Operation of law**:
+   - **death**: contracts involving personal skill or ability end on the death of the promisor; other contracts bind his legal representatives (s.37);
+   - **insolvency**: the insolvent is discharged under insolvency law;
+   - **merger**: an inferior right merges in a superior right held by the same person (for example, a lessee who buys the property);
+   - **unauthorised material alteration** of a written contract by one party discharges the other.
+6. **Breach**: actual breach on the due date, or anticipatory breach before it, entitles the innocent party to treat the contract as ended and claim damages (s.39). See 8.2.
 
 ## 8.1 Performance
 SEC: s.37 :: The parties to a contract must either perform, or offer to perform, their respective promises, unless performance is dispensed with or excused under the Act or any other law. Promises bind the representatives of the promisor in case of his death, unless a contrary intention appears.
@@ -961,8 +975,19 @@ SEC: s.65 :: When an agreement is discovered to be void, or a contract becomes v
 NOTE: During the COVID-19 lockdowns, courts examined force majeure clauses first and s.56 second. In Halliburton Offshore Services v Vedanta (Delhi High Court, 2020) the court said the pandemic could not be a blanket excuse for non-performance that began before it.
 
 ## 8.4 Period of limitation
-- The Limitation Act, 1963 bars the remedy, not the right. A time-barred debt remains a debt: it can be paid, adjusted by the creditor under s.60, or revived by a written promise under s.25(3).
-- For breach of contract, the period is generally three years from the date of breach (Article 55 of the Schedule).
+- **Effect of limitation**: the Limitation Act, 1963 bars the **remedy**, not the **right**. A suit filed after the period must be dismissed, even if limitation is not set up as a defence (s.3). But a time-barred debt remains a debt:
+  - it may be paid voluntarily, and the payment cannot be recovered back;
+  - the creditor may appropriate a payment towards it under s.60 of the Contract Act;
+  - it may be revived by a written, signed promise to pay under s.25(3) of the Contract Act, which is a new contract.
+- **Periods for contract claims** (Schedule):
+  - for compensation for breach of any contract not specially provided for, three years from when the contract is broken (Article 55);
+  - for money lent, three years from when the loan is made; and for price of goods sold and delivered, three years from the date of delivery (where no fixed period of credit is agreed);
+  - for specific performance, three years from the date fixed for performance, or if no date is fixed, from when the plaintiff has notice that performance is refused (Article 54).
+- **Extension of the period**:
+  - **acknowledgment in writing** of liability, signed by the party against whom the right is claimed, before the period expires, starts a fresh period from the date of acknowledgment (s.18);
+  - **part payment** of a debt or interest, made before the period expires, starts a fresh period from the date of payment, if acknowledged in writing (s.19);
+  - **legal disability** (minority or insanity) at the time the right accrues postpones the start of the period (s.6).
+- **No condonation for suits**: the court's power to condone delay for sufficient cause (s.5) applies to appeals and applications, not to suits.
 
 ## 8.5 Discharge by agreement
 SEC: s.62 :: If the parties agree to substitute a new contract for it, or to rescind or alter it, the original contract need not be performed.
@@ -984,6 +1009,7 @@ TIP: For frustration questions in India always quote s.56, say Satyabrata Ghose 
 * s.56 is exhaustive; "impossible" includes impracticable from the point of view of the object (Satyabrata Ghose); higher cost is not frustration (Alopi Parshad).
 * s.56 does not apply to leases (Dhruv Dev Chand); force majeure clauses come under s.32 (Energy Watchdog).
 * s.63 allows remission without consideration, unlike Pinnel's rule in England.
+* Limitation bars the remedy, not the right; acknowledgment (s.18) and part payment (s.19) start a fresh period; Art. 55 three years for breach.
 
 QL: Discuss the doctrine of frustration under s.56 of the Indian Contract Act. How does it differ from the English law? Refer to Satyabrata Ghose.
 QL: What is anticipatory breach? What are the remedies of the promisee? Discuss with cases.
@@ -1003,6 +1029,7 @@ MCQ: Remission of performance under s.63 || requires fresh consideration | *does
 MCQ: Hochster v De la Tour is a leading case on || frustration | *anticipatory breach | remoteness of damages | quasi-contract || The plaintiff sued before the date fixed for performance.
 MCQ: In sale of immovable property, time is || always of the essence | *presumed not to be of the essence | never relevant | essential only if registered || Chand Rani v Kamal Rani (1993).
 MCQ: Section 56 does not apply to a lease because || leases are void | *a lease is a completed transfer of interest in property | leases cannot be frustrated in any case | leases are governed by the Sale of Goods Act || Raja Dhruv Dev Chand (1968); see s.108(B)(e) TPA.
+MCQ: Under the Limitation Act, a written acknowledgment of liability made before the period expires || has no effect | *starts a fresh period of limitation | extends the period by one year | revives only interest || s.18.
 
 # 9 | Quasi-contracts: certain relations resembling contract
 @topics Basis of quasi-contractual obligation; Necessaries supplied to incapable persons; Payment by an interested person; Benefit of non-gratuitous act; Finder of goods; Money paid by mistake or under coercion
@@ -1182,9 +1209,13 @@ CASE: Lumley v Wagner (1852) :: Facts: Johanna Wagner, an opera singer, agreed t
 CASE: Warner Bros Pictures v Nelson (1937) :: Facts: The actress Bette Davis (Mrs Nelson) agreed to act only for Warner Bros during her contract and not for anyone else. She left for England to act for another producer. || Issue: Could the negative covenant be enforced? || Held: She was restrained from acting for another studio during the contract period, though the court would not order her to act for Warner Bros; she remained free to earn a living in other ways. || Significance: Follows Lumley v Wagner.
 
 ## Refund and restitution
-- s.64: a person who rescinds a voidable contract must restore any benefit received.
-- s.65: on discovery that an agreement is void or a contract becomes void, benefits must be restored.
-- s.30, SRA: on rescission the court may require restoration and compensation.
+- **Rescission of a voidable contract** (s.64): when a person at whose option a contract is voidable rescinds it, the other party need not perform any promise in it. The party rescinding must restore, so far as may be, to the person from whom it was received, any benefit he has received under the contract.
+- **Void agreements and contracts that become void** (s.65): when an agreement is **discovered to be void**, or when a contract **becomes void**, any person who has received any advantage under it is bound to restore it, or to make compensation for it, to the person from whom he received it.
+  - Illustrations: A pays B ₹1,000 in consideration of B's promise to marry A's daughter, who is dead at the time of the promise (void from the beginning): B must repay. A contracts to sing at a theatre, receives an advance, and falls ill and cannot sing (contract becomes void): A must refund the advance.
+  - **Limits**: s.65 does not apply to a minor's agreement, because the minor is not competent and the agreement is void from the start, not discovered to be void (*Mohori Bibee v Dharmodas Ghose*, 1903). Courts have also refused restitution under s.65 where both parties knew from the start that the agreement was illegal.
+- **Frustrated contracts**: an advance paid under a contract that becomes void by frustration is recoverable under s.65; expenses incurred may be adjusted in equity.
+- **Specific Relief Act**: on rescission, the court may require the party to whom relief is granted to restore benefits and make compensation (s.30); on cancellation of an instrument, similar restoration may be ordered (s.33); and where a minor successfully resists a suit on the ground that he was not competent to contract, the court may require him to restore any benefit he received, so far as he has received it (s.33(2)(b)).
+- **Basis**: unjust enrichment: no one should retain a benefit received under a transaction that has failed (see Unit 9 on quasi-contracts).
 
 ## 10.6 Rescission: ss.27 to 30, SRA
 A party may sue to have a contract rescinded where it is voidable or terminable by the plaintiff, or unlawful for causes not apparent on its face and the defendant is more to blame. Rescission is refused where the plaintiff has ratified the contract, where parties cannot be substantially restored to their original position, where third parties have acquired rights in good faith for value, or where only part of the contract is sought to be rescinded and that part is not severable (s.27(2)).
@@ -1219,6 +1250,7 @@ CASE: Mohammed Khaleel v Jayamma (2026) :: Facts: A buyer sued for specific perf
 * s.16(c): plaintiff must prove continuous readiness and willingness.
 * Negative covenants can be enforced by injunction under s.42 (Lumley v Wagner).
 * Rescission, cancellation and declarations are distinct remedies under the SRA.
+* s.65 restitution does not apply to minors' agreements (Mohori Bibee); on rescission benefits must be restored (s.64; s.30 SRA).
 
 QL: Explain the rules governing the measure of damages for breach of contract. Discuss Hadley v Baxendale and s.73.
 QL: Distinguish between liquidated damages and penalty. What is the position under s.74 of the Indian Contract Act?
