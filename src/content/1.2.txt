@@ -124,7 +124,13 @@ SEC: Art. 1 :: (1) India, that is Bharat, shall be a Union of States. (2) The St
 
 ## Article 2: admission or establishment of new States
 SEC: Art. 2 :: Parliament may by law admit into the Union, or establish, new States on such terms and conditions as it thinks fit.
-Art. 2 deals with areas that were not part of India, for example Sikkim, which became a State in 1975 (36th Amendment).
+- **Scope**: Art. 2 deals with areas that were **not part of India**: their admission into the Union (where a political community already exists) or establishment as new States. Art. 3 deals with reorganising States already in India.
+- **Acquisition first**: territory becomes part of India by acquisition (Art. 1(3)(c)), which is an act of sovereignty, for example by cession, conquest or a treaty. Art. 2 then decides its status.
+- **Examples**:
+  - **Sikkim**: first made an "associate State" by the 35th Amendment (1974), which inserted Art. 2A; then admitted as a full State by the 36th Amendment (1975), which repealed Art. 2A;
+  - former French and Portuguese territories (Pondicherry, and Goa, Daman and Diu) were added to the First Schedule as Union territories (Goa, Daman and Diu by the 12th Amendment, 1962).
+- **Terms and conditions**: Parliament may lay down special terms; for example, special provisions for Sikkim are in Art. 371F.
+- **No special majority**: a law under Art. 2 is not an amendment of the Constitution for the purposes of Art. 368 (Art. 4).
 
 ## Article 3: formation of new States and alteration of existing States
 SEC: Art. 3 :: Parliament may by law (a) form a new State by separation of territory from any State or by uniting two or more States or parts of States, or by uniting any territory to a part of any State; (b) increase the area of any State; (c) diminish the area of any State; (d) alter the boundaries of any State; (e) alter the name of any State. Proviso: no Bill for the purpose shall be introduced except on the recommendation of the President, and where the proposal affects the area, boundaries or name of a State, the Bill must be referred by the President to the legislature of that State for expressing its views within the specified period.
@@ -141,6 +147,10 @@ CASE: In re Article 370 of the Constitution (2023) :: Facts: In August 2019, Pre
 
 ## Article 4: such laws are not amendments
 SEC: Art. 4 :: Laws made under Article 2 or 3 may contain amendments to the First and Fourth Schedules and supplemental, incidental and consequential provisions; no such law shall be deemed to be an amendment of the Constitution for the purposes of Article 368.
+- **Effect**: laws admitting, creating or reorganising States, which change the First Schedule (States and territories) and the Fourth Schedule (allocation of Rajya Sabha seats), can be passed by a **simple majority** in the ordinary legislative process, without the special majority or State ratification required by Art. 368.
+- **Wide power**: "supplemental, incidental and consequential provisions" include provisions on representation in Parliament and the legislatures, High Courts, and distribution of assets and liabilities. In *Mangal Singh v Union of India* (1967), the Supreme Court held that a law under Arts. 3 and 4 may provide for a Legislative Assembly with fewer members than the minimum fixed by Art. 170, as a consequential provision for a new State.
+- **Limit**: Art. 4 covers only the reorganisation of States within India. **Ceding** Indian territory to a foreign State is not covered; it requires a constitutional amendment under Art. 368 (*In re Berubari*, 1960; see below).
+- **Basic structure**: since these laws are not amendments, they are tested like ordinary laws against the Constitution, including the federal principle.
 
 ## Cession of territory
 Arts. 2 to 4 do not empower Parliament to give away Indian territory to a foreign State.
@@ -173,6 +183,7 @@ TIP: Two lines carry most answers here: "Parliament can redraw the States by sim
 * Art. 4 laws are not constitutional amendments.
 * Cession needs an Art. 368 amendment (Berubari); boundary settlement does not (Maganbhai).
 * In re Article 370 (2023) upheld abrogation and creation of Ladakh UT.
+* Art. 2 covers territories not part of India (Sikkim, 36th Amendment); Art. 4 laws need only a simple majority, and may include consequential provisions (Mangal Singh, 1967).
 
 QL: Discuss the power of Parliament to form new States and alter areas, boundaries and names of existing States. Is the consent of the States necessary?
 QL: "India is an indestructible Union of destructible States." Explain with reference to Articles 1 to 4.
@@ -192,9 +203,15 @@ MCQ: Telangana was formed on || 1 November 1956 | *2 June 2014 | 1 October 1953 
 >> The Constitution settled who were citizens on 26 January 1950; everything after that is governed by Parliament through the Citizenship Act, 1955.
 
 ## Why citizenship matters
-Some rights are given only to citizens: Arts. 15, 16, 19, 29 and 30; the right to vote and to hold offices such as President, Vice-President, judges of the Supreme Court and High Courts, Attorney-General, Governor. Others are available to all persons: Arts. 14, 20, 21, 21A, 22, 25.
-
-India has **single citizenship**: no separate State citizenship.
+- **Rights given only to citizens**:
+  - Fundamental Rights under Arts. 15, 16, 19, 29 and 30;
+  - the right to vote (Art. 326) and to be elected to Parliament and the State legislatures (Arts. 84, 173);
+  - eligibility for offices such as President, Vice-President, judges of the Supreme Court and High Courts, Attorney-General, Advocate-General, Comptroller and Auditor-General, and Governor.
+- **Rights available to all persons**, including foreigners: Arts. 14, 20, 21, 21A, 22, 23, 25 to 28, and 32. But enemy aliens do not get the protections of Art. 22(1) and (2) (Art. 22(3)).
+- **Duties**: the Fundamental Duties in Art. 51A are addressed to citizens.
+- **Single citizenship**: India has one citizenship for the whole country, with no separate State citizenship (unlike the USA), reflecting the unity of the nation. Domicile still matters for some State benefits, but cannot be used to deny equal citizenship.
+- **Companies are not citizens**: a corporation is not a "citizen" and cannot claim Art. 19 rights in its own name (*State Trading Corporation v Commercial Tax Officer*, 1963). But shareholders who are citizens may challenge State action that affects their rights through the company (*R.C. Cooper*, 1970; *Bennett Coleman*, 1972).
+- **Overseas Citizens of India**: OCI cardholders (ss.7A to 7D, Citizenship Act) have lifelong visas and certain economic rights, but are not citizens and cannot vote or hold constitutional offices.
 
 ## Constitutional provisions: Arts. 5 to 11
 | Article | Who is a citizen at commencement |
@@ -245,6 +262,7 @@ TIP: Remember the three dates for citizenship by birth: before 1 July 1987 (any 
 * Citizenship Act, 1955: birth, descent, registration, naturalisation, incorporation; loss by renunciation, termination, deprivation.
 * s.6A (Assam) upheld in 2024; s.6B (CAA, 2019) rules notified in 2024 and under challenge.
 * Voluntary acquisition of foreign citizenship ends Indian citizenship (Art. 9; s.9).
+* Companies are not citizens (State Trading Corporation, 1963), but shareholders may sue (R.C. Cooper); OCI cardholders are not citizens.
 
 QL: Explain the constitutional provisions regarding citizenship at the commencement of the Constitution (Articles 5 to 11).
 QL: Discuss the modes of acquisition and termination of citizenship under the Citizenship Act, 1955.
@@ -266,12 +284,14 @@ MCQ: Section 6A of the Citizenship Act relates to || OCI cardholders | *migrants
 
 ## The definition
 SEC: Art. 12 :: In this Part, unless the context otherwise requires, "the State" includes the Government and Parliament of India and the Government and the Legislature of each of the States and all local or other authorities within the territory of India or under the control of the Government of India.
-
 The definition is inclusive. It covers four groups:
-1. Government and Parliament of India.
-2. Government and Legislature of each State.
-3. Local authorities.
-4. Other authorities within India or under the control of the Government of India.
+1. **Government and Parliament of India**: including all departments and officers of the Union.
+2. **Government and Legislature of each State**.
+3. **Local authorities**: municipalities, panchayats, district boards and similar bodies (below).
+4. **Other authorities** within India, or under the control of the Government of India even if outside India: the most debated category (below).
+- **Why the definition matters**: most Fundamental Rights are enforceable only against "the State". Some (Arts. 15(2), 17, 23, 24) also bind private persons.
+- **"Includes"** shows that the list is not exhaustive, and **"unless the context otherwise requires"** lets the meaning vary with the right in question.
+- **Art. 12 and Art. 226 compared**: a writ under Art. 226 may issue to "any person or authority", which is wider than Art. 12. A private body performing a public duty may be subject to writ jurisdiction even if it is not "State" (*Andi Mukta Sadguru Shree Muktajee Vandas Swami Trust v V.R. Rudani*, 1989).
 
 ## Local authorities
 "Local authority" is defined in s.3(31) of the General Clauses Act, 1897: a municipal committee, district board, body of port commissioners or other authority legally entitled to, or entrusted by the Government with, the control or management of a municipal or local fund. The syllabus examples: municipalities, district boards, panchayats, improvement trusts, mining settlement boards and port commissioners all fit this definition.
@@ -647,8 +667,12 @@ CASE: M.C. Mehta v State of Tamil Nadu (1996) :: Facts: Children were employed i
 
 ## 7.3 Protection of interests of minorities: Article 29
 SEC: Art. 29 :: (1) Any section of the citizens residing in India having a distinct language, script or culture of its own shall have the right to conserve the same. (2) No citizen shall be denied admission into any educational institution maintained by the State or receiving aid out of State funds on grounds only of religion, race, caste, language or any of them.
-- Art. 29(1) protects any section of citizens, not only minorities.
-- Art. 29(2) is an individual right of every citizen, not limited to minorities.
+- **Art. 29(1)** protects any section of citizens, not only minorities. The right to conserve a language includes the right to agitate, by lawful means, for its protection (*Jagdev Singh Sidhanti v Pratap Singh Daulta*, 1965).
+- **Art. 29(2)** is an individual right of every citizen, not limited to minorities. It forbids denial of admission to State-maintained or aided institutions only on the listed grounds.
+  - In *State of Madras v Champakam Dorairajan* (1951), the communal G.O. allotting seats by caste and religion was struck down under Art. 29(2); this led to Art. 15(4) (1st Amendment).
+  - Art. 29(2) does not mention "sex" or "place of birth", so separate institutions for women are not affected.
+- **Art. 29(2) and minority institutions**: an aided minority institution may give preference to students of its own community, but must admit a reasonable number of other students on merit (*St. Stephen's College v University of Delhi*, 1992, which allowed up to 50%). In *T.M.A. Pai Foundation* (2002), the Court held that the proportion depends on the type of institution and the needs of the State (7.4).
+- **Relationship with Art. 30**: Art. 29 protects culture and language generally; Art. 30 gives religious and linguistic minorities the right to establish and administer educational institutions of their choice.
 
 ## 7.4 Right of minorities to establish and administer educational institutions: Article 30
 SEC: Art. 30 :: (1) All minorities, whether based on religion or language, shall have the right to establish and administer educational institutions of their choice. (1A) In making any law for compulsory acquisition of any property of an educational institution established and administered by a minority, the State shall ensure that the amount fixed is such as would not restrict or abrogate the right. (2) The State shall not, in granting aid, discriminate against any educational institution on the ground that it is under the management of a minority, whether based on religion or language.
@@ -685,6 +709,7 @@ NOTE: A nine-judge bench hearing the Sabarimala reference (essential religious p
 * Arts. 23 and 24 bind private persons too.
 * Art. 29(1) protects language, script and culture of any section; Art. 29(2) bars discrimination in admissions to State or aided institutions.
 * Art. 30: minority status is State-wise (T.M.A. Pai); regulations permitted for standards, not to destroy minority character; RTE Act does not apply to minority schools (Pramati); AMU (2024) overruled Azeez Basha.
+* Art. 29(1) includes lawful agitation to conserve language (Jagdev Singh Sidhanti); aided minority institutions may prefer their community within limits (St. Stephen's).
 
 QL: Discuss the right against exploitation under Articles 23 and 24 with reference to judicial decisions.
 QL: Examine the scope of the right of minorities to establish and administer educational institutions under Article 30.
@@ -842,8 +867,13 @@ SEC: Art. 32 :: (1) The right to move the Supreme Court by appropriate proceedin
 | Suspension | Only under Art. 359 | Not suspended during emergency, but Fundamental Rights may be |
 
 ## Procedural rules
-- **Res judicata**: a petition under Art. 226 decided on merits bars a fresh petition under Art. 32 on the same facts: **Daryao v State of Uttar Pradesh (1961)**. A dismissal in limine without a speaking order does not.
-- **Locus standi**: traditionally only the aggrieved person could apply. Public interest litigation relaxed this.
+- **Art. 32 is itself a Fundamental Right**: the Supreme Court cannot refuse relief merely because the petitioner could have gone to the High Court first (*Romesh Thappar*, 1950), though in practice it often directs petitioners to the High Court under Art. 226.
+- **Res judicata**: a petition under Art. 226 decided on merits bars a fresh petition under Art. 32 on the same facts (*Daryao v State of Uttar Pradesh*, 1961). A dismissal in limine without a speaking order does not, and res judicata does not apply to successive habeas corpus petitions in the same way, because personal liberty is at stake.
+- **Alternative remedy**: under Art. 226, a High Court may decline to interfere where an effective alternative remedy exists, but this is a rule of discretion, not of jurisdiction. Writs lie despite an alternative remedy where a Fundamental Right is to be enforced, natural justice has been violated, the order is without jurisdiction, or the vires of an Act is challenged (*Whirlpool Corporation v Registrar of Trade Marks*, 1998).
+- **Delay and laches**: there is no fixed limitation period, but unexplained delay may defeat a petition, unless the violation is continuing.
+- **Locus standi**: traditionally only the aggrieved person could apply. Public interest litigation relaxed this, allowing any public-spirited person to approach the court for those unable to do so (*S.P. Gupta*, 1981; see below).
+- **Clean hands**: a petitioner who suppresses material facts or misleads the court may be refused relief.
+- **Interim relief**: courts may grant interim orders to preserve the position pending decision, and may award compensation for violation of Fundamental Rights (*Nilabati Behera*, 1993).
 
 ## Public interest litigation and new remedies
 CASE: S.P. Gupta v Union of India (1981) :: Facts: Lawyers challenged circulars of the Law Minister on the transfer of High Court judges and the non-extension of terms of additional judges (the Judges' Transfer case). The government questioned their standing. || Issue: Who may bring a petition for a public wrong? || Held: Any member of the public acting bona fide can maintain an action for redress of a public wrong or injury, especially for persons unable to approach the court due to poverty or disability. || Significance: The Court's views on appointments were overruled in 1993, but its liberal standing rule remains.
@@ -878,6 +908,7 @@ TIP: Mention L. Chandra Kumar in every Art. 32 answer: judicial review under Art
 * Res judicata applies to writ petitions decided on merits (Daryao).
 * PIL relaxed standing (S.P. Gupta); compensation is a public law remedy (Rudul Sah; Nilabati Behera).
 * Art. 33 lets Parliament restrict rights of the armed forces, police and intelligence personnel for discipline.
+* Alternative remedy is no bar where Fundamental Rights, natural justice, jurisdiction or vires are in issue (Whirlpool, 1998).
 
 QL: "Article 32 is the heart and soul of the Constitution." Discuss the scope of the right to constitutional remedies.
 QL: Explain the various writs that may be issued by the Supreme Court and High Courts. Distinguish between Art. 32 and Art. 226.
@@ -893,6 +924,7 @@ MCQ: Which writ can be issued against a private person? || Mandamus | Certiorari
 MCQ: Judicial review under Arts. 32 and 226 was held to be a basic feature in || Daryao | *L. Chandra Kumar | S.P. Gupta | Rudul Sah || 1997.
 MCQ: Article 33 empowers || State legislatures | *Parliament | the President | the Supreme Court || to restrict rights of armed forces and similar personnel.
 MCQ: Compensation for custodial death as a public law remedy was awarded in || Rudul Sah | *Nilabati Behera | Daryao | Maneka Gandhi || 1993; sovereign immunity no defence.
+MCQ: The exceptions to the alternative remedy rule under Art. 226 were set out in || Daryao | *Whirlpool Corporation v Registrar of Trade Marks | Romesh Thappar | S.P. Gupta || 1998.
 
 # 10 | Directive Principles and Fundamental Duties
 @topics Directive Principles: reasons for incorporation; Directions of social change and a new social order; Fundamental Rights and Directive Principles: inter-relationship and judicial balancing; Constitutional amendments: Arts. 31A, 31B and 31C; Judicial policy towards Directive Principles; Fundamental Duties (Art. 51A)
