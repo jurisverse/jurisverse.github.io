@@ -18,12 +18,26 @@
 >> As the State moved from policing to welfare, the administration acquired legislative and judicial powers. Administrative law grew to keep that power within the law.
 
 ## 1.1 From laissez faire to welfare State
-- The **laissez-faire** State (19th century) limited itself to defence, police, justice and tax collection.
-- The **welfare State** regulates private interests (licensing, price control, environment), provides services (education, health, transport, social security), runs enterprises, and plans the economy.
-- In India, the Preamble and Directive Principles commit the State to social and economic justice, which multiplies administrative functions.
+- **The laissez-faire (police) State** of the nineteenth century limited itself to defence, police, justice and tax collection; the market was left to regulate itself, and administrative law was small.
+- **The welfare State**:
+  - **regulates** private activity: licensing, price and rent control, labour standards, environmental protection, and consumer protection;
+  - **provides services**: education, health, housing, transport and social security;
+  - **runs enterprises**: public sector undertakings, railways, banks and utilities;
+  - **plans** the economy and distributes resources.
+- **Consequence for law**: administrative authorities acquire wide powers to make rules, decide disputes and take decisions affecting individuals, so the need to control them through administrative law grows.
+- **India**: the Preamble and Directive Principles (Arts. 38, 39, 41 to 47) commit the State to social and economic justice, multiplying administrative functions.
+- **The regulatory State**: since economic liberalisation in 1991, the State has withdrawn from some direct business activity and created **independent regulators** (SEBI, TRAI, CERC, CCI, IRDAI, IBBI), which combine rule-making, investigation and adjudication. This raises new questions of independence, accountability and judicial review.
 
 ## 1.2 Administration as the fourth branch of government
-Administrative agencies combine rule-making, adjudication and enforcement. Delegation of legislative power is necessary because of the volume and technicality of legislation, the need for flexibility and speed, local variations, emergencies, and lack of parliamentary time.
+- **Meaning**: administrative agencies combine **rule-making** (delegated legislation), **adjudication** (deciding disputes through tribunals and quasi-judicial authorities) and **enforcement** (inspection, licensing, penalties). Because they do not fit neatly into the legislature, executive or judiciary, they are described as a "fourth branch" of government (the US Brownlow Committee, 1937, spoke of a "headless fourth branch").
+- **Why delegation of legislative power is necessary**: the volume and technicality of legislation, the need for flexibility and speed, local variations, emergencies, and lack of parliamentary time.
+- **Why administrative adjudication grew**: courts are slow, costly and formal; specialised disputes (tax, service, labour, environment, telecom) need expertise; and policy must be applied consistently.
+- **Examples in India**: SEBI, TRAI and the Competition Commission make regulations, investigate and impose penalties; tribunals under Arts. 323A and 323B decide service, tax and other disputes.
+- **Concerns**:
+  - Dicey's view that administrative discretion threatens the rule of law;
+  - combination of functions in one body may compromise fairness;
+  - executive control over tribunal appointments may threaten independence (*Madras Bar Association* cases).
+- **Controls**: the doctrine of excessive delegation (*In re Delhi Laws Act*, 1951), natural justice, judicial review of tribunals by High Courts (*L. Chandra Kumar*, 1997), legislative scrutiny, and RTI.
 
 ## 1.3 Agencies for settlement of disputes
 - **United States**: independent regulatory agencies (Interstate Commerce Commission, 1887; Securities and Exchange Commission; Federal Trade Commission) exercising rule-making and adjudication, regulated by the Administrative Procedure Act, 1946.
@@ -74,6 +88,7 @@ CASE: Madras Bar Association v Union of India (2025) :: Facts: The Tribunals Ref
 * Separation of powers is functional in India (Ram Jawaya Kapur) and a basic feature.
 * Dicey's rule of law and its Indian form.
 * Administrative law keeps powers of government within legal bounds (Wade).
+* Liberalisation produced a regulatory State of independent regulators combining rule-making, investigation and adjudication.
 
 QL: Trace the reasons for the growth of administrative law. Explain its nature and scope.
 QL: Discuss the doctrine of separation of powers and its relevance to administrative law in India.
@@ -106,9 +121,18 @@ MCQ: The Indian Constitution does not recognise separation of powers in its abso
 - **Who is protected**: Article 311 applies to members of civil services and holders of civil posts under the Union or a State; it does not protect employees of public sector corporations, who rely on Articles 14 and 16 and their service rules instead.
 
 ## 2.2 Hierarchy, accountability and responsiveness
-- Weber's ideal-type bureaucracy: hierarchy, written rules, specialisation, impersonality, merit-based appointment.
-- **Accountability**: ministerial responsibility to the legislature; audit by the CAG; parliamentary committees; judicial review; RTI; Lokpal and Lokayuktas; citizens' charters.
-- **Responsiveness**: grievance portals (CPGRAMS), public service delivery guarantee Acts in many States, social audit (MGNREGA).
+- **Weber's ideal-type bureaucracy**: hierarchy, written rules, specialisation, impersonality, and merit-based appointment and career. It promotes efficiency and equal treatment, but may become rigid, rule-bound and indifferent to citizens ("red tape").
+- **Hierarchy**: a chain of command from the minister and secretary down to field officers, with defined powers and supervision.
+- **Accountability**:
+  - **political**: ministerial responsibility to the legislature (Art. 75(3)), parliamentary questions and committees (Public Accounts Committee, Estimates Committee, Committee on Subordinate Legislation);
+  - **financial**: audit by the Comptroller and Auditor-General (Arts. 148 to 151);
+  - **legal**: judicial review, writs and service law;
+  - **anti-corruption**: the Central Vigilance Commission, the Lokpal and Lokayuktas Act, 2013 (the Lokpal began functioning in 2019), and the Prevention of Corruption Act;
+  - **transparency**: the RTI Act, 2005.
+- **Responsiveness**:
+  - grievance portals (CPGRAMS) and citizens' charters;
+  - **public service delivery guarantee Acts** in many States, beginning with Madhya Pradesh (2010), which fix time limits for services and penalise officials who fail to deliver;
+  - social audit (MGNREGA) and e-governance.
 
 ## 2.3 and 2.4 Powers, functions and development goals
 - Policy advice, implementation of laws and schemes, regulation and licensing, revenue collection, law and order, disaster management, delivery of welfare.
@@ -118,7 +142,11 @@ MCQ: The Indian Constitution does not recognise separation of powers in its abso
 CASE: T.S.R. Subramanian v Union of India (2013) :: Facts: A group of retired senior civil servants, including a former Cabinet Secretary, sought reforms to protect the civil service from political interference, such as frequent arbitrary transfers. || Issue: Can the Court direct measures to secure an independent civil service? || Held: Yes. The Court directed fixed minimum tenures for civil servants, Civil Services Boards to recommend transfers and postings, and that officers should act on written, not oral, instructions. || Significance: A key case on civil service independence.
 
 ## 2.5 Class character and structure
-Critics (including the first Administrative Reforms Commission) noted the elite, colonial origins of the services and a gap between officials and citizens. Reservation (Art. 16(4)) and wider recruitment have broadened representation; the Second Administrative Reforms Commission (2005 to 2009) recommended citizen-centric administration.
+- **Colonial origins**: the Indian Civil Service was designed to maintain order and collect revenue for a foreign government. Its successors, the IAS and other services, inherited an elite, generalist and hierarchical character, and a distance from citizens.
+- **Criticism**: the first Administrative Reforms Commission (1966 to 1970) noted the elite character of the services and the gap between officials and citizens; critics point to status consciousness, resistance to change, and a preference for procedure over results.
+- **Broadening representation**: reservation in public employment for Scheduled Castes, Scheduled Tribes and Other Backward Classes (Art. 16(4)) and for economically weaker sections (Art. 16(6)), recruitment through open competitive examinations, and examinations in regional languages have made the services more representative.
+- **Structure**: All-India services (IAS, IPS, IFoS) under Art. 312, Central services, and State services, with officers moving between the Centre and the States.
+- **Reforms**: the Second Administrative Reforms Commission (2005 to 2009) recommended citizen-centric administration, performance management and ethics in governance. More recent measures include lateral entry of specialists at senior levels and Mission Karmayogi (2020) for capacity building, both of which are debated.
 
 ## 2.6 Administrative deviance
 - **Corruption**: abuse of public office for private gain. **Nepotism**: favouring relatives and friends. **Mal-administration**: inefficiency, delay, arbitrariness, discourtesy.
@@ -138,6 +166,7 @@ TIP: Combine constitutional safeguards (Arts. 309 to 311), service rules, vigila
 * Deviance: corruption, nepotism, mal-administration.
 * Disciplinary rules and the PC Act; CBI and CVC insulation (Vineet Narain); s.6A DSPE Act struck down (Subramanian Swamy).
 * Art. 311: no dismissal by a subordinate authority; inquiry with notice of charges and reasonable opportunity; exceptions for conviction, impracticability and security of the State, subject to judicial review (Tulsiram Patel).
+* Accountability is political, financial, legal, anti-corruption and through transparency; service guarantee Acts began in Madhya Pradesh (2010).
 
 QL: Discuss the nature and organisation of the civil services in India. How is the bureaucracy made accountable?
 QL: Examine the problem of corruption in administration and the legal mechanisms to control it.
@@ -678,8 +707,16 @@ CASE: Ram Krishna Dalmia v Justice S.R. Tendolkar (1958) :: Facts: The Central G
   - States must establish Lokayuktas within a year (s.63).
 
 ## 9.6 Vigilance Commission
-- **Central Vigilance Commission** (set up in 1964 on the Santhanam Committee's recommendation; statutory under the CVC Act, 2003): supervises vigilance administration, superintends the CBI in Prevention of Corruption Act cases, advises on disciplinary matters, and receives whistle-blower complaints (Public Interest Disclosure Resolution, 2004; Whistle Blowers Protection Act, 2014).
-- State Vigilance Commissions and Directorates of Vigilance.
+- **Origin**: the Central Vigilance Commission was set up in 1964 on the recommendation of the Santhanam Committee on Prevention of Corruption. In *Vineet Narain v Union of India* (1998), the Supreme Court directed that it be given statutory status and the superintendence of the CBI in corruption cases; this was done by the **CVC Act, 2003**.
+- **Composition**: a Central Vigilance Commissioner and up to two Vigilance Commissioners, appointed by the President on the recommendation of a committee of the Prime Minister, the Home Minister and the Leader of the Opposition in the Lok Sabha. They hold office for four years or until 65, and can be removed only for proved misbehaviour or incapacity after an inquiry by the Supreme Court, or on specified grounds such as insolvency or conviction.
+- **Integrity of the office**: the appointment of a Central Vigilance Commissioner against whom a criminal case was pending was quashed, because the institution's integrity must be considered (*Centre for PIL v Union of India*, 2011).
+- **Functions**:
+  - superintendence over the vigilance administration of Central ministries, public sector undertakings and banks;
+  - superintendence over the CBI (Delhi Special Police Establishment) in investigations under the Prevention of Corruption Act, and a role in selecting its senior officers;
+  - inquiry into complaints against public servants, and advice on disciplinary action;
+  - receiving complaints from whistle-blowers (Public Interest Disclosure Resolution, 2004; Whistle Blowers Protection Act, 2014).
+- **Limits**: the CVC is advisory; it cannot itself punish, and prior approval is needed for investigating public servants for decisions taken in official functions (s.17A, PC Act).
+- **States**: State Vigilance Commissions and Directorates of Vigilance and Anti-Corruption perform similar functions, alongside Lokayuktas.
 
 ## 9.7 Congressional and parliamentary committees
 - **US congressional committees** have strong investigative powers (subpoena, oversight hearings).
@@ -698,6 +735,7 @@ CASE: Mumbai Port Authority v National Commission for Scheduled Castes (2026) ::
 * Lokpal covers the PM with safeguards, ministers, MPs and officials, with investigation and prosecution wings.
 * CVC supervises vigilance and the CBI in corruption cases.
 * Parliamentary committees provide continuous oversight.
+* CVC statutory after Vineet Narain (1998); appointed by PM, Home Minister and LoP; institutional integrity (Centre for PIL, 2011).
 
 QL: Discuss the role of the ombudsman in controlling maladministration. Examine the Lokpal and Lokayuktas Act, 2013.
 QL: Write a note on commissions of inquiry and their legal status.
@@ -709,3 +747,4 @@ QS: Social audit
 MCQ: The ombudsman institution originated in || Denmark | *Sweden | UK | New Zealand || 1809.
 MCQ: The Lokpal and Lokayuktas Act was enacted in || 2005 | *2013 | 2003 | 2019 || First Lokpal appointed in 2019.
 MCQ: A commission under the Commissions of Inquiry Act, 1952 || passes binding judgments | *makes findings and recommendations | punishes offenders | is a civil court for all purposes || Ram Krishna Dalmia (1958).
+MCQ: Statutory status for the Central Vigilance Commission was directed in || Centre for PIL | *Vineet Narain v Union of India | Prakash Singh | L. Chandra Kumar || 1998; CVC Act, 2003.
