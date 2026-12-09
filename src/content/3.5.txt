@@ -156,9 +156,15 @@ Courts should not substitute their views for those of the legislature or executi
 CASE: Divisional Manager, Aravali Golf Course v Chander Hass (2008) :: Facts: Gardeners working at a golf course sought regularisation as tractor drivers, and the High Court directed the creation of posts for them. || Issue: Can courts direct the creation of posts? || Held: No. Judges must exercise restraint and not encroach on the legislative or executive domain; creating posts or directing policy is not the function of courts. || Significance: A leading statement of judicial restraint.
 
 ## 3.3 Judicial activism
-Courts expand rights and remedies through creative interpretation, especially of Art. 21, relax standing (PIL), read international law into domestic law, and fill legislative gaps by guidelines.
-- Examples: Maneka Gandhi (1978, fair procedure); Vishaka (1997, sexual harassment guidelines); Puttaswamy (2017, privacy); Navtej Johar (2018); environmental cases (Vellore, M.C. Mehta).
-- Criticisms: lack of democratic legitimacy, institutional competence and accountability; erosion of separation of powers.
+- **Meaning**: courts expand rights and remedies through creative interpretation, especially of Article 21, relax the rules of standing (public interest litigation), read international law into domestic law, and fill legislative gaps by issuing guidelines that bind until Parliament legislates.
+- **Techniques**:
+  - giving broad meanings to open words ("life", "personal liberty", "procedure established by law");
+  - reading Directive Principles into Fundamental Rights;
+  - continuing mandamus, by which the court supervises compliance over years (for example, in environmental cases);
+  - guidelines where there is a legislative vacuum.
+- **Examples**: *Maneka Gandhi* (1978, procedure must be fair, just and reasonable); *Vishaka* (1997, sexual harassment guidelines, later enacted as the POSH Act, 2013); *D.K. Basu* (1997, arrest guidelines); *Puttaswamy* (2017, privacy); *Navtej Johar* (2018); environmental cases (*Vellore Citizens*, *M.C. Mehta*).
+- **Criticisms**: lack of democratic legitimacy and accountability; institutional limits (courts cannot gather evidence or monitor policy like the executive); uncertainty; and erosion of the separation of powers. Guidelines may also remain unimplemented.
+- **Responses**: activism has usually filled gaps left by legislative inaction, protecting those without political voice; and courts have shown restraint in economic and policy matters (*Balco Employees Union v Union of India*, 2002).
 
 ## 3.4 Juristic restraint
 Restraint exercised by jurists and courts in developing legal doctrine: adherence to precedent, incremental development, respect for legislative text, avoiding broad pronouncements beyond the case, and self-discipline in using canons of construction (Cardozo's view that the judge legislates only between gaps, "from molar to molecular motions").
@@ -187,7 +193,11 @@ CASE: Dhulabhai v State of Madhya Pradesh (1968) :: Facts: Traders paid sales ta
 - Jurisdiction of High Courts under Arts. 226 and 227 and of the Supreme Court under Art. 32 cannot be ousted by statute (L. Chandra Kumar, 1997).
 
 ## 4.2 Presumption against creating new or enlarging established jurisdiction
-Statutes are not construed to create new jurisdiction or enlarge existing jurisdiction unless clearly intended; jurisdiction cannot be conferred by consent of parties.
+- **The presumption**: courts do not read a statute as creating a new jurisdiction, enlarging an existing one, or taking away the jurisdiction of ordinary courts, unless the language is clear. Jurisdiction is a creature of statute.
+- **Ouster of civil courts** is strictly construed: exclusion must be express or clearly implied, and even then civil courts may examine whether the special authority acted within the statute and followed fundamental principles of judicial procedure (*Dhulabhai v State of Madhya Pradesh*, 1968).
+- **No jurisdiction by consent**: parties cannot confer on a court a jurisdiction the law does not give it, by agreement, waiver or acquiescence. A decree passed by a court without inherent jurisdiction is a nullity, and the objection can be raised at any stage, even in execution (*Kiran Singh v Chaman Paswan*, 1954). Objections to territorial or pecuniary jurisdiction, however, must be raised at the earliest opportunity, or they are lost (s.21 CPC).
+- **Even the Supreme Court cannot create jurisdiction**: in *A.R. Antulay v R.S. Nayak* (1988), a seven-judge bench recalled its own earlier direction transferring a criminal trial to a High Court judge, because the statute vested the trial in a Special Judge and the Court could not confer jurisdiction not given by law.
+- **Corollary**: provisions conferring jurisdiction on tribunals or special courts are read with care; a tribunal cannot decide matters beyond what its statute assigns to it.
 
 ## 4.3 How far statutes affect the Crown (State)
 - English rule: the Crown is not bound by a statute unless named expressly or by necessary implication.
@@ -216,12 +226,14 @@ CASE: Gramophone Co of India v Birendra Bahadur Pandey (1984) :: Facts: Records 
 * The State is bound by statute unless exempted (Superintendent and Legal Remembrancer, 1967).
 * Extra-territorial laws need a nexus (GVK Industries; R.M.D. Chamarbaugwalla).
 * Statutes construed consistently with international law (Gramophone Co).
+* Jurisdiction cannot be conferred by consent; decree without inherent jurisdiction is a nullity (Kiran Singh); even the Supreme Court cannot create jurisdiction (A.R. Antulay).
 
 QL: Discuss the presumption against ouster of jurisdiction of civil courts with reference to Dhulabhai's case.
 QL: Is the State bound by a statute? Discuss the Indian position.
 QL: Discuss the doctrine of territorial nexus and extra-territorial legislation.
 QS: Presumption against violation of international law
 QS: Section 9 CPC
+QS: Kiran Singh v Chaman Paswan
 
 MCQ: In India, the State is bound by a statute unless exempted expressly or by necessary implication, as held in || Director of Rationing | *Superintendent and Legal Remembrancer v Corporation of Calcutta (1967) | Dhulabhai | GVK Industries || Nine-judge bench.
 MCQ: The principles on ouster of civil courts' jurisdiction were laid down in || Gramophone Co | *Dhulabhai v State of MP | L. Chandra Kumar | Chamarbaugwalla || 1968.
@@ -295,13 +307,29 @@ MCQ: Strict construction of penal statutes was applied in || Vatika Township | *
 CASE: Desh Bandhu Gupta and Co v Delhi Stock Exchange Association (1979) :: Facts: The meaning of an old government notification affecting the stock exchange was disputed. || Issue: Can the way a document was understood at the time be used to interpret it? || Held: Yes. The Court relied on the contemporaneous understanding of the notification by the authorities and those affected, holding that contemporanea expositio is a useful aid for old statutes and documents. || Significance: An external aid to interpretation.
 
 ## 6.2 Construction imposed by statute
-Where a statute (or the General Clauses Act) prescribes how words are to be understood (definitions, deeming provisions, interpretation clauses), that construction must be followed. **Deeming fictions** must be carried to their logical conclusion but only for the purpose for which they are created (East End Dwellings Co v Finsbury Borough Council, 1952; State of Bombay v Pandurang Vinayak, 1953).
+- **Statutory definitions**: where a statute defines a word, that meaning applies throughout, unless the context otherwise requires. A definition using "means" is exhaustive; one using "includes" enlarges the ordinary meaning; "means and includes" is exhaustive.
+- **Interpretation clauses** in the statute itself and the **General Clauses Act, 1897** apply unless the context indicates otherwise.
+- **Deeming provisions (legal fictions)**: a statute may require something to be treated as something else ("shall be deemed to be").
+  - The fiction must be carried to its logical conclusion: the court must imagine as real all the consequences that inevitably flow from it (*East End Dwellings Co v Finsbury Borough Council*, 1952, Lord Asquith: "the imagination must not boggle"; followed in *State of Bombay v Pandurang Vinayak*, 1953).
+  - But it is limited to the purpose for which it was created and cannot be extended beyond it (*Bengal Immunity Co v State of Bihar*, 1955).
+- **Explanations and provisos** are also forms of statutory construction: an explanation clarifies the meaning of the main provision; a proviso carves out an exception and is ordinarily read as limited to the provision it qualifies.
 
 ## 6.3 Words in bonam partem
-Words are construed in their lawful sense (*in bonam partem*); a statute is presumed not to intend an unlawful purpose. For example, a provision dealing with a "contract" refers to a lawful contract.
+- **The rule**: words are construed in their lawful sense (*in bonam partem*); a statute is presumed not to intend to authorise or protect an unlawful act.
+- **Examples**:
+  - a provision dealing with a "contract" refers to a lawful contract, not an agreement void as illegal;
+  - a protection for acts done "in good faith" or "in pursuance of" a statute does not cover acts done in deliberate breach of it;
+  - a "lawful" order or "lawful" custody is assumed where a statute speaks of an order or custody;
+  - a right to "trade" means lawful trade; there is no fundamental right to carry on a trade that is illegal or immoral (such as trafficking in liquor without a licence).
+- **Related maxims**: *ex turpi causa non oritur actio* (no action arises from a base cause) and *nullus commodum capere potest de injuria sua propria* (no one can take advantage of his own wrong).
+- **Limit**: where the statute expressly deals with unlawful acts (for example, by penalising them), the words are read accordingly.
 
 ## 6.4 Change of language
-A change of language in an amending or later statute, or within the same statute, raises a presumption of a change of intention; the same word in the same statute is ordinarily given the same meaning.
+- **Change in a later or amending statute**: where the legislature amends the words of a provision, it is presumed to intend a change in the law; the court will not give the new words the same meaning as the old unless the context clearly shows that no change was meant.
+  - *Example*: if "may" is replaced by "shall", the discretion is presumed to have become a duty; if a list is replaced by an open category, the scope is presumed to have widened.
+- **Within the same statute**: the same word is ordinarily given the same meaning throughout, and different words are presumed to carry different meanings. Where one section says "knowingly" and another does not, the omission is presumed deliberate.
+- **The presumptions are rebuttable**: the same word may bear different meanings in different places if the context requires, and a change in language may be only a matter of drafting style (for example, in a consolidating Act, which is presumed not to change the law).
+- **Re-enactment**: where words that have received a settled judicial interpretation are re-enacted without change, the legislature is presumed to have accepted that interpretation.
 
 ## 6.5 Associated words and expressio unius
 ### Noscitur a sociis (a word is known by the company it keeps)
@@ -338,6 +366,8 @@ TIP: For ejusdem generis, list the conditions from Amar Chandra Chakraborty and 
 * Noscitur a sociis (Rainbow Steels; limits in Hospital Mazdoor Sabha).
 * Expressio unius: express mention excludes others, used with caution.
 * Ejusdem generis: conditions (Amar Chandra Chakraborty; Siddeshwari Cotton Mills).
+* Deeming fiction carried to its logical conclusion (East End Dwellings; Pandurang Vinayak) but confined to its purpose (Bengal Immunity).
+* Change of language presumes change of intention; same word, same meaning; re-enactment adopts settled interpretation.
 
 QL: Explain the rules of ejusdem generis and noscitur a sociis with decided cases.
 QL: What is contemporanea expositio? How far can it be used in interpretation?
@@ -366,8 +396,12 @@ CASE: May George v Special Tahsildar (2010) :: Facts: In a land acquisition, a r
 - Provisions relating to time limits for public officers are usually directory; those conferring rights or imposing conditions on private persons (for example, notice under s.80 CPC) may be mandatory.
 
 ## 7.2 Absolute and qualified duties
-- An **absolute duty** must be performed regardless of difficulty (strict liability statutes, safety duties under factory laws).
-- A **qualified duty** requires the duty-holder to do what is "reasonably practicable" or to use due diligence.
+- **Absolute duty**: must be performed regardless of difficulty, cost or reasonable care; breach is established by the fact of non-compliance. Examples: duties under safety statutes to fence dangerous machinery "securely", and strict liability offences in public welfare legislation (food safety, pollution, weights and measures).
+- **Qualified duty**: the duty-holder must do what is "reasonably practicable", "practicable", or must use "due diligence". The words used decide the standard:
+  - **"practicable"** means possible in the light of current knowledge and invention;
+  - **"reasonably practicable"** is narrower: the risk is weighed against the cost, time and trouble of averting it, and the duty-holder need not act if the sacrifice is grossly disproportionate to the risk (*Edwards v National Coal Board*, 1949).
+- **Burden of proof**: under many safety statutes, once the breach is shown, the burden is on the duty-holder to prove that it was not reasonably practicable to do more.
+- **Why it matters for interpretation**: courts decide from the language, the purpose (protection of workers or the public), and the penalty whether Parliament intended an absolute duty or a duty qualified by reasonableness.
 
 ## 7.3 Impossibility of compliance
 *Lex non cogit ad impossibilia*: the law does not compel the impossible. *Impotentia excusat legem*: inability excuses the law. Where compliance with a mandatory requirement is impossible without the party's fault, non-compliance may be excused.
@@ -375,7 +409,13 @@ CASE: May George v Special Tahsildar (2010) :: Facts: In a land acquisition, a r
 CASE: Raj Kumar Dey v Tarapada Dey (1987) :: Facts: The last day for filing a document fell on a day when the office was closed, and it was filed on the next working day. || Issue: Was the filing in time? || Held: Yes. The act done on the next working day was valid, applying lex non cogit ad impossibilia (the law does not compel the impossible). || Significance: Use of maxims in interpretation.
 
 ## 7.4 Waiver
-*Quilibet potest renunciare juri pro se introducto*: everyone may renounce a right introduced for his own benefit. A party may waive a statutory requirement enacted for his own benefit, but not one enacted for public policy or public benefit. Fundamental Rights cannot be waived (Basheshar Nath, 1959).
+- **The maxim**: *quilibet potest renunciare juri pro se introducto*: everyone may renounce a right introduced for his own benefit.
+- **What can be waived**: a statutory protection enacted for the private benefit of an individual, such as a notice period, a time limit in his favour, or a procedural right. A tenant or landlord may, for example, waive a protection meant only for his own benefit (*Lachoo Mal v Radhey Shyam*, 1971).
+- **What cannot be waived**:
+  - a provision enacted for **public policy** or the **public benefit** (for example, labour welfare laws, rent control provisions meant to protect tenants as a class, or limitation rules that the court must apply on its own);
+  - **fundamental rights**: a person cannot waive a fundamental right, because they are enacted in the public interest as well as for the individual (*Basheshar Nath v Commissioner of Income Tax*, 1959, on Art. 14; and *Olga Tellis v Bombay Municipal Corporation*, 1985, holding that pavement dwellers were not estopped from claiming Art. 21 rights by earlier undertakings);
+  - **lack of inherent jurisdiction** (see 4.2).
+- **Elements of waiver**: knowledge of the right, and an intentional relinquishment of it, express or implied from conduct. Mere silence or delay is not always waiver.
 
 ## 7.5 Public and private remedies
 - Where a statute creates a right and also provides a specific remedy, the remedy is generally exclusive.
@@ -389,6 +429,8 @@ CASE: Premier Automobiles Ltd v Kamlekar Shantaram Wadke (1976) :: Facts: Workme
 * Impossibility excuses (Raj Kumar Dey).
 * Waiver of rights for one's own benefit allowed; not of public rights or Fundamental Rights.
 * A right created by statute with its own remedy must be enforced by that remedy (Premier Automobiles).
+* Reasonably practicable: risk weighed against sacrifice (Edwards v NCB).
+* Private statutory rights may be waived (Lachoo Mal); public policy provisions and Fundamental Rights cannot (Basheshar Nath; Olga Tellis).
 
 QL: How do courts determine whether a provision is mandatory or directory?
 QL: Explain the maxims lex non cogit ad impossibilia and quilibet potest renunciare juri pro se introducto.
@@ -398,15 +440,26 @@ QS: "Shall" and "may"
 
 MCQ: Art. 320(3)(c) (consultation with the PSC) was held directory in || May George | *State of UP v Manbodhan Lal Srivastava | Raj Kumar Dey | Premier Automobiles || 1957.
 MCQ: "The law does not compel the impossible" is || quilibet potest renunciare | *lex non cogit ad impossibilia | expressio unius | ejusdem generis || Raj Kumar Dey (1987).
+MCQ: Fundamental Rights cannot be waived, as held in || Lachoo Mal | *Basheshar Nath v CIT | Kiran Singh | Edwards v NCB || 1959.
 
 # 8 | Stare decisis
 @topics The doctrine as inherited; Techniques of innovation and subversion of stare decisis; Supreme Court's authority to overrule its own decisions (Antulay's case); Advisory jurisdiction and its import on precedent; Prospective overruling; Objections to judicial review as anti-majoritarian
 >> India inherited the English doctrine of precedent, but adapted it: the Supreme Court can overrule itself, uses prospective overruling, and has developed techniques to avoid inconvenient precedents.
 
 ## 8.1 The doctrine as inherited
-- *Stare decisis et non quieta movere*: stand by decided cases and do not disturb settled matters.
-- **Art. 141**: the law declared by the Supreme Court is binding on all courts within India. High Court decisions bind subordinate courts in the State and are persuasive elsewhere.
-- Hierarchy within the Supreme Court: a smaller bench is bound by a larger bench; a bench of co-equal strength should refer a doubt to a larger bench (**Central Board of Dawoodi Bohra Community v State of Maharashtra, 2005**).
+- *Stare decisis et non quieta movere*: stand by decided cases and do not disturb settled matters. It gives certainty, consistency and equality in the law.
+- **Article 141**: the law declared by the Supreme Court is binding on all courts within India. High Court decisions bind courts subordinate to that High Court, and are persuasive elsewhere.
+- **What binds: ratio decidendi**: the principle of law necessary for the decision on the material facts. **Obiter dicta** (observations not necessary for the decision) do not bind in the same way, though considered obiter of the Supreme Court are generally followed by lower courts.
+- **Hierarchy within the Supreme Court** (*Central Board of Dawoodi Bohra Community v State of Maharashtra*, 2005):
+  1. a decision of a larger bench binds any later bench of smaller or equal strength;
+  2. a bench of smaller strength cannot disagree with a larger bench; at most it can doubt the decision and ask the Chief Justice to place the matter before a larger bench;
+  3. a bench of equal strength that doubts an earlier decision should refer the matter to a larger bench, not overrule it;
+  4. the Chief Justice, as master of the roster, may place any matter before a bench of appropriate strength.
+- **Exceptions to the binding force**:
+  - **per incuriam**: a decision given in ignorance of a binding statute or precedent;
+  - **sub silentio**: a point not argued or considered, though implicit in the decision;
+  - a decision whose basis has been removed by a later statute or constitutional amendment.
+- **Prospective overruling**: the Court may overrule a decision with effect only for the future, to avoid unsettling past transactions (*Golak Nath v State of Punjab*, 1967).
 
 ## 8.2 Techniques of innovation (or subversion) of stare decisis
 - **Distinguishing** a precedent on material facts.
@@ -449,6 +502,7 @@ CASE: Rejanish K.V. v K. Deepa (2025) :: Facts: Serving judicial officers sought
 * Advisory opinions are of high persuasive value.
 * Prospective overruling (Golak Nath).
 * Counter-majoritarian objection and its answers.
+* Ratio binds, obiter persuades; per incuriam and sub silentio exceptions; bench strength rules (Dawoodi Bohra, 2005).
 
 QL: Explain the doctrine of stare decisis as applied in India. Can the Supreme Court overrule its own decisions?
 QL: What is prospective overruling? Discuss its application in India.
@@ -456,6 +510,8 @@ QL: Discuss the techniques used by courts to avoid binding precedents.
 QS: Per incuriam
 QS: A.R. Antulay v R.S. Nayak
 QS: Counter-majoritarian difficulty
+QS: Per incuriam
+QS: Central Board of Dawoodi Bohra Community v State of Maharashtra
 
 MCQ: The Supreme Court is not bound by its own previous decisions, as held in || Golak Nath | *Bengal Immunity Co v State of Bihar | Antulay | Dawoodi Bohra || 1955.
 MCQ: A decision rendered in ignorance of a binding statute or precedent is || obiter | *per incuriam | sub silentio | ratio || Antulay (1988).
@@ -525,7 +581,10 @@ MCQ: A codifying statute is to be interpreted || by first examining the prior la
 CASE: The Queen v Burah (1878) :: Facts: An Indian legislature passed an Act removing the Garo Hills from the jurisdiction of the ordinary courts and allowing the Lieutenant-Governor to extend it to other areas. Burah, convicted under the new system, argued that the legislature had exceeded its delegated powers. || Issue: Was the Indian legislature a mere delegate of the British Parliament, and could it leave application of the law to the executive? || Held: The Privy Council held that the Indian legislature, acting within its powers, has plenary powers of legislation as large as those of the British Parliament; it is not a mere delegate. Courts cannot enlarge or restrict its powers by inference. The case also upheld conditional legislation (leaving the date and area of application to the executive). || Significance: The foundation of conditional legislation.
 
 ## 10.2 Literal interpretation
-Clear words of the Constitution are given effect (A.K. Gopalan, 1950, adopted a literal reading of Art. 21 which was later abandoned in Maneka Gandhi, 1978).
+- **The starting point**: where the words of the Constitution are clear, they are given effect, and the court does not add or subtract words. Constitutional provisions are, however, read as a whole and in the light of their purpose.
+- **A.K. Gopalan v State of Madras** (1950): a majority read "procedure established by law" in Article 21 literally, as any procedure laid down by an enacted law, and treated each Fundamental Right as a separate code. This was abandoned in *Maneka Gandhi* (1978), where the rights were read together and the procedure was required to be fair, just and reasonable.
+- **Limits of literalism in constitutional interpretation**: a constitution is a living document meant to endure for ages; it is read broadly and purposively, giving the words their widest meaning consistent with the text (*Kesavananda Bharati*, 1973; *Puttaswamy*, 2017).
+- **Where literal reading still matters**: provisions on procedure, numbers and time limits (for example, the number of judges, the time for elections) are applied as written.
 
 ## 10.3 Harmonious construction
 Provisions of the Constitution are read together so that each is given effect.
@@ -541,7 +600,12 @@ To decide whether a law falls within a legislative entry, the court examines its
 CASE: Prafulla Kumar Mukherjee v Bank of Commerce, Khulna (1947) :: Facts: The Bengal Money-lenders Act, 1940 limited the amounts recoverable on loans, including those on promissory notes, a federal subject. A lender argued that the provincial law was invalid. || Issue: Was the law within the provincial legislature's competence? || Held: Yes. The law was in pith and substance a law on money-lending (a provincial subject) and valid, although it incidentally affected promissory notes. || Significance: The leading case on pith and substance.
 
 ## 10.6 Occupied field
-When Parliament has enacted a law on a Concurrent List matter intending to occupy the whole field, a State law on the same field is void to the extent of repugnancy. Even without direct conflict, a State law is invalid if Parliament intended to cover the entire field.
+- **The doctrine**: when Parliament enacts a law on a Concurrent List subject intending to cover the whole field, a State law on the same field is void to the extent of repugnancy, even if the two do not directly conflict.
+- **How intention to occupy the field is found**: from the comprehensiveness of the Central law, whether it is intended to be a complete and exhaustive code, and whether it provides its own machinery for every aspect of the subject.
+- **Where the doctrine does not apply**:
+  - to subjects in the State List (List II), where only the State can legislate, and the question is one of pith and substance, not occupied field;
+  - where the Central law is not exhaustive, and the State law only supplements it.
+- **Relationship with Article 254**: occupied field is one of the three tests of repugnancy (see 10.8).
 
 ## 10.7 Residuary power
 - Art. 248 and Entry 97 of List I vest residuary power in Parliament.
@@ -549,10 +613,31 @@ When Parliament has enacted a law on a Concurrent List matter intending to occup
 CASE: Union of India v H.S. Dhillon (1971) :: Facts: The Finance Act, 1969 amended the Wealth Tax Act to include the capital value of agricultural land in net wealth. A landholder argued that only States could tax agricultural land. || Issue: Did Parliament have power to levy the tax? || Held: By majority, yes. The tax on the capital value of assets including agricultural land was within Parliament's competence, either under Entry 86 or the residuary Entry 97 of List I, since it was not a tax on agricultural land as such; the residuary power should not be read narrowly. || Significance: The scope of Parliament's residuary power.
 
 ## 10.8 Repugnancy
-Under Art. 254, a Union law on a Concurrent List subject prevails over an inconsistent State law; a State law reserved for and assented to by the President prevails in that State, subject to later Union law (Zaverbhai Amaidas v State of Bombay, 1954; M. Karunanidhi v Union of India, 1979).
+- **Article 254(1)**: if a provision of a State law on a Concurrent List subject is repugnant to a provision of a law made by Parliament (whether earlier or later), the Union law prevails, and the State law is void to the extent of the repugnancy.
+- **Article 254(2)**: a State law on a Concurrent List subject that is repugnant to an earlier Union law prevails in that State if it has been reserved for the President's consideration and received his assent. But Parliament may later enact a law on the same matter, adding to, amending, varying or repealing the State law (proviso).
+- **Tests of repugnancy** (*Deep Chand v State of Uttar Pradesh*, 1959):
+  1. whether there is a direct conflict between the two provisions, so that obeying one means disobeying the other;
+  2. whether Parliament intended to lay down an exhaustive code on the subject, replacing the State law (occupied field);
+  3. whether the two laws occupy the same field.
+- **Implied repeal by later Union law**: under the proviso to Article 254(2), a later Union law on the same matter overrides the State law, even without expressly repealing it (*Zaverbhai Amaidas v State of Bombay*, 1954).
+- **Repugnancy arises only within the Concurrent List**: where the State law is in List II and the Union law in List I, the question is one of legislative competence decided by pith and substance, not repugnancy (*M. Karunanidhi v Union of India*, 1979).
 
 ## 10.9 Amending power
-Art. 368 is interpreted subject to the basic structure (Kesavananda, 1973; Minerva Mills, 1980). Amendments are interpreted like other constitutional provisions but tested against basic features.
+- **Article 368**: Parliament may amend any provision of the Constitution by the special majority prescribed; amendments affecting federal features also need ratification by half the State legislatures.
+- **The development of limits**:
+
+| Case | Holding |
+|---|---|
+| *Shankari Prasad* (1951), *Sajjan Singh* (1965) | Amendments are not "law" under Art. 13; Fundamental Rights can be amended |
+| *Golak Nath* (1967) | Amendments are "law"; Parliament cannot take away or abridge Fundamental Rights (prospective overruling) |
+| 24th Amendment (1971) | Art. 13(4) and Art. 368(3): Art. 13 does not apply to amendments |
+| *Kesavananda Bharati* (1973) | Parliament can amend any part, but not the **basic structure** of the Constitution |
+| *Indira Nehru Gandhi v Raj Narain* (1975) | Free and fair elections are part of the basic structure; an amendment validating an election struck down |
+| *Minerva Mills* (1980) | Limited amending power is itself a basic feature; clauses (4) and (5) of Art. 368 (added by the 42nd Amendment) struck down; balance between Fundamental Rights and Directive Principles is basic |
+| *Waman Rao* (1981) | Basic structure test applies to amendments made after 24 April 1973 |
+| *I.R. Coelho* (2007) | Laws added to the Ninth Schedule after that date can be tested against the basic structure |
+
+- **Interpretation**: amendments are interpreted like other constitutional provisions, but their validity is tested against the basic features, identified case by case (supremacy of the Constitution, republican and democratic government, secularism, separation of powers, federalism, judicial review, rule of law, and others).
 
 ## 10.10 Directive Principles as sources of constitutional interpretation
 Directive Principles guide the interpretation of Fundamental Rights (Art. 21 expansion through Arts. 39, 41, 45, 47, 48A), the reasonableness of restrictions under Art. 19, and the meaning of statutes (Randhir Singh, 1982; Unni Krishnan, 1993; Mirzapur Moti Kureshi, 2005).
@@ -565,6 +650,8 @@ TIP: In any constitutional interpretation question, contrast the narrow approach
 * Pith and substance (Prafulla Kumar Mukherjee); occupied field and repugnancy (Art. 254).
 * Residuary power with Parliament, broadly read (H.S. Dhillon).
 * Amending power subject to basic structure; Directive Principles guide interpretation.
+* Repugnancy tests: direct conflict, exhaustive code, same field (Deep Chand); Art. 254(2) assent; only within the Concurrent List (Karunanidhi).
+* Amending power: Shankari Prasad to Kesavananda, Minerva Mills, Waman Rao and I.R. Coelho.
 
 QL: How does constitutional interpretation differ from statutory interpretation? Refer to Queen v Burah.
 QL: Explain the doctrines of pith and substance, occupied field and repugnancy.
@@ -576,3 +663,4 @@ QS: Queen v Burah
 MCQ: The doctrine of pith and substance was applied by the Privy Council in || Queen v Burah | *Prafulla Kumar Mukherjee v Bank of Commerce | H.S. Dhillon | Venkataramana Devaru || 1947.
 MCQ: Harmonious construction of Arts. 25(2)(b) and 26(b) was applied in || Kesavananda | *Venkataramana Devaru v State of Mysore | A.K. Gopalan | Zaverbhai || 1958.
 MCQ: The Indian legislature was held to have plenary powers, not delegated powers, in || Prafulla Kumar | *The Queen v Burah | Bengal Immunity | Golak Nath || 1878.
+MCQ: The three tests of repugnancy under Art. 254 were laid down in || Zaverbhai | *Deep Chand v State of UP | Karunanidhi | Kesavananda || 1959.
