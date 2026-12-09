@@ -128,7 +128,15 @@ MCQ: Price and page regulation of newspapers was struck down in || Bennett Colem
 >> Films are a form of expression protected by Art. 19(1)(a), but because of their impact they may be subjected to prior certification. Once certified, a film cannot be stopped because of threats of violence.
 
 ## 3.1 Films and Art. 19(1)(a)
-- Films are a medium of expression of ideas, and their exhibition is protected by Art. 19(1)(a), subject to Art. 19(2).
+- **Films are speech**: the making and exhibition of films is a form of expression protected by Article 19(1)(a). A film may convey ideas, criticise government policy, or portray social evils (*S. Rangarajan v P. Jagjivan Ram*, 1989).
+- **But restrictions are permitted** under Article 19(2), on the grounds of sovereignty and integrity of India, security of the State, friendly relations with foreign States, public order, decency or morality, contempt of court, defamation, and incitement to an offence.
+- **Special treatment of films**: courts allow prior censorship of films (but not of the press) because films have a greater impact: they combine sight and sound, are seen in a darkened hall with full attention, reach audiences of all ages and education, and can stir emotions more deeply (*K.A. Abbas*, 1970). See 3.3.
+- **Limits on censorship**:
+  - the test is the standard of the ordinary person of common sense and prudence, not the hypersensitive (*Rangarajan*);
+  - the danger to public order must be real and proximate, like a "spark in a powder keg", not remote or speculative, and the State cannot plead its inability to handle hostile audiences;
+  - a certified film cannot be banned by States on law and order grounds (*Viacom 18*, 2018);
+  - a film must be judged as a whole and in its context (*Bobby Art International*, 1996).
+- **OTT and digital films** are not certified under the Cinematograph Act; they follow age classification under the IT Rules, 2021.
 
 ## 3.2 Constitutionality of film censorship
 CASE: K.A. Abbas v Union of India (1970) :: Facts: The film-maker K.A. Abbas challenged the refusal of an unrestricted certificate to his documentary "A Tale of Four Cities", which showed the red-light area of Bombay, and challenged pre-censorship of films itself. || Issue: Is pre-censorship of films valid? || Held: Yes. Films can be treated separately because they have a greater capacity to stir emotions and reach audiences of all ages and backgrounds. But censorship must be governed by clear principles; vague guidelines would be invalid. || Significance: The basis of film certification.
@@ -155,6 +163,7 @@ CASE: Viacom 18 Media Pvt Ltd v Union of India (2018) :: Facts: Several States b
 * A certified film cannot be stopped for fear of disorder (Rangarajan; Viacom 18 Padmaavat).
 * Obscenity judged in context (Bobby Art, Bandit Queen).
 * Cinematograph Act: CBFC, categories after the 2023 amendment, s.5B principles; s.6(1) revisional power struck down (Shankarappa); FCAT abolished; anti-piracy provisions; OTT under IT Rules.
+* Films are speech; restrictions only under Art. 19(2); danger must be proximate (Rangarajan); certified film cannot be banned by States (Viacom 18).
 
 QL: Why is pre-censorship of films valid when pre-censorship of the press is not? Discuss with reference to K.A. Abbas and S. Rangarajan.
 QL: Discuss the system of film certification under the Cinematograph Act, 1952 as amended in 2023.
@@ -182,7 +191,15 @@ MCQ: The "spark in a powder keg" test was laid down in || K.A. Abbas | *S. Ranga
 - The **Prasar Bharati (Broadcasting Corporation of India) Act, 1990**, brought into force in 1997, created an autonomous corporation to run AIR and Doordarshan. Its autonomy is limited by government funding and control over appointments.
 
 ## 4.3 Effect of television and commercial advertisement
-- Concerns: the effect of violence and consumerism, the impact on children, superstition, and the commercialisation of content. Commercial advertisements on Doordarshan began in 1976. Advertising is regulated by the Advertising Code under the Cable Television Networks (Regulation) Act, 1995 and by the Advertising Standards Council of India (self-regulation).
+- **Concerns about television**: the effect of violent and sexual content on children, the spread of consumerism, superstition and sensationalism, trivialisation of news, and the pressure of ratings (TRPs) on content.
+- **Commercial advertising on Doordarshan** began in 1976 and made it dependent on advertising revenue, shaping programming towards mass entertainment.
+- **Regulation of advertisements**:
+  - the **Advertising Code** under the Cable Television Networks Rules, 1994 prohibits advertisements that offend morality, decency or religious susceptibilities, exploit children, promote tobacco and liquor (directly or by surrogate advertising), or make misleading claims;
+  - the **Consumer Protection Act, 2019** empowers the Central Consumer Protection Authority to act against false or misleading advertisements, with penalties for manufacturers and endorsers (ss.21 and 89), and its Guidelines for Prevention of Misleading Advertisements, 2022;
+  - the **Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954** bans advertisements of magic remedies for specified diseases (upheld in *Hamdard Dawakhana*, 1960);
+  - self-regulation by the **Advertising Standards Council of India** (ASCI) through its Code.
+- **Constitutional protection**: commercial speech is protected by Article 19(1)(a) (*Tata Press v MTNL*, 1995), but may be restricted on the grounds in Article 19(2) and to protect consumers.
+- **Misleading health claims**: the Supreme Court in *Indian Medical Association v Union of India* (2024) directed action against misleading advertisements and required advertisers to file self-declarations before publishing.
 
 ## 4.4 Judicial review of Doordarshan decisions
 CASE: Odyssey Communications Pvt Ltd v Lokvidayan Sanghatana (1988) :: Facts: A citizens' group sought to stop Doordarshan's telecast of the serial "Honi Anhonee" on the ground that it promoted superstition. || Issue: Can a telecast be stopped on such grounds? || Held: No. The right of citizens to exhibit films on Doordarshan, subject to its terms, is part of freedom of speech under Article 19(1)(a). The telecast could not be stopped without evidence that it was prejudicial to the public. || Significance: Protects broadcast content.
@@ -213,8 +230,13 @@ MCQ: The Chanda Committee on broadcasting reported in || 1978 | *1966 | 1985 | 1
 >> Broadcasting is subject to the same restrictions as other speech. Parliament has exclusive legislative power over broadcasting and communications, and the State may license broadcasters and charge fees for the use of spectrum.
 
 ## 5.1 Defamation and obscenity
-- Broadcast content is subject to defamation (s.356 BNS), obscenity (s.294 BNS; s.67 IT Act), and the Programme and Advertising Codes under the Cable Television Networks Rules, 1994.
-- Self-regulation: the News Broadcasting and Digital Standards Authority (for news channels) and the Broadcasting Content Complaints Council (for general entertainment).
+- **Offences that apply to broadcast and online content**: defamation (s.356 BNS); obscenity (s.294 BNS; ss.67 and 67A IT Act for electronic form); promoting enmity between groups (s.196 BNS); acts endangering sovereignty, unity and integrity (s.152 BNS); and deliberate acts intended to outrage religious feelings (s.299 BNS).
+- **Cable Television Networks (Regulation) Act, 1995**:
+  - every programme and advertisement transmitted by cable must comply with the **Programme Code** and **Advertising Code** in the Cable Television Networks Rules, 1994 (ss.5 and 6), which prohibit content that offends good taste or decency, criticises friendly countries, attacks religions or communities, contains obscene or defamatory matter, encourages violence, or contempt of court;
+  - authorised officers may seize equipment (s.11), and the Central government may prohibit transmission of a programme or channel in the public interest (ss.19 and 20).
+- **Self-regulation**: the **News Broadcasting and Digital Standards Authority** (for news channels) and the **Broadcasting Content Complaints Council** (for general entertainment) hear complaints and can direct apologies, fines and removal of content. A three-tier mechanism for TV channels, ending with an inter-ministerial committee, was recognised by the Cable Television Networks (Amendment) Rules, 2021.
+- **Digital news and OTT** (IT Rules, 2021, Part III): a Code of Ethics, age classification for OTT content, and a three-tier grievance system (self-regulation by the publisher, a self-regulatory body, and government oversight). The Bombay High Court stayed the requirement that digital publishers follow the Code of Ethics (rules 9(1) and 9(3)) in *Agij Promotion of Nineteenonea Media v Union of India* (2021), finding it likely beyond the IT Act.
+- **Online speech**: s.66A of the IT Act was struck down as vague (*Shreya Singhal v Union of India*, 2015); blocking under s.69A with procedural safeguards was upheld.
 
 ## 5.2 Power to legislate
 - **Entry 31, List I**: posts and telegraphs, telephones, wireless, broadcasting and other like forms of communication. Parliament has exclusive power.
@@ -235,6 +257,7 @@ CASE: Centre for Public Interest Litigation v Union of India (2G spectrum case) 
 * Spectrum must be allocated fairly (2G case); auction is not mandatory for all resources.
 * Media are subject to general taxes, not discriminatory ones; advertisement taxes subsumed into GST.
 * The government Fact Check Unit rule was struck down (Kunal Kamra, 2024).
+* Cable Act Programme and Advertising Codes; transmission bans (ss.19, 20); IT Rules 2021 Code of Ethics for digital media partly stayed (Agij Promotion, 2021); s.66A struck down (Shreya Singhal).
 
 QL: Discuss the legislative competence and constitutional restrictions governing broadcasting in India.
 QL: Examine the law on licensing and allocation of spectrum with reference to the 2G case.
@@ -243,6 +266,7 @@ QS: Kunal Kamra v Union of India
 
 MCQ: Broadcasting falls under || List II, entry 60 | *List I, entry 31 | List III | List I, entry 92 || Parliament has exclusive power.
 MCQ: The Indian Telegraph Act, 1885 was replaced by || the Cable TV Act 1995 | *the Telecommunications Act, 2023 | the IT Act 2000 | the TRAI Act 1997 || Also replacing the Wireless Telegraphy Act, 1933.
+MCQ: The IT Rules, 2021 Code of Ethics for digital news publishers was stayed by the Bombay High Court in || Shreya Singhal | *Agij Promotion of Nineteenonea Media v Union of India | Kunal Kamra | Anuradha Bhasin || 2021.
 
 # 6 | Right to information: development in India
 @topics Development of RTI in India
@@ -283,8 +307,12 @@ MCQ: The RTI Act came fully into force on || 15 June 2005 | *12 October 2005 | 1
 - **Right to information** (s.2(j)): the right to inspect works, documents and records, take notes, extracts or certified copies, take samples of material, and obtain information in electronic form.
 
 ## 7.2 Obligations of public authorities
-- **Section 4**: maintain records, and publish suo motu (proactive disclosure) particulars of organisation, functions, powers, decision-making, norms, rules, budgets, subsidies, concessions, and the names of Public Information Officers.
-- **Section 5**: designate Central or State Public Information Officers (PIOs) and Assistant PIOs.
+- **Records** (s.4(1)(a)): every public authority must maintain its records duly catalogued and indexed, and computerise and network them within a reasonable time.
+- **Proactive disclosure** (s.4(1)(b)), within 120 days of the Act and updated every year: the particulars of its organisation, functions and duties; the powers and duties of officers; the procedure for decision-making, including channels of supervision and accountability; norms for discharge of functions; rules, regulations, instructions and manuals used; categories of documents held; arrangements for public consultation; boards, councils and committees and whether their meetings are open; a directory of officers and their monthly remuneration; budgets allocated to each agency, with plans and expenditure; the manner of execution of subsidy programmes and beneficiaries; recipients of concessions, permits and authorisations; information available in electronic form; facilities for citizens; and the names and particulars of Public Information Officers.
+- **Decisions affecting the public** (s.4(1)(c) and (d)): publish all relevant facts while formulating important policies or announcing decisions, and give reasons for administrative and quasi-judicial decisions to affected persons.
+- **Aim** (s.4(2) and (3)): to provide as much information suo motu as possible, so that the public need to use the Act minimally; information must be disseminated widely, in local languages and accessible forms.
+- **Public Information Officers** (s.5): every public authority must designate Central or State PIOs in all administrative units, and Assistant PIOs at sub-divisional or sub-district level to receive applications and forward them. A PIO may seek the help of any other officer, who is then treated as a PIO for the purposes of penalties.
+- **Enforcement**: failure to comply with s.4 can be raised in a complaint to the Information Commission (s.18) and is reported in the Commissions' annual reports (s.25).
 
 ## 7.3 Procedure
 - **Request** (s.6): in writing or electronically, with the prescribed fee (₹10 for the Central Government); no reasons need be given. Requests may be transferred to the proper authority within 5 days.
@@ -321,6 +349,7 @@ NOTE: Current law. Section 8(1)(j) originally exempted personal information havi
 * Section 8(1)(j) amended by DPDP s.44(3) from November 2025.
 * Information Commissions; the 2019 amendment; appeals (30 and 90 days); complaints; penalty of ₹250 a day up to ₹25,000.
 * Implementation problems: vacancies (Anjali Bhardwaj; Kishan Chand Jain), weak s.4 compliance, safety of activists.
+* Section 4: catalogued records and wide suo motu disclosure of organisation, decision-making, budgets, subsidies, concessions and PIOs.
 
 QL: Explain the procedure for obtaining information under the RTI Act, 2005, and the time limits for disposal.
 QL: Discuss the exemptions from disclosure under s.8 of the RTI Act. What is the effect of the 2023 amendment to s.8(1)(j)?
@@ -384,14 +413,30 @@ MCQ: In Muppathadam Service Co-operative Bank (2026), the Supreme Court held tha
 - **Penalties**: Commissions have imposed penalties on PIOs for delay and malafide denial, though the rate of penalties remains low.
 
 ## 9.2 State Information Commissions
-- The Andhra Pradesh State Information Commission (constituted under s.15, and reconstituted after bifurcation in 2014) hears appeals from AP public authorities. State Commissions face similar problems: vacancies, pendency and limited enforcement powers.
+- **Constitution** (s.15): each State government constitutes a State Information Commission, with a State Chief Information Commissioner and up to ten State Information Commissioners, appointed by the Governor on the recommendation of a committee of the Chief Minister, the Leader of the Opposition in the Assembly and a Cabinet Minister nominated by the Chief Minister.
+- **Andhra Pradesh**: the Andhra Pradesh State Information Commission was reconstituted after the bifurcation of the State in 2014, and hears appeals and complaints concerning AP public authorities.
+- **Powers** (ss.18 to 20):
+  - inquiring into complaints (s.18), with the powers of a civil court to summon and enforce attendance, require discovery and inspection of documents, receive evidence on affidavit, and requisition public records;
+  - deciding second appeals (s.19(3)), and requiring the public authority to give access, appoint a PIO, publish information, improve record management and train officials (s.19(8)(a));
+  - awarding **compensation** to the complainant for loss or detriment suffered (s.19(8)(b));
+  - imposing **penalties** on the PIO of ₹250 a day, up to ₹25,000, for refusing to receive an application, not furnishing information in time, malafide denial, knowingly giving false information, or destroying information (s.20(1)), and recommending disciplinary action for persistent default (s.20(2)).
+- **Limits**: Commissions cannot order disclosure of exempt information without applying the public interest test; they have no power to punish for contempt; and their orders are enforced through the High Court under Article 226.
+- **Common problems**: vacancies and long pendency, which the Supreme Court has repeatedly directed governments to remedy (*Anjali Bhardwaj*, 2019; *Kishan Chand Jain*, 2023).
 
 ## 9.3 Assessment
-- Commissions have been effective in expanding disclosure, but face challenges: backlog, vacancies, lack of enforcement mechanisms (they cannot punish contempt), dependence on the Government after 2019, and High Court stays of their orders.
+- **Achievements**: the Commissions have made the RTI Act work by ordering disclosure of information on public works, welfare schemes, appointments and the functioning of public bodies; they have also brought the judiciary, political parties and sports bodies into debates on transparency.
+- **Challenges**:
+  - **backlog and vacancies**: many Commissions function with few members, and second appeals take months or years;
+  - **enforcement**: they cannot punish contempt, and penalties under s.20 are imposed in a small fraction of eligible cases;
+  - **independence**: after the 2019 amendment, the Central government fixes the term, salaries and conditions of Information Commissioners, which critics say weakens their independence;
+  - **High Court stays** of Commission orders delay disclosure;
+  - **appointments**: Commissions are often staffed by retired bureaucrats, though s.12(5) contemplates persons from law, science, social service, management, journalism, mass media and administration (*Namit Sharma*, review 2013).
+- **Suggestions**: time-bound appointments through a transparent process, adequate staff, digital filing and hearings, publication of decisions, routine imposition of penalties, and restoring a fixed statutory tenure.
 
 * File notings are information; political parties declared public authorities (CIC 2013, not complied with); PPP information.
 * Balancing tests for third-party and personal information; penalties.
 * State Commissions, including Andhra Pradesh; problems of backlog and enforcement.
+* Commissions: civil court powers (s.18), directions and compensation (s.19(8)), penalty ₹250 a day up to ₹25,000 (s.20); no contempt power; vacancies (Anjali Bhardwaj; Kishan Chand Jain).
 
 QL: Discuss the role of the Central Information Commission in expanding the right to information, with reference to its important decisions.
 QS: Political parties and the RTI Act
