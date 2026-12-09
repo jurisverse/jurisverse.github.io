@@ -102,8 +102,14 @@ MCQ: Contingency fees for advocates are || permitted | *prohibited under BCI Rul
 >> An advocate owes duties to the court, the client, the opponent, colleagues and society. The BCI Rules codify these duties; the "seven lamps" describe the qualities of a good advocate.
 
 ## 3.1 The seven lamps of advocacy
-- Described by Judge Edward Abbott Parry (1923): **honesty, courage, industry, wit, eloquence, judgment, and fellowship**.
-- Honesty: never deceive the court or the client. Courage: present the client's case fearlessly. Industry: thorough preparation. Wit: lightens the court and helps persuasion. Eloquence: clear and persuasive speech. Judgment: choosing what to argue and what to concede. Fellowship: camaraderie and respect for colleagues.
+- **Source**: Judge Edward Abbott Parry, *The Seven Lamps of Advocacy* (1923), on the model of Ruskin's *Seven Lamps of Architecture*. The seven lamps are **honesty, courage, industry, wit, eloquence, judgment and fellowship**.
+- **Honesty**: the first and most important. An advocate must never deceive the court or the client, never misstate facts or law, and must disclose binding authority even if it goes against the client. A lawyer's word should be enough for the court.
+- **Courage**: to present the client's case fearlessly, whatever the client's unpopularity or the displeasure of the judge, and to refuse a client's improper demands. Courage includes defending unpopular accused persons; the right to a defence belongs to everyone (BCI Rule 11, the cab-rank rule).
+- **Industry**: thorough preparation of facts, law and procedure. Parry wrote that there is no short cut to success at the Bar; the advocate who has mastered the brief has the advantage.
+- **Wit**: a sense of humour and quickness of mind, which relieves the tension of the court and helps persuasion, but must never become sarcasm against witnesses or the court.
+- **Eloquence**: clear, simple and persuasive speech, suited to the court. Modern eloquence is brevity and precision, not oratory.
+- **Judgment**: the most practical lamp: choosing which points to argue and which to concede, which witnesses to call, when to stop cross-examining, and advising the client honestly on prospects and settlement.
+- **Fellowship**: camaraderie, courtesy and respect towards colleagues and opponents, which makes the adversarial system work. Opponents in court remain colleagues outside it.
 
 ## 3.2 Duties under the BCI Rules (Part VI, Chapter II)
 ### Duty to the court (Rules 1 to 10)
@@ -131,7 +137,15 @@ MCQ: Contingency fees for advocates are || permitted | *prohibited under BCI Rul
 - Uphold the rule of law, avoid frivolous litigation, assist in law reform, and maintain public confidence in the justice system.
 
 ## 3.3 The Bar Council code of ethics
-- The BCI Rules have statutory force under s.49 of the Advocates Act. A breach can be "professional or other misconduct" under s.35.
+- **Source of the code**: the Bar Council of India makes rules on the standards of professional conduct and etiquette under s.49(1)(c) of the Advocates Act, 1961. These are Part VI of the BCI Rules.
+- **Structure of Part VI**:
+  - **Chapter II, Standards of professional conduct and etiquette**: duties to the court, the client, the opponent and colleagues, the duty to render legal aid, and restrictions on other employments (3.2);
+  - **Chapter III, Conditions for the right to practise**: for example, an advocate who takes up full-time employment must inform the State Bar Council and stop practising while employed;
+  - **Chapter IV, Form of dress or robes**: black coat or robe and white bands in courts, and gowns in the Supreme Court and High Courts.
+- **Restrictions on other employments**: an advocate may not personally carry on a business (though he may be a sleeping partner where the business is not inconsistent with the dignity of the profession), and may not be a full-time salaried employee of any person, government or company while practising.
+- **Advertising**: soliciting work and advertising are forbidden (Rule 36). Since 2008, advocates may put limited information on a website: name, address, contact details, enrolment number, qualifications and areas of practice.
+- **Statutory force**: the rules have the force of law, and a breach can be "professional or other misconduct" under s.35 (Unit 4).
+- **Not exhaustive**: the rules are a guide; conduct not covered by them may still be misconduct if it is unworthy of an advocate.
 
 ## 3.4 Recent judgments (2025–26)
 
@@ -145,6 +159,8 @@ CASE: Gummadi Usha Rani v State (2026) :: Facts: A trial court order relied on p
 * Seven lamps: honesty, courage, industry, wit, eloquence, judgment, fellowship.
 * Duties to the court (Rules 1 to 10), client (11 to 33), opponent (34 and 35), colleagues (36 to 39), legal aid (46) and the public.
 * The BCI Rules have statutory force (s.49); breach is misconduct (s.35).
+* Seven lamps: honesty, courage, industry, wit, eloquence, judgment, fellowship (Parry, 1923).
+* Part VI BCI Rules made under s.49(1)(c): conduct, conditions of practice, dress; no business or full-time employment while practising.
 
 QL: Explain the seven lamps of advocacy.
 QL: Discuss the duties of an advocate towards the court and towards the client under the BCI Rules.
@@ -160,8 +176,22 @@ MCQ: Advertising and soliciting by advocates is prohibited by BCI || Rule 11 | *
 >> The Bar Councils discipline advocates for professional or other misconduct, with appeals to the BCI and then the Supreme Court. "Misconduct" is not defined; the courts and Bar Councils have built up its content case by case.
 
 ## 4.1 Professional misconduct
-- Section 35 refers to "professional or other misconduct". It is not defined, but covers conduct that is dishonourable or disgraceful to the profession, whether in professional work or otherwise.
-- **Examples**: misappropriating client's money; deceiving the court; taking money to bribe a judge; buying property in dispute from a client; appearing for both sides; touting; gross negligence involving moral turpitude; false adjournment requests; conviction for serious offences; contempt of court; strikes and abstention.
+- **Meaning**: s.35 refers to "professional or other misconduct", which is not defined.
+  - **Professional misconduct** is conduct in the course of professional work that is dishonourable or disgraceful to the profession, or that breaches the BCI Rules.
+  - **Other misconduct** is conduct outside professional work that shows the advocate is unfit to remain in the profession, for example a conviction for an offence involving moral turpitude, or fraud in personal dealings.
+- **Test**: whether the conduct would reasonably be regarded as disgraceful or dishonourable by advocates of good repute and competency (*Noratanmal Chouraria*, 2004; see 4.5). Negligence or an error of judgment, by itself, is generally not misconduct; there must be an element of moral delinquency, though gross negligence may amount to it.
+- **Examples from decided cases**:
+  - misappropriating or withholding client's money;
+  - deceiving the court, or filing false affidavits;
+  - taking money from a client on the pretext of bribing a judge;
+  - buying property in dispute from a client, or bidding at an execution sale in a case he conducted;
+  - appearing for both sides, or for the opponent in the same matter after advising the client;
+  - touting and soliciting work;
+  - false adjournment requests and abuse of process;
+  - giving evidence against a client after receiving confidential information;
+  - contempt of court, and taking part in strikes and court boycotts (*Ex-Capt. Harish Uppal*, 2003);
+  - threatening or intimidating witnesses or judges.
+- **Who may complain**: anyone, including a client, a court, or the Bar Council of its own motion; the complainant need not be the person injured.
 
 ## 4.2 Functions of the Bar Councils
 - **State Bar Councils** (s.6): admit advocates, prepare and maintain rolls, entertain and determine cases of misconduct, safeguard advocates' rights, promote law reform, conduct seminars, organise legal aid, and manage funds.
@@ -176,7 +206,17 @@ MCQ: Advertising and soliciting by advocates is prohibited by BCI || Rule 11 | *
 - **Review** (s.44): a disciplinary committee may review its own order within 60 days.
 
 ## 4.4 Disqualification and removal from rolls
-- Removal on a finding of misconduct (s.35(3)(d)), and removal of names of persons disqualified under s.24A or who have died or requested removal (s.26A).
+- **Disqualification for enrolment** (s.24A): a person is not admitted as an advocate if he is convicted of an offence involving moral turpitude, convicted under the Untouchability (Offences) Act, 1955 (now the Protection of Civil Rights Act), or dismissed or removed from employment under the State on a charge involving moral turpitude. The disqualification ceases two years after release or dismissal.
+- **Removal for misconduct** (s.35(3)): after a hearing, the disciplinary committee may:
+  - dismiss the complaint (or direct the proceedings to be filed, where they were started by the Bar Council);
+  - reprimand the advocate;
+  - **suspend** him from practice for such period as it thinks fit; or
+  - **remove his name** from the State roll.
+- **Effect of suspension** (s.35(4)): an advocate suspended from practice is debarred from practising in any court or before any authority or person in India during the period.
+- **Removal of names** (s.26A): the State Bar Council may remove the name of any advocate who is dead or from whom a request has been received.
+- **Name entered by mistake or misrepresentation** (s.26): the BCI can direct removal of a name entered on the roll on false representation or by fraud, after giving a hearing.
+- **Courts and suspension**: the power to suspend or remove an advocate belongs to the Bar Councils. The Supreme Court cannot suspend an advocate's licence as a punishment for contempt under Art. 142, though it may bar an advocate from appearing in court until he purges the contempt (*Supreme Court Bar Association*, 1998; *R.K. Anand*, 2009).
+- **Effect of employment**: an advocate who takes up full-time employment must inform the Bar Council and suspend his practice; he may resume practice when the employment ends.
 
 ## 4.5 Leading Supreme Court judgments
 CASE: V.C. Rangadurai v D. Gopalan (1979) :: Facts: An advocate deceived elderly clients into executing promissory notes and misappropriated money they had given him to file a suit. The Bar Council found him guilty of misconduct. || Issue: What punishment is appropriate? || Held: Krishna Iyer J upheld the finding of misconduct but reduced the punishment, considering the advocate's remorse and directing him to do free legal aid work. The profession is a trust, and punishment should also be reformative. || Significance: A leading case on professional ethics.
@@ -225,6 +265,7 @@ CASE: Ajay Vijh v Indian Bar Association (2026) :: Facts: Concerns were raised a
 * State Bar Councils (s.6) and the BCI (s.7); disciplinary committees; punishments: dismissal, reprimand, suspension, removal.
 * Time limit of one year (s.36B); appeals to the BCI (s.37) and Supreme Court (s.38); review (s.44).
 * Leading cases: Rangadurai; Dabholkar; Harish Uppal (strikes); SCBA (licence suspension only by Bar Councils); R.K. Anand; Pravin Shah; Shambhu Ram Yadav; P.D. Gupta; Dastane; Noratanmal; Hikmat Ali Khan.
+* s.24A disqualifications cease after two years; s.35(3) dismiss, reprimand, suspend or remove; suspension bars practice everywhere (s.35(4)); s.26A removal of names.
 
 QL: What is professional misconduct? Discuss the procedure for disciplinary proceedings against advocates under the Advocates Act.
 QL: Can lawyers go on strike? Discuss with reference to Ex-Capt. Harish Uppal.
@@ -238,6 +279,7 @@ MCQ: Lawyers have no right to strike, as held in || SCBA v Union of India | *Ex-
 MCQ: The power to suspend an advocate's licence lies with the Bar Councils, not the Supreme Court under contempt jurisdiction, as held in || Vinay Chandra Mishra | *Supreme Court Bar Association v Union of India | Pravin C. Shah | R.K. Anand || 1998.
 MCQ: A State disciplinary committee must dispose of a complaint within || six months | *one year | two years | three months || s.36B.
 MCQ: An appeal from an order of the BCI's disciplinary committee lies to || the High Court | *the Supreme Court | the State Bar Council | the Central Government || s.38, within 60 days.
+MCQ: A disqualification under s.24A of the Advocates Act ceases after || six months | one year | *two years from release or dismissal | five years || Proviso to s.24A.
 
 # 5 | Bar–Bench relations
 @topics Bar–Bench relations
@@ -269,9 +311,19 @@ MCQ: The Law Commission's report on regulation of the legal profession following
 >> Lawyers need accounting to understand clients' businesses, to handle commercial, tax and insolvency disputes, and to manage their own practice, especially clients' money.
 
 ## 6.1 Nature and functions of accounting
-- Accounting is the process of identifying, measuring, recording, classifying, summarising and communicating financial information to users.
-- **Double-entry system**: every transaction has a debit and a credit of equal amounts. Books include the journal, ledger, cash book and trial balance.
-- Functions: recording transactions, ascertaining profit or loss, showing financial position, controlling assets, meeting legal requirements, and aiding decisions.
+- **Meaning**: accounting is the process of identifying, measuring, recording, classifying, summarising and communicating financial information to users, so that they can make judgments and decisions.
+- **Double-entry system**: every transaction has two aspects, a debit and a credit of equal amounts. The **accounting equation** follows: assets = liabilities + capital.
+- **Rules of debit and credit** (traditional approach):
+  - **personal accounts**: debit the receiver, credit the giver;
+  - **real accounts** (assets): debit what comes in, credit what goes out;
+  - **nominal accounts** (expenses and income): debit all expenses and losses, credit all incomes and gains.
+- **Books and stages**:
+  - the **journal** (book of original entry), and subsidiary books such as the cash book, purchase book and sales book;
+  - the **ledger**, in which entries are posted to individual accounts;
+  - the **trial balance**, which checks the arithmetical accuracy of the ledger;
+  - **final accounts**: profit and loss account and balance sheet (6.5.1).
+- **Basic concepts**: business entity (the business is separate from the owner), going concern, money measurement, accrual (income and expenses recorded when earned or incurred, not when cash moves), consistency, prudence and materiality.
+- **Functions**: recording transactions; ascertaining profit or loss; showing financial position; controlling assets and preventing fraud; meeting legal and tax requirements; and aiding decisions.
 
 ## 6.2 Branches of accounting
 | Branch | Focus |
@@ -284,9 +336,17 @@ MCQ: The Law Commission's report on regulation of the legal profession following
 | Forensic accounting | Investigation of fraud and use of accounting evidence in court |
 
 ## 6.3 Accounting and law
-- Statutory requirements: books of account and financial statements under the Companies Act, 2013 (ss.128 and 129, Schedule III), the Income-tax Act (maintenance of books and audit), the GST laws (accounts and records), and the LLP Act.
-- Accounting standards: Ind AS (converged with IFRS) for specified companies; Accounting Standards issued by the Institute of Chartered Accountants of India for others.
-- Statutory audit (Companies Act, ss.139 to 148) and the National Financial Reporting Authority (NFRA).
+- **Companies Act, 2013**:
+  - every company must keep books of account at its registered office, on an accrual basis and by double entry, giving a true and fair view; books must be preserved for at least eight years (s.128);
+  - financial statements must give a true and fair view and comply with accounting standards and Schedule III (s.129);
+  - the Board's report (s.134) and the auditor's report (s.143), including reporting on fraud;
+  - appointment, rotation and independence of auditors (ss.139 to 148);
+  - the **National Financial Reporting Authority** (s.132) oversees auditing standards and can investigate auditors of specified companies.
+- **Income-tax law**: specified persons must maintain books of account, and those above turnover limits must get their accounts audited; the income-tax law now in force is the Income-tax Act, 2025, which replaced the 1961 Act from 1 April 2026.
+- **GST laws**: registered persons must maintain accounts and records of supplies, stock, input tax credit and output tax at their principal place of business.
+- **Other laws**: the Partnership Act and the LLP Act, 2008 (books and annual statements of the LLP), and the Insolvency and Bankruptcy Code, which relies on financial statements to prove debt and default.
+- **Accounting standards**: Ind AS (converged with IFRS) for listed and large companies; Accounting Standards issued by the Institute of Chartered Accountants of India for others.
+- **Why lawyers need this**: to advise on compliance, draft and read audit-related documents, examine directors' liability for false statements, and use accounts as evidence (6.4).
 
 ## 6.4 Use of accountancy in legal disputes
 - **Contracts**: computing damages (loss of profit, expectation and reliance losses), interest, and set-off; reading invoices, ledgers and statements of account in recovery suits.
@@ -319,6 +379,7 @@ MCQ: The Law Commission's report on regulation of the legal profession following
 * Accounting is used in contract, tax, company, family and criminal disputes; books of account as evidence (s.28 BSA).
 * Lawyer's office: separate client accounts (Rules 25 to 28); GST on legal services under reverse charge.
 * Financial statements: P&L, balance sheet (assets = liabilities + equity), ratios; standard costing and variances.
+* Companies Act: books at registered office, true and fair view, kept eight years (s.128); NFRA (s.132).
 
 QL: Explain the importance of accountancy for a lawyer, with reference to legal disputes in contract and tax law.
 QL: What is a balance sheet? Explain its features and how it is interpreted.
