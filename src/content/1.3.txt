@@ -115,9 +115,17 @@ MCQ: In tort, the remedy is primarily || liquidated damages | *unliquidated dama
 >> Most tort liability rests on fault (intention or negligence), but modern law also imposes liability without fault where activities are hazardous or where statutes demand it.
 
 ## 2.1 to 2.3 Fault-based liability
-- **Fault** means blameworthy conduct: intention, recklessness or negligence.
-- **Wrongful intent**: the defendant desires or foresees the harmful consequence. Torts of intention: assault, battery, false imprisonment, deceit, malicious prosecution, conspiracy, trespass.
-- **Negligence**: failure to take reasonable care where there is a duty to do so (Unit 7). It is both a state of mind (careless) and an independent tort.
+- **Fault** means blameworthy conduct: intention, recklessness or negligence. The general rule of the common law is "no liability without fault", though there are important exceptions (2.4).
+- **Wrongful intent**:
+  - the defendant desires the harmful consequence, or knows it is substantially certain to follow;
+  - torts of intention include assault, battery, false imprisonment, deceit, malicious prosecution, conspiracy, inducing breach of contract and trespass;
+  - **malice in law** means doing a wrongful act intentionally without just cause or excuse; **malice in fact** means an improper motive such as spite. Malice in law is enough for most intentional torts; malice in fact matters only in a few torts (malicious prosecution, and defeating qualified privilege and fair comment in defamation) (2.8).
+- **Recklessness**: the defendant foresees the risk of harm but goes ahead regardless; it is treated like intention in torts such as deceit (a statement made recklessly, not caring whether it is true).
+- **Negligence**:
+  - as a **state of mind**: carelessness or inadvertence in doing an act;
+  - as an **independent tort**: breach of a legal duty to take care, causing damage to the plaintiff (Unit 7).
+- **Mistake**: a mistake of fact or law is generally no defence to intentional torts such as trespass or conversion (the defendant intended the act, even if he did not know it was wrongful), but honest mistake may be relevant to malicious prosecution and false imprisonment.
+- **Capacity**: minors and persons of unsound mind may be liable in tort, provided they had the mental state the tort requires (9.8).
 
 ## 2.4 Liability without fault
 - **Strict liability** (Rylands v Fletcher, 1868): for escape of dangerous things brought on land for non-natural use; some defences allowed.
@@ -126,7 +134,12 @@ MCQ: In tort, the remedy is primarily || liquidated damages | *unliquidated dama
 - **Statutory no-fault schemes**: motor accidents, railway accidents, employees' compensation.
 
 ## 2.5 Violation of ethical codes
-Professional codes (medical council regulations, Bar Council rules, advertising codes) are not themselves torts, but breach of them is evidence of failure to meet the professional standard of care and may support liability in negligence or before consumer commissions.
+- **Codes are not torts in themselves**: professional codes, such as the medical ethics regulations made by the Medical Council and now the National Medical Commission, Bar Council rules on professional conduct, and advertising codes (ASCI), do not by themselves give a cause of action in tort.
+- **How they matter in tort**:
+  - **evidence of the standard of care**: breach of a code (for example, failing to obtain informed consent, or prescribing without examination) is evidence that the professional fell below the standard of a reasonably competent member of the profession (*Jacob Mathew*, 2005; see 7.6);
+  - **consumer complaints**: deficiency in service under the Consumer Protection Act, 2019 can be shown by breach of professional norms (*V.P. Shantha*, 1995);
+  - **disciplinary proceedings**: breach is primarily dealt with by the professional body, which can suspend or remove the professional, but cannot award compensation to the victim.
+- **Statutory codes**: where a statute or rules have the force of law (for example, the Cable Television Networks Rules or safety regulations), breach may give a claim for **breach of statutory duty** if the statute is meant to protect a class of persons and to give them a civil remedy (2.6 and 2.7).
 
 ## 2.6 and 2.7 Statutory liability
 | Statute | Liability |
@@ -186,6 +199,7 @@ TIP: When asked about motive, quote Bradford v Pickles and then list the four to
 * Motive is generally irrelevant (Bradford v Pickles), except in malicious prosecution, conspiracy, defamation privilege and nuisance.
 * Actio personalis moritur cum persona is largely abolished by s.306 Indian Succession Act, except for defamation, assault and personal injuries not causing death.
 * Liability may be extinguished by waiver, release, accord and satisfaction and limitation.
+* Malice in law (wrongful act without excuse) suffices for most intentional torts; malice in fact matters only in a few.
 
 QL: Discuss the principles of liability in tort, distinguishing fault-based liability from liability without fault.
 QL: "Motive is generally irrelevant in tort." Discuss with exceptions.
@@ -243,9 +257,13 @@ CASE: Leigh v Gladstone (1909) :: Facts: A suffragette prisoner went on hunger s
 CASE: Cope v Sharpe (1912) :: Facts: A fire broke out on the plaintiff's land. The defendant, a gamekeeper, entered and burnt strips of heather to stop the fire spreading to adjoining land where his master had shooting rights. The fire was in fact put out by others. || Issue: Was his entry a trespass? || Held: No. A reasonable act done in necessity, even if it turned out to be unnecessary, was justified. || Significance: Necessity is judged by what was reasonable at the time.
 
 ## 3.3 Plaintiff's default
-Where the harm is due to the plaintiff's own wrongful act or fault, he cannot recover, or his damages are reduced.
-- **Contributory negligence** (Unit 7): reduces damages in proportion to fault.
-- **Ex turpi causa non oritur actio**: a plaintiff injured while engaged in a criminal enterprise may be barred.
+- **Principle**: where the harm is due wholly or partly to the plaintiff's own wrongful act or fault, he cannot recover, or his damages are reduced.
+- **Contributory negligence** (Unit 7):
+  - at common law it was a complete defence (*Butterfield v Forrester*, 1809), softened by the **last opportunity rule** (*Davies v Mann*, 1842: the party who had the last opportunity to avoid the accident was liable);
+  - the English Law Reform (Contributory Negligence) Act, 1945 introduced **apportionment**, and Indian courts follow the same principle as justice, equity and good conscience: damages are reduced in proportion to the plaintiff's share of fault (see 7.4).
+- **Ex turpi causa non oritur actio** ("no action arises from a base cause"): a plaintiff injured while engaged in a serious criminal enterprise with the defendant may be barred (*Pitts v Hunt*, 1991: a pillion rider who encouraged a drunk, uninsured driver to drive dangerously could not recover). Minor illegality does not bar a claim.
+- **Plaintiff as wrongdoer**: a trespasser does not lose all protection. An occupier may not deliberately injure him, for example by spring guns (*Bird v Holbrook*, 1828; see 3.5).
+- **Consent and plaintiff's default distinguished**: under volenti (3.1) the plaintiff agrees to run the risk; under default the plaintiff does not agree but carelessly contributes to the harm.
 
 ## 3.4 Act of God and inevitable accident
 ### Act of God (vis major)
@@ -273,7 +291,15 @@ CASE: Vaughan v Taff Vale Railway Co (1860) :: Facts: Sparks from a railway engi
 CASE: Hammersmith and City Railway Co v Brand (1869) :: Facts: Vibration from trains running on a railway built under statutory authority reduced the value of the plaintiff's house. || Issue: Could the owner sue for nuisance? || Held: No. The damage was the inevitable result of the authorised activity, so no action lay. || Significance: Statutory authority can defeat nuisance claims.
 
 ## 3.7 Judicial and quasi-judicial acts
-Judges are not liable for acts done in the discharge of their judicial duties, even if in excess of jurisdiction, provided they acted in good faith believing they had jurisdiction. Protection in India is given by the Judicial Officers' Protection Act, 1850 and the Judges (Protection) Act, 1985. Similar protection extends to quasi-judicial authorities and to executive officers carrying out judicial orders.
+- **Principle**: judges are not liable in tort for acts done in the discharge of their judicial duties, even if the act is erroneous or in excess of jurisdiction, provided they acted in **good faith** believing they had jurisdiction. Without this protection, judges could not decide independently and fearlessly.
+- **Statutory protection in India**:
+  - the **Judicial Officers' Protection Act, 1850**: no judge, magistrate or other person acting judicially is liable to be sued in a civil court for an act done or ordered by him in the discharge of his judicial duty, whether or not within the limits of his jurisdiction, provided that he at the time in good faith believed himself to have jurisdiction. The same protection extends to officers bound to execute lawful warrants or orders of such persons;
+  - the **Judges (Protection) Act, 1985**: no court may entertain or continue any civil or criminal proceeding against a judge for any act, thing or word committed, done or spoken by him in the course of, or in purported discharge of, his official or judicial duty or function.
+- **Limits**:
+  - no protection for acts done in bad faith or wholly outside the judicial function, such as administrative acts done maliciously;
+  - the State and higher authorities may still take disciplinary action, and the Central Government or the Supreme Court and High Courts may proceed against a judge under other laws.
+- **Quasi-judicial authorities**: tribunals, statutory authorities deciding rights, and arbitrators enjoy similar protection when acting in good faith. Under s.42B of the Arbitration and Conciliation Act, 1996 (inserted in 2019), no suit lies against an arbitrator for anything done or intended to be done in good faith under the Act.
+- **Ministerial officers**: officers executing court orders (bailiffs, police executing warrants) are protected if they act according to the order.
 
 ## 3.8 Parental and quasi-parental authority
 Parents and those in loco parentis (guardians, teachers) traditionally had authority to impose reasonable discipline. In India, s.17 of the Right of Children to Free and Compulsory Education Act, 2009 prohibits physical punishment and mental harassment of children in schools, so corporal punishment by teachers is no longer a defence.
@@ -286,6 +312,8 @@ TIP: Distinguish carefully: act of God involves natural forces of an extraordina
 * Act of God (Nichols v Marsland) and inevitable accident (Stanley v Powell) excuse in the absence of negligence.
 * Private defence must be proportionate (Bird v Holbrook).
 * Statutory authority protects acts done without negligence (Vaughan v Taff Vale; Hammersmith v Brand).
+* Judicial immunity: Judicial Officers' Protection Act, 1850; Judges (Protection) Act, 1985; arbitrators protected for good faith acts (s.42B, 1996 Act).
+* Ex turpi causa bars a plaintiff in a joint criminal enterprise (Pitts v Hunt).
 
 QL: Discuss the defence of volenti non fit injuria. What are its limitations? Refer to rescue cases.
 QL: Distinguish between act of God and inevitable accident with the help of decided cases.
@@ -386,9 +414,19 @@ MCQ: The Crown Proceedings Act was enacted in || 1934 | *1947 | 1950 | 1965 || U
 >> A person may be liable for a tort he did not commit, because of his relationship with the wrongdoer. The master is liable for torts of his servant committed in the course of employment.
 
 ## Basis and justification
-- *Qui facit per alium facit per se*: he who acts through another acts himself.
-- *Respondeat superior*: let the principal answer.
-- Justifications: the master has the "deep pocket" and insurance; he benefits from the servant's work so should bear its risks; he selects and controls the servant; liability encourages care in selection and supervision; loss is spread across the enterprise.
+- **Maxims**:
+  - *qui facit per alium facit per se*: he who acts through another acts himself;
+  - *respondeat superior*: let the principal answer.
+- **Meaning**: vicarious liability is liability of one person for the tort of another, because of the relationship between them, though the first person is not personally at fault. The wrongdoer also remains liable; both are joint tortfeasors.
+- **Justifications**:
+  - **control**: the master selects, directs and controls the servant;
+  - **benefit**: the master benefits from the servant's work, so he should bear its risks;
+  - **deep pocket and insurance**: the master is better able to pay and to insure, so the victim gets compensation;
+  - **loss distribution**: the cost is spread across the enterprise and its customers through prices and insurance;
+  - **deterrence**: liability encourages care in selecting, training and supervising staff;
+  - **enterprise risk**: a business that creates risks to others should bear the losses that are part of those risks.
+- **Requirements** (for master and servant): a relationship of master and servant (5.6), a tort committed by the servant, and the tort committed in the course of employment (or, under the close connection test, so closely connected with the employment that it is fair and just to hold the master liable).
+- **State liability**: the State is vicariously liable for torts of its servants, subject to the sovereign function debate (Unit 4).
 
 ## Ways in which vicarious liability arises
 - **Express authorisation**: liability for torts one authorises another to commit.
@@ -439,7 +477,12 @@ CASE: Pushpabai Purshottam Udeshi v Ranjit Ginning and Pressing Co (1977) :: Fac
 English courts now ask whether the tort was so closely connected with the employment that it would be fair and just to hold the employer liable: **Lister v Hesley Hall (2001)** (warden's sexual abuse of boys in a boarding house) and **Mohamud v Wm Morrison Supermarkets (2016)** (petrol station attendant's assault on a customer).
 
 ## 5.7 Principal and agent
-A principal is liable for torts committed by his agent within the scope of the agent's actual or apparent authority. Under s.238 of the Indian Contract Act, misrepresentation or fraud by an agent acting in the course of business affects the principal. Partners are liable for torts of a co-partner in the ordinary course of business of the firm (s.26, Partnership Act).
+- **Rule**: a principal is liable for torts committed by his agent within the scope of the agent's actual or apparent (ostensible) authority, whether or not the principal benefits from the wrong.
+- **Fraud by an agent**: the principal is liable for an agent's fraud committed in the course of the agent's employment, even if the agent acted for his own benefit (*Lloyd v Grace, Smith and Co*, 1912: a solicitor's managing clerk who induced a client to transfer property to him made the firm liable).
+- **Statutory rule**: under s.238 of the Indian Contract Act, misrepresentations made and frauds committed by an agent acting in the course of business for the principal have the same effect on agreements made by the agent as if they had been made or committed by the principal.
+- **Partners**: the firm and every partner are liable for a wrongful act or omission of a partner acting in the ordinary course of the business of the firm or with the authority of the other partners (s.26, Partnership Act), and for misapplication of money received by a partner within his apparent authority (s.27).
+- **Agent's own liability**: the agent remains personally liable for his tort; the principal and agent are joint tortfeasors, and the principal who pays may claim indemnity from the agent.
+- **Independent agents**: where the "agent" is really an independent contractor, the principal is not liable except in the cases of non-delegable duty (5.6).
 
 ## 5.8 Corporation and principal officer
 A corporation can act only through human agents, so it is liable for the torts of its servants and agents done in the course of employment, including torts requiring malice. Torts may be attributed to the company itself through its directing mind and will. A corporation is liable for torts even if the act was ultra vires the company, if done within the course of employment.
@@ -555,7 +598,23 @@ CASE: Bourhill v Young (1943) :: Facts: A pregnant fishwife alighting from a tra
 CASE: Alcock v Chief Constable of South Yorkshire Police (1992) :: Facts: Relatives of people crushed in the Hillsborough football stadium disaster suffered psychiatric injury; some saw it on television, others at the ground or later in the mortuary. They sued the police. || Issue: When can a secondary victim recover for psychiatric injury? || Held: The House of Lords distinguished primary victims (in danger themselves) from secondary victims (witnesses), who must show close ties of love and affection with the victim, proximity in time and space to the event or its immediate aftermath, and perception by their own unaided senses. || Significance: The control mechanisms for nervous shock claims.
 
 ## 6.8 Defences to these torts
-Consent, private defence, necessity, lawful authority (arrest by police under law), parental authority, statutory authority, and for defamation, truth, fair comment and privilege.
+- **Assault and battery**:
+  - **consent**, express or implied (ordinary social contact, sports within the rules, medical treatment with informed consent);
+  - **private defence**: force reasonable and proportionate to the threat (3.5);
+  - **lawful authority**: arrest and use of force permitted by law;
+  - **parental and quasi-parental authority**, now limited (3.8).
+- **False imprisonment**:
+  - **lawful arrest** by police under a warrant, or without a warrant in cases permitted by the BNSS;
+  - **arrest by a private person** of a person who in his presence commits a non-bailable and cognizable offence, or a proclaimed offender, who must be handed over to the police without unnecessary delay (s.40 BNSS);
+  - detention under a court order or a valid statute.
+- **Defamation**:
+  - **justification (truth)**: the substance of the imputation is true (for civil liability truth is a complete defence; in criminal law the public good must also be shown);
+  - **fair comment** on a matter of public interest, based on true facts, honestly made;
+  - **absolute privilege**: statements in Parliament and legislatures, in judicial proceedings, and between certain officers of State;
+  - **qualified privilege**: statements made in performance of a duty or to protect an interest, without malice (for example, a reference for a former employee);
+  - **offer of amends and apology** reduce damages.
+- **Malicious prosecution**: the defendant had **reasonable and probable cause**, acted without malice, or the prosecution did not end in the plaintiff's favour.
+- **Trespass to land and goods**: leave and licence, lawful authority, necessity, and justification by title.
 
 ## 6.9 Trespass to land
 Unjustified intrusion on land in the possession of another: entering, remaining, or placing objects on it. Actionable per se. Mistake is no defence (**Basely v Clarkson, 1682**, where the defendant mowed the plaintiff's grass believing it to be his own).
@@ -586,6 +645,7 @@ TIP: For defamation problems, write the three essentials (defamatory, refers to 
 * Malicious prosecution needs prosecution, no reasonable cause, malice, favourable termination and damage.
 * Nervous shock: primary and secondary victims (Alcock).
 * Trespass to land is actionable per se; conversion denies the owner's title (Hollins v Fowler); passing off protects goodwill.
+* Private persons may arrest for a non-bailable cognizable offence committed in their presence (s.40 BNSS).
 
 QL: Define defamation. Distinguish libel from slander. What defences are available in an action for defamation?
 QL: Explain the essentials of the tort of malicious prosecution.
@@ -811,8 +871,19 @@ MCQ: The magistrate's power to remove a public nuisance is now in || s.133 CrPC 
 >> The main remedy in tort is damages; injunctions prevent wrongs; restitution returns property; self-help is permitted within narrow limits.
 
 ## 9.1 Classes of remedies
-- **Judicial remedies**: damages, injunction, specific restitution of property.
-- **Extra-judicial remedies (self-help)**: self-defence, expulsion of trespasser, re-entry on land, recaption of goods, abatement of nuisance, distress damage feasant.
+- **Judicial remedies**:
+  - **damages**: money compensation, the main remedy in tort (9.2 and 9.3);
+  - **injunction**: an order to stop or prevent a wrong, or to undo it (9.4);
+  - **specific restitution** of property: recovery of land or specific goods (9.5).
+- **Extra-judicial remedies (self-help)** (9.6): the injured person may act without going to court, but only with reasonable force and at his own risk:
+  - **self-defence** of person and property;
+  - **expulsion of a trespasser** after asking him to leave;
+  - **re-entry on land** by the person entitled to possession, using no more force than is reasonable;
+  - **recaption of goods** wrongfully taken;
+  - **abatement of nuisance**, for example cutting overhanging branches, after notice where required;
+  - **distress damage feasant**: seizing animals or things doing damage on one's land until compensation is paid; in India, cattle trespass is governed by the Cattle Trespass Act, 1871, under which trespassing cattle are taken to the pound.
+- **Choice of remedy**: damages are available as of right once a tort is proved; injunctions and specific restitution are discretionary and given where damages are not an adequate remedy.
+- **Public law compensation**: for violation of fundamental rights by the State, the Supreme Court and High Courts award compensation under Articles 32 and 226 (Unit 4).
 
 ## 9.2 Damages
 | Kind | Meaning |
@@ -900,6 +971,7 @@ CASE: New India Assurance Co v Dolly Gandhi (2026) :: Facts: In a motor accident
 * Restitution of property under ss.5 to 8 SRA.
 * Self-help remedies must be reasonable.
 * Order I Rule 8 allows representative suits; foreign sovereigns and diplomats are immune.
+* Self-help remedies need reasonable force: expulsion, re-entry, recaption, abatement, distress damage feasant (Cattle Trespass Act, 1871).
 
 QL: Discuss the rules relating to remoteness of damage in tort, with reference to Re Polemis and the Wagon Mound.
 QL: Explain the different kinds of damages that may be awarded in an action for tort.
@@ -937,7 +1009,14 @@ MCQ: A representative suit in India is filed under || Order XXXIX CPC | *Order I
 - s.89 makes a false or misleading advertisement by a manufacturer or service provider an offence punishable with imprisonment up to two years and fine up to ₹10 lakh (higher for subsequent offences).
 
 ## 10.4 Liability for hazardous and inherently dangerous industrial activity
-Absolute liability (M.C. Mehta, 1987) and the polluter pays principle (Enviro-Legal Action, 1996) protect people living near hazardous industries, supported by the Public Liability Insurance Act, 1991 and the National Green Tribunal Act, 2010 (which applies the principle of no-fault liability in accidents).
+- **Absolute liability**: an enterprise engaged in a hazardous or inherently dangerous activity owes an absolute and non-delegable duty to the community; if anyone is harmed by an accident in the operation of the activity, the enterprise is liable without any of the exceptions available under *Rylands v Fletcher*, and damages are measured by its magnitude and capacity (*M.C. Mehta*, 1987; see 7.7 to 7.9).
+- **Polluter pays**: a polluter must pay for the damage caused and for restoring the environment (*Indian Council for Enviro-Legal Action*, 1996).
+- **Statutes**:
+  - the **Public Liability Insurance Act, 1991**: owners handling hazardous substances must take insurance policies; victims of accidents get immediate relief at fixed rates on a **no-fault** basis, in addition to any other compensation; an Environment Relief Fund supports this;
+  - the **National Green Tribunal Act, 2010**: the Tribunal applies the principle of no-fault liability in accidents (s.17(3)) and can award relief, compensation and restitution of property and environment;
+  - the **Environment (Protection) Act, 1986** and the **Factories Act**/OSH Code duties for hazardous processes.
+- **Example from Andhra Pradesh**: after the styrene gas leak at LG Polymers, Visakhapatnam (May 2020), the National Green Tribunal applied strict liability and directed the company to deposit an interim amount of ₹50 crore for compensation and restoration.
+- **Consumer and product angle**: dangerous products and services are also covered by product liability under the Consumer Protection Act, 2019 (10.5).
 
 ## 10.5 Product liability
 ### The EEC Directive
