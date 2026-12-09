@@ -21,9 +21,14 @@
 >> India has no single family law. Which marriage, divorce and succession law governs a person depends on religion, so the first question in any family law problem is: who is a Hindu, a Muslim or a Christian?
 
 ## 1.1 Evolution of marriage and family
-- Nineteenth-century anthropologists (Lewis Morgan, Bachofen) proposed that human society moved from promiscuity, to group marriage, to polygamy, to monogamy. Westermarck argued that pair-bonding and the family were present from early times. Modern scholars treat these as broad theories rather than a fixed sequence.
-- Marriage regulates sexual relations, legitimacy of children, property transmission and mutual support.
-- The family is the basic unit of socialisation, economic co-operation and care.
+- **Anthropological theories**: nineteenth-century anthropologists (Lewis Morgan, Bachofen) proposed that human society moved from promiscuity, to group marriage, to polygamy, to monogamy. Westermarck argued that pair-bonding and the family were present from early times. Modern scholars treat these as broad theories rather than a fixed sequence.
+- **In India**:
+  - **Hindu law** treated marriage as a **sacrament** (*samskara*): indissoluble, a religious duty, and a union for this life and the next. The Dharmashastras described eight forms of marriage (four approved, such as *Brahma*; four disapproved, such as *Asura*, by payment of a bride price). The Hindu Marriage Act, 1955 retained the sacramental ceremonies but added contractual features: consent, monogamy, minimum age, and divorce.
+  - **Muslim law** treats marriage (*nikah*) as a **civil contract** with religious significance, requiring offer and acceptance, capacity and dower (*mahr*).
+  - **Christian and Parsi** marriages are monogamous unions solemnised under their own Acts; the **Special Marriage Act, 1954** provides a secular civil marriage open to all.
+- **Functions of marriage**: regulating sexual relations, establishing legitimacy of children, transmitting property and status, and mutual support and companionship.
+- **Functions of the family**: the basic unit of socialisation, economic cooperation and care of children, the old and the sick.
+- **Modern trends**: nuclear families, later marriage, inter-caste and inter-religious marriages, live-in relationships and greater acceptance of divorce (Unit 7).
 
 ## 1.2 Role of religion, rituals and practices
 | Tradition | Nature of marriage | Key features |
@@ -144,9 +149,15 @@ CASE: Independent Thought v Union of India (2017) :: Facts: An NGO challenged th
 CASE: Society for Enlightenment and Voluntary Action v Union of India (2024) :: Facts: A public interest petition complained that the Prohibition of Child Marriage Act, 2006 was not being implemented, and that child marriages continued on a large scale. || Issue: What must the State do to enforce the law against child marriage? || Held: The Supreme Court issued detailed guidelines, including appointment of Child Marriage Prohibition Officers, special police units, community awareness and accountability of officials, and suggested that child betrothals be outlawed. It treated child marriage as a violation of the rights to free choice, autonomy and childhood. || Significance: The current guidelines on child marriage.
 
 ## 2.4 Sati
-- Sati is the burning or burying alive of a widow with the body of her deceased husband or relative.
-- The **Bengal Sati Regulation, 1829** was enacted by Lord William Bentinck, following the campaign of Raja Ram Mohan Roy.
-- After the death of Roop Kanwar at Deorala, Rajasthan, in 1987, Parliament enacted the **Commission of Sati (Prevention) Act, 1987**: attempt to commit sati (s.3), abetment of sati (s.4: death or life imprisonment) and glorification of sati (s.5) are offences; it also provides for removal of temples and structures built to glorify sati.
+- **Meaning**: sati is the burning or burying alive of a widow along with the body of her deceased husband or any other relative, or with any article, object or thing associated with the husband or relative, whether the act is voluntary or not (s.2(c), Commission of Sati (Prevention) Act, 1987).
+- **History**: the **Bengal Sati Regulation, 1829** was enacted by Lord William Bentinck, following the campaign of Raja Ram Mohan Roy, declaring sati illegal and punishable.
+- **The 1987 Act**: after the death of Roop Kanwar at Deorala, Rajasthan, in 1987, Parliament enacted the **Commission of Sati (Prevention) Act, 1987**:
+  - **attempt to commit sati** (s.3): the woman herself may be punished with imprisonment up to six months or fine, but the court must consider her circumstances and state of mind;
+  - **abetment of sati** (s.4): death or imprisonment for life and fine if sati is committed; imprisonment for life and fine for abetting an attempt;
+  - **glorification of sati** (s.5): including ceremonies, processions, creating trusts or funds, or building temples to honour sati; punishable with imprisonment from one to seven years and fine;
+  - **Collector's powers** (ss.6, 7): to prohibit acts of abetment or glorification, and to remove temples and structures built for glorifying sati;
+  - **special courts** try offences, and the burden of proving that a person did not abet is placed on the accused in some situations.
+- **Why it matters**: sati violates the right to life and dignity (Art. 21) and equality of women; the Act shows how the State uses criminal law against a harmful practice defended as religious custom.
 
 ## 2.5 Dowry
 - **Dowry Prohibition Act, 1961**: "dowry" means any property or valuable security given or agreed to be given, directly or indirectly, by one party to a marriage to the other, or by the parents or any other person, at or before or any time after the marriage, in connection with the marriage (s.2). Mahr under Muslim personal law is excluded.
@@ -177,6 +188,7 @@ TIP: A question on "customary practices and State intervention" should be answer
 * Live-in relationships "in the nature of marriage" are protected under the DV Act (Velusamy; Indra Sarma).
 * PCMA, 2006: child marriage voidable, sometimes void; offences cognizable and non-bailable; 2024 guidelines.
 * Sati prohibited (1829, 1987 Act); dowry prohibited (1961 Act), with dowry death and cruelty offences.
+* Commission of Sati (Prevention) Act, 1987: attempt (s.3), abetment (s.4), glorification (s.5), Collector's powers (ss.6, 7).
 
 QL: Discuss the role of the State in eradicating harmful customary practices relating to marriage in India.
 QL: Examine the law relating to child marriage under the Prohibition of Child Marriage Act, 2006.
@@ -336,9 +348,13 @@ CASE: Yuvraj Digvijay Singh v Yuvrani Pratap Kumari (1970) :: Facts: A husband s
 - Indian Divorce Act: nullity on grounds of impotence, prohibited degrees, lunacy, or a former spouse living (s.19).
 
 ## 4.4 Option of puberty
-- **HMA s.13(2)(iv)**: a wife may seek divorce if her marriage (whether consummated or not) was solemnised before she attained fifteen, and she repudiated it after attaining fifteen but before eighteen.
-- **DMMA s.2(vii)**: a Muslim woman given in marriage by her father or guardian before fifteen may repudiate it before eighteen, provided it has not been consummated.
-- **PCMA s.3**: a child marriage is voidable at the option of the contracting party who was a child (male or female), by petition within two years of attaining majority.
+- **Meaning**: the right of a person married as a child to repudiate the marriage on attaining puberty or majority, because he or she did not consent as an adult.
+- **Hindu law** (HMA s.13(2)(iv), added in 1976): a wife may seek divorce if her marriage (whether consummated or not) was solemnised before she attained **fifteen**, and she repudiated it after attaining fifteen but before **eighteen**. The repudiation may be by words or conduct; the petition may be filed later.
+- **Muslim law**:
+  - classical law (*khiyar-ul-bulugh*): a minor married by a guardian other than the father or grandfather could repudiate on puberty; if married by the father or grandfather, only if they acted fraudulently or negligently;
+  - **DMMA s.2(vii)**: a Muslim woman given in marriage by her father or other guardian before **fifteen** may repudiate it before **eighteen**, provided it has not been consummated. The Act removed the distinction based on who contracted the marriage. The repudiation must be confirmed by a court decree to dissolve the marriage.
+- **Prohibition of Child Marriage Act, 2006** (s.3): every child marriage is **voidable** at the option of the contracting party who was a child (a male under 21 or a female under 18), by a petition to the district court **within two years of attaining majority**. The court may order return of gifts and money, maintenance for the girl, and custody and maintenance of children, who remain legitimate. Some marriages are **void** (for example, where the child was taken away by force, sold or trafficked: s.12), and Karnataka amended the Act in 2017 to make all child marriages in the State void.
+- **Comparison**: the PCMA applies to all communities and to both boys and girls, while the HMA and DMMA options are available only to the wife.
 
 ## 4.5 Restitution of conjugal rights
 SEC: s.9, HMA :: When either the husband or the wife has, without reasonable excuse, withdrawn from the society of the other, the aggrieved party may apply by petition to the district court for restitution of conjugal rights, and the court, on being satisfied of the truth of the statements and that there is no legal ground why the application should not be granted, may decree restitution. Explanation: where a question arises whether there has been reasonable excuse for withdrawal, the burden of proving reasonable excuse is on the person who has withdrawn.
@@ -353,8 +369,15 @@ CASE: Saroj Rani v Sudarshan Kumar Chadha (1984) :: Facts: A wife obtained a dec
 
 ## 4.6 Judicial separation
 SEC: s.10, HMA :: Either party may petition for judicial separation on any ground specified in s.13(1), and the wife also on any ground in s.13(2). Where a decree is passed, it is no longer obligatory for the petitioner to cohabit with the respondent; the court may rescind the decree if it considers it just and reasonable.
-- The marriage subsists; neither spouse can remarry.
-- Non-resumption of cohabitation for one year after the decree is a ground for divorce for either party (s.13(1A)(i)).
+- **Nature**: the marriage subsists; neither spouse can remarry. It suspends the duty to cohabit and gives the parties time to reconsider, without ending the marriage.
+- **Grounds**: since 1976, the same as for divorce under the HMA. Under the Divorce Act, 1869 (s.22), judicial separation may be obtained on grounds of adultery, cruelty or desertion for two years; the Special Marriage Act (s.23) and Parsi Marriage and Divorce Act (s.34) contain similar provisions.
+- **Effects**:
+  - the parties may live apart; neither is guilty of desertion for doing so;
+  - the court may award permanent alimony and maintenance (s.25 HMA) and make orders on custody of children (s.26);
+  - the marriage is not dissolved, so a spouse who has sexual relations with another person may give the other a ground for divorce.
+- **Rescission**: the court may rescind the decree on a petition by either party if it considers it just and reasonable, for example where they have resumed cohabitation.
+- **Conversion into divorce**: non-resumption of cohabitation for one year or more after the decree is a ground for divorce for either party (s.13(1A)(i)), even for the party against whom the decree was passed.
+- **Judicial separation and divorce compared**: divorce ends the marriage and permits remarriage; judicial separation does not. Under s.13A HMA, in a divorce petition on certain grounds the court may grant judicial separation instead if it considers it just.
 
 ## 4.7 Desertion
 SEC: s.13(1)(ib) and Explanation, HMA :: The respondent has deserted the petitioner for a continuous period of not less than two years immediately preceding the presentation of the petition. "Desertion" means desertion of the petitioner by the other party without reasonable cause and without the consent or against the wish of such party, and includes the wilful neglect of the petitioner by the other party.
@@ -385,9 +408,15 @@ CASE: Samar Ghosh v Jaya Ghosh (2007) :: Facts: A husband sought divorce for men
 CASE: Narendra v K. Meena (2016) :: Facts: A husband sought divorce, alleging that his wife repeatedly pressed him to leave his aged parents, threatened to commit suicide and once attempted it. || Issue: Was this mental cruelty? || Held: Yes. The wife's persistent effort to compel the husband to separate from his aged parents, and her threats and attempt to commit suicide, amounted to mental cruelty. || Significance: Often cited, and sometimes criticised, on the duty to live with parents.
 
 ## 4.9 Adultery
-- s.13(1)(i), HMA: the respondent has, after solemnisation of the marriage, had voluntary sexual intercourse with any person other than his or her spouse. Since 1976, a single act suffices; earlier, "living in adultery" was required.
-- Adultery is ordinarily proved by circumstantial evidence, on a preponderance of probabilities.
-- In **Joseph Shine v Union of India (2018)**, s.497 IPC (criminal adultery) was struck down, but the Court said adultery remains a civil wrong and a ground for divorce.
+- **HMA s.13(1)(i)**: the respondent has, after solemnisation of the marriage, had voluntary sexual intercourse with any person other than his or her spouse. Since 1976, a single act suffices; earlier, "living in adultery" was required.
+- **Other laws**: adultery is a ground for divorce under the Special Marriage Act (s.27(1)(a)), the Divorce Act, 1869 (s.10(1)(i)) and the Parsi Marriage and Divorce Act (s.32(d)). Under the DMMA, a husband's association with women of evil repute is a form of cruelty (s.2(viii)(b)), and a husband's false charge of adultery against his wife (*lian*) gives the wife a ground for dissolution under Muslim law.
+- **Proof**:
+  - adultery is rarely proved by direct evidence; it is inferred from circumstances such as opportunity, inclination, and conduct (staying together in a hotel, letters and messages);
+  - the standard is a preponderance of probabilities, as in civil cases (*N.G. Dastane v S. Dastane*, 1975);
+  - the court may direct a DNA test of a child to decide an allegation of adultery, where it is the only way to establish the truth (*Dipanwita Roy v Ronobroto Roy*, 2015), but courts are cautious because of the child's interests and privacy.
+- **Procedure**: the alleged adulterer is ordinarily made a co-respondent under the HMA rules.
+- **Decriminalisation**: in **Joseph Shine v Union of India (2018)**, s.497 IPC (criminal adultery) was struck down as arbitrary and treating the wife as the husband's property, but the Court said adultery remains a civil wrong and a ground for divorce. The BNS does not contain an adultery offence.
+- **Bars**: relief is refused if the petitioner has accepted, connived at or condoned the adultery (s.23(1)(b) HMA).
 
 ## 4.10 Other grounds for matrimonial relief (s.13 HMA)
 | Ground | Section |
@@ -449,6 +478,8 @@ CASE: Ann Saurabh Dutt v Saurabh Dutt (2026) :: Facts: A husband sought divorce 
 * Desertion: factum and animus for two years (Bipinchandra); cruelty: preponderance of probabilities (Dastane), mental cruelty (V. Bhagat; Samar Ghosh).
 * Mutual consent: s.13B; consent must continue (Sureshta Devi); six-month period waivable (Amardeep Singh).
 * s.23 bars: own wrong, connivance, condonation, collusion, delay.
+* Option of puberty: HMA s.13(2)(iv) (before 15, repudiate before 18); DMMA s.2(vii) (unconsummated); PCMA s.3 (within two years of majority, both sexes).
+* DNA test may be directed to prove adultery (Dipanwita Roy, 2015).
 
 QL: Discuss the different modes of dissolution of marriage under Muslim law. What is the present position of triple talaq?
 QL: Explain the grounds of divorce under the Hindu Marriage Act, 1955, with special reference to cruelty and desertion.
@@ -829,8 +860,15 @@ MCQ: Universalisation and parochialisation were described by || M.N. Srinivas | 
 >> Family Courts were created to settle family disputes quickly, by conciliation where possible, in a less adversarial setting than ordinary civil courts.
 
 ## Background and objects
-- The Law Commission's 59th Report (1974) recommended a different approach to family disputes, and women's organisations pressed for special courts.
-- The **Family Courts Act, 1984** aims to promote conciliation and secure speedy settlement of disputes relating to marriage and family affairs.
+- **Why special courts were needed**: ordinary civil courts treated family disputes as adversarial litigation; proceedings were slow, formal and public, and did little to reconcile the parties or protect children.
+- **Law Commission**: the 59th Report (1974) recommended a different approach to family disputes, emphasising conciliation. In 1976, **Order XXXIIA** was added to the CPC for suits relating to matters concerning the family, requiring courts to make efforts for settlement and allowing proceedings in camera.
+- **Pressure from women's organisations** for a separate forum led to the **Family Courts Act, 1984**.
+- **Objects**:
+  - to promote **conciliation** and secure **speedy settlement** of disputes relating to marriage and family affairs;
+  - to bring all family disputes (marriage, property between spouses, maintenance, legitimacy, guardianship and custody) under one specialised court;
+  - to use a less formal procedure, with counsellors and welfare experts;
+  - to protect the dignity and privacy of the parties through in-camera hearings.
+- **Exclusive jurisdiction**: once a Family Court is set up for an area, civil courts and magistrates lose jurisdiction over matters within s.7 (s.8).
 
 ## Establishment: s.3
 - The State Government, after consulting the High Court, shall establish a Family Court for every area in the State comprising a city or town whose population exceeds one million, and may establish Family Courts for other areas.
@@ -863,8 +901,15 @@ It also exercises the jurisdiction of a magistrate under Chapter IX of the CrPC 
 - A Bench of two or more judges of the High Court hears appeals.
 
 ## Assessment
-- Strengths: specialised forum, conciliation, counsellors, in-camera hearings, less formality.
-- Weaknesses: not established in all districts, shortage of counsellors, lawyers' dominance in practice, long pendency, inconsistent use of conciliation.
+- **Strengths**: a specialised forum, the duty to attempt conciliation, counsellors, in-camera hearings, less formality, and a single court for related disputes.
+- **Wide jurisdiction**: courts read s.7 liberally; for example, a Family Court can decide property disputes between divorced spouses, as the relationship need not subsist on the date of the suit (*K.A. Abdul Jaleel v T.A. Shahida*, 2003).
+- **Weaknesses**:
+  - not established in all districts; in many places the district judge acts as the Family Court in addition to other work;
+  - shortage of trained counsellors and judges with special knowledge;
+  - despite s.13, lawyers dominate in practice, and proceedings remain adversarial;
+  - long pendency, especially of maintenance and custody cases;
+  - inconsistent use of conciliation and mediation.
+- **Reforms suggested**: more courts and judges, mandatory pre-litigation mediation, trained counsellors, child-friendly facilities, use of video conferencing for hearings where parties are far apart, and time limits for maintenance cases.
 
 TIP: Memorise s.7 jurisdiction (seven heads plus maintenance) and the distinctive procedure (ss.9, 11, 12, 13, 14). These are favourite short-note topics.
 
@@ -873,6 +918,7 @@ TIP: Memorise s.7 jurisdiction (seven heads plus maintenance) and the distinctiv
 * Jurisdiction (s.7): matrimonial reliefs, validity of marriage, matrimonial property, injunctions, legitimacy, maintenance, guardianship and custody; plus maintenance under the BNSS.
 * Conciliation first (s.9); in camera (s.11); no lawyer as of right (s.13); relaxed evidence (s.14).
 * Appeal to the High Court within 30 days (s.19); no appeal from consent orders.
+* Order XXXIIA CPC (1976) preceded the 1984 Act; Family Court jurisdiction read liberally (Abdul Jaleel, 2003).
 
 QL: Discuss the objects and salient features of the Family Courts Act, 1984.
 QL: Explain the jurisdiction and procedure of Family Courts. Have they achieved their objectives?
