@@ -29,14 +29,35 @@
 CASE: Jolly George Varghese v Bank of Cochin (1980) :: Facts: In execution of a money decree in favour of a bank, warrants were issued for the arrest and civil imprisonment of the judgment-debtors, without any finding that they had the means to pay. || Issue: Can a judgment-debtor be imprisoned merely for not paying, and what is the effect of Article 11 of the ICCPR? || Held: Article 11 (no imprisonment for inability to fulfil a contractual obligation) did not, without legislation, override s.51 of the CPC; but the Court read s.51 in the light of the Covenant and Article 21 to require proof of wilful default (ability to pay and refusal) before civil imprisonment. || Significance: The leading case on how treaties shape Indian law.
 
 ## 1.2 Evolution of the State as a subject
-The modern State system dates from the **Peace of Westphalia (1648)**, which recognised territorial sovereignty and equality of States. Over time, new subjects were added: international organisations (Reparation for Injuries, 1949), individuals (human rights, international criminal law), and to some extent multinational corporations and NGOs.
+- **Westphalian system**: the modern State system dates from the **Peace of Westphalia (1648)**, which ended the Thirty Years' War and recognised territorial sovereignty, the equality of States and non-interference in each other's religious affairs. International law was then a law between Christian European States.
+- **Expansion**: in the nineteenth and twentieth centuries the system extended to non-European States (the Ottoman Empire in 1856, Japan, China), and after 1945 decolonisation more than doubled the number of States.
+- **Other subjects**:
+  - **international organisations**, which have international personality to the extent needed for their functions (*Reparation for Injuries*, 1949; see 3.4);
+  - **individuals**, through human rights law and international criminal law (Unit 4);
+  - **special entities**: the Holy See, the Sovereign Order of Malta and the ICRC;
+  - **insurgents and belligerents** recognised as such, and **national liberation movements** (for example, the Palestine Liberation Organization was given observer status at the UN);
+  - to a limited extent, **multinational corporations** and **NGOs**, which take part in law-making and in investment arbitration.
+- **Why the State is still central**: only States can be members of the UN, become parties to most treaties, and appear in contentious cases before the ICJ (Art. 34, ICJ Statute).
 
 ## 1.3 Criteria of statehood
 SEC: Art. 1, Montevideo Convention on the Rights and Duties of States, 1933 :: The State as a person of international law should possess the following qualifications: (a) a permanent population; (b) a defined territory; (c) government; and (d) capacity to enter into relations with other States.
-- Additional factors in practice: independence, effectiveness, legality of creation (not by unlawful use of force or in violation of self-determination), and recognition.
+- **Permanent population**: there is no minimum size (Nauru and Tuvalu have very small populations). The population must be settled, not merely transient.
+- **Defined territory**: there is no minimum area, and boundaries need not be fully settled; a State may exist while its frontiers are in dispute.
+- **Government**: an effective government exercising control over the territory and population. The requirement has sometimes been relaxed for new States emerging from decolonisation, and an existing State does not cease to exist because its government collapses.
+- **Capacity to enter into relations**: this is the requirement of **independence**: the entity must not be subject to the authority of another State (Judge Anzilotti in the *Austro-German Customs Union* advisory opinion, 1931).
+- **Additional factors in practice**:
+  - **legality of creation**: an entity created by unlawful use of force or in violation of self-determination is not accepted as a State, for example Southern Rhodesia (1965) and the "Turkish Republic of Northern Cyprus" (1983), which the Security Council called on States not to recognise;
+  - **recognition**, which in practice is important evidence of statehood (1.5);
+  - **self-determination**, which can support the claim of a people to form a State.
+- **Hard cases**: Taiwan (meets the factual criteria but does not claim to be a separate State and is recognised by few States); Kosovo (the ICJ held in 2010 that its declaration of independence did not violate international law, without deciding whether it is a State); and Palestine (a UN non-member observer State since 2012).
 
 ## 1.4 State and government distinguished
-The State is the permanent legal person; the government is its agent at any given time. A change of government (even unconstitutional) does not affect the State's identity, rights or obligations, including treaties and debts (Tinoco Arbitration, 1923).
+- **The State** is the permanent legal person in international law; the **government** is its agent at any given time, through which it acts.
+- **Principle of continuity**: a change of government, even by revolution or coup, does not affect the State's identity, its rights or obligations. Treaties continue, debts remain payable, and the State's property abroad continues to belong to it.
+- **Tinoco Arbitration (1923)**: a government in effective control binds the State, whether or not it is recognised or constitutional; the later government could not repudiate its acts (see 1.5).
+- **Recognition**: recognition of a new **State** is a single act and continues; recognition of a new **government** arises only when a government comes to power unconstitutionally. Some States follow the **Estrada doctrine** and do not formally recognise governments at all (1.5).
+- **Governments in exile**: a government driven out of its territory by unlawful force may continue to be recognised and to represent the State (for example, governments in exile in London during the Second World War).
+- **Consequences in domestic courts**: whether a foreign government is recognised may decide whether it can sue, claim immunity, or have its decrees given effect (*Luther v Sagor*, 1921).
 
 ## 1.5 Recognition of States and governments
 ### Theories
@@ -67,6 +88,7 @@ CASE: State of Saurashtra v Memon Haji Ismail Haji (1959) :: Facts: After Junaga
 * Declaratory theory prevails; de jure and de facto recognition; Estrada doctrine.
 * Governments in effective control bind the State (Tinoco); recognition is retroactive (Luther v Sagor).
 * State succession: clean slate for new States; boundary regimes continue.
+* Statehood also needs independence and lawful creation (Rhodesia, Northern Cyprus); Kosovo's declaration not unlawful (ICJ, 2010).
 
 QL: Is international law true law? Discuss with reference to Austin and modern views.
 QL: Discuss the criteria for statehood and the theories of recognition.
@@ -218,8 +240,17 @@ MCQ: General Assembly resolutions are, as a rule, || binding on all members | *r
 >> Traditionally only States had rights and duties under international law; after 1945, human rights law and international criminal law made the individual a subject.
 
 ## 4.1 The traditional view
-- Individuals were objects of international law: their interests were protected only through their State (diplomatic protection). A State could espouse its national's claim (Mavrommatis Palestine Concessions, 1924), and an individual had no remedy if his own State harmed him.
-- Exceptions: piracy (an individual crime under international law), slave trade, and treaty provisions conferring rights on individuals if the parties so intended (Danzig Railway Officials advisory opinion, 1928).
+- **Individuals as objects**: in the classical view (Oppenheim), only States were subjects of international law. Individuals were objects; their interests were protected only through their State.
+- **Diplomatic protection**: when a State's national is injured by another State's wrongful act, the State may take up the claim as its own. By doing so the State asserts its own right to ensure respect for international law in the person of its national (*Mavrommatis Palestine Concessions*, 1924).
+- **Conditions for diplomatic protection**:
+  - **nationality**: the claimant State must show a genuine link with the individual (*Nottebohm*, Liechtenstein v Guatemala, 1955);
+  - **exhaustion of local remedies**: the individual must first use the remedies available in the State responsible (*Interhandel*, 1959);
+  - the State has a discretion whether to take up the claim, and the compensation belongs to it.
+- **Consequence**: an individual had no remedy if their own State harmed them, or if their State chose not to act.
+- **Early exceptions**:
+  - **piracy** and the slave trade, treated as crimes under international law punishable by any State;
+  - treaties conferring rights directly on individuals if the parties so intended (*Danzig Railway Officials* advisory opinion, 1928);
+  - minority treaties after the First World War, and the ILO's procedures for workers (1919).
 
 ## 4.2 Post-Charter modification
 - **UN Charter** (1945): Preamble and Arts. 1(3), 55, 56 promote human rights.
@@ -234,6 +265,7 @@ CASE: Legal Consequences of the Separation of the Chagos Archipelago from Maurit
 * Danzig Railway Officials (1928): treaties can confer rights on individuals.
 * Post-1945: human rights treaties and international criminal law make individuals subjects.
 * Self-determination is a customary erga omnes norm (Chagos, 2019).
+* Diplomatic protection needs a genuine link (Nottebohm, 1955) and exhaustion of local remedies (Interhandel, 1959).
 
 QL: "The individual has become a subject of international law." Discuss.
 QL: Discuss the development of international human rights law and individual criminal responsibility after 1945.
@@ -243,6 +275,7 @@ QS: Right of self-determination
 
 MCQ: Individual criminal responsibility under international law was established at || Westphalia | *Nuremberg | Versailles | Montevideo || 1945 to 1946.
 MCQ: India ratified the ICCPR and ICESCR in || 1966 | *1979 | 1993 | 2005 || Both Covenants.
+MCQ: The "genuine link" requirement for diplomatic protection was laid down in || Mavrommatis | *Nottebohm | Interhandel | Danzig Railway Officials || Liechtenstein v Guatemala, 1955.
 
 # 5 | Jurisdiction, common heritage and the law of the sea
 @topics Equitable resource utilisation and just world order; Traditional concepts of State jurisdiction; Common heritage of mankind; From mare liberum to common heritage; Territorial waters; Continental shelf; Sea-bed and ocean floor; Antarctica
@@ -418,9 +451,17 @@ MCQ: The WTO Appellate Body has been non-functional since || 2015 | *December 20
 >> The League of Nations failed to prevent war; the United Nations, built on its lessons, became the central organisation for peace, security, development and human rights.
 
 ## 9.1.1 League of Nations (1919 to 1946)
-- Created by the Covenant in the Treaty of Versailles (1919); aims: collective security, disarmament, settlement of disputes, mandates system.
-- Organs: Assembly, Council, Secretariat; the Permanent Court of International Justice (1922) was associated with it.
-- **Failure**: unanimity rule; absence of the US and later withdrawal of Germany, Japan and Italy; weak sanctions; failure to stop Japan in Manchuria (1931) and Italy in Ethiopia (1935); collapse with the Second World War. India was an original member.
+- **Creation**: by the Covenant, Part I of the Treaty of Versailles (1919), at the initiative of US President Woodrow Wilson. Its seat was Geneva.
+- **Aims**: collective security, disarmament, peaceful settlement of disputes, and international cooperation in social and economic matters.
+- **Key provisions of the Covenant**:
+  - Art. 10: members undertook to respect and preserve the territorial integrity and political independence of all members;
+  - Arts. 12 to 15: disputes to be submitted to arbitration, judicial settlement or the Council, with a cooling-off period of three months before resort to war;
+  - Art. 16: sanctions against a member resorting to war in breach of the Covenant;
+  - Art. 22: the **mandates system** for former German colonies and Ottoman territories, in three classes (A, B and C) according to their stage of development.
+- **Organs**: Assembly, Council, Secretariat; the Permanent Court of International Justice (1922) and the ILO were associated with it.
+- **Achievements**: the PCIJ's jurisprudence, the mandates system, work on refugees, health, slavery and drugs, and settling some small disputes (the Åland Islands, 1921).
+- **Failure**: the unanimity rule; the absence of the US and later the withdrawal of Germany, Japan and Italy; weak sanctions; failure to stop Japan in Manchuria (1931) and Italy in Ethiopia (1935); and collapse with the Second World War. It was formally dissolved in 1946. India was an original member, though not then independent.
+- **Lessons for the UN**: majority voting, a Security Council with binding powers under Chapter VII, and permanent membership for the major powers.
 
 ## 9.1.2 United Nations (1945)
 - UN Charter signed at San Francisco on 26 June 1945; in force 24 October 1945. India is an original member.
@@ -449,13 +490,38 @@ MCQ: The WTO Appellate Body has been non-functional since || 2015 | *December 20
 - Recent advisory opinions: Chagos (2019); Legal Consequences of Israel's Policies in the Occupied Palestinian Territory (2024); **Obligations of States in respect of Climate Change (2025)**.
 
 ## 9.1.6 Economic and Social Council
-54 members elected by the GA for three years; coordinates economic, social, cultural, educational and health matters; makes recommendations; coordinates specialised agencies (Arts. 61 to 72); consultative status for NGOs (Art. 71).
+- **Composition** (Art. 61): 54 members elected by the General Assembly for three years, one-third retiring each year, with seats distributed among regional groups. Each member has one vote and decisions are by majority of those present and voting (Art. 67).
+- **Functions** (Arts. 62 to 66):
+  - make or initiate studies and reports on international economic, social, cultural, educational, health and related matters, and make recommendations to the General Assembly, members and specialised agencies;
+  - make recommendations for promoting respect for human rights;
+  - prepare draft conventions and call international conferences;
+  - enter into agreements with **specialised agencies**, bringing them into relationship with the UN, subject to General Assembly approval, and coordinate their activities (Arts. 57, 63).
+- **Commissions** (Art. 68): functional commissions (for example, the Commission on the Status of Women and the Commission on Narcotic Drugs) and regional commissions (for example, ESCAP for Asia and the Pacific). The Commission on Human Rights, created under ECOSOC, was replaced in 2006 by the **Human Rights Council**, a subsidiary body of the General Assembly.
+- **NGOs** (Art. 71): ECOSOC may grant consultative status to NGOs.
+- **Assessment**: its recommendations are not binding, and much of its work has moved to the General Assembly, the specialised agencies and the Bretton Woods institutions, but it remains the UN's main forum on sustainable development.
 
 ## 9.1.7 Trusteeship Council
-Supervised trust territories (former mandates and territories detached from enemy States). Suspended operation on 1 November 1994 after Palau, the last trust territory, became independent. It now exists only on paper.
+- **Purpose** (Chapters XII and XIII, Arts. 75 to 91): to supervise territories placed under the **international trusteeship system**, and to promote their progress towards self-government or independence.
+- **Territories covered** (Art. 77):
+  - territories then held under League mandates;
+  - territories detached from enemy States after the Second World War;
+  - territories voluntarily placed under the system by the States responsible for them.
+- **Strategic areas** (Arts. 82 and 83): the functions of the UN relating to strategic trust territories, such as the Pacific Islands under US administration, were exercised by the Security Council.
+- **Composition** (Art. 86): originally, States administering trust territories, the permanent members of the Security Council, and elected members to balance them. Since all territories became independent, it consists only of the five permanent members.
+- **Powers** (Art. 87): consider reports from administering authorities, accept petitions, and conduct periodic visits.
+- **End of its work**: eleven territories were placed under trusteeship; all became independent or joined neighbouring States. The Council suspended operation on 1 November 1994 after **Palau**, the last trust territory, became independent. It now meets only when required; abolishing it would need an amendment of the Charter.
 
 ## 9.1.8 Secretariat
-Headed by the Secretary-General, appointed by the GA on SC recommendation (Art. 97); the chief administrative officer; may bring to the SC's attention any matter that threatens peace (Art. 99); international civil servants must be independent (Art. 100).
+- **Composition** (Art. 97): the Secretary-General and such staff as the Organisation may require. The Secretary-General is appointed by the General Assembly on the recommendation of the Security Council, so the permanent members' veto applies. By practice the term is five years, renewable.
+- **The Secretary-General's functions**:
+  - the chief administrative officer of the UN (Art. 97);
+  - acts as Secretary-General at all meetings of the General Assembly, Security Council, ECOSOC and Trusteeship Council, and performs functions they entrust (Art. 98);
+  - makes an annual report to the General Assembly (Art. 98);
+  - may bring to the attention of the Security Council any matter which in his opinion may threaten international peace and security (Art. 99). This is the political power of the office, and the basis of the Secretary-General's "good offices" in mediating disputes;
+  - registers and publishes treaties (Art. 102).
+- **Independence** (Art. 100): the Secretary-General and staff must not seek or receive instructions from any government, and members undertake to respect their exclusively international character.
+- **Staff** (Art. 101): appointed by the Secretary-General under General Assembly regulations, on the basis of efficiency, competence and integrity, with due regard to recruitment on as wide a geographical basis as possible.
+- **Privileges and immunities** (Art. 105): officials enjoy the privileges and immunities needed for independent exercise of their functions.
 
 ## 9.2 Specialised agencies
 | Agency | Founded | Role |
@@ -473,6 +539,7 @@ TIP: For the Security Council, always discuss Art. 27 (veto), Chapter VII (Arts.
 * ICJ: consent-based jurisdiction; advisory opinions; Jadhav (2019).
 * Trusteeship Council suspended since 1994.
 * ILO (tripartite), WHO (IHR, Pandemic Agreement 2025), UNESCO (World Heritage).
+* League: Arts. 10, 16, 22 (mandates); failed for unanimity and weak sanctions. ECOSOC 54 members; Trusteeship Council suspended 1994 (Palau); Secretary-General's Art. 99 power.
 
 QL: Why did the League of Nations fail? How does the UN differ from it?
 QL: Discuss the composition, functions and voting procedure of the Security Council. Should it be reformed?
@@ -493,9 +560,14 @@ MCQ: In the Jadhav case, the ICJ found that Pakistan violated || the Genocide Co
 >> There is no comprehensive treaty definition of terrorism, but a network of sectoral conventions, Security Council resolutions and national laws criminalise terrorist acts and their financing.
 
 ## The problem of definition
-- No universally agreed definition: "one man's terrorist is another man's freedom fighter". Disputes concern the status of national liberation movements and State terrorism.
-- **Comprehensive Convention on International Terrorism (CCIT)**: proposed by India in 1996 at the UN; negotiations stalled over the definition and exclusions.
-- The Special Tribunal for Lebanon (2011) suggested that a customary definition exists: a criminal act intended to spread fear or coerce a government, with a transnational element.
+- **No universally agreed definition**: "one man's terrorist is another man's freedom fighter". The disputes are about the status of national liberation movements fighting foreign occupation, and whether acts of State armed forces (State terrorism) should be covered.
+- **Comprehensive Convention on International Terrorism (CCIT)**: proposed by India in 1996 at the UN; negotiations in the Ad Hoc Committee stalled over the definition and over exclusions for liberation movements and military forces.
+- **Working definitions**:
+  - the **Terrorist Financing Convention (1999)**, Art. 2(1)(b), covers any act intended to cause death or serious bodily injury to a civilian (or a person not taking part in hostilities), when its purpose is to intimidate a population or compel a government or international organisation to do or abstain from an act;
+  - **Security Council Resolution 1566 (2004)** describes terrorist acts in similar terms and states that they are never justifiable by political, philosophical, ideological, racial, ethnic or religious considerations;
+  - the **Special Tribunal for Lebanon** (2011) suggested that a customary definition exists, with three elements: a criminal act, intended to spread fear or coerce a government or international body, with a transnational element.
+- **India**: terrorism is defined in s.15 of the Unlawful Activities (Prevention) Act, 1967, and in s.113 of the Bharatiya Nyaya Sanhita, 2023.
+- **Why the definition matters**: for extradition (terrorist offences are not to be treated as political offences), for asset freezing and listing, and for criminal jurisdiction.
 
 ## Sectoral conventions
 | Convention | Subject |
@@ -517,7 +589,14 @@ These follow the principle of *aut dedere aut judicare* (extradite or prosecute)
 - **Financial Action Task Force (FATF)**: standards against terrorist financing and money laundering; grey listing.
 
 ## Self-defence against non-State actors
-- Art. 51 permits self-defence "if an armed attack occurs". Whether an attack by non-State actors operating from another State justifies force on that State's territory is debated. The ICJ (Wall advisory opinion, 2004; Armed Activities, DRC v Uganda, 2005) took a restrictive view; some States rely on the "unwilling or unable" doctrine.
+- **Article 51**: nothing in the Charter impairs the inherent right of individual or collective self-defence "if an armed attack occurs" against a member, until the Security Council has taken measures. Measures taken must be reported to the Security Council.
+- **Customary conditions**: **necessity** and **proportionality**, traced to the *Caroline* incident (1837): the necessity must be "instant, overwhelming, leaving no choice of means, and no moment for deliberation". An armed attack must be of a certain scale and effect, more than a mere frontier incident (*Nicaragua*, 1986).
+- **Attacks by non-State actors**:
+  - the traditional view required the attack to be attributable to a State, for example where the State sends armed bands or is substantially involved in their action (*Nicaragua*);
+  - the ICJ took a restrictive view in the *Wall* advisory opinion (2004) and in *Armed Activities* (DRC v Uganda, 2005), declining to accept self-defence against attacks not attributable to the territorial State;
+  - after the September 11 attacks, Security Council Resolutions 1368 and 1373 (2001) recognised the right of self-defence in the context of terrorist attacks;
+  - some States rely on the **"unwilling or unable"** doctrine: force may be used against non-State actors in another State's territory if that State is unwilling or unable to prevent the attacks. Many States and writers reject this doctrine.
+- **India's practice**: India has described its cross-border strikes after terrorist attacks (2016, 2019, and Operation Sindoor in May 2025) as measured and non-escalatory actions against terrorist infrastructure. Their legality under Article 51 is debated.
 
 ## India and terrorism
 - **Unlawful Activities (Prevention) Act, 1967** (amended 2004, 2008, 2012, 2019): terrorist acts, organisations and individuals designated as terrorists; NIA Act, 2008.
@@ -533,6 +612,7 @@ CASE: People's Union for Civil Liberties v Union of India (2004) :: Facts: The P
 * Security Council Resolutions 1267, 1373, 1540, 2178; FATF standards.
 * Self-defence against non-State actors remains contested.
 * India: UAPA, NIA Act, s.113 BNS; anti-terror laws upheld with safeguards (Kartar Singh; PUCL).
+* Terrorist Financing Convention Art. 2(1)(b) and SC Res. 1566 give working definitions; India: s.15 UAPA, s.113 BNS.
 
 QL: Discuss the problem of defining terrorism in international law and the efforts to combat it.
 QL: Examine the role of the Security Council in combating international terrorism.
