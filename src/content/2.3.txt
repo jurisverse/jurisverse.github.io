@@ -82,7 +82,16 @@ MCQ: The dictionary meaning of "forest" was adopted in || Subhash Kumar | *T.N. 
 >> Environmental laws fall into three groups: protective laws that directly prevent harm, planning laws that decide how resources are used and shared, and administrative laws that create the machinery.
 
 ## Subject-matter
-Environmental law regulates human interaction with the natural world: control of pollution, conservation of natural resources, protection of living species and their habitats, land-use planning, management of hazardous substances, and fair distribution of environmental benefits and burdens.
+- **What environmental law regulates**: human interaction with the natural world. Its subject-matter includes:
+  - **pollution control**: water, air, noise, soil and marine pollution;
+  - **conservation of natural resources**: forests, water bodies, minerals, coastal zones and wetlands;
+  - **protection of living species** and their habitats: wildlife, biodiversity and genetic resources;
+  - **land-use planning**: town planning, environmental impact assessment, coastal and eco-sensitive zones;
+  - **management of hazardous substances and wastes**: chemicals, hazardous, biomedical, plastic and electronic waste;
+  - **climate change**: energy efficiency, renewable energy and carbon markets;
+  - **environmental justice**: fair distribution of environmental benefits and burdens, and the rights of communities dependent on natural resources.
+- **Sources**: the Constitution (Arts. 21, 48A, 51A(g)); central statutes (Water, Air, Environment (Protection), Wild Life, Forest Conservation, Biological Diversity, NGT Acts); rules and notifications under the EPA; State laws; judicial decisions; and international treaties implemented by Parliament under Art. 253.
+- **Classification used in the syllabus**: primary protective laws, primary planning laws, secondary (administrative) laws, and tertiary (constitutional) laws.
 
 ## 3.1 Primary protective laws
 ### For human beings
@@ -123,11 +132,12 @@ Environmental law regulates human interaction with the natural world: control of
 CASE: M.I. Builders Pvt Ltd v Radhey Shyam Sahu (1999) :: Facts: The Lucknow municipal body allowed a builder to construct an underground shopping complex beneath a historic public park in the city. Residents challenged it. || Issue: Could the municipality give away a public park for commercial use? || Held: No. The park was a public amenity held in trust, the permission was illegal, and the Court ordered demolition of the complex. || Significance: Applies the public trust doctrine to urban open spaces.
 
 ## 3.3 Functions of environmental laws
-- **Prevention**: standards, consents and prohibitions.
-- **Control and abatement**: monitoring, inspection, closure orders.
-- **Conservation**: protected areas, forest conservation.
-- **Remedy and compensation**: liability rules, relief funds.
-- **Participation and information**: public hearings in EIA, access to information.
+- **Prevention**: stopping harm before it occurs through standards, prior consents and clearances, and prohibitions. Examples: consent to establish under s.25 Water Act and s.21 Air Act; prior environmental clearance under the EIA Notification, 2006; prohibitions on industries in coastal and eco-sensitive zones.
+- **Control and abatement**: limiting pollution from existing activities through monitoring, inspection, sampling, directions and closure orders (s.5 EPA; s.33A Water Act; s.31A Air Act).
+- **Conservation**: protecting natural resources and species through protected areas (national parks, sanctuaries, conservation and community reserves under the Wild Life Act), restriction on diversion of forest land (Forest (Conservation) Act) and regulation of access to biological resources (Biological Diversity Act).
+- **Remedy and compensation**: liability rules (absolute liability, polluter pays), relief funds and compensation awarded by the NGT and courts, and restoration of damaged ecosystems.
+- **Participation and information**: public hearings in the EIA process, access to environmental information (RTI Act, CPCB data), and standing for citizens to complain (s.19 EPA, s.49 Water Act, s.43 Air Act, and PIL).
+- **Planning and integration**: integrating environmental concerns into development decisions through EIA, strategic planning and sustainable development.
 
 TIP: The syllabus classification (protective, planning, secondary and tertiary laws) follows Chhatrapati Singh's scheme. Answer with a table under each heading and one statute per item.
 
@@ -162,8 +172,12 @@ NOTE: The Jan Vishwas (Amendment of Provisions) Act, 2023 and the Water (Prevent
 
 ## Other administrative laws
 - **Factories Act, 1948** (now subsumed in the Occupational Safety, Health and Working Conditions Code, 2020, in force from 21 November 2025): hazardous processes, site appraisal committees, disclosure of information to workers and the public, and emergency plans (introduced after Bhopal).
-- **Forest Act**: forest officers, forest settlement officers, and powers to seize and confiscate.
-- **Land reform and development Acts**, **industries Acts**: licensing and location policies.
+- **Forest Acts**: forest officers and forest settlement officers, and powers to seize and confiscate.
+- **Wild Life (Protection) Act, 1972**: the National Board for Wild Life, State Boards, the Chief Wild Life Warden, and the National Tiger Conservation Authority and Wildlife Crime Control Bureau.
+- **Biological Diversity Act, 2002** (amended in 2023): the National Biodiversity Authority, State Biodiversity Boards and Biodiversity Management Committees at local level, which maintain People's Biodiversity Registers and regulate access and benefit-sharing.
+- **Rules and notifications under the EPA**: the EIA Notification, 2006 (expert appraisal committees and State-level authorities); the Coastal Regulation Zone Notification, 2019 (coastal zone management authorities); and rules on hazardous, biomedical, solid, plastic and electronic wastes (implemented by pollution control boards and local bodies).
+- **Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021**: a statutory commission with power to issue binding directions on air pollution in the NCR.
+- **Land reform, development and industries Acts**: licensing and location policies, town planning and master plans.
 
 ## 4.2 Ministry of Environment, Forest and Climate Change (MoEFCC)
 - The nodal agency for environmental policy, created as a Department in 1980 and a Ministry in 1985.
@@ -310,7 +324,17 @@ The UN Conference on Environment and Development (the Earth Summit) produced:
 - the Forest Principles.
 
 ## 6.3 United Nations Environment Programme (UNEP)
-Established in 1972 after Stockholm, headquartered in Nairobi. It coordinates UN environmental activities, monitors the global environment, promotes development of international environmental law (for example, the Montreal Protocol on ozone-depleting substances, 1987; the Basel Convention on hazardous wastes, 1989), and assists developing countries. The UN Environment Assembly (since 2012) is its governing body with universal membership.
+- **Establishment**: created by the UN General Assembly in December 1972, after the Stockholm Conference; headquartered in Nairobi, Kenya.
+- **Governance**: since 2012 to 2014 its governing body is the **UN Environment Assembly** (UNEA), with universal membership of all UN member States, meeting every two years.
+- **Functions**:
+  - coordinating environmental activities within the UN system;
+  - monitoring and assessing the global environment (for example, the Global Environment Outlook and the annual Emissions Gap Report);
+  - promoting the development of international environmental law and hosting treaty secretariats;
+  - assisting developing countries in implementing environmental policies and building capacity.
+- **Treaties developed under or administered by UNEP**: the Vienna Convention (1985) and Montreal Protocol (1987) on ozone-depleting substances; the Basel Convention on hazardous wastes (1989); the Convention on Biological Diversity (1992); CITES; the Rotterdam (1998) and Stockholm (2001) Conventions on chemicals; and the Minamata Convention on mercury (2013).
+- **Climate science**: UNEP and the World Meteorological Organization jointly set up the **Intergovernmental Panel on Climate Change** (IPCC) in 1988.
+- **Plastics**: in 2022, UNEA launched negotiations for an international legally binding instrument on plastic pollution.
+- **Limits**: UNEP is a programme, not a specialised agency; it has no binding enforcement powers and depends on voluntary contributions.
 
 ## 6.4 State responsibility for environmental pollution
 CASE: Trail Smelter Arbitration (United States v Canada) (1938, 1941) :: Facts: Sulphur dioxide fumes from a smelter at Trail in British Columbia, Canada, damaged crops and forests in Washington State, USA. The two States referred the dispute to an arbitral tribunal. || Issue: Is a State responsible for transboundary harm caused from its territory? || Held: No State has the right to use or permit the use of its territory in such a manner as to cause injury by fumes in or to the territory of another, when the case is of serious consequence and established by clear and convincing evidence. Canada was held liable to pay compensation. || Significance: The foundation of the "no harm" principle.
@@ -337,6 +361,7 @@ CASE: Obligations of States in respect of Climate Change (ICJ Advisory Opinion, 
 * UNEP coordinates environmental activities.
 * State responsibility: Trail Smelter; ICJ climate advisory opinion (2025).
 * North-South: common but differentiated responsibilities.
+* UNEP (1972, Nairobi; UNEA since 2012 to 2014) coordinates, assesses and develops treaties; co-founded the IPCC (1988).
 
 QL: Discuss the Stockholm Declaration and its impact on environmental law in India.
 QL: Explain the main outcomes of the Rio Summit of 1992.
@@ -368,13 +393,23 @@ CASE: Vellore Citizens' Welfare Forum v Union of India (1996) :: Facts: Hundreds
 - **Economic instruments**: pollution cess and fees, compensatory afforestation funds (Compensatory Afforestation Fund Act, 2016), carbon credit trading scheme (Energy Conservation Act amendments, 2022), extended producer responsibility for plastics, e-waste and batteries.
 
 ## 7.3 Standardisation
-- Standards for ambient air quality (National Ambient Air Quality Standards, 2009), effluent and emission standards (Schedules to the Environment (Protection) Rules, 1986), noise standards (Noise Rules, 2000), fuel and vehicle standards (Bharat Stage norms), product standards (BIS).
-- Methods: technology-based standards (best available technology), ambient quality-based standards, and performance standards; monitoring through continuous emission monitoring systems.
+- **Legal basis**: the Central Government may lay down standards for the quality of the environment and for emission or discharge of pollutants (s.3(2)(iv) and (v) EPA); pollution control boards lay down standards for effluents and emissions (ss.16 and 17 Water Act; ss.16 and 17 Air Act).
+- **Kinds of standards**:
+  - **ambient (environmental quality) standards**: the permissible level of pollutants in the air or water as a whole, for example the **National Ambient Air Quality Standards, 2009**, covering twelve pollutants including PM10, PM2.5, sulphur dioxide, nitrogen dioxide and ozone, and water quality criteria classified by designated best use;
+  - **emission and effluent standards**: limits on what each source may discharge, industry by industry, in the Schedules to the Environment (Protection) Rules, 1986;
+  - **technology-based standards**: requiring the best available technology or specified equipment;
+  - **product and fuel standards**: Bharat Stage norms for vehicles and fuels (BS-VI nationally from April 2020), and BIS product standards;
+  - **noise standards**: the Noise Pollution (Regulation and Control) Rules, 2000 set ambient limits for industrial, commercial, residential and silence zones, and restrict loudspeakers at night (10 p.m. to 6 a.m.), upheld and enforced in *In re Noise Pollution* (2005).
+- **Monitoring**: continuous emission and effluent monitoring systems connected to the boards, and the National Air Quality Monitoring Programme.
+- **Problems**: outdated standards, weak monitoring capacity, and standards that ignore cumulative impact in industrial clusters.
 
 ## 7.4 Managerial strategies
-- **Tortious liability**: nuisance, negligence, trespass; class actions.
+- **Tortious liability**: nuisance, negligence, trespass; class actions and representative suits.
 - **Estoppel**: the State cannot resile from conditions it imposed in clearances; promissory estoppel cannot be pleaded to defeat environmental protection, since there is no estoppel against public interest or statute.
-- **Incentives**: tax deductions and accelerated depreciation for pollution control equipment and renewable energy; exemptions for clean technology.
+- **Environmental impact assessment**: prior environmental clearance under the EIA Notification, 2006, with screening, scoping, public consultation and appraisal, and conditions monitored after clearance. Prior clearance is the rule; ex post facto regularisation is allowed only in a narrow, exceptional window (see the Vanashakti line of cases, 2025 and 2026).
+- **Environmental audit and statements**: industries requiring consent must submit an annual environmental statement to the State pollution control board (Rule 14, Environment (Protection) Rules, 1986); voluntary environmental management systems such as ISO 14001.
+- **Incentives**: tax deductions and accelerated depreciation for pollution control equipment and renewable energy; exemptions for clean technology; the **Green Credit Programme** (2023) for voluntary environmental actions such as tree plantation.
+- **Extended producer responsibility**: producers of plastic packaging, electronic goods, batteries and tyres must collect and recycle their products after use under the respective waste rules.
 - **Insurance, sureties and bonds**: compulsory insurance for hazardous substances (Public Liability Insurance Act, 1991, with an Environment Relief Fund); bank guarantees required by pollution control boards as a condition of consent; mine closure and reclamation bonds.
 
 ## 7.5 Environmental courts and tribunals
@@ -411,6 +446,7 @@ CASE: Gujarat Pollution Control Board v Jagmohan (2026) :: Facts: A pollution bo
 * Managerial tools: tort, incentives, insurance (PLI Act), bank guarantees.
 * NGT (2010): seven Acts, no-fault relief, sustainable development principles, appeal to the Supreme Court in 90 days.
 * Burden of proof on the developer (M.V. Nayudu).
+* Standards: ambient (NAAQS 2009, twelve pollutants), emission/effluent (EP Rules), technology, product (BS-VI) and noise (2000 Rules; In re Noise Pollution, 2005).
 
 QL: Discuss the various legal strategies used to regulate environmental pollution.
 QL: Explain the polluter pays principle and the precautionary principle with reference to Indian cases.
