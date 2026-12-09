@@ -34,13 +34,20 @@ CASE: Zahira Habibullah Sheikh v State of Gujarat (2004) :: Facts: In the Best B
 - **Prisons**: the Prisons Act, 1894 and State manuals; the Model Prisons and Correctional Services Act, 2023 (circulated by the Centre for States). Prisoners retain fundamental rights except those necessarily curtailed (*Sunil Batra v Delhi Administration*, 1978).
 
 ## 1.4 Types of procedure
-- India follows the **adversarial** model, with some inquisitorial features: the court's power to summon and examine any person (s.348 [311]), to question the accused (s.351 [313]), and to put questions to witnesses (s.168 BSA [165 IEA]).
-- The **Malimath Committee** (2003) recommended borrowing more inquisitorial features; only some were adopted.
+- **Adversarial model** (common law): two parties present their cases before a neutral judge, who decides on the evidence they produce. The prosecution must prove guilt beyond reasonable doubt; the accused has the right to silence and to cross-examine witnesses.
+- **Inquisitorial model** (continental Europe): the judge (or investigating magistrate) actively directs the investigation and questioning, seeking the truth; the parties play a smaller role.
+- **India**: follows the adversarial model, with some inquisitorial features:
+  - the court's power to summon and examine any person at any stage, if his evidence appears essential to a just decision (s.348 [311]);
+  - the court's duty to question the accused to explain circumstances appearing against him (s.351 [313]);
+  - the judge's power to put any question to any witness (s.168 BSA [165 IEA]).
+- **Active role of the judge**: the judge is not a mere spectator or recording machine, but must take part in the trial to discover the truth and ensure a fair trial (*Zahira Habibullah Sheikh v State of Gujarat*, 2004, the Best Bakery case).
+- **Reform debate**: the **Malimath Committee** (2003) recommended borrowing more inquisitorial features, such as a duty on the court to search for truth, and some changes in the right to silence and the burden of proof. Only some recommendations were adopted, because of concerns for the rights of the accused.
 
 * The BNSS (from 1 July 2024) modernises procedure; fair trial is fair to the accused, the victim and society (Zahira Sheikh).
 * Arts. 14, 20, 21 and 22; procedure must be just and fair (Maneka Gandhi).
 * Police reforms (Prakash Singh); the Directorate of Prosecution; defence counsel and legal aid; prisoners' rights (Sunil Batra).
 * An adversarial system with inquisitorial powers.
+* The judge is an active participant, not a spectator (Zahira Habibullah Sheikh, 2004).
 
 QL: Explain the concept of fair trial with reference to the constitutional provisions and decided cases.
 QL: Describe the organisation and functions of the police, prosecution and defence under the BNSS.
@@ -503,7 +510,16 @@ MCQ: The "rarest of rare" test for the death penalty was laid down in || Manoj v
 >> A criminal judgment must be reasoned and pronounced in open court. Courts may release offenders on probation instead of sentencing them, and must consider compensation to victims.
 
 ## 8.1 Form and content (s.393 [354])
-- The judgment must be written in the language of the court; contain the points for determination, the decision and the reasons; specify the offence and section; and state the punishment. For an offence punishable with death or life imprisonment, the judgment must state the reasons for the sentence, and **special reasons** for a death sentence (s.393(3)).
+- **Pronouncement**: the judgment must be pronounced in open court, immediately after the trial or at a later time with notice to the parties. In a Sessions trial, the judge must give judgment within thirty days of the completion of arguments, extendable to forty-five days for recorded reasons.
+- **Contents** (s.393):
+  - written in the language of the court;
+  - the **points for determination**, the **decision** on them, and the **reasons** for the decision;
+  - in a conviction, the **offence** and the **section** of the BNS or other law under which the accused is convicted, and the **punishment**;
+  - in an acquittal, the offence of which the accused is acquitted, and a direction that he be set at liberty.
+- **Sentencing reasons**: when the conviction is for an offence punishable with death or, alternatively, imprisonment for life or for a term of years, the judgment must state the reasons for the sentence awarded, and, in the case of a death sentence, the **special reasons** for it (s.393(3)).
+- **Death sentence safeguards**: a separate hearing on sentence after conviction; the "rarest of rare" test (*Bachan Singh*, 1980); and collection of mitigating information, including psychological evaluation and conduct in prison, before deciding on sentence (*Manoj v State of Madhya Pradesh*, 2022).
+- **Copy**: an accused sentenced to imprisonment is entitled to a free copy of the judgment immediately after it is pronounced.
+- **Why reasons matter**: they show that the court has applied its mind, enable appeal, and maintain public confidence in justice.
 
 ## 8.2 Summary trials (ss.283 to 288 [260 to 265])
 - Chief Judicial Magistrates and First Class Magistrates may try summarily offences not punishable with death, life imprisonment or imprisonment exceeding two years, and specified petty offences (such as theft of property up to ₹20,000, receiving stolen property, and house trespass). The Magistrate may also try summarily an offence punishable with up to three years, after hearing the accused (s.283(2), new).
@@ -538,6 +554,7 @@ CASE: Ankush Shivaji Gaikwad v State of Maharashtra (2013) :: Facts: In a murder
 * Summary trials: offences up to two years and petty offences; up to three years with hearing; no imprisonment above three months.
 * Probation (s.401); special reasons if probation is not given (s.402); no alteration after signing (s.403); community service (BNS).
 * Compensation: s.395 (a duty to consider: Ankush Gaikwad), victim compensation schemes (s.396), free treatment (s.397), groundless arrest (s.399).
+* Death sentence needs special reasons (s.393(3)), the rarest of rare test, and mitigation inquiry (Manoj, 2022).
 
 QL: Discuss the provisions relating to compensation to victims of crime under the BNSS.
 QL: Explain the procedure for summary trials.
@@ -602,7 +619,18 @@ MCQ: Revision does not lie against || final orders | *interlocutory orders | con
 >> Reformative measures (probation, parole, remission, juvenile justice) aim to rehabilitate offenders and reintegrate them into society, rather than only punish them.
 
 ## 10.1 Problems and principles
-- Short-term imprisonment can harden first offenders; prisons are overcrowded (most inmates are undertrials). Reformative theory favours individualised treatment and community-based correction.
+- **Problems with prison as the default**:
+  - short-term imprisonment can harden first offenders through contact with experienced criminals;
+  - prisons are overcrowded, and most inmates are undertrials;
+  - stigma and loss of employment make reintegration difficult;
+  - imprisonment is costly and often does not reduce re-offending.
+- **Principles of correctional law**:
+  - **reformation and rehabilitation**: punishment should help the offender return to society as a law-abiding person;
+  - **individualisation**: the sentence should fit the offender as well as the offence, considering age, background and prospects;
+  - **community-based correction**: probation, community service and supervised release, rather than imprisonment, for suitable offenders;
+  - **human dignity**: prisoners retain fundamental rights except those necessarily limited by imprisonment (*Sunil Batra*; Art. 21);
+  - **juvenile justice**: children in conflict with law are to be dealt with through care, protection and rehabilitation, not punishment (10.6 to 10.10).
+- **Legal tools**: the Probation of Offenders Act, 1958 and s.401 BNSS; suspension, remission and commutation of sentences; parole and furlough; release of undertrials under s.479 BNSS; and community service under the BNS.
 
 ## 10.2 Probation of Offenders Act, 1958
 - **Section 3**: release after admonition for certain offences (such as theft and some others punishable up to two years).
@@ -625,7 +653,15 @@ CASE: Rattan Lal v State of Punjab (1964) :: Facts: A boy under 21 was convicted
 CASE: Asfaq v State of Rajasthan (2017) :: Facts: A prisoner serving a life sentence under TADA was denied parole. || Issue: What is the difference between parole and furlough, and how should parole be decided? || Held: Parole is granted for a specific reason and may not count as part of the sentence, while furlough is given periodically as a matter of right (subject to conditions) and counts as part of the sentence. Parole should not be denied mechanically. || Significance: Guidance on parole and furlough.
 
 ## 10.5 Conditional release
-- Premature release by remission boards on the basis of conduct and assessment; conditions may be imposed and breach leads to re-arrest (s.473(3) and (4)).
+- **Remission** (s.473 BNSS [s.432 CrPC]): the appropriate government may suspend or remit the whole or part of a sentence, with or without conditions. Before deciding, it may require the opinion of the presiding judge of the convicting court, with reasons. If a condition is not fulfilled, the remission may be cancelled, and the person may be arrested without warrant and made to serve the remaining sentence (s.473(3) and (4)).
+- **Restriction** (s.475 BNSS [s.433A CrPC]): a person sentenced to life imprisonment for an offence for which death is one of the punishments, or whose death sentence has been commuted to life, must serve at least fourteen years before release.
+- **Appropriate government**: the State in which the accused was convicted (or the Centre for offences under Union laws). Remission granted by a State that was not the appropriate government is void (*Bilkis Yakub Rasool v Union of India*, 2024).
+- **Guiding principles**:
+  - the factors include whether the offence affected society at large, the chance of recurrence, the convict's potential for crime, whether any purpose is served by keeping him in prison, and his family's socio-economic condition (*Laxman Naskar v Union of India*, 2000);
+  - courts may impose a fixed term of life imprisonment beyond fourteen years without remission as an alternative to the death sentence (*Union of India v V. Sriharan*, 2016);
+  - conditions attached to remission must be reasonable and clear, and remission cannot be cancelled without giving the convict a hearing (*Mafabhai Motibhai Sagar v State of Gujarat*, 2024).
+- **Process**: remission boards or sentence review boards in each State consider cases periodically on the basis of conduct, reports and the State's remission policy.
+- **Constitutional power**: separately, the President (Art. 72) and Governor (Art. 161) may pardon, commute or remit sentences, subject to limited judicial review.
 
 ## 10.6 to 10.10 Juvenile justice
 ### The system
@@ -657,6 +693,7 @@ CASE: X4 v State of Bihar (2026) :: Facts: A child accused of murder was assesse
 * Suspension, remission and commutation (ss.472 to 475; Arts. 72 and 161).
 * Parole versus furlough (Asfaq); supervision; conditional release.
 * JJ Act 2015: JJB and CWC; bail is the norm; orders under s.18; no death or life without release; heinous offences and preliminary assessment for 16 to 18 (Shilpa Mittal; Barun Chandra Thakur).
+* Remission: s.473 BNSS conditions and cancellation; fourteen-year minimum under s.475; appropriate government (Bilkis Bano, 2024); fixed-term life (Sriharan, 2016).
 
 QL: Explain the main provisions of the Probation of Offenders Act, 1958. How does it reflect the reformative theory of punishment?
 QL: Distinguish between parole and furlough with reference to decided cases.
@@ -668,3 +705,4 @@ QS: Rattan Lal v State of Punjab
 MCQ: A "heinous offence" under the JJ Act means an offence with || maximum punishment above seven years | *minimum punishment of seven years or more | any imprisonment | death only || Shilpa Mittal (2020).
 MCQ: The distinction between parole and furlough was explained in || Rattan Lal | *Asfaq v State of Rajasthan | Barun Chandra Thakur | Hussainara Khatoon || 2017.
 MCQ: A person under 21 should not be sentenced to imprisonment without recorded reasons under || s.3 | *s.6 of the Probation of Offenders Act | s.12 | s.18 JJ Act || After considering the probation officer's report.
+MCQ: Remission granted by a State that was not the appropriate government was quashed in || V. Sriharan | Laxman Naskar | *Bilkis Yakub Rasool v Union of India | Mafabhai Motibhai Sagar || 2024.
