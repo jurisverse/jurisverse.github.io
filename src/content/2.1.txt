@@ -140,12 +140,20 @@ CASE: State of Gujarat v Memon Mahomed Haji Hasam (1967) :: Facts: Customs offic
 | Benefit | For the exclusive benefit of the bailor (safe custody without charge); of the bailee (lending a book free); mutual benefit (hire, repair, carriage) |
 | Reward | Gratuitous and non-gratuitous (for reward) |
 | Purpose | Deposit, loan for use, hire, pledge, carriage, repair |
+- **Why the kind matters**:
+  - the **standard of care** is the same in all cases under s.151 (the care a person of ordinary prudence would take of his own goods of the same bulk, quality and value), unlike English law, which varied the standard with the benefit;
+  - the **bailor's duty to disclose faults** is stricter in bailment for reward (s.150);
+  - **gratuitous** bailments may be ended at any time by the bailor (s.159) and end on the death of either party (s.162);
+  - in a **gratuitous** bailment the bailor must repay necessary expenses (s.158).
+- **Special bailees**: common carriers (Carriage by Road Act, 2007), railways (Railways Act, 1989), and hotel keepers and banks holding lockers, whose liability is fixed by statute, contract or case law.
 
 ## Duties of the bailor
-- **Disclose known faults** in the goods that materially interfere with their use or expose the bailee to extraordinary risks (s.150). In bailment for hire, the bailor is liable for faults whether or not he knew of them.
-- **Bear necessary expenses** in gratuitous bailments (s.158).
-- **Indemnify the bailee** for loss due to the bailor's defective title (s.164).
-- **Receive back the goods** when the purpose is accomplished.
+- **Disclose known faults** (s.150): the bailor must disclose faults in the goods, known to him, which materially interfere with their use or expose the bailee to extraordinary risks. If he does not, he is responsible for damage arising directly from the faults.
+  - In a bailment **for hire**, the bailor is responsible for such damage whether or not he knew of the faults (s.150, second paragraph). For example, a person who hires out a car with defective brakes is liable to the hirer injured as a result.
+- **Bear necessary expenses** (s.158): where the bailee is to receive no remuneration, the bailor must repay necessary expenses incurred by the bailee for the purpose of the bailment. In a bailment for reward, ordinary expenses fall on the bailee, but extraordinary expenses fall on the bailor.
+- **Indemnify the bailee for defective title** (s.164): the bailor is responsible for any loss the bailee suffers because the bailor was not entitled to make the bailment, receive back the goods, or give directions about them.
+- **Indemnify for early termination** of a gratuitous loan (s.159): if the bailee has acted on the loan in a way that makes early return cause loss exceeding the benefit, the bailor must indemnify him.
+- **Receive back the goods** when the purpose is accomplished or the time expires; if the bailor refuses, the bailee may claim the cost of keeping them.
 
 ## Duties of the bailee
 | Duty | Section |
@@ -165,12 +173,23 @@ CASE: Union of India v Amar Singh (1960) :: Facts: Goods consigned by rail were 
 - Compensation from the bailor for faults and defective title; necessary expenses; right to sue third parties for wrongful deprivation or injury (s.180).
 
 ## Termination of bailment
-- On expiry of the period or accomplishment of the purpose.
-- By an act of the bailee inconsistent with the conditions of the bailment: the bailor may terminate (s.153).
-- A gratuitous bailment may be terminated by the bailor at any time, and on the death of either party (s.159, s.162).
+- **Expiry of time or accomplishment of purpose**: the bailee must return or deliver the goods according to the bailor's directions, without demand, when the time expires or the purpose is accomplished (s.160). If he fails to do so at the proper time, he is responsible for any loss, destruction or deterioration from that time, even without negligence (s.161).
+- **Inconsistent act by the bailee** (s.153): a contract of bailment is voidable at the option of the bailor if the bailee does any act inconsistent with the conditions of the bailment, for example a hirer who uses a hired car for racing, or sells or sub-lets it without permission.
+- **Gratuitous loan** (s.159): the lender may at any time require the return of goods lent gratuitously, even if lent for a specified time or purpose, subject to indemnifying the borrower as noted above.
+- **Death** (s.162): a gratuitous bailment is terminated by the death of either the bailor or the bailee.
+- **Destruction of the goods**, or the goods becoming incapable of the purpose, ends the bailment.
+- **Consequences of termination**: the bailee must return the goods with any accretions (s.163), and is liable for unauthorised use (s.154) and for mixing the goods with his own without consent (ss.155 to 157).
 
 ## Finder of goods
-A finder is subject to the responsibility of a bailee (s.71). He may retain the goods until compensated for expenses (s.168) and may sell them if the owner cannot be found, or the goods are perishable, or lawful charges reach two-thirds of their value (s.169).
+- **Position of the finder** (s.71): a person who finds goods belonging to another and takes them into his custody is subject to the same responsibility as a bailee. He must take care of them as a person of ordinary prudence would (s.151), and must take reasonable steps to find the owner.
+- **Title**: the finder has a good title against everyone except the true owner (*Armory v Delamirie*, 1722, where a chimney sweep's boy who found a jewel could recover its value from a jeweller who kept it).
+- **Rights of the finder**:
+  - **no right to sue** for compensation for trouble and expense, but he may **retain** the goods until he receives compensation for expenses voluntarily incurred in preserving them and finding the owner (s.168);
+  - he may **sue for a specific reward** that the owner has offered for the return of the goods, and retain the goods until he receives it (s.168);
+  - he may **sell** the goods (s.169) when the owner cannot with reasonable diligence be found, or refuses on demand to pay the lawful charges, **and**
+    - the thing is in danger of perishing or of losing the greater part of its value, or
+    - the lawful charges amount to two-thirds of its value.
+- **Criminal liability**: a finder who dishonestly appropriates the goods without taking reasonable steps to find the owner commits dishonest misappropriation (s.314 BNS).
 
 ## Pledge
 SEC: s.172 :: The bailment of goods as security for payment of a debt or performance of a promise is called "pledge". The bailor is the "pawnor" and the bailee the "pawnee".
@@ -210,6 +229,7 @@ TIP: Bailment answers should always include s.148 essentials, the standard of ca
 * The State can be a bailee of seized goods (Memon Mahomed).
 * Pledge is bailment as security (s.172); pawnee may sell after reasonable notice (s.176).
 * Pledges by mercantile agents and persons with voidable title are protected in good faith (ss.178, 178A).
+* Finder: bailee's duties (s.71); lien for expenses and reward (s.168); sale when perishable or charges reach two-thirds of value (s.169).
 
 QL: Define bailment. Discuss the duties of a bailee, with reference to the standard of care.
 QL: Distinguish between particular lien and general lien. Who may exercise a general lien?
@@ -272,10 +292,15 @@ CASE: Great Northern Railway Co v Swaffield (1874) :: Facts: A horse sent by rai
 - Pay to the principal sums received on his account (s.218).
 
 ## Rights of the agent
-- Remuneration, which becomes due on completion of the act (ss.219, 220; no remuneration for misconduct in the business).
-- Lien on the principal's property received by him, for remuneration and expenses (s.221).
-- Indemnity for lawful acts done in exercise of authority (s.222), for acts done in good faith (s.223), but not for criminal acts (s.224).
-- Compensation for injury caused by the principal's neglect (s.225).
+- **Remuneration** (ss.219, 220): due on completion of the act, unless otherwise agreed. An agent guilty of misconduct in the business forfeits remuneration for the part of the business he has misconducted (s.220).
+- **Right of retainer** (s.217): the agent may retain, out of sums received on the principal's account, all money due to him for advances, expenses and remuneration.
+- **Lien** (s.221): in the absence of a contract to the contrary, the agent may retain the principal's goods, papers and other property received by him until the amount due for commission, disbursements and services in respect of them is paid. This is a particular lien.
+- **Indemnity**:
+  - for the consequences of all lawful acts done in exercise of the authority conferred (s.222);
+  - for acts done in good faith, even if they cause injury to third persons (s.223);
+  - but **not** for acts that are criminal, even if done at the principal's request (s.224).
+- **Compensation for injury** (s.225): the principal must compensate the agent for injury caused by the principal's neglect or want of skill.
+- **Compensation for wrongful revocation** (s.205): where the principal revokes, without sufficient cause, an agency for a fixed period, he must compensate the agent; reasonable notice must be given (s.206).
 
 ## Relations of principal with third parties
 - Contracts entered into by an agent within his authority bind the principal as if he had made them himself (s.226).
@@ -312,6 +337,7 @@ CASE: Ramesh Chand v Suresh Chand (2025) :: Facts: A father executed a general p
 * Duties: follow directions, skill, accounts, not deal on own account; rights: remuneration, lien, indemnity.
 * Agent generally not personally liable (s.230), except foreign principal, undisclosed principal, principal who cannot be sued.
 * Agency coupled with interest is irrevocable (s.202; Syed Abdul Khader).
+* Agent's rights: retainer (s.217), particular lien (s.221), indemnity (ss.222, 223; not for crimes, s.224), compensation for wrongful revocation (s.205).
 
 QL: Define an agent. Discuss the different modes of creation of agency.
 QL: Explain the rights and duties of an agent. When is an agent personally liable on contracts made for his principal?
@@ -380,7 +406,16 @@ SEC: s.16 (opening words) :: Subject to the provisions of this Act and of any ot
 Exceptions: fitness for purpose (s.16(1)), merchantable quality (s.16(2)), trade usage (s.16(3)), sale by sample (s.17), fraud or misrepresentation by the seller, and statutory protection under the Consumer Protection Act, 2019. Courts and consumer laws have largely shifted the rule towards caveat venditor.
 
 ## Property, possession and risk
-- Property (ownership) and possession are different; risk follows property (s.26: *res perit domino*), unless otherwise agreed, though a party at fault for delay bears the risk.
+- **Property and possession are different**: property means ownership; possession means physical custody. A seller may keep possession after property has passed (s.20), and a buyer may have possession before property passes (sale or return, s.24, or hire-purchase).
+- **Why the passing of property matters**:
+  - **risk** follows property;
+  - the seller can sue for the **price** only after property passes, unless the price is payable on a fixed day (s.55);
+  - in the **insolvency** of either party, the goods belong to the one who owns them;
+  - the owner can sue third parties for wrongful interference with the goods.
+- **Risk** (s.26): unless otherwise agreed, the goods remain at the seller's risk until property passes to the buyer, but when property passes, the goods are at the buyer's risk whether delivery has been made or not (*res perit domino*).
+  - **Exception for delay**: where delivery is delayed through the fault of either party, the goods are at the risk of the party at fault for any loss that might not have occurred but for the fault (for example, a buyer who delays taking delivery of perishable goods bears the loss: *Demby Hamilton v Barden*, 1949).
+  - The duties of the seller or buyer as bailee of the goods for the other remain unaffected.
+- **Agreement**: parties may separate risk from property, for example in CIF and FOB contracts in international trade, where risk usually passes on shipment.
 
 ## Passing of property (ss.18 to 24)
 | Situation | Rule |
@@ -439,6 +474,7 @@ TIP: The passing of property rules (ss.18 to 25) are frequently asked as problem
 * Risk follows property (s.26); rules for passing property in ss.18 to 25.
 * Nemo dat (s.27) with exceptions (ss.27 to 30).
 * Unpaid seller: lien, stoppage in transit, resale (ss.45 to 54).
+* Risk follows property (s.26), but a party at fault for delay bears the loss (Demby Hamilton v Barden).
 
 QL: Distinguish between a condition and a warranty. Explain the implied conditions in a contract of sale of goods.
 QL: "Caveat emptor." Explain the rule and its exceptions.
@@ -509,7 +545,15 @@ CASE: Jagdish Chander Gupta v Kajaria Traders (India) Ltd (1964) :: Facts: A par
 - Not to carry on competing business; to account for private profits from firm transactions, property or name (s.16).
 
 ## Property of the firm: s.14
-All property, rights and interests originally brought into the stock of the firm, or acquired for the firm or in the course of its business, including goodwill, are firm property, held and used exclusively for the business (s.15).
+- **What is firm property** (s.14): subject to contract between the partners, the property of the firm includes:
+  - all property, rights and interests originally brought into the stock of the firm;
+  - property acquired, by purchase or otherwise, by or for the firm, or for the purposes and in the course of the business of the firm;
+  - the **goodwill** of the business.
+- **Presumption**: unless the contrary intention appears, property and rights acquired with money belonging to the firm are deemed acquired for the firm.
+- **Use** (s.15): firm property must be held and used by the partners exclusively for the purposes of the business.
+- **Personal profits** (s.16): if a partner derives any profit from a transaction of the firm, or from the use of firm property or business connection or the firm name, he must account for it and pay it to the firm.
+- **Partner's interest**: a partner has no right to any specific item of firm property while the firm continues. His interest is a share in the surplus after the firm's debts are paid, and on dissolution it is treated as movable property. So property brought into the firm by a partner becomes firm property without a registered deed, and his share on dissolution does not need registration (*Addanki Narayanappa v Bhaskara Krishtappa*, 1966).
+- **Goodwill on dissolution** (s.55): goodwill is included in the assets and may be sold separately or with other property; a buyer of goodwill may restrain the old partners from soliciting customers.
 
 ## Relations of partners to third parties
 - **Partner as agent**: every partner is an agent of the firm for the purpose of its business (s.18).
@@ -559,6 +603,7 @@ TIP: Mutual agency, not profit-sharing, is the true test of partnership (s.6; Co
 * Implied authority (s.19(1)) and its restrictions (s.19(2)); joint and several liability (s.25).
 * Holding out (s.28); minor admitted to benefits (s.30).
 * Dissolution by agreement, compulsorily, on contingencies, by notice, or by court (ss.40 to 44).
+* Partner's share is movable property; no registration needed when property is brought into the firm (Addanki Narayanappa, 1966).
 
 QL: Define partnership. Explain the essential elements and the test of partnership.
 QL: Discuss the effects of non-registration of a firm under s.69 of the Indian Partnership Act.
@@ -580,7 +625,15 @@ MCQ: Which act is outside a partner's implied authority under s.19(2)? || Buying
 >> A negotiable instrument transfers money claims by delivery or endorsement, and gives a holder in due course a title better than his transferor's. Section 138 adds criminal liability for dishonoured cheques.
 
 ## Meaning and features
-A negotiable instrument is a written document by which a right is created in favour of some person and which is freely transferable. Features: transferable by delivery (bearer) or endorsement and delivery (order); the holder in due course gets a good title free from defects of prior parties; the holder can sue in his own name; certain presumptions apply (s.118).
+- **Meaning** (s.13): a negotiable instrument means a promissory note, bill of exchange or cheque payable either to order or to bearer. Other instruments, such as government promissory notes and hundis, may be negotiable by custom or statute.
+- **Features**:
+  - **in writing and signed** by the maker or drawer;
+  - **unconditional** promise or order to pay a **certain sum of money only**;
+  - **freely transferable**: by delivery if payable to bearer (s.47), or by endorsement and delivery if payable to order (s.48);
+  - **title of the holder in due course**: a person who takes the instrument for value, in good faith, before maturity, gets a good title even if the transferor's title was defective (s.9; see below). This is the main difference from an ordinary assignment, where the assignee takes subject to all equities;
+  - the holder can **sue in his own name**, and no notice of transfer to the debtor is required (unlike assignment of an actionable claim under s.130 TPA);
+  - **presumptions** in favour of the holder: consideration, date, acceptance, transfer, endorsement and holder in due course (s.118).
+- **Electronic forms**: since 2002, a cheque includes the electronic image of a truncated cheque and a cheque in electronic form (s.6).
 
 ## Kinds
 SEC: s.4 :: A promissory note is an instrument in writing (not being a bank note or currency note) containing an unconditional undertaking, signed by the maker, to pay a certain sum of money only to, or to the order of, a certain person, or to the bearer of the instrument.
@@ -621,9 +674,15 @@ CASE: Rangappa v Sri Mohan (2010) :: Facts: A cheque given by the accused was di
 - A paying banker who pays a crossed cheque in good faith and without negligence according to the crossing is protected (s.128); a collecting banker who receives payment in good faith without negligence for a customer is protected (s.131).
 
 ## Dishonour
-- **By non-acceptance** (s.91) or **by non-payment** (s.92).
-- Notice of dishonour must be given to prior parties to make them liable (s.93), except in cases where it is dispensed with (s.98).
-- **Noting and protest** (ss.99, 100): certification of dishonour by a notary public.
+- **Dishonour by non-acceptance** (s.91): when the drawee of a bill, duly required to accept, does not accept it within 48 hours of presentment, or when presentment is excused and the bill is not accepted. A bill dishonoured by non-acceptance makes the drawer and endorsers liable at once.
+- **Dishonour by non-payment** (s.92): when the maker of a note, the acceptor of a bill or the drawee of a cheque makes default in payment on being duly required to pay.
+- **Notice of dishonour** (s.93): the holder must give notice of dishonour to all parties he seeks to make liable; prior parties not given notice are discharged. Notice may be oral or written, given within a reasonable time (ss.94, 105, 106).
+- **When notice is unnecessary** (s.98): for example, when the party entitled waives it, when the drawer has countermanded payment, when the party charged could not suffer damage from want of notice, when the party cannot be found after due search, or, to charge the drawer, when the acceptor is also a drawer.
+- **Noting and protest**:
+  - **noting** (s.99): the notary public records the fact, date and reason of dishonour on the instrument, within a reasonable time;
+  - **protest** (s.100): a formal certificate by the notary attesting the dishonour, which serves as evidence. Protest is compulsory for foreign bills if the law of the place where they are drawn requires it (s.104).
+- **Compensation** (s.117): on dishonour, the holder is entitled to the amount due with interest and the expenses of noting and protest.
+- **Dishonour of cheques for insufficiency of funds** is also a criminal offence under s.138 (below).
 
 ## Dishonour of cheque for insufficiency of funds: s.138
 SEC: s.138 :: Where a cheque drawn by a person on an account maintained by him with a banker for payment of money to another, for the discharge of any debt or other liability, is returned unpaid because the amount of money standing to the credit of that account is insufficient or it exceeds the arrangement made with the bank, such person shall be deemed to have committed an offence and shall be punished with imprisonment up to two years, or fine up to twice the amount of the cheque, or both, provided (a) the cheque has been presented within its validity period (three months); (b) the payee has made a demand in writing within thirty days of receiving information of dishonour; and (c) the drawer has failed to pay within fifteen days of receiving the notice.
@@ -650,6 +709,7 @@ CASE: Canara Bank v Kavita Chowdhary (2026) :: Facts: A customer complained that
 * Presumptions under ss.118 and 139 include a legally enforceable debt (Rangappa).
 * Crossings: general, special, not negotiable, account payee; protection of paying and collecting bankers (ss.128, 131).
 * s.138: dishonour for insufficient funds is an offence, with notice and timelines; jurisdiction at the payee's bank (s.142(2)); interim compensation (s.143A).
+* Dishonour by non-acceptance (s.91) or non-payment (s.92); notice of dishonour (s.93, excused under s.98); noting and protest (ss.99, 100); compensation (s.117).
 
 QL: Define and distinguish a promissory note, a bill of exchange and a cheque.
 QL: Who is a holder in due course? Explain his privileges.
@@ -664,3 +724,4 @@ MCQ: Notice of demand under s.138 must be given within || 15 days | *30 days of 
 MCQ: The privileges of a holder in due course include || no right to sue | *taking free of defects in prior parties' title | liability only to the drawee | a duty to note and protest || s.53.
 MCQ: After the 2015 amendment, a s.138 complaint lies where || the drawer resides | *the payee's bank branch where the cheque was delivered for collection is located | the drawee bank is located | the cheque was signed || s.142(2).
 MCQ: A cheque is a || promissory note payable on demand | *bill of exchange drawn on a specified banker payable on demand | bank note | negotiable bond || s.6.
+MCQ: A bill is dishonoured by non-acceptance if the drawee does not accept it within || 24 hours | *48 hours of presentment | 7 days | 30 days || s.91.
