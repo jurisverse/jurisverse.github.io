@@ -145,7 +145,39 @@ TIP: For "Who is a Hindu?", write out s.2 of the HMA in three parts (Hindus by r
 - **Remarriage with a divorced wife**: after an irrevocable triple divorce, the husband may remarry her only after she has validly married another man, that marriage has been consummated and dissolved, and she has completed iddat (**halala**). Instant triple talaq is now void (*Shayara Bano*, 2017; 2019 Act). The validity of nikah halala and polygamy has been challenged in the Supreme Court.
 - **Where an irregular marriage leads**: see 4.3 for the effects of void and irregular marriages.
 
-### 1.5.5 Effects of a valid Muslim marriage
+### 1.5.5 Can a Muslim marry a Christian? Interfaith marriage
+There are three different questions: what Muslim personal law says, what the Christian marriage statute says, and which secular route is safest.
+
+**A. Under Muslim personal law**
+- **Muslim man and Christian (or Jewish) woman**:
+  - **Sunni law**: a Muslim man may validly marry a **kitabiya**, that is, a woman who believes in a revealed scripture (a Christian or a Jew). She need not convert. The marriage is **valid** (sahih).
+  - **Shia (Ithna Ashari) law**: a permanent marriage with a kitabiya is void; only a **muta** (temporary) marriage with her is valid.
+- **Muslim man and a non-kitabiya** (for example, a Hindu woman): irregular under Sunni law (it becomes valid if she converts to Islam, Judaism or Christianity); void under Shia law.
+- **Muslim woman and Christian man** (or any non-Muslim man): not permitted. Mulla treats it as irregular under Hanafi law; Fyzee and others treat it as void; under Shia law it is void. If the man converts to Islam before the marriage, the marriage is valid.
+
+**B. Under the Indian Christian Marriage Act, 1872**
+- **Section 4**: every marriage between persons **one or both of whom is a Christian** must be solemnised in accordance with s.5 of that Act (by a licensed minister, a Marriage Registrar or other authorised person); any other marriage of such persons is **void**.
+- **Effect**: if the Christian partner remains Christian, a marriage performed only by **nikah** is open to challenge as void under s.4, even though Sunni law would treat it as valid. To be safe, the couple must marry under the Christian Marriage Act or the Special Marriage Act.
+- If the Christian partner genuinely converts to Islam before the marriage, s.4 no longer applies and the nikah governs. The conversion must be genuine; conversion only to obtain a marriage or to escape an existing marriage is not respected by courts (*Sarla Mudgal*, 1995; *Lily Thomas*, 2000; see 3.1).
+
+**C. The Special Marriage Act, 1954: the secular route**
+- Any two persons may marry under the SMA **without either changing religion** (1.5.9 for the procedure: notice, thirty days for objections, three witnesses, certificate).
+- **Consequences**:
+  - succession to the property of the spouses and their children is governed by the **Indian Succession Act, 1925**, not by Muslim or Christian personal law (s.21 SMA);
+  - the marriage is monogamous: a second marriage during its subsistence is void and bigamy is an offence (ss.4, 43, 44);
+  - divorce, maintenance and custody are governed by the SMA itself.
+- **Notice period**: the thirty-day public notice has been used to harass interfaith couples. The Allahabad High Court held that publication of the notice is not mandatory if the parties ask for it not to be published (*Safiya Sultana v State of UP*, 2021).
+
+**D. Consequences of a valid Muslim–Christian nikah under Muslim law**
+- **Inheritance**: under Muslim law, difference of religion bars inheritance: a non-Muslim wife cannot inherit from her Muslim husband. She can still receive property by gift or by bequest (up to one-third of the estate) and keeps her right to mahr.
+- **Children**: children of a Muslim father are treated as Muslims under Muslim law, which affects their succession and guardianship.
+- **Maintenance**: the wife may claim maintenance under s.144 BNSS whatever her religion, and under the Domestic Violence Act, 2005.
+
+**E. Constitutional protection and State laws**
+- An adult has the right to choose a spouse and a faith, and neither family nor the State may interfere (*Lata Singh v State of UP*, 2006; *Shafin Jahan v Asokan K.M.*, 2018, the Hadiya case).
+- Several States have laws against conversion by force, fraud or allurement "or by marriage" (for example, Uttar Pradesh, 2021), requiring notice to the District Magistrate before conversion. A conversion done only for the purpose of marriage may be declared void under these laws. Their validity is under challenge in the Supreme Court.
+
+### 1.5.6 Effects of a valid Muslim marriage
 - Intercourse becomes lawful and children are legitimate.
 - The wife becomes entitled to mahr and to maintenance.
 - Mutual rights of inheritance arise.
@@ -154,7 +186,7 @@ TIP: For "Who is a Hindu?", write out s.2 of the HMA in three parts (Hindus by r
 - The wife does not lose her legal identity or property: she remains owner of her property and can sue and contract in her own name.
 - Neither spouse acquires rights in the other's property during the marriage.
 
-### 1.5.6 Muta (temporary) marriage under Shia law
+### 1.5.7 Muta (temporary) marriage under Shia law
 - **Meaning**: a marriage for a **fixed period** (a day, months or years) for a **specified dower**, recognised by the Ithna Ashari Shias and not by Sunnis.
 - **Essentials**: the period and the dower must be specified. If the dower is not specified, the muta is void; if the period is not specified, courts have treated the marriage as permanent.
 - **Who**: a Shia man may contract muta with a Muslim, a kitabiya or a fire-worshipper; a Shia woman may contract it only with a Muslim. There is no limit on the number of muta wives.
@@ -165,11 +197,11 @@ TIP: For "Who is a Hindu?", write out s.2 of the HMA in three parts (Hindus by r
   - if not consummated, the wife gets half the dower; if consummated, the full dower.
 - **Termination**: it ends automatically on expiry of the term, by death, or by the husband making a gift of the unexpired term (**hiba-i-muddat**); there is no talaq. After consummation, the wife observes iddat (two menstrual courses; four months and ten days on death).
 
-### 1.5.7 Registration of Muslim marriages
+### 1.5.8 Registration of Muslim marriages
 - Muslim law does not require registration, but the Supreme Court directed that marriages of all citizens be compulsorily registered under State laws (*Seema v Ashwani Kumar*, 2006).
 - Some States have specific laws, such as the **Assam Compulsory Registration of Muslim Marriages and Divorces Act, 2024**, which replaced the 1935 Act and forbids registration of child marriages. In Uttarakhand, the Uniform Civil Code, 2024 (in force from January 2025) requires registration of marriages and prohibits polygamy and halala for residents other than Scheduled Tribes (Unit 9).
 
-### 1.5.8 How other marriages are solemnised
+### 1.5.9 How other marriages are solemnised
 - **Hindu marriage**:
   - conditions in **s.5 HMA**: monogamy, mental capacity, age (21 and 18), and no prohibited relationship or sapinda relationship unless custom permits (see 4.3);
   - **ceremonies** (s.7): a Hindu marriage may be solemnised according to the customary rites and ceremonies of either party; where they include the **saptapadi** (seven steps before the sacred fire), the marriage is complete and binding when the seventh step is taken;
@@ -186,6 +218,7 @@ TIP: For "Who is a Hindu?", write out s.2 of the HMA in three parts (Hindus by r
 * Muslim law applies through the Shariat Act, 1937; sources are Quran, Sunna, Ijma and Qiyas.
 * Muslim marriage needs offer and acceptance at one meeting, capacity (puberty, sound mind), free consent, mahr, and two witnesses in Sunni law (not in Shia law).
 * Sunni law has valid, irregular and void marriages; Shia law only valid and void, and recognises muta (fixed term, fixed dower).
+* A Sunni Muslim man may marry a Christian or Jewish woman (kitabiya) without her converting; a Muslim woman may not marry a non-Muslim; Shia law allows only muta with a kitabiya. But s.4 of the Christian Marriage Act makes any marriage of a Christian not solemnised under that Act void, so the safe routes are the ICMA or the Special Marriage Act.
 * Hindu marriage is complete on the seventh step of saptapadi where that is the custom (s.7 HMA); ceremonies must be proved (Dolly Rani, 2024).
 * Hindu law sources: Shruti, Smriti, commentaries (Mitakshara, Dayabhaga), custom, and modern legislation.
 
@@ -195,6 +228,7 @@ QL: Compare the nature of marriage under Hindu, Muslim and Christian law.
 QL: Write an essay on the evolution and types of family.
 QL: What are the essentials of a valid Muslim marriage? Bring out the differences between Sunni and Shia law.
 QL: Explain the classification of Muslim marriages into valid, irregular and void, and the effects of each.
+QL: Can a Muslim marry a Christian? Discuss under Muslim law, the Indian Christian Marriage Act, 1872 and the Special Marriage Act, 1954.
 QS: Mitakshara and Dayabhaga
 QS: Custom as a source of Hindu law
 QS: Ijma and Qiyas
@@ -205,6 +239,8 @@ QS: Mahr (dower)
 QS: Guardianship in marriage under Muslim law
 QS: Saptapadi and s.7 HMA
 
+MCQ: Under Sunni law, the marriage of a Muslim man with a Christian woman who does not convert is || void | irregular | *valid | valid only as muta || She is a kitabiya; under Shia law only muta is valid.
+MCQ: A marriage in which one party is a Christian, not solemnised under the Indian Christian Marriage Act, is void under || s.2 | *s.4 | s.60 | s.88 || Section 4, ICMA.
 MCQ: Witnesses are NOT required for a valid marriage under || Hanafi law | Shafi'i law | *Ithna Ashari (Shia) law | all schools || Under Sunni law their absence makes the marriage irregular.
 MCQ: A muta marriage is void if || no period is fixed | *no dower is specified | it is not registered | there are no witnesses || If no period is fixed, courts have treated it as permanent.
 MCQ: Muslim marriage was described as a civil contract in || Shah Bano | *Abdul Kadir v Salima | Sarla Mudgal | Danial Latifi || Mahmood J, 1886.
