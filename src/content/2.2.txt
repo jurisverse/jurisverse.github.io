@@ -107,6 +107,28 @@ CASE: Rameshwar Prasad v Union of India (2006) :: Facts: After the 2005 Bihar el
 
 CASE: In re Article 370 of the Constitution (2023) :: Facts: In August 2019, Presidential orders made Article 370 inoperative while Jammu and Kashmir was under President's rule and its Constituent Assembly no longer existed. || Issue: Could the President end the special status without the recommendation of the State's Constituent Assembly? || Held: A five-judge bench upheld the abrogation, holding that Article 370 was a temporary provision, Jammu and Kashmir did not retain internal sovereignty after accession, and the President could declare Article 370 inoperative without the Constituent Assembly's recommendation. It directed elections by 30 September 2024 and recorded the Union's statement that statehood would be restored. || Significance: Settles the status of Article 370.
 
+## 1.8A Union territories and Delhi (Arts. 239 to 241)
+- **Union territories** are administered by the President through an administrator (Art. 239). Parliament may create legislatures and councils of ministers for some of them (Art. 239A, Puducherry).
+- **Delhi** (Art. 239AA, added by the 69th Amendment, 1991): the National Capital Territory has a Legislative Assembly that may make laws on State and Concurrent List matters, **except** public order, police and land. The Lieutenant Governor acts on the aid and advice of the Council of Ministers, but may refer a difference of opinion to the President.
+- **Leading cases**:
+  - *Government of NCT of Delhi v Union of India* (2018): the Lieutenant Governor is bound by the aid and advice of the Council of Ministers in matters within the Assembly's competence; he has no independent decision-making power, and a reference to the President is for exceptional matters, not every difference;
+  - *Government of NCT of Delhi v Union of India* (2023): the Delhi government has legislative and executive control over "services", except those relating to public order, police and land.
+- **Response**: Parliament then enacted the **Government of National Capital Territory of Delhi (Amendment) Act, 2023**, creating a National Capital Civil Service Authority and giving the Lieutenant Governor the final say on transfers and postings of officers. Its validity has been challenged in the Supreme Court.
+- **Ladakh and Jammu and Kashmir**: since 2019, Ladakh is a Union territory without a legislature, and Jammu and Kashmir a Union territory with a legislature (1.8).
+
+## 1.8B Trade, commerce and intercourse (Arts. 301 to 307)
+- **Freedom** (Art. 301): subject to Part XIII, trade, commerce and intercourse throughout India shall be free. It protects the free flow of trade across State boundaries and within States, against measures that directly and immediately impede it.
+- **Exceptions**:
+  - Parliament may impose restrictions in the public interest (Art. 302);
+  - neither Parliament nor States may give preference to one State over another or discriminate, except Parliament where scarcity of goods requires it (Art. 303);
+  - States may tax goods from other States on the same basis as local goods, and may impose reasonable restrictions in the public interest by a law introduced with the President's previous sanction (Art. 304);
+  - laws providing for State monopolies are saved (Art. 305).
+- **Taxes and Art. 301**:
+  - *Atiabari Tea Co v State of Assam* (1961): taxes that directly and immediately restrict the movement of trade fall within Art. 301;
+  - *Automobile Transport (Rajasthan) v State of Rajasthan* (1962): regulatory measures and **compensatory taxes** (charges for facilities used by traders) do not violate Art. 301;
+  - *Jindal Stainless v State of Haryana* (2016, nine judges): non-discriminatory taxes do not violate Art. 301, and the "compensatory tax" test was rejected; discriminatory taxes must satisfy Art. 304.
+- **GST**: since 2017, most indirect taxes on goods and services are levied as GST under Art. 246A, reducing barriers to inter-State trade.
+
 ## 1.9 Critical problems of Indian federalism
 - **Sarkaria Commission (1983 to 1988)**: recommended consultation with States on Concurrent List legislation, sparing use of Art. 356 as a last resort, appointment of Governors who are detached figures not active in politics, a permanent Inter-State Council, and strengthening of zonal councils.
 - **Punchhi Commission (2007 to 2010)**: recommended fixed tenure for Governors, localised emergency provisions, and time limits for assent to Bills.
@@ -116,6 +138,8 @@ CASE: In re Article 370 of the Constitution (2023) :: Facts: In August 2019, Pre
 
 TIP: Build a federalism essay around three questions: How is power divided? How can the Centre override it? How have the courts protected the balance? Cite Bommai, Mohit Minerals and the 2025 Presidential Reference.
 
+* Delhi: LG bound by aid and advice (GNCTD 2018); services with Delhi (GNCTD 2023), overridden by the 2023 Amendment Act.
+* Art. 301 freedom of trade; non-discriminatory taxes valid (Jindal Stainless, 2016).
 * India is a "holding together" federation with a unitary bias; federalism is a basic feature (Bommai).
 * Legislative relations: three lists, residuary with Centre, pith and substance, repugnancy (Art. 254).
 * GST via the 101st Amendment; GST Council recommendations are persuasive (Mohit Minerals).
@@ -129,12 +153,15 @@ QL: "The Indian Constitution is federal with a unitary bias." Discuss with refer
 QL: Discuss the position of the Governor in the Indian federal scheme, with reference to assent to Bills.
 QL: Examine the judicial review of proclamations under Article 356 with reference to S.R. Bommai.
 QL: Critically examine the recommendations of the Sarkaria Commission on Centre-State relations.
+QS: Freedom of trade, commerce and intercourse
+QS: Article 239AA
 QS: Pith and substance
 QS: Repugnancy under Article 254
 QS: GST Council
 QS: Residuary powers
 QS: In re Article 370
 
+MCQ: Non-discriminatory taxes do not violate Art. 301, and the compensatory tax test was rejected, in || Atiabari Tea | Automobile Transport | *Jindal Stainless v State of Haryana | Bommai || 2016, nine judges.
 MCQ: Residuary powers of legislation in India are vested in || States | *Parliament | the President | the Inter-State Council || Art. 248.
 MCQ: GST Council recommendations were held to be persuasive, not binding, in || S.R. Bommai | *Union of India v Mohit Minerals | B.P. Singhal | Nabam Rebia || 2022.
 MCQ: In the 2025 Presidential Reference, the Supreme Court held that || courts may fix timelines for assent | *courts cannot impose timelines or declare deemed assent | the Governor may withhold Bills indefinitely | Art. 200 is unconstitutional || Unanimous five-judge opinion.
@@ -175,6 +202,20 @@ MCQ: The Sarkaria Commission was concerned with || electoral reform | *Centre-St
 | Impeachment | For violation of the Constitution, by either House, on a resolution signed by one-fourth of members with 14 days' notice, passed by two-thirds of total membership; the other House investigates and must pass a similar resolution (Art. 61) |
 | Emoluments | Determined by Parliament; not diminished during the term (Art. 59) |
 | Disputes about election | Decided by the Supreme Court (Art. 71) |
+
+## 2.2A Pardoning power (Arts. 72 and 161)
+- **The power**: the President may grant pardons, reprieves, respites or remissions of punishment, or suspend, remit or commute the sentence, of any person convicted (Art. 72): in all cases of court martial, offences against Union laws, and all death sentences. The Governor has a similar power for offences against State laws, but cannot pardon a death sentence (Art. 161).
+- **Kinds**: pardon (complete absolution); commutation (a lighter form of punishment); remission (reduction of the period, without changing the character); respite (lesser punishment for special reasons, such as pregnancy); reprieve (temporary stay, usually of a death sentence).
+- **Exercised on advice**: the power is exercised on the aid and advice of the Council of Ministers, not personally (*Maru Ram v Union of India*, 1980). The Governor's power under Art. 161 likewise must be exercised on the State government's advice (*A.G. Perarivalan v State of Tamil Nadu*, 2022, where unexplained delay led the Court to order release under Art. 142).
+- **Judicial review**: the President may examine the evidence afresh and need not hear the petitioner orally (*Kehar Singh v Union of India*, 1989). Courts may review an order only on limited grounds: non-application of mind, mala fides, extraneous or irrelevant considerations, ignoring relevant material, or arbitrariness (*Epuru Sudhakar v Government of AP*, 2006).
+- **Delay**: undue and unexplained delay in deciding a mercy petition is a ground for commuting a death sentence to life imprisonment (*Shatrughan Chauhan v Union of India*, 2014).
+
+## 2.2B Ordinance-making power (Arts. 123 and 213)
+- **Conditions**: the President may promulgate an ordinance when **both Houses are not in session** (or either is not in session) and he is **satisfied** that circumstances exist which render immediate action necessary (Art. 123). The Governor has a similar power (Art. 213), but needs the President's instructions in certain cases.
+- **Effect**: an ordinance has the same force as an Act of Parliament, but is subject to the same limits: it can only deal with matters on which Parliament can legislate, and it is void if it violates Fundamental Rights.
+- **Life**: it must be laid before both Houses and **ceases to operate six weeks after Parliament reassembles**, unless disapproved earlier; the President may withdraw it at any time.
+- **Judicial review**: the President's satisfaction is justiciable; the 38th Amendment (1975) made it final, but the 44th Amendment (1978) removed that clause.
+- **Re-promulgation**: repeatedly re-promulgating ordinances without placing them before the legislature is a fraud on the Constitution (*D.C. Wadhwa v State of Bihar*, 1987). A seven-judge bench reaffirmed this, held that the satisfaction is open to judicial review, and held that an ordinance does not automatically create enduring rights after it lapses (*Krishna Kumar Singh v State of Bihar*, 2017).
 
 ## 2.3 Council of Ministers and the President's position
 SEC: Art. 74(1) :: There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President who shall, in the exercise of his functions, act in accordance with such advice. Provided that the President may require the Council of Ministers to reconsider such advice, and the President shall act in accordance with the advice tendered after such reconsideration.
@@ -233,12 +274,22 @@ CASE: Subhash Desai v Principal Secretary, Governor of Maharashtra (2023) :: Fac
 
 TIP: For anti-defection questions, give the grounds of disqualification, the 2003 change from split to merger, and the three cases Kihoto Hollohan (review), Keisham Meghachandra (three months) and Subhash Desai (whip and floor test).
 
+## 2.8A Election Commission (Art. 324)
+- **Functions**: the superintendence, direction and control of the preparation of electoral rolls and the conduct of elections to Parliament, State legislatures and the offices of President and Vice-President.
+- **Plenary powers**: where the law is silent, the Commission may act under Art. 324 to ensure free and fair elections, but must act fairly and within the law (*Mohinder Singh Gill v Chief Election Commissioner*, 1978). The Model Code of Conduct is enforced under this power.
+- **Independence**: the Chief Election Commissioner can be removed only like a judge of the Supreme Court; other Election Commissioners can be removed only on the CEC's recommendation (Art. 324(5)).
+- **Appointments**: in *Anoop Baranwal v Union of India* (2023), the Supreme Court directed that, until Parliament made a law, appointments be made on the advice of a committee of the Prime Minister, the Leader of the Opposition and the Chief Justice of India. Parliament then enacted the **Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023**, under which the committee consists of the Prime Minister, the Leader of the Opposition and a Union Cabinet Minister nominated by the Prime Minister. Challenges to the Act are pending.
+- **Related**: delimitation of constituencies (Arts. 82, 170, and the Delimitation Commission), disputes about elections decided by High Courts under the Representation of the People Act, 1951, and the bar on courts interfering with the electoral process once it begins (Art. 329).
+
 ## 2.9 Recent judgments (2025–26)
 
 CASE: Padi Kaushik Reddy v State of Telangana (2025) :: Facts: Several Telangana MLAs elected on one party's ticket joined another party, and the Speaker did not decide the disqualification petitions against them. || Issue: Can the courts direct the Speaker to decide within a time? || Held: Yes. A Speaker deciding disqualification petitions acts as a tribunal and is subject to judicial review. The Court directed the Speaker to decide within three months and suggested that Parliament reconsider giving this power to the Speaker. || Significance: Continues the push for timely decisions on defection.
 
 CASE: Association for Democratic Reforms v Election Commission of India (2026) :: Facts: Before the Bihar elections, the Election Commission carried out a Special Intensive Revision of the electoral rolls, which was challenged as likely to exclude genuine voters. || Issue: Was the revision valid? || Held: The Court upheld the Special Intensive Revision of electoral rolls in Bihar. || Significance: Concerns the Election Commission's powers over electoral rolls.
 
+* Pardon on advice (Maru Ram); limited review (Epuru Sudhakar); delay in mercy petitions (Shatrughan Chauhan).
+* Ordinances lapse six weeks after reassembly; re-promulgation is a fraud (D.C. Wadhwa; Krishna Kumar Singh).
+* Election Commission: plenary powers (Mohinder Singh Gill); appointments (Anoop Baranwal, 2023 Act).
 * Speaker's anti-defection inaction justiciable; time-bound decision (Padi Kaushik Reddy, 2025).
 * Westminster model: nominal head, real executive responsible to the legislature.
 * President: indirect election, impeachment under Art. 61, bound by ministerial advice (Art. 74).
@@ -251,11 +302,16 @@ QL: Discuss the constitutional position of the President of India. Is he a mere 
 QL: Explain the principle of collective responsibility and the relationship between the President and the Prime Minister.
 QL: Discuss the conflict between legislative privileges and Fundamental Rights with reference to Keshav Singh's case.
 QL: Critically examine the anti-defection law under the Tenth Schedule.
+QS: Pardoning power of the President
+QS: Re-promulgation of ordinances
+QS: Independence of the Election Commission
 QS: Impeachment of the President
 QS: Money Bill
 QS: Kihoto Hollohan v Zachillhu
 QS: Sita Soren v Union of India
 
+MCQ: Repeated re-promulgation of ordinances was held to be a fraud on the Constitution in || Maru Ram | *D.C. Wadhwa v State of Bihar | Epuru Sudhakar | Kehar Singh || 1987; reaffirmed in Krishna Kumar Singh (2017).
+MCQ: Unexplained delay in deciding a mercy petition can justify commutation of a death sentence, as held in || Kehar Singh | *Shatrughan Chauhan v Union of India | Bachan Singh | Machhi Singh || 2014.
 MCQ: The proviso allowing the President to return advice once for reconsideration was added by the || 42nd Amendment | *44th Amendment | 52nd Amendment | 91st Amendment || 1978.
 MCQ: The "split" exception in the Tenth Schedule was deleted by the || 52nd Amendment | 61st Amendment | *91st Amendment | 101st Amendment || 2003.
 MCQ: The Speaker's decision under the Tenth Schedule is || final and unreviewable | *subject to limited judicial review | appealable to the President | decided by the Election Commission || Kihoto Hollohan (1992).
