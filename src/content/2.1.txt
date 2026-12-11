@@ -673,6 +673,12 @@ CASE: Rangappa v Sri Mohan (2010) :: Facts: A cheque given by the accused was di
 - **Account payee**: payable only to the payee's account; developed by banking practice and recognised by s.123A.
 - A paying banker who pays a crossed cheque in good faith and without negligence according to the crossing is protected (s.128); a collecting banker who receives payment in good faith without negligence for a customer is protected (s.131).
 
+## Material alteration (ss.87 to 89)
+- **Rule** (s.87): any material alteration of a negotiable instrument renders it **void** as against anyone who is a party to it at the time of the alteration and does not consent to it, unless the alteration was made to carry out the common intention of the original parties.
+- **What is material**: an alteration that changes the legal effect of the instrument, such as the date, the amount, the time or place of payment, the rate of interest, or the names of the parties. Filling in blanks under authority, converting a blank endorsement into a full one (s.49), or crossing a cheque (ss.125, 126) is not a material alteration.
+- **Endorsees**: an alteration by an endorsee discharges his endorser from all liability to him in respect of the consideration for it.
+- **Payment of an altered instrument** (s.89): a drawee who pays an instrument in due course, where the alteration is not apparent, is discharged; a bank that pays a cheque whose material alteration was not apparent may debit the customer's account.
+
 ## Dishonour
 - **Dishonour by non-acceptance** (s.91): when the drawee of a bill, duly required to accept, does not accept it within 48 hours of presentment, or when presentment is excused and the bill is not accepted. A bill dishonoured by non-acceptance makes the drawer and endorsers liable at once.
 - **Dishonour by non-payment** (s.92): when the maker of a note, the acceptor of a bill or the drawee of a cheque makes default in payment on being duly required to pay.

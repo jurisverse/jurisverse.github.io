@@ -431,6 +431,8 @@ CASE: Janhit Abhiyan v Union of India (2022) :: Facts: The 103rd Amendment (2019
 
 CASE: Navtej Singh Johar v Union of India (2018) :: Facts: After Suresh Kumar Koushal (2013) restored s.377 IPC, the dancer Navtej Singh Johar and others petitioned the Supreme Court to decriminalise consensual same-sex relations. || Issue: Is s.377, as applied to consensual adult relations, valid? || Held: Section 377 IPC was read down to decriminalise consensual same-sex relations between adults, overruling Suresh Kumar Koushal. The Court held that "sex" in Article 15 includes sexual orientation. || Significance: A landmark for LGBTQ+ rights.
 
+- **Sex discrimination and stereotypes**: laws based on stereotypes about women's roles violate Arts. 14 and 15. The offence of adultery (s.497 IPC), which treated the wife as the husband's property, was struck down (*Joseph Shine v Union of India*, 2018).
+
 ## Article 16: equality of opportunity in public employment
 SEC: Art. 16(1), (2) :: There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State. No citizen shall, on grounds only of religion, race, caste, sex, descent, place of birth, residence or any of them, be ineligible for, or discriminated against in respect of, any employment or office under the State.
 
@@ -508,6 +510,11 @@ MCQ: Sub-classification of Scheduled Castes was permitted in || E.V. Chinnaiah |
 CASE: State of Madras v V.G. Row (1952) :: Facts: The Madras government declared a society an unlawful association under the Criminal Law Amendment Act, 1908, as amended in Madras, without any judicial scrutiny of the declaration. The society's general secretary, V.G. Row, challenged it under Article 19(1)(c). || Issue: How is "reasonableness" of a restriction to be judged? || Held: The restriction was struck down. The test of reasonableness must be applied to each statute; the court considers the nature of the right, the purpose of the restriction, the extent and urgency of the evil, the disproportion of the imposition and prevailing conditions. There is no abstract standard. || Significance: The classic statement of the reasonableness test.
 
 Since **Modern Dental College v State of MP (2016)** and **K.S. Puttaswamy (2017)**, Indian courts also apply **proportionality**: a legitimate aim, a rational connection, the least restrictive means and a fair balance.
+
+## Speech, information and elections
+- **Right to know**: freedom of speech and expression includes the right to receive information. Voters have a right to know the criminal antecedents, assets and educational qualifications of candidates (*Union of India v Association for Democratic Reforms*, 2002).
+- **Electoral bonds**: in *Association for Democratic Reforms v Union of India* (2024), a Constitution Bench struck down the Electoral Bond Scheme, 2018 and related amendments. Anonymous political funding violated voters' right to information under Art. 19(1)(a), and allowing unlimited corporate donations was manifestly arbitrary under Art. 14. The State Bank of India was directed to disclose the details of bonds purchased and redeemed.
+- **Other aspects**: freedom of the press (*Romesh Thappar*), online speech (*Shreya Singhal*), and internet shutdowns, which must be necessary and proportionate (*Anuradha Bhasin*, 2020).
 
 ## 6.1 Freedom of speech and expression
 It includes the right to express one's views by words, writing, printing, pictures, films, symbols and any other medium; the right to receive information; the right to silence; the right to fly the national flag (Naveen Jindal, 2004); commercial speech (Tata Press v MTNL, 1995); and expression over the internet.

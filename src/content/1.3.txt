@@ -638,6 +638,18 @@ CASE: Cadila Health Care Ltd v Cadila Pharmaceuticals Ltd (2001) :: Facts: Two c
 
 TIP: For defamation problems, write the three essentials (defamatory, refers to plaintiff, published) and then go through the defences in order: truth, fair comment, absolute privilege, qualified privilege. Mention Rajagopal if a public official is involved.
 
+## 6.12 Occupiers' liability
+- **Meaning**: the liability of the occupier of premises (the person in control, not necessarily the owner) for injury to persons who come onto them, from the state of the premises or activities there.
+- **Common law categories**:
+  - **invitees** (with a common business interest, such as customers): the occupier must use reasonable care to prevent damage from unusual dangers he knows or ought to know of (*Indermaur v Dames*, 1866);
+  - **licensees** (permitted guests): the occupier must warn of concealed dangers known to him;
+  - **trespassers**: earlier, only a duty not to injure them deliberately or recklessly (*Addie v Dumbreck*, 1929); later, a duty of common humanity, especially towards child trespassers (*British Railways Board v Herrington*, 1972).
+- **Children**: an occupier must expect children to be less careful, and an object that attracts children (an "allurement") may make them invitees (*Glasgow Corporation v Taylor*, 1922).
+- **England**: the Occupiers' Liability Acts, 1957 and 1984 replaced the categories with a common duty of care to visitors and a limited duty to trespassers.
+- **India**: there is no statute; courts apply negligence principles.
+  - *Municipal Corporation of Delhi v Subhagwanti* (1966): the collapse of the Clock Tower in Chandni Chowk killed passers-by; the Corporation, which owned and controlled it, was liable, applying res ipsa loquitur, as it failed to inspect a structure past its natural life.
+  - *Municipal Corporation of Delhi v Uphaar Tragedy Victims Association* (2011): the owners of the Uphaar cinema were held liable in negligence for the deaths of patrons in a fire, caused by blocked exits and the absence of safety measures; the Supreme Court revised the compensation awarded by the High Court.
+
 * Assault is apprehension; battery is application of force (Tuberville v Savage; Stephens v Myers).
 * False imprisonment requires total restraint (Bird v Jones); knowledge is not needed (Meering).
 * Defamation: defamatory statement, referring to plaintiff, published; innuendo and unintended reference suffice (Cassidy; Newstead).
