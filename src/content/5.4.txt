@@ -84,10 +84,17 @@ CASE: Syndicate Bank v Vijay Kumar (1992) :: Facts: A customer deposited fixed d
 - **Bank guarantees** and **indemnities**: an independent undertaking enforceable according to its terms.
 - **Travellers' cheques**, **postal orders**, **dividend warrants** (treated as cheques) and **bonds**.
 
+## 2.4A Garnishee orders, set-off and anti-money laundering duties
+- **Garnishee orders** (Order XXI, rules 46 to 46I CPC): a judgment creditor may attach a debt owed to the judgment debtor by a third person (the garnishee). A bank holding a customer's money is a debtor of the customer, so a credit balance in a current or savings account, and a deposit payable in future, may be attached. The bank must not pay out the attached amount; a later credit is not covered unless the order says so. Money held in trust or in a joint account is not attachable for one holder's debt alone.
+- **Right of set-off (combination of accounts)**: a bank may combine accounts of the same customer held in the same right, and set off a debit balance in one against a credit in another, once the debt is due, usually after notice. It cannot set off a personal debt against an account held as trustee, or a future debt against a present deposit.
+- **Appropriation of payments**: the customer may direct how a payment is applied; if he does not, the bank may choose; otherwise the rule in *Clayton's case* (first in, first out) applies in running accounts (2.2).
+- **KYC and AML**: banks are "reporting entities" under the **Prevention of Money Laundering Act, 2002** (s.12). They must verify customers' identity under the RBI's KYC Master Direction (2016), maintain records, and report cash transactions above prescribed limits and suspicious transactions to the **Financial Intelligence Unit–India**. These duties are an exception to the duty of secrecy (Tournier).
+
 ## 2.5 Recent judgments (2025–26)
 
 CASE: Canara Bank v Kavita Chowdhary (2026) :: Facts: A customer complained that her bank had delayed presenting her cheque for clearance. || Issue: Is the bank liable? || Held: Yes. A collecting bank that delays presenting a customer's cheque is liable for deficiency in service. || Significance: Duties of the collecting banker.
 
+* Bank balances can be attached by garnishee orders; set-off only for accounts in the same right; KYC and PMLA reporting duties.
 * Collecting bank's delay is deficiency in service (2026).
 * Banking (s.5(b)) and banking company (s.5(c)); customer; types of accounts.
 * Debtor-creditor (Foley v Hill), demand needed (Joachimson); trustee, agent and bailee roles.
@@ -99,6 +106,8 @@ CASE: Canara Bank v Kavita Chowdhary (2026) :: Facts: A customer complained that
 QL: Explain the general and special relationships between banker and customer.
 QL: Discuss the banker's duty of secrecy and its exceptions.
 QL: What is a banker's lien? Discuss with reference to decided cases.
+QS: Garnishee order
+QS: Banker's right of set-off
 QS: Letter of credit
 QS: Clayton's case
 QS: Who is a customer?
@@ -497,12 +506,18 @@ MCQ: Notice of dishonour is NOT necessary where || the drawer has funds | *the d
 - **Banking Regulation (Amendment) Acts, 2017 and 2020**: IBC referral powers; cooperative banks.
 - **Banking Laws (Amendment) Act, 2025**: nominations, substantial interest, cooperative bank directors' tenure, and auditor remuneration in PSBs.
 
+## 9.2A Recovery, defaulters and grievance redress
+- **SARFAESI Act, 2002**: a secured creditor may enforce security without going to court. After the account is classified as an NPA, the creditor issues a **60-day demand notice** (s.13(2)); it must consider any objection and reply within fifteen days (s.13(3A)); if the borrower fails to pay, it may take possession, take over management, or sell the asset (s.13(4)), with the help of the District Magistrate or Chief Metropolitan Magistrate (s.14). The borrower may appeal to the Debts Recovery Tribunal within 45 days (s.17). The Act was upheld, subject to safeguards, in *Mardia Chemicals v Union of India* (2004).
+- **Wilful defaulters**: under the RBI's Master Direction on Treatment of Wilful Defaulters and Large Defaulters (2024), a borrower who defaults despite having the capacity to pay, diverts or siphons funds, or disposes of secured assets, may be classified as a wilful defaulter after a show-cause notice and personal hearing before a committee. Wilful defaulters are barred from fresh credit and restructuring. Classification must follow natural justice (*State Bank of India v Jah Developers*, 2019), and so must classification of an account as fraud (*State Bank of India v Rajesh Agarwal*, 2023).
+- **Grievance redress**: the **Reserve Bank – Integrated Ombudsman Scheme, 2021** gives a single, free forum for complaints against banks, NBFCs and payment system participants about deficiency in service; an appeal lies to the Appellate Authority in the RBI. Consumer Commissions also hear banking complaints as "deficiency in service".
+
 ## 9.3 Recent judgments (2025–26)
 
 CASE: Dhanlaxmi Bank Ltd v State (2026) :: Facts: A creditor used insolvency proceedings to press for recovery of a debt. || Issue: Is the IBC a debt recovery tool? || Held: No. The insolvency process is not a debt recovery tool. || Significance: The IBC's purpose is resolution.
 
 CASE: HDFC Bank v Kishore Mehta (2026) :: Facts: A bank relied on a Debts Recovery Tribunal recovery certificate as a "decree" to start insolvency proceedings. || Issue: Is a DRT recovery certificate a decree for this purpose? || Held: No. A DRT recovery certificate is not a "decree" for initiating insolvency proceedings. || Significance: Limits on triggering insolvency.
 
+* SARFAESI: s.13(2) 60-day notice, s.13(4) measures, s.17 appeal; wilful defaulters need a hearing (Jah Developers); Integrated Ombudsman Scheme, 2021.
 * IBC is not a recovery tool (2026).
 * The Banking Commission (1972, Saraiya).
 * Recovery laws (DRT 1993, SARFAESI 2002, IBC 2016); credit information; payment systems.
@@ -511,6 +526,7 @@ CASE: HDFC Bank v Kishore Mehta (2026) :: Facts: A bank relied on a Debts Recove
 QL: Discuss the major reforms in Indian banking law since the Banking Commission of 1972.
 QS: Debts Recovery Tribunals
 
+MCQ: Under s.13(2) of the SARFAESI Act, the borrower must be given a demand notice of || 15 days | 30 days | *60 days | 90 days || Then measures under s.13(4).
 MCQ: Debts Recovery Tribunals were established under the Act of || 2002 | *1993 | 2016 | 1949 || RDB Act.
 
 # 10 | Government committees on banking: a review

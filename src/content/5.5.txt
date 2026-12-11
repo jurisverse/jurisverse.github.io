@@ -100,10 +100,28 @@ CASE: Tata Press Ltd v Mahanagar Telephone Nigam Ltd (1995) :: Facts: Tata Press
 - **Press Council of India** (Press Council Act, 1978) is a statutory self-regulatory body that hears complaints against and by the press. It can warn, admonish or censure, but cannot impose penalties.
 - **Press and Registration of Periodicals Act, 2023** replaced the Press and Registration of Books Act, 1867, simplifying online registration of periodicals with the Press Registrar General.
 
+## 2.8A Media trials, contempt and privacy
+- **Fair trial and the press**: publications that prejudge guilt, publish confessions or attack witnesses can prejudice a trial. The Supreme Court has criticised "trial by media" (*Manu Sharma v State (NCT of Delhi)*, 2010, the Jessica Lal case) and held that sting operations by the media must not interfere with the administration of justice (*R.K. Anand v Registrar, Delhi High Court*, 2009).
+- **Postponement orders**: a court may, where necessary to prevent real and substantial risk to a fair trial, order that reporting of particular matters be postponed for a limited period; this is a neutralising device, not a ban (*Sahara India Real Estate Corp v SEBI*, 2012).
+- **Contempt of Courts Act, 1971**: publication that interferes with pending proceedings is criminal contempt, but innocent publication without knowledge of pending proceedings is protected (s.3), as is fair and accurate reporting of judicial proceedings (s.4) and fair criticism of a decided case (s.5). Since 2006, truth is a defence if it is in the public interest and the request is bona fide (s.13).
+- **Privacy**: the press may publish matters from public records, but not private details of a person without consent unless there is a public interest (*R. Rajagopal*, 1994). Privacy is a fundamental right (*K.S. Puttaswamy*, 2017), and the identity of victims of sexual offences and children in conflict with law must not be disclosed (s.72 BNS; s.74 JJ Act; s.23 POCSO).
+
+## 2.8B Hate speech and the media
+- **Offences**: promoting enmity between groups (s.196 BNS), imputations prejudicial to national integration (s.197), deliberate acts intended to outrage religious feelings (s.299), and statements conducing to public mischief (s.353).
+- **Judicial approach**:
+  - in *Pravasi Bhalai Sangathan v Union of India* (2014), the Court declined to frame guidelines and referred the issue to the Law Commission, whose 267th Report (2017) proposed new offences of incitement to hatred;
+  - *Tehseen Poonawalla v Union of India* (2018) issued preventive and remedial directions against mob lynching, including action against those who spread inflammatory messages;
+  - *Amish Devgan v Union of India* (2020) explained the elements of hate speech: content, intent and harm, judged from the standpoint of a reasonable person;
+  - the Court has directed police to register cases of hate speech on their own, without waiting for complaints (*Shaheen Abdulla v Union of India*, 2022 and 2023).
+- **Limits**: restrictions on speech must fall within Art. 19(2); no additional grounds can be added, and statements of ministers are not attributable to the government (*Kaushal Kishor v State of UP*, 2023).
+- **Broadcasters**: news channels are also bound by the Programme Code and self-regulatory standards (5.1).
+
 ## 2.8 Recent judgments (2025–26)
 
 CASE: Imran Pratapgarhi v State of Gujarat (2025) :: Facts: An FIR was registered against a Member of Parliament over a poem in a video he posted, alleging it promoted enmity. || Issue: Did the poem make out an offence? || Held: No. The FIR was quashed; police must judge speech by the standard of reasonable, strong-minded people and respect Article 19(1)(a). || Significance: Protects expression against FIRs.
 
+* Media trials can prejudice fair trials (Manu Sharma); postponement orders allowed (Sahara, 2012); truth as a defence in contempt (s.13).
+* Hate speech offences (ss.196, 197, 299, 353 BNS); Amish Devgan elements; suo motu FIRs (Shaheen Abdulla).
 * Speech judged by reasonable persons' standards (Imran Pratapgarhi, 2025).
 * Freedom of the press is part of Art. 19(1)(a) (Romesh Thappar; Brij Bhushan); laws burdening circulation are tested (Express Newspapers).
 * Defamation upheld (Subramanian Swamy); public officials (Rajagopal); community standards for obscenity (Aveek Sarkar); s.295A upheld (Ramji Lal Modi); sedition in abeyance and replaced by s.152 BNS.
@@ -115,10 +133,14 @@ QL: "Freedom of the press is implicit in Art. 19(1)(a)." Discuss with reference 
 QL: Discuss the law of defamation, obscenity and sedition as restrictions on freedom of the press.
 QL: Is commercial advertisement protected by Art. 19(1)(a)? Compare Hamdard Dawakhana and Tata Press.
 QL: Can the State regulate the price, pages and newsprint of newspapers? Discuss Sakal Papers and Bennett Coleman.
+QS: Trial by media
+QS: Postponement orders (Sahara)
+QS: Hate speech and the media
 QS: Press Council of India
 QS: Community standards test
 QS: Section 152 BNS
 
+MCQ: Courts may order postponement of reporting to protect a fair trial, as held in || Rajagopal | *Sahara India Real Estate Corp v SEBI | Romesh Thappar | Shreya Singhal || 2012.
 MCQ: The community standards test for obscenity was adopted in || Ranjit Udeshi | *Aveek Sarkar v State of West Bengal | Ramji Lal Modi | Subramanian Swamy || 2014.
 MCQ: Commercial speech was held to be protected by Art. 19(1)(a) in || Hamdard Dawakhana | *Tata Press v MTNL | Sakal Papers | Bennett Coleman || 1995.
 MCQ: Price and page regulation of newspapers was struck down in || Bennett Coleman | *Sakal Papers v Union of India | Express Newspapers | Indian Express || 1962.
