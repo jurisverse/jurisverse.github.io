@@ -119,6 +119,18 @@ CASE: Satyadhyan Ghosal v Deorajin Debi (1960) :: Facts: At an earlier stage of 
 
 CASE: Daryao v State of Uttar Pradesh (1961) :: Facts: Petitioners whose writ petitions under Article 226 had been dismissed on merits by the High Court filed fresh petitions under Article 32 on the same facts. || Issue: Does res judicata apply to writ petitions? || Held: Yes. If a writ petition under Article 226 is dismissed on merits, a fresh petition under Article 32 on the same facts is barred, though not if the earlier petition was dismissed in limine or for laches. || Significance: Res judicata in constitutional litigation.
 
+## 2.5A Foreign judgments (ss.13 and 14)
+- **Conclusiveness** (s.13): a foreign judgment is conclusive as to any matter directly adjudicated between the same parties, **except** where:
+  1. it was not pronounced by a court of competent jurisdiction;
+  2. it was not given on the merits of the case;
+  3. it appears on its face to be founded on an incorrect view of international law, or on a refusal to recognise Indian law where applicable;
+  4. the proceedings were opposed to natural justice;
+  5. it was obtained by fraud;
+  6. it sustains a claim founded on a breach of any law in force in India.
+- **Presumption** (s.14): on production of a certified copy, the court presumes that the foreign judgment was pronounced by a court of competent jurisdiction, unless the contrary appears on the record or is proved.
+- **Foreign matrimonial decrees**: a foreign divorce decree is recognised only if the foreign court's jurisdiction and the ground of relief are those recognised by the matrimonial law under which the parties married, and the respondent submitted to the jurisdiction (*Y. Narasimha Rao v Y. Venkata Lakshmi*, 1991).
+- **Enforcement**: a decree of a superior court of a **reciprocating territory** may be executed in India as if it were an Indian decree (s.44A), subject to the exceptions in s.13; a judgment from a non-reciprocating country can be enforced only by filing a fresh suit on it, in which s.13 applies.
+
 ## 2.6 Place of suing (ss.15 to 20)
 - **Section 15**: every suit must be instituted in the court of the lowest grade competent to try it.
 - **Section 16**: suits relating to immovable property are filed where the property is situated.
@@ -138,6 +150,7 @@ CASE: Patel Roadways Ltd v Prasad Trading Co (1991) :: Facts: Goods entrusted to
   - **limitation** (s.3 Limitation Act);
   - **notice** to the government or a public officer (s.80): two months' notice is required; a suit for urgent relief may be filed without it with the court's leave, but no relief is granted until the government has had a reasonable opportunity to answer (s.80(2)); and a suit is not dismissed for a defect in the notice if the name, address, cause of action and relief are sufficiently indicated (s.80(3));
   - **arbitration agreements**: the court must refer the parties to arbitration if a party applies no later than the date of his first statement on the substance of the dispute (s.8 Arbitration and Conciliation Act).
+- **Decrees without jurisdiction**: a decree passed by a court lacking inherent jurisdiction over the subject matter is a nullity and can be challenged even in execution or collateral proceedings (*Kiran Singh v Chaman Paswan*, 1954). Objections to territorial or pecuniary jurisdiction, however, must be taken at the earliest opportunity and are not allowed in appeal or revision unless there has been a failure of justice (s.21).
 
 ## 2.8 Summons (ss.27 and 28, 31; Order V)
 - **Purpose**: to tell the defendant that a suit has been filed and to require him to appear and answer (s.27).
@@ -169,6 +182,8 @@ CASE: Patel Roadways Ltd v Prasad Trading Co (1991) :: Facts: Goods entrusted to
 * Order II rule 2 bars splitting claims (Gurbux Singh).
 * Res sub judice (s.10) stays the later suit; res judicata (s.11), including constructive res judicata, applies at different stages (Satyadhyan Ghosal) and to writs (Daryao).
 * Place of suing: ss.15, 16 and 20 (Patel Roadways); s.21 objections.
+* Foreign judgments are conclusive except in the six cases in s.13 (Narasimha Rao for divorce decrees); s.44A execution for reciprocating territories.
+* A decree without inherent jurisdiction is a nullity (Kiran Singh); territorial and pecuniary objections are waived if not taken early (s.21).
 * Summons within 30 days; foreign summons; discovery.
 * Summons: modes of service (Order V rr.9, 9A, 17, 20); written statement in 30 days, up to 90 (directory, Kailash v Nanhku), 120 days mandatory in commercial suits (SCG Contracts).
 * Order II rule 2: whole claim must be included; s.80 notice: two months, leave for urgent relief, defects not fatal if substance given.
@@ -182,6 +197,7 @@ QS: Section 9 CPC
 QS: Substituted service
 QS: Order II rule 2 CPC
 
+MCQ: A decree passed by a court without inherent jurisdiction is a nullity, as held in || *Kiran Singh v Chaman Paswan | Dhulabhai | Patel Roadways | Y. Narasimha Rao || 1954.
 MCQ: Res judicata applies to writ petitions, as held in || Satyadhyan Ghosal | *Daryao v State of UP | Kasturi | Patel Roadways || 1961.
 MCQ: Where a corporation has a subordinate office at the place where the cause of action arises, jurisdiction lies at || its principal office | *the place of the subordinate office | any place the plaintiff chooses | the registered office || Patel Roadways (1991).
 MCQ: A suit stayed under s.10 CPC is || dismissed | *stayed, not dismissed | decreed | transferred || Res sub judice.
@@ -601,6 +617,15 @@ CASE: State of Punjab v Geeta Iron and Brass Works Ltd (1978) :: Facts: A compan
 ## 8.6 Interpleader suits (s.88; Order XXXV)
 - Where two or more persons claim adversely to one another the same debt, sum of money or property, from a person who claims no interest in it other than charges or costs and is ready to pay or deliver it to the rightful claimant, that person may file an interpleader suit against all the claimants. The court decides who is entitled. An agent cannot sue his principal, nor a tenant his landlord, by interpleader (Order XXXV rule 5).
 
+## 8.8 Summary suits (Order XXXVII) and caveat (s.148A)
+- **Summary suits** (Order XXXVII): a quick procedure for clear money claims, available in High Courts, City Civil Courts, Small Causes Courts and other courts notified by the High Court.
+  - **Suits covered**: suits on bills of exchange, hundis and promissory notes; and suits to recover a debt or liquidated demand in money, with or without interest, arising on a written contract, an enactment, or a guarantee.
+  - **Procedure**: the defendant must enter appearance within ten days of service; the plaintiff then serves a summons for judgment; the defendant must apply for **leave to defend** within ten days, showing facts that indicate a defence.
+  - **Leave to defend**: refused only where the court finds that the defendant has no substantial defence or that the defence is frivolous or vexatious. Leave may be unconditional or on conditions, such as depositing money; if the defendant admits part of the claim, leave is granted only on deposit of the admitted amount (*IDBI Trusteeship Services v Hubtown*, 2016, restating the principles).
+  - If leave is refused or not sought, the plaintiff is entitled to judgment at once.
+- **Summary judgment in commercial suits** (Order XIII-A, Commercial Courts Act, 2015): the court may decide a claim without oral evidence if a party has no real prospect of succeeding or defending and there is no other compelling reason for a trial.
+- **Caveat** (s.148A): a person who expects that an application will be made, or has been made, in a suit or proceeding may lodge a caveat claiming the right to be heard. The caveator must serve notice on the expected applicant; the court must give notice of the application to the caveator before making any order. A caveat remains in force for **ninety days** from the date it is lodged.
+
 ## 8.7 Recent judgments (2025–26)
 
 CASE: Krishna Kumar Ojha v State (2026) :: Facts: An advocate entered into a compromise on behalf of a party without the party's express consent. || Issue: Is the party bound? || Held: No. An advocate cannot bind a party to a compromise under Order XXIII without the party's express authority. || Significance: Compromise requires the client's authority.
@@ -608,6 +633,7 @@ CASE: Krishna Kumar Ojha v State (2026) :: Facts: An advocate entered into a com
 * Compromise needs the party's express authority (2026).
 * Suits by or against Government: s.80 notice (Geeta Iron and Brass Works), s.82 execution.
 * Aliens (s.83) and foreign States (s.86 consent).
+* Summary suits (Order XXXVII): leave to defend refused only if the defence is not substantial or is frivolous (IDBI Trusteeship v Hubtown); caveat under s.148A lasts ninety days.
 * Public nuisance (s.91), public charities (s.92), and the Collector's role (s.93).
 * Commissions (ss.75 to 78), supplemental proceedings (s.94), compensation for wrongful orders (s.95).
 * Minors: next friend, guardian ad litem, leave for compromise; indigent persons.
@@ -618,8 +644,11 @@ QL: Discuss the provisions relating to suits by or against minors and persons of
 QL: What is an interpleader suit? Who may file it?
 QS: Section 92 CPC
 QS: Indigent persons
+QS: Caveat
+QS: Leave to defend in a summary suit
 QS: Section 86 CPC
 
+MCQ: A caveat lodged under s.148A CPC remains in force for || 30 days | 60 days | *90 days | 180 days || From the date it is lodged.
 MCQ: The period of notice under s.80 CPC is || one month | *two months | three months | 15 days || Unless leave is granted under s.80(2).
 MCQ: A suit against a foreign State requires the consent of || the Supreme Court | *the Central Government | the Ministry of Law only | the foreign State || s.86 CPC.
 MCQ: A compromise on behalf of a minor without the court's leave is || void | *voidable at the minor's instance | valid | illegal || Order XXXII rule 7.
@@ -677,6 +706,22 @@ CASE: Santosh Hazari v Purushottam Tiwari (2001) :: Facts: In a property dispute
 ### Socio-legal commissions in public interest litigation
 - In PIL, the Supreme Court and High Courts appoint commissioners to investigate facts, often without the strict rules of evidence: for example, in *Bandhua Mukti Morcha v Union of India* (1984, bonded labour), *Sheela Barse v State of Maharashtra* (1983, women in police custody), and *M.C. Mehta* (environment). The reports are given prima facie value and are open to objection by the parties.
 
+## 9.6A Reference, review, revision and inherent powers
+- **Reference** (s.113; Order XLVI): a subordinate court may state a case and refer it to the High Court for its opinion on a question of law, especially where it doubts the validity of an Act, ordinance or regulation.
+- **Review** (s.114; Order XLVII): a person aggrieved by a decree or order may apply to the **same court** for review on the grounds of:
+  - discovery of new and important matter or evidence which, after due diligence, was not within his knowledge or could not be produced at the time;
+  - a mistake or error **apparent on the face of the record**;
+  - any other sufficient reason, which must be analogous to the first two.
+  Review is not an appeal in disguise; it cannot be used to rehear the case on merits (*Kamlesh Verma v Mayawati*, 2013).
+- **Revision** (s.115): the High Court may call for the record of a case decided by a subordinate court in which no appeal lies, if the subordinate court has:
+  - exercised a jurisdiction not vested in it by law;
+  - failed to exercise a jurisdiction so vested; or
+  - acted in the exercise of its jurisdiction illegally or with material irregularity.
+  Since 1999, no revision lies against an interlocutory order unless the order, if made in favour of the revision petitioner, would have finally disposed of the suit. Revision does not operate as a stay.
+- **Supervisory jurisdiction** (Art. 227): High Courts may correct judicial orders of civil courts under Art. 227, not by certiorari under Art. 226 (*Radhey Shyam v Chhabi Nath*, 2015), and should not use it as an appeal (*Shalini Shyam Shetty v Rajendra Shankar Patil*, 2010).
+- **Inherent powers** (s.151): nothing in the Code limits the inherent power of the court to make orders necessary for the ends of justice or to prevent abuse of the process of the court. It cannot be used where the Code expressly provides a remedy or in conflict with its provisions (*Manohar Lal Chopra v Seth Hiralal*, 1962).
+- **Related powers**: enlargement of time (s.148), correction of clerical or arithmetical mistakes in judgments, decrees and orders (s.152), and general power to amend defects and errors in proceedings (s.153).
+
 ## 9.7 Recent judgments (2025–26)
 
 CASE: Dr Jiji K.S. v State (2026) :: Facts: A person who had not been a party to a case was adversely affected by its judgment. || Issue: Can such a person seek review? || Held: Yes. A person who was not a party but is aggrieved by a judgment may seek review with leave. || Significance: Widens access to review.
@@ -688,18 +733,21 @@ CASE: Basudev v Sanjay Kumar (2026) :: Facts: A suit and a counterclaim were dec
 * Second appeal only on a substantial question of law (s.100); no LPA (s.100A); money suits up to ₹25,000 barred (s.102).
 * Appeals from orders (s.104, Order XLIII); powers of appellate court (s.107); Supreme Court (s.109).
 * Reference, review and revision (ss.113 to 115).
+* Review only for new evidence, error apparent or analogous reasons (Kamlesh Verma); revision under s.115 on jurisdictional grounds; inherent powers under s.151 cannot override express provisions (Manohar Lal Chopra).
 * Commissions under Order XXVI and in PIL (Bandhua Mukti Morcha; Sheela Barse).
 * Appeals from orders only as listed (s.104; Order XLIII r.1); other errors raised in appeal from the decree (s.105).
 * Additional evidence in appeal only on the grounds in Order XLI r.27; power to pass any decree for complete justice (r.33).
 
 QL: Explain the scope of a second appeal under s.100 CPC. What is a "substantial question of law"?
 QL: Distinguish between appeal, review and revision.
+QL: Explain the grounds of review and revision under the CPC, and the scope of the inherent powers under s.151.
 QL: Discuss the different kinds of commissions under Order XXVI and their use in public interest litigation.
 QS: Cross-objections
 QS: Additional evidence in appeal
 QS: Section 115 CPC
 QS: Additional evidence in appeal (Order XLI rule 27)
 
+MCQ: The inherent powers under s.151 CPC cannot be used where the Code expressly provides a remedy, as held in || Kiran Singh | *Manohar Lal Chopra v Seth Hiralal | Kamlesh Verma | Radhey Shyam || 1962.
 MCQ: A second appeal lies to the High Court only on || any question of law | *a substantial question of law | questions of fact | questions of mixed fact and law || s.100 after 1976.
 MCQ: The first appellate court must deal with the trial court's reasons when reversing, as held in || Wander v Antox | *Santosh Hazari v Purushottam Tiwari | Dalpat Kumar | Daryao || 2001.
 MCQ: Local investigation by a commissioner is under || Order XXVI rule 1 | *Order XXVI rule 9 | Order XXXIX | Order XL || Order XXVI.
