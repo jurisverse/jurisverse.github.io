@@ -94,6 +94,11 @@ CASE: Sharad Birdhichand Sarda v State of Maharashtra (1984) :: Facts: Manju die
 
 - **Hearsay**: a statement by a person who did not perceive the fact; generally excluded because the maker is not under oath or cross-examination (s.55 [60]: oral evidence must be direct). Exceptions include res gestae, admissions, dying declarations and statements in public documents.
 
+## 2.3A Last seen theory and facts especially within knowledge
+- **Last seen together**: where the accused and the deceased were last seen alive together, and the time gap between then and the death is so small that the possibility of any other person being the author of the crime is ruled out, the circumstance is strong evidence against the accused.
+- **Limits**: the last seen circumstance alone, especially with a long time gap, is not enough to convict; it must be corroborated by other circumstances forming a complete chain (*Kanhaiya Lal v State of Rajasthan*, 2014).
+- **Section 109 BSA [s.106 IEA]**: when any fact is especially within the knowledge of any person, the burden of proving it is on him. This does not relieve the prosecution of proving its case, but once the prosecution establishes the basic facts, the accused's failure to give an explanation of facts within his knowledge (for example, how his wife died inside their house at night) is an additional link in the chain (*Trimukh Maroti Kirkan v State of Maharashtra*, 2006).
+
 ## 2.4 Presumptions
 A presumption is an inference the court draws from a proved fact (the basic fact) to another fact (the presumed fact). The BSA uses three kinds of wording, and each tells the court how much freedom it has.
 
@@ -137,6 +142,7 @@ A presumption is an inference the court draws from a proved fact (the basic fact
 * Fact, fact in issue, relevant fact; evidence only of facts in issue and relevant facts (s.3).
 * Oral and documentary evidence, including electronic; real evidence; primary and secondary evidence (s.58 now includes admissions).
 * Circumstantial evidence: five golden principles (Sharad Sarda); hearsay excluded with exceptions.
+* Last seen with a small time gap is strong but not alone sufficient (Kanhaiya Lal); s.109 BSA places the burden of facts within special knowledge on the accused (Trimukh Maroti Kirkan).
 * May presume, shall presume, conclusive proof; proved, disproved, not proved.
 * Evidence is weighed, not counted (s.139).
 * Proof standards: beyond reasonable doubt in criminal cases, preponderance of probabilities in civil cases; same prudent-man test (s.2(1)(j)).
@@ -151,6 +157,7 @@ QS: Proved, disproved, not proved
 QS: Vadivelu Thevar's three categories of witnesses
 QS: Conclusive proof
 
+MCQ: The last seen theory alone, without other circumstances, is insufficient for conviction, as held in || *Kanhaiya Lal v State of Rajasthan | Sharad Birdhichand Sarda | Pakala Narayana Swami | Malkhansingh || 2014.
 MCQ: The five golden principles of circumstantial evidence were laid down in || Pakala Narayana Swami | *Sharad Birdhichand Sarda v State of Maharashtra | Kashmira Singh | Rattan Singh || 1984.
 MCQ: Legitimacy under s.116 BSA is a matter of || may presume | *conclusive proof | shall presume | judicial notice || IEA s.112.
 MCQ: The number of witnesses required to prove a fact is || two | *no particular number | three | as the court fixes || s.139 BSA.
@@ -191,7 +198,18 @@ CASE: State (NCT of Delhi) v Navjot Sandhu (Parliament Attack case) (2005) :: Fa
 - **Section 12 [14]**: facts showing the existence of a state of mind (intention, knowledge, good faith, negligence, rashness, ill-will) or of body or bodily feeling, when that state is in issue or relevant.
 - **Section 13 [15]**: when it is in question whether an act was accidental or intentional, the fact that it formed part of a series of similar occurrences is relevant (the "similar facts" rule, as in *Makin v Attorney-General for New South Wales*, 1894).
 
+## 3.6 Identification and test identification parades
+- **Relevance**: facts that establish the identity of a person or thing are relevant under s.7 BSA [s.9 IEA].
+- **Test identification parade (TIP)**: held during investigation, usually before a Magistrate, where the witness picks out the suspect from among similar-looking persons. Its purpose is to test the witness's memory and to give the investigation direction. Identification of an arrested person may be ordered under s.54 BNSS [s.54A CrPC].
+- **Value**:
+  - identification in court (**dock identification**) is the substantive evidence; the TIP is not substantive evidence but corroborates it (*Malkhansingh v State of Madhya Pradesh*, 2003);
+  - where the witness did not know the accused before and saw him only briefly, dock identification without a prior TIP is weak, and courts look for corroboration;
+  - a TIP held after long delay, or after the accused was shown to witnesses or his photograph published, loses value;
+  - failure to hold a TIP does not make dock identification inadmissible.
+- **Precautions**: the accused should be kept masked or out of sight before the parade; the parade should have persons of similar age and appearance; police should not be present when witnesses identify; and the Magistrate should record objections.
+
 * Res gestae: same transaction (s.4), contemporaneity required (Gentela Vijayavardhan Rao; Ratten).
+* Dock identification is substantive evidence; a test identification parade only corroborates (Malkhansingh, 2003).
 * Occasion, cause and effect (s.5); motive, preparation and conduct (s.6); explanatory facts (s.7).
 * Conspirators' statements in furtherance of the common design (s.8; Navjot Sandhu).
 * Facts inconsistent or highly probable (s.9: alibi); custom (s.11); state of mind (s.12); series of similar acts (s.13).
@@ -199,10 +217,12 @@ CASE: State (NCT of Delhi) v Navjot Sandhu (Parliament Attack case) (2005) :: Fa
 QL: Explain the doctrine of res gestae with reference to decided cases.
 QL: Discuss the relevance of statements of co-conspirators under s.8 BSA.
 QL: When do facts not otherwise relevant become relevant? Explain the plea of alibi.
+QS: Test identification parade
 QS: Motive, preparation and conduct
 QS: Similar facts rule
 QS: Relevance of custom
 
+MCQ: A test identification parade is || substantive evidence | *corroborative evidence, the substantive evidence being identification in court | inadmissible | conclusive proof || Malkhansingh v State of MP, 2003.
 MCQ: Res gestae statements must be contemporaneous, as held in || Navjot Sandhu | *Gentela Vijayavardhan Rao v State of AP | Sharad Sarda | Kashmira Singh || 1996.
 MCQ: The plea of alibi is relevant under || s.4 | *s.9 BSA | s.12 | s.13 || IEA s.11.
 
@@ -256,6 +276,8 @@ CASE: State of Uttar Pradesh v Deoman Upadhyaya (1960) :: Facts: An accused, whi
 
 CASE: Kashmira Singh v State of Madhya Pradesh (1952) :: Facts: Several persons were tried for the murder of a child, and one accused's confession implicated another. || Issue: What is the value of a co-accused's confession? || Held: It is not evidence in the ordinary sense. The court must first marshal the other evidence against the accused, and only then use the co-accused's confession to lend assurance to the conclusion; it cannot be the foundation of a conviction. || Significance: Affirmed in Haricharan Kurmi v State of Bihar (1964); now s.24 BSA.
 
+- **Weight**: a confession of a co-accused is not substantive evidence; it is much weaker than an accomplice's evidence because it is not on oath or tested by cross-examination. The court must first consider the other evidence and may use the confession only to lend assurance to a conclusion already reached on that evidence (*Bhuboni Sahu v The King*, 1949, approved in *Kashmira Singh*).
+
 ## 4.6 Retracted confessions
 - A **retracted confession** is one the accused made (usually before a Magistrate under s.183 BNSS [s.164 CrPC]) and later withdrew, typically claiming that it was obtained by pressure or was false.
 - **Can it be relied on?** Yes. A retracted confession can be the basis of a conviction if the court is satisfied that it was voluntary and true. As a rule of prudence, however, courts look for corroboration in material particulars, though not of every detail (*Pyare Lal Bhargava v State of Rajasthan*, 1963).
@@ -272,6 +294,7 @@ CASE: Amlesh Kumar v State of Bihar (2025) :: Facts: Narco-analysis tests were s
 
 * Narco-analysis results not enough for conviction (Amlesh Kumar, 2025).
 * Admissions are substantive evidence against the maker, but not conclusive (ss.15 to 25).
+* A co-accused's confession only lends assurance to other evidence (Bhuboni Sahu; Kashmira Singh).
 * A confession must admit the offence or substantially all its facts (Pakala Narayana Swami); it is read as a whole (Palvinder Kaur).
 * Inducement (s.22), police (s.23(1)), custody (s.23(2)); discovery proviso (Pulukuri Kottaya; Deoman Upadhyaya).
 * Co-accused confession only lends assurance (s.24; Kashmira Singh; Haricharan Kurmi).
@@ -497,6 +520,8 @@ MCQ: The constitutional validity of s.63(4) BSA was upheld in || Arjun Panditrao
 
 CASE: State of Punjab v Sodhi Sukhdev Singh (1961) :: Facts: A district judge removed from service sued the State and sought production of documents, including the Public Service Commission's report on his case. The State claimed privilege. || Issue: Who decides whether a document is privileged as an affair of State? || Held: The head of department decides whether disclosure would harm the public interest; the court may decide the preliminary question whether the document relates to affairs of State, but cannot inspect it. || Significance: Later, in S.P. Gupta (1981), the Court held it may inspect documents and that the claim of privilege is not conclusive.
 
+- **Who decides**: the court, not the department, finally decides whether a document relates to affairs of State and whether its disclosure would injure the public interest; the court may inspect the document for this purpose (*State of UP v Raj Narain*, 1975, the "Blue Book" case; *S.P. Gupta v Union of India*, 1981). The minister or head of department must file an affidavit claiming privilege.
+
 ## 9.3 Professional privilege (ss.132 and 133 [126 to 129])
 - **Advocate's duty of silence** (s.132): no advocate shall, without the client's express consent, disclose any communication made to him by or on behalf of the client in the course and for the purpose of his employment, or state the contents of any document he has come to know in that course, or disclose any advice he gave.
 - **Exceptions**: the privilege does not protect (a) any communication made in furtherance of an illegal purpose, or (b) any fact observed by the advocate in the course of his employment showing that a crime or fraud has been committed since the employment began. It does not matter whether the advocate's attention was drawn to the fact by the client.
@@ -526,6 +551,13 @@ CASE: Rameshwar v State of Rajasthan (1952) :: Facts: A young girl was sexually 
   - re-examination is directed to explaining matters raised in cross-examination; if a new matter is introduced with the court's permission, the adverse party may cross-examine on it.
 - **Questions by the judge** (s.168 [165]): the judge may, to discover or obtain proper proof of relevant facts, ask any question he pleases, of any witness or party, in any form, at any time, and may order production of any document. No objection lies, though the judgment must still be based on relevant and properly proved facts.
 - **Recording in practice**: in civil cases the examination-in-chief is given on affidavit (Order XVIII rule 4 CPC); in criminal trials the evidence of each witness is recorded by the judge, and may be recorded by audio-video electronic means under the BNSS.
+
+## 9.5A Refreshing memory and production of documents (ss.162 to 165 [159 to 162])
+- **Refreshing memory** (s.162 [159]): a witness may refresh his memory while under examination by referring to any writing made by himself at the time of the transaction, or so soon afterwards that the court considers the transaction was fresh in his memory, or made by another person and read by him within that time and known by him to be correct. An expert may refresh his memory by reference to professional treatises.
+- **Testimony to facts stated in a document** (s.163 [160]): a witness may testify to facts mentioned in such a document, though he has no specific recollection of the facts, if he is sure the facts were correctly recorded.
+- **Right of the adverse party** (s.164 [161]): any writing used to refresh memory must be produced and shown to the adverse party, who may cross-examine the witness on it.
+- **Production of documents** (s.165 [162]): a witness summoned to produce a document must bring it to court, notwithstanding any objection to its production or admissibility; the court decides the objection, and may inspect the document unless it relates to matters of State.
+- **Police diary**: a police officer may use the case diary to refresh his memory, in which case the accused may see the relevant entries and cross-examine on them.
 
 ## 9.6 Leading questions (s.146 [141 to 143])
 - **Meaning**: a leading question is one that suggests the answer the questioner wishes or expects to receive. "Did you see A stab B with a knife?" is leading; "What did you see?" is not.
@@ -577,6 +609,7 @@ CASE: State of HP v Hukum Chand (2026) :: Facts: A witness's testimony contained
 
 * Advocates cannot be summoned for advice given to clients (2025).
 * All persons are competent unless incapable (s.124); child witnesses (Dattu Ramrao Sakhare).
+* The court decides State privilege and may inspect (Raj Narain, 1975); a witness may refresh memory from contemporaneous writings, which the adverse party may inspect (ss.162 to 164).
 * State privilege (s.129; Sodhi Sukhdev Singh; S.P. Gupta); professional privilege (ss.132 and 133).
 * Accomplice evidence: competent but needs corroboration as a rule of prudence (s.138; Rameshwar).
 * Order of examination; leading questions (s.146); lawful questions in cross (s.149); compulsion to answer (ss.150 and 156).
@@ -588,12 +621,14 @@ CASE: State of HP v Hukum Chand (2026) :: Facts: A witness's testimony contained
 QL: Discuss the evidentiary value of the testimony of an accomplice with reference to s.138 and illustration (b) to s.119 BSA.
 QL: What is a hostile witness? What is the value of the evidence of a hostile witness?
 QL: Discuss State privilege and professional privilege under the BSA.
+QS: Refreshing memory
 QS: Leading questions
 QS: Competency of a child witness
 QS: Impeaching the credit of a witness
 QS: Section 168 BSA: judge's power to put questions
 QS: Finality of answers to questions on credit
 
+MCQ: Who finally decides a claim of State privilege over an unpublished official record? || The minister | The head of department | *The court, which may inspect the document | Parliament || State of UP v Raj Narain, 1975.
 MCQ: The evidence of a hostile witness need not be rejected wholly, as held in || Rameshwar | *Sat Paul v Delhi Administration | Sodhi Sukhdev Singh | Dattu Ramrao Sakhare || 1976.
 MCQ: Leading questions may be asked as of right in || examination-in-chief | *cross-examination | re-examination | none || s.146 BSA.
 MCQ: The court may inspect documents for which State privilege is claimed, as held in || Sodhi Sukhdev Singh | *S.P. Gupta v Union of India | Rameshwar | Sat Paul || 1981.
