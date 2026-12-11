@@ -108,7 +108,8 @@ TIP: For "Who is a Hindu?", write out s.2 of the HMA in three parts (Hindus by r
 5. **Mahr (dower)**: a sum of money or property that the wife is entitled to receive from the husband in consideration of the marriage. It is an obligation imposed by law as a mark of respect for the wife, not a price.
    - It need not be fixed: if no mahr is specified, or the parties agree there will be none, the marriage is still valid and the wife gets **proper dower** (mahr-ul-mithl), fixed by reference to the dower of women of her father's family.
    - **Specified dower** may be **prompt** (muajjal: payable on demand) or **deferred** (muwajjal: payable on death or divorce).
-   - The wife may refuse cohabitation until prompt dower is paid (*Abdul Kadir*), and a widow in lawful possession of her husband's property may retain it until her dower is paid.
+   - The wife may refuse cohabitation until prompt dower is paid (*Abdul Kadir*), and a widow in lawful possession of her husband's property may retain it until her dower is paid. This right of retention does not give her title, and she cannot sell the property (*Maina Bibi v Chaudhri Vakil Ahmad*, 1924).
+   - Unpaid dower is a debt: the wife or widow may sue for it, and it ranks with other unsecured debts against the husband's estate.
    - Minimum: ten dirhams in Hanafi law; no minimum in Shia law, where proper dower should not exceed 500 dirhams.
 6. **Absence of impediments**: the parties must not be within the prohibited relationships, and no other bar must exist (1.5.4).
 
@@ -161,7 +162,7 @@ There are three different questions: what Muslim personal law says, what the Chr
 - If the Christian partner genuinely converts to Islam before the marriage, s.4 no longer applies and the nikah governs. The conversion must be genuine; conversion only to obtain a marriage or to escape an existing marriage is not respected by courts (*Sarla Mudgal*, 1995; *Lily Thomas*, 2000; see 3.1).
 
 **C. The Special Marriage Act, 1954: the secular route**
-- Any two persons may marry under the SMA **without either changing religion** (1.5.9 for the procedure: notice, thirty days for objections, three witnesses, certificate).
+- Any two persons may marry under the SMA **without either changing religion** (1.5.10 for the procedure: notice, thirty days for objections, three witnesses, certificate).
 - **Consequences**:
   - succession to the property of the spouses and their children is governed by the **Indian Succession Act, 1925**, not by Muslim or Christian personal law (s.21 SMA);
   - the marriage is monogamous: a second marriage during its subsistence is void and bigamy is an offence (ss.4, 43, 44);
@@ -213,7 +214,10 @@ There are three different questions: what Muslim personal law says, what the Chr
 - The wife becomes entitled to mahr and to maintenance.
 - Mutual rights of inheritance arise.
 - Prohibited degrees of affinity are created.
-- The wife must observe **iddat** on divorce or the husband's death (three menstrual courses after divorce if the marriage was consummated; four months and ten days after death).
+- The wife must observe **iddat** before she can remarry:
+  - on **divorce** after consummation: three menstrual courses (three lunar months if she does not menstruate); no iddat if the marriage was not consummated;
+  - on the husband's **death**: four months and ten days, whether or not the marriage was consummated;
+  - if she is **pregnant**: until delivery (under Shia law, on death, the longer of delivery and four months and ten days).
 - The wife does not lose her legal identity or property: she remains owner of her property and can sue and contract in her own name.
 - Neither spouse acquires rights in the other's property during the marriage.
 
@@ -232,15 +236,50 @@ There are three different questions: what Muslim personal law says, what the Chr
 - Muslim law does not require registration, but the Supreme Court directed that marriages of all citizens be compulsorily registered under State laws (*Seema v Ashwani Kumar*, 2006).
 - Some States have specific laws, such as the **Assam Compulsory Registration of Muslim Marriages and Divorces Act, 2024**, which replaced the 1935 Act and forbids registration of child marriages. In Uttarakhand, the Uniform Civil Code, 2024 (in force from January 2025) requires registration of marriages and prohibits polygamy and halala for residents other than Scheduled Tribes (Unit 9).
 
-### 1.5.9 How other marriages are solemnised
-- **Hindu marriage**:
-  - conditions in **s.5 HMA**: monogamy, mental capacity, age (21 and 18), and no prohibited relationship or sapinda relationship unless custom permits (see 4.3);
-  - **ceremonies** (s.7): a Hindu marriage may be solemnised according to the customary rites and ceremonies of either party; where they include the **saptapadi** (seven steps before the sacred fire), the marriage is complete and binding when the seventh step is taken;
-  - proof of the essential ceremonies is required, for example in a bigamy prosecution (*Bhaurao Shankar Lokhande v State of Maharashtra*, 1965); without the ceremonies there is no valid Hindu marriage, and a registration certificate alone does not prove one (*Dolly Rani v Manish Kumar Chanchal*, 2024);
-  - registration (s.8) is for proof, and its absence does not invalidate the marriage.
-- **Christian marriage** (Indian Christian Marriage Act, 1872): solemnised by a licensed minister of religion, a clergyman of the Church of England or Scotland, a Marriage Registrar, or a person licensed to solemnise marriages between Indian Christians (s.5); after notice, ordinarily between 6 a.m. and 7 p.m. (s.10), in the presence of at least two witnesses.
-- **Special Marriage Act, 1954** (any two persons, of any religion): notice to the Marriage Officer of the district where at least one party has lived for thirty days (s.5); publication and thirty days for objections (s.7); declaration signed by both parties and three witnesses (s.11); solemnisation in any form, with each party saying to the other that he or she takes the other as lawful wife or husband (s.12); and a marriage certificate (s.13). Existing marriages may also be registered under s.15.
+### 1.5.9 Hindu marriage: conditions and ceremonies
+SEC: s.5, HMA :: A marriage may be solemnised between any two Hindus if: (i) neither party has a spouse living at the time of the marriage; (ii) at the time of the marriage, neither party (a) is incapable of giving a valid consent in consequence of unsoundness of mind, or (b) though capable of giving a valid consent, has been suffering from mental disorder of such a kind or to such an extent as to be unfit for marriage and the procreation of children, or (c) has been subject to recurrent attacks of insanity; (iii) the bridegroom has completed twenty-one years and the bride eighteen years; (iv) the parties are not within the degrees of prohibited relationship, unless the custom or usage governing each of them permits such a marriage; (v) the parties are not sapindas of each other, unless the custom or usage governing each of them permits such a marriage.
+- **Clause (vi)** (consent of the guardian of a bride under eighteen) was omitted in 1978.
+- **Degrees of prohibited relationship** (s.3(g)): two persons are within these degrees if:
+  - one is a lineal ascendant of the other;
+  - one was the wife or husband of a lineal ascendant or descendant of the other;
+  - one was the wife of the brother, or of the father's or mother's brother, or of the grandfather's or grandmother's brother of the other;
+  - they are brother and sister, uncle and niece, aunt and nephew, or children of a brother and sister, or of two brothers, or of two sisters.
+  Relationships include those by half or uterine blood, by full blood, illegitimate as well as legitimate, and by adoption.
+- **Sapinda relationship** (s.3(f)): extends as far as the **third generation** (inclusive) in the line of ascent through the **mother**, and the **fifth** (inclusive) through the **father**, counting the person concerned as the first generation. Two persons are sapindas if one is a lineal ascendant of the other within these limits, or if they have a common lineal ascendant within these limits.
+- **Custom**: a custom permitting a prohibited or sapinda marriage (for example, cross-cousin marriage in parts of South India) must be ancient, certain, reasonable and not opposed to public policy, and must govern **both** parties (s.3(a)). The Delhi High Court upheld the sapinda bar against a challenge under Art. 14 (*Neetu Grover v Union of India*, 2024).
+- **Consequences of breach**:
 
+| Condition broken | Effect on marriage | Punishment |
+|---|---|---|
+| (i) spouse living | Void (s.11) | Bigamy (s.17 HMA, read with s.82 BNS) |
+| (ii) mental capacity | Voidable (s.12(1)(b)) | None |
+| (iii) age | Valid under the HMA, but voidable under the PCMA, 2006 | Rigorous imprisonment up to two years, or fine up to ₹1 lakh, or both (s.18(a)) |
+| (iv) prohibited degrees | Void (s.11) | Simple imprisonment up to one month, or fine up to ₹1,000, or both (s.18(b)) |
+| (v) sapinda | Void (s.11) | Same as (iv) |
+- **Ceremonies** (s.7): a Hindu marriage may be solemnised in accordance with the customary rites and ceremonies of either party. Where they include the **saptapadi** (the taking of seven steps by the bride and bridegroom jointly before the sacred fire), the marriage becomes complete and binding when the seventh step is taken.
+  - Proof of the essential ceremonies is required, for example in a bigamy prosecution (*Bhaurao Shankar Lokhande v State of Maharashtra*, 1965).
+  - Without the ceremonies there is no valid Hindu marriage, and a registration certificate alone does not prove one (*Dolly Rani v Manish Kumar Chanchal*, 2024).
+  - **Self-respect (suyamariyathai) marriages** in Tamil Nadu, solemnised by exchange of garlands or rings or tying the thali before relatives or friends, are valid under s.7A (a Tamil Nadu amendment).
+  - **Sikh** marriages by the Anand Karaj ceremony are valid under the **Anand Marriage Act, 1909**, and since 2012 can be registered under it.
+- **Registration** (s.8): States may make rules for registration; registration is for proof, and its absence does not invalidate the marriage, though State rules may impose a fine.
+
+### 1.5.10 Christian, Parsi and Special Marriage Act marriages
+- **Christian marriage** (Indian Christian Marriage Act, 1872):
+  - every marriage where one or both parties are Christians must be solemnised under the Act (s.4);
+  - it may be solemnised by a licensed minister of religion, a clergyman of the Church of England or Scotland, a Marriage Registrar, or a person licensed to solemnise marriages between Indian Christians (s.5);
+  - after notice, ordinarily between 6 a.m. and 7 p.m. (s.10), in the presence of at least two witnesses;
+  - for marriages of **Indian Christians** by a licensed person under Part VI (s.60): the man must be at least 21 and the woman at least 18, neither may have a living spouse, and each must declare before the licensed person and two witnesses that they take each other as lawful husband and wife;
+  - prohibited degrees are those under the rules of the party's church.
+- **Parsi marriage** (Parsi Marriage and Divorce Act, 1936, s.3): valid only if:
+  - the parties are not within the prohibited degrees of consanguinity or affinity in Schedule I;
+  - it is solemnised by the Parsi ceremony called **ashirvad**, by a Parsi priest, in the presence of two Parsi witnesses besides the priest;
+  - the man has completed 21 and the woman 18 years.
+  The marriage must be registered by the priest (s.6), but failure to register does not invalidate it. A Parsi who marries a non-Parsi must use the Special Marriage Act.
+- **Special Marriage Act, 1954** (any two persons, of any religion):
+  - conditions (s.4): neither party has a living spouse; both are capable of valid consent and not suffering from a mental disorder making them unfit for marriage and procreation; the man is at least 21 and the woman at least 18; they are not within the degrees of prohibited relationship in the First Schedule, except where a custom governing at least one of the parties permits the marriage;
+  - notice to the Marriage Officer of the district where at least one party has lived for thirty days (s.5); publication and thirty days for objections (s.7);
+  - declaration signed by both parties and three witnesses (s.11); solemnisation in any form, with each party saying to the other in the presence of the Marriage Officer and witnesses that he or she takes the other as lawful wife or husband (s.12); and a marriage certificate, which is conclusive evidence of the marriage (s.13);
+  - existing marriages solemnised in other forms may be registered under the Act (s.15).
 
 * Hindu marriage is a sacrament; Muslim marriage is a civil contract (Abdul Kadir v Salima); Christian marriage is sacramental and monogamous.
 * Families are classified by lineage, authority, residence and size.
@@ -251,6 +290,8 @@ There are three different questions: what Muslim personal law says, what the Chr
 * Sunni law has valid, irregular and void marriages; Shia law only valid and void, and recognises muta (fixed term, fixed dower).
 * A Sunni Muslim man may marry a Christian or Jewish woman (kitabiya) without her converting; a Muslim woman may not marry a non-Muslim; Shia law allows only muta with a kitabiya. But s.4 of the Christian Marriage Act makes any marriage of a Christian not solemnised under that Act void, so the safe routes are the ICMA or the Special Marriage Act.
 * A Muslim man's marriage with an unconverted Hindu woman is irregular: the child is legitimate and inherits, the wife does not inherit (Mohammed Salim, 2019). A Hindu–Muslim or Hindu–Christian marriage by Hindu rites is void (Gullipilli Sowria Raj, 2009); the Special Marriage Act is the route.
+* s.5 HMA conditions: breach of (i), (iv) or (v) makes the marriage void (s.11), of (ii) voidable (s.12); breach of (iii) is punishable (s.18). Sapinda: three generations through the mother, five through the father (s.3(f)).
+* Parsi marriage needs the ashirvad ceremony by a priest and two Parsi witnesses (s.3, 1936 Act); Christian marriage must follow the ICMA (s.4); SMA marriage by notice, objections, declaration and certificate.
 * Hindu marriage is complete on the seventh step of saptapadi where that is the custom (s.7 HMA); ceremonies must be proved (Dolly Rani, 2024).
 * Hindu law sources: Shruti, Smriti, commentaries (Mitakshara, Dayabhaga), custom, and modern legislation.
 
@@ -271,7 +312,12 @@ QS: Muta marriage
 QS: Mahr (dower)
 QS: Guardianship in marriage under Muslim law
 QS: Saptapadi and s.7 HMA
+QS: Sapinda relationship and degrees of prohibited relationship
+QS: Iddat
+QS: Ashirvad ceremony under Parsi law
 
+MCQ: Under s.3(f) HMA, sapinda relationship extends || three generations through the father and five through the mother | *three generations through the mother and five through the father | five generations on both sides | seven generations through the father || Counting the person as the first generation.
+MCQ: A widow's right to retain her husband's property until her dower is paid does not give her title, as held in || Abdul Kadir v Salima | *Maina Bibi v Chaudhri Vakil Ahmad | Mohammed Salim | Anis Begum || Privy Council, 1924.
 MCQ: In Mohammed Salim v Shamsudeen (2019), the marriage of a Muslim man with an unconverted Hindu woman was held || void, and the child illegitimate | *irregular, and the child legitimate and entitled to inherit | valid in all respects | valid only if registered || The wife does not inherit from the husband.
 MCQ: A marriage between a Christian man and a Hindu woman under Hindu rites was held void in || Sarla Mudgal | Lily Thomas | *Gullipilli Sowria Raj v Bandaru Pavani | Shafin Jahan || 2009; s.5 HMA requires both to be Hindus.
 MCQ: Under Sunni law, the marriage of a Muslim man with a Christian woman who does not convert is || void | irregular | *valid | valid only as muta || She is a kitabiya; under Shia law only muta is valid.
