@@ -971,10 +971,68 @@ END
 
 TIP: For your record, write each draft by hand in the prescribed format, with a short note above it listing the provisions that govern it (for example, "Will: ss.59, 63 and 67 ISA; s.18 Registration Act"). In the viva, be ready to explain each clause.
 
+## 9.4 Other common instruments and petitions
+- **Agreement of sale**: creates no interest in the property (s.54 TPA), but gives a right to specific performance. It must state the parties, property, price, advance paid, time for completion, who bears the cost of stamp duty and registration, and the consequences of default. An agreement of sale with possession must be registered to support a defence of part performance (s.53A TPA; s.17(1A) Registration Act).
+- **Partnership deed**: name, business, place, duration, capital, profit-sharing ratio, interest on capital and drawings, salaries, accounts and audit, admission and retirement, dissolution, and an arbitration clause. Registration of the firm (s.58, Partnership Act) is not compulsory, but an unregistered firm cannot sue third parties or partners to enforce contract rights (s.69).
+- **Legal notice under s.80 CPC**: before suing the government or a public officer for an act done in official capacity, two months' notice must be given, stating the name, description and residence of the plaintiff, the cause of action, and the relief claimed.
+- **Caveat** (s.148A CPC): filed by a person who expects an application for an interim order; valid for ninety days.
+- **Consumer complaint** (Consumer Protection Act, 2019): filed before the District, State or National Commission depending on the value of the goods or services paid for; states the complainant, opposite party, facts, deficiency or unfair trade practice, and the relief sought; filed within two years of the cause of action (s.69), with fee as prescribed, and may be filed online (e-Daakhil).
+- **Petition for divorce by mutual consent** (s.13B HMA): a joint petition stating that the parties have lived separately for one year or more, have not been able to live together, and have mutually agreed to dissolve the marriage, with terms on alimony, custody and return of articles. The second motion is made after six months (which the court may waive).
+
+DRAFT: Agreement of sale (key clauses)
+**AGREEMENT OF SALE**
+This Agreement of Sale is made at Nellore on [date] between:
+[Vendor], son of [ ], aged [ ], residing at [ ] (the "Vendor"); and
+[Purchaser], son of [ ], aged [ ], residing at [ ] (the "Purchaser").
+
+1. The Vendor is the absolute owner of the property described in the
+   Schedule, having acquired it under sale deed No. [ ] dated [ ].
+2. The Vendor agrees to sell and the Purchaser agrees to buy the
+   Schedule property for ₹[ ] (Rupees [ ] only).
+3. The Purchaser has paid ₹[ ] as advance this day, which the Vendor
+   acknowledges. The balance of ₹[ ] shall be paid on or before [date],
+   on which date the Vendor shall execute and register a sale deed.
+4. The Vendor shall deliver all title deeds, obtain an encumbrance
+   certificate, and clear all encumbrances before registration.
+5. If the Vendor fails to complete the sale, the Purchaser may seek
+   specific performance; if the Purchaser fails to pay the balance in
+   time, the Vendor may forfeit ₹[ ] of the advance as earnest money.
+6. Stamp duty and registration charges shall be borne by the Purchaser.
+
+SCHEDULE: [survey number, extent, boundaries]
+VENDOR                         PURCHASER
+Witnesses: 1. [ ]   2. [ ]
+END
+
+DRAFT: Notice under section 80 CPC (short form)
+To
+The Secretary to Government, [Department], Government of Andhra Pradesh,
+Amaravati; and
+The District Collector, Nellore.
+
+Sir,
+Under instructions from my client [name, description, residence], I
+give you notice under section 80 of the Code of Civil Procedure, 1908:
+
+1. My client is the owner of land in Survey No. [ ], [village].
+2. On [date], officers of your Department demolished the compound wall
+   on the land without notice or authority of law, causing loss of
+   ₹[ ].
+3. My client therefore calls upon you to pay ₹[ ] with interest at
+   [ ]% within two months of receipt of this notice, failing which my
+   client will institute a suit for recovery of damages and a permanent
+   injunction, at your risk as to costs.
+
+[Advocate], Nellore                                       [date]
+END
+
+* Agreement of sale, partnership deed, s.80 notice, caveat, consumer complaint and s.13B petition: the essentials of each.
 * Promissory note: unconditional written promise, signed, stamped; not registrable (s.4 NI Act).
 * Power of attorney: general or special; notarised or registered; ends on revocation, death or completion; does not transfer title.
 * Will: capacity (s.59), execution with two attesting witnesses (s.63), beneficiary-witness bequest void (s.67); no stamp; registration optional; probate no longer compulsory.
 
+QL: Draft an agreement of sale of a residential house, and explain its legal effect.
+QL: Draft a notice under s.80 CPC to the State Government.
 QL: Draft a will of a person who wishes to divide his property among his wife and children. What are the formalities of a valid will?
 QL: Draft a special power of attorney. When does a power of attorney terminate?
 QL: Draft a promissory note payable on demand. What are its essentials?
