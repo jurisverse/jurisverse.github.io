@@ -1217,6 +1217,12 @@ CASE: Warner Bros Pictures v Nelson (1937) :: Facts: The actress Bette Davis (Mr
 - **Specific Relief Act**: on rescission, the court may require the party to whom relief is granted to restore benefits and make compensation (s.30); on cancellation of an instrument, similar restoration may be ordered (s.33); and where a minor successfully resists a suit on the ground that he was not competent to contract, the court may require him to restore any benefit he received, so far as he has received it (s.33(2)(b)).
 - **Basis**: unjust enrichment: no one should retain a benefit received under a transaction that has failed (see Unit 9 on quasi-contracts).
 
+## 10.5A Rectification of instruments: s.26, SRA
+- **When available**: where, through **fraud** or a **mutual mistake** of the parties, a contract or other written instrument (other than the articles of association of a company) does not express their real intention, either party may sue to have it rectified, or claim rectification in any suit where a right under the instrument is in issue.
+- **Conditions**: there must have been a prior concluded agreement; the written instrument must fail to express it; and the mistake must be mutual (a unilateral mistake is not enough, unless the other party knew of it and kept silent, which amounts to fraud).
+- **Court's approach**: the court rectifies the document to accord with the true agreement, if this can be done without prejudice to rights acquired by third persons in good faith and for value, and may then specifically enforce the rectified contract if the plaintiff asks for it.
+- **Contrast**: rescission ends a contract; cancellation removes a void or voidable instrument; rectification corrects the document so that it records what the parties actually agreed.
+
 ## 10.6 Rescission: ss.27 to 30, SRA
 A party may sue to have a contract rescinded where it is voidable or terminable by the plaintiff, or unlawful for causes not apparent on its face and the defendant is more to blame. Rescission is refused where the plaintiff has ratified the contract, where parties cannot be substantially restored to their original position, where third parties have acquired rights in good faith for value, or where only part of the contract is sought to be rescinded and that part is not severable (s.27(2)).
 
