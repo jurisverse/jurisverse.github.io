@@ -526,6 +526,14 @@ SEC: Muslim Women (Protection of Rights on Marriage) Act, 2019 :: Any pronouncem
 
 ## Judicial resolution under the Dissolution of Muslim Marriages Act, 1939
 SEC: s.2, DMMA, 1939 :: A Muslim woman may obtain a decree for dissolution on any of these grounds: (i) whereabouts of the husband not known for four years; (ii) husband has neglected or failed to provide for her maintenance for two years; (iii) husband sentenced to imprisonment for seven years or more; (iv) husband failed without reasonable cause to perform his marital obligations for three years; (v) husband was impotent at the time of marriage and continues to be so; (vi) husband insane for two years, or suffering from leprosy or a virulent venereal disease; (vii) she, having been given in marriage by her father or guardian before fifteen, repudiated the marriage before eighteen, provided it was not consummated; (viii) cruelty, including habitual assault, associating with women of evil repute, forcing her to lead an immoral life, disposing of her property, obstructing her religious practice, and unequal treatment where he has more than one wife; (ix) any other ground recognised as valid under Muslim law.
+- **Qualifications in s.2**:
+  - a decree on ground (i) (husband missing for four years) does not take effect for six months; if the husband appears within that time, personally or through an agent, and satisfies the court that he is prepared to perform his conjugal duties, the decree is set aside;
+  - no decree is passed on ground (iii) (imprisonment) until the sentence has become final;
+  - before passing a decree on ground (v) (impotence), the court must, on the husband's application, give him one year to satisfy it that he has ceased to be impotent;
+  - **cruelty** (ground (viii)) includes: habitually assaulting her or making her life miserable by cruelty of conduct, even without physical ill-treatment; associating with women of evil repute or leading an infamous life; attempting to force her to lead an immoral life; disposing of her property or preventing her from exercising her legal rights over it; obstructing her religious observance; and, if he has more than one wife, not treating her equitably in accordance with the Quran.
+- **Ground (ix)**: any other ground recognised as valid for dissolution under Muslim law, such as lian (a false charge of adultery by the husband).
+- **Apostasy** (s.4): the renunciation of Islam by a married Muslim woman, or her conversion to another faith, does not by itself dissolve the marriage; she may seek dissolution on the grounds in s.2. This does not apply to a woman converted to Islam from another faith who re-embraces her former faith.
+- **Dower** (s.5): dissolution under the Act does not affect her rights to dower.
 
 ## 4.2 Judicial resolution: fault theory and breakdown theory
 | Theory | Basis | Examples in Indian law |
@@ -648,6 +656,26 @@ CASE: Narendra v K. Meena (2016) :: Facts: A husband sought divorce, alleging th
 | Wife's additional grounds: husband's pre-1955 polygamy; rape, sodomy or bestiality by husband; non-resumption of cohabitation one year after a maintenance order; option of puberty | 13(2) |
 Leprosy was removed as a ground by the Personal Laws (Amendment) Act, 2019.
 
+## 4.10A Divorce under the Indian Divorce Act, Special Marriage Act and Parsi law
+| Ground | Indian Divorce Act, 1869 (s.10, as amended in 2001) | Special Marriage Act, 1954 (s.27) | Parsi Marriage and Divorce Act, 1936 (s.32) |
+|---|---|---|---|
+| Adultery | Yes | Yes | Yes (with fornication, bigamy, rape or an unnatural offence) |
+| Cruelty | Yes (reasonable apprehension of harm or injury) | Yes | Yes |
+| Desertion | Two years | Two years | Two years |
+| Conversion | Respondent ceased to be a Christian | Not a ground | Respondent ceased to be a Parsi |
+| Unsound mind | Incurably of unsound mind for two years | Incurably of unsound mind, or continuous or intermittent mental disorder | Unsound mind at marriage and continuing, or incurably of unsound mind for two years |
+| Venereal disease | Two years, in a communicable form | In a communicable form | Infecting the plaintiff with venereal disease |
+| Not heard of as alive | Seven years | Seven years | Seven years |
+| Non-consummation | Wilful refusal to consummate | Ground for nullity (s.25) | Wilful refusal within one year |
+| Imprisonment | Not a ground | Undergoing a sentence of seven years or more | Sentenced to seven years or more and one year served |
+| After decree of RCR or judicial separation | Failure to comply with an RCR decree for two years | No resumption for one year (s.27(2)) | No resumption for one year (s.32A) |
+| Wife's additional grounds | Husband guilty of rape, sodomy or bestiality (s.10(2)) | Rape, sodomy or bestiality; no cohabitation for one year after a maintenance order (s.27(1A)) | Maintenance order and no cohabitation for one year |
+| Mutual consent | Separation for two years (s.10A) | Separation for one year (s.28) | Separation for one year (s.32B) |
+- **Christians**: before 2001, a wife had to prove adultery coupled with another matrimonial offence, while a husband needed only to prove adultery. Courts had criticised this as discriminatory, and the **Indian Divorce (Amendment) Act, 2001** made the grounds equal and added divorce by mutual consent.
+- **Parsis**: suits are tried by Parsi Matrimonial Courts, where the judge is aided by Parsi **delegates** who decide questions of fact.
+- **Leprosy** was removed as a ground from all these laws by the Personal Laws (Amendment) Act, 2019.
+- **Irretrievable breakdown**: none of these Acts recognises it as a ground, but the Supreme Court may dissolve any marriage on this basis under Art. 142 (*Shilpa Sailesh v Varun Sreenivasan*, 2023).
+
 ## 4.11 Divorce by mutual consent
 | Law | Provision | Conditions |
 |---|---|---|
@@ -690,6 +718,8 @@ CASE: Ann Saurabh Dutt v Saurabh Dutt (2026) :: Facts: A husband sought divorce 
 
 * Foreign divorce on non-HMA ground invalid (Kale, 2026); irretrievable breakdown only under Art. 142.
 * Muslim divorce: talaq (ahsan, hasan; biddat void since Shayara Bano and the 2019 Act), tafweez, khula, mubarat; judicial divorce under DMMA, 1939, s.2.
+* DMMA qualifications: six months' wait for a missing husband, one year for impotence, cruelty broadly defined; apostasy does not dissolve the marriage (s.4).
+* Christian, SMA and Parsi divorce grounds are similar to the HMA; mutual consent needs two years' separation under s.10A Divorce Act, one year under s.28 SMA and s.32B Parsi Act.
 * Indian law combines fault, consent and limited breakdown theories; the Supreme Court can dissolve marriages for irretrievable breakdown under Art. 142 (Shilpa Sailesh).
 * Void (s.11) and voidable (s.12) marriages differ in effect and who may sue.
 * RCR upheld in Saroj Rani; challenge pending.
@@ -712,6 +742,8 @@ QS: Constructive desertion
 QS: Condonation
 QS: Divorce by mutual consent
 
+MCQ: Under the Indian Divorce Act, divorce by mutual consent requires the parties to have lived separately for at least || six months | one year | *two years | three years || s.10A, added in 2001.
+MCQ: Under s.4 DMMA, the conversion of a married Muslim woman to another faith || *does not by itself dissolve the marriage | dissolves it automatically | makes it irregular | is a ground only for the husband || She may seek dissolution on the grounds in s.2.
 MCQ: Instant triple talaq was set aside in || Shah Bano | *Shayara Bano | Shamim Ara | Danial Latifi || 2017 Constitution Bench.
 MCQ: The standard of proof in matrimonial cases is || beyond reasonable doubt | *preponderance of probabilities | prima facie | conclusive proof || N.G. Dastane (1975).
 MCQ: The constitutional validity of s.9 HMA was upheld by the Supreme Court in || T. Sareetha | Harvinder Kaur | *Saroj Rani v Sudarshan Kumar Chadha | Naveen Kohli || 1984.
@@ -1055,20 +1087,36 @@ CASE: Supriyo v Union of India (2023) :: Facts: Same-sex couples and others aske
 
 TIP: Link each social process to a concrete legal change. For example: industrialisation and urbanisation led to nuclear families, which in turn created the need for the Senior Citizens Act, 2007 and maintenance remedies for parents.
 
+## 7.4 Assisted reproduction and surrogacy
+- **Background**: India became a centre of commercial surrogacy for foreign couples after it was permitted in 2002. Cases such as *Baby Manji Yamada v Union of India* (2008) and *Jan Balaz v Anand Municipality* (Gujarat High Court, 2009) exposed problems of citizenship, parentage and exploitation of surrogate mothers, and the Law Commission (228th Report, 2009) called for regulation.
+- **Surrogacy (Regulation) Act, 2021**:
+  - **commercial surrogacy is banned**; only **altruistic** surrogacy is allowed, where the surrogate receives no payment beyond medical expenses and insurance;
+  - **intending couple**: a married Indian couple, the wife aged 23 to 50 and the husband 26 to 55, with a certificate of essentiality showing medical need, and ordinarily no surviving child;
+  - **intending woman**: an Indian widow or divorcee aged 35 to 45 may also opt for surrogacy;
+  - **surrogate mother**: an ever-married woman aged 25 to 35 with a child of her own, who may act as a surrogate only once;
+  - the child is deemed the **biological child of the intending couple or woman**, with all rights of a natural child; the intending parents cannot abandon the child;
+  - National and State Surrogacy Boards regulate, and clinics must be registered.
+  - **Gametes**: the 2022 Rules required the couple's own gametes; a 2024 amendment allows a donor gamete where one partner has a medical condition, so long as one gamete is from the intending couple (a single woman must use her own eggs).
+- **Assisted Reproductive Technology (Regulation) Act, 2021**: registers ART clinics and banks; regulates IVF, donation of eggs and sperm, and storage of embryos; requires written informed consent of the parties and donors; prohibits sex selection; and declares a child born through ART to be the biological child of the commissioning couple or woman, with the donor having no parental rights.
+- **Family law questions**: parentage and legitimacy of children born through ART and surrogacy, their rights of inheritance and maintenance, the exclusion of single men and same-sex couples, and the age limits have been challenged before the Supreme Court as violating Arts. 14 and 21.
+
 * Joint families are weakening; nuclear and new family forms are rising.
 * Working women change spousal roles and decision-making; laws on maternity and harassment support them.
 * Demographic, environmental, religious and legislative factors drive change.
 * Sanskritisation and Westernisation (Srinivas), universalisation and parochialisation (Marriott), modernisation, industrialisation and urbanisation explain the transformation.
 * No fundamental right to marriage; same-sex marriage left to Parliament (Supriyo, 2023).
+* Surrogacy (Regulation) Act, 2021: only altruistic surrogacy; age and eligibility conditions; child is the biological child of the intending parents. ART Act, 2021 regulates clinics, banks and donors.
 
 QL: Discuss the emerging trends in the Indian family and the factors responsible for them.
 QL: Examine the impact of working women on spousal relationships, family composition and decision-making.
+QL: Explain the law on surrogacy and assisted reproduction in India and its effect on family law.
 QL: Explain the processes of Sanskritisation, Westernisation and modernisation and their effect on the family.
 QS: Sanskritisation
 QS: Attenuation of family ties
 QS: Supriyo v Union of India
 QS: Effect of urbanisation on family
 
+MCQ: Under the Surrogacy (Regulation) Act, 2021, surrogacy is permitted only if it is || commercial | *altruistic | arranged through a licensed agency | for foreign couples || Commercial surrogacy is banned.
 MCQ: The concept of Sanskritisation was developed by || McKim Marriott | *M.N. Srinivas | Max Weber | Lewis Morgan || Indian sociologist, 1950s.
 MCQ: In Supriyo v Union of India (2023), the Supreme Court held || same-sex marriage is valid under the SMA | *there is no fundamental right to marry and the matter is for Parliament | the SMA is unconstitutional | live-in relationships are illegal || Constitution Bench.
 MCQ: Universalisation and parochialisation were described by || M.N. Srinivas | *McKim Marriott | Durkheim | Ambedkar || Study of village India.
