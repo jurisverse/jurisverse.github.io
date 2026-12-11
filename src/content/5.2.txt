@@ -165,6 +165,14 @@ CASE: D.K. Basu v State of West Bengal (1997) :: Facts: D.K. Basu, of a legal ai
 - **Illegally obtained evidence** is admissible if relevant, subject to the court's caution (*Pooran Mal v Director of Inspection*, 1974). After Puttaswamy, searches must also satisfy the proportionality test.
 - Special laws have stricter safeguards, such as the right to be searched before a Gazetted Officer or Magistrate under s.50 of the NDPS Act (*State of Punjab v Baldev Singh*, 1999).
 
+## 2.14A Preventive action by police and Magistrates
+- **Security for keeping the peace and good behaviour** (ss.125 to 143 [106 to 124]): an Executive Magistrate may require a person likely to commit a breach of the peace (s.126 [107]), to disseminate seditious or objectionable matter (s.127 [108]), suspected persons (s.128 [109]) or habitual offenders (s.129 [110]) to execute a bond, after a show-cause order and inquiry.
+- **Unlawful assemblies** (ss.148 to 151 [129 to 132]): dispersal by Executive Magistrates or police, use of armed forces, and protection of officers acting in good faith.
+- **Public nuisance** (s.152 [133]): a District or Sub-Divisional Magistrate may order removal of a nuisance, such as obstruction of a public way or a trade injurious to health; courts have used this to compel municipalities to perform their duties (*Municipal Council, Ratlam v Vardhichand*, 1980).
+- **Urgent orders** (s.163 [144]): a Magistrate may issue an order directing a person to abstain from an act, or prohibiting assemblies, to prevent obstruction, danger to life or a disturbance of public tranquillity; ordinarily valid for two months. Upheld subject to limits (*Madhu Limaye v SDM, Monghyr*, 1970); it cannot be used to suppress legitimate expression, and orders must be reasoned, proportionate and published (*Anuradha Bhasin v Union of India*, 2020).
+- **Disputes over land likely to cause a breach of the peace** (ss.164 to 167 [145 to 148]): the Magistrate decides who is in actual possession and maintains it until a civil court decides.
+- **Preventive arrest** (s.170 [151]): a police officer may arrest to prevent the commission of a cognizable offence, if it cannot be otherwise prevented; detention beyond 24 hours needs authority of law.
+
 ## 2.15 Recent judgments (2025–26)
 
 CASE: Mihir Rajesh Shah v State of Maharashtra (2025) :: Facts: An accused arrested in a hit-and-run case in Mumbai challenged his arrest because he was not given written grounds. || Issue: Must written grounds be given for all offences? || Held: Yes. Written grounds, in a language the arrested person understands, are mandatory for all offences. If not supplied at arrest, they must be given at least two hours before production for remand; otherwise the arrest and remand are illegal. || Significance: The current general rule.
@@ -192,6 +200,7 @@ QS: Trial in absentia
 QS: Trial in absentia (s.356 BNSS)
 QS: Audio-video recording of searches (s.105 BNSS)
 
+MCQ: Under s.163 BNSS [s.144 CrPC], an urgent order ordinarily remains in force for || one week | one month | *two months | six months || Limits: Madhu Limaye; Anuradha Bhasin.
 MCQ: The requirement of written grounds of arrest under Art. 22(1) was affirmed for UAPA arrests in || Arnesh Kumar | *Prabir Purkayastha v State (NCT of Delhi) | D.K. Basu | Joginder Kumar || 2024.
 MCQ: Audio-video recording of searches and seizures is required by BNSS || s.103 | *s.105 | s.185 | s.47 || A new provision.
 MCQ: A summons case is one involving an offence punishable with imprisonment || up to seven years | *up to two years | up to three years | of any term || Others are warrant cases.
@@ -291,6 +300,12 @@ CASE: Satender Kumar Antil v Central Bureau of Investigation (2022) :: Facts: An
 
 - Other principles: liberty under Art. 21; the presumption of innocence; the gravity of the offence and the likelihood of fleeing or tampering are relevant; inability to furnish sureties should not keep poor persons in jail (*Moti Ram v State of MP*, 1978).
 
+### 4.3.7 Default (statutory) bail (s.187(3) [167(2)])
+- **Rule**: if the investigation is not completed and the police report is not filed within **90 days** (for offences punishable with death, life imprisonment or imprisonment of ten years or more) or **60 days** (for other offences), the accused must be released on bail if he is prepared to and does furnish bail.
+- **Nature**: it is an **indefeasible right** that accrues on the expiry of the period, if the accused applies and offers bail before the charge sheet is filed; the court cannot defeat it by delaying the decision (*Bikramjit Singh v State of Punjab*, 2020; *M. Ravindran v Intelligence Officer, DRI*, 2021).
+- **Police custody**: under the BNSS, the fifteen days of police custody may be taken in whole or in parts at any time during the first 40 days (offences up to ten years) or 60 days (more serious offences) of the detention period (s.187(2)).
+- **Special laws** may extend the periods (for example, up to 180 days under the UAPA and NDPS Act on a report of the Public Prosecutor).
+
 ## 4.4 and 4.5 Fair trial and presumption of innocence
 - **Presumption of innocence**: the accused is presumed innocent until proved guilty. The burden of proving guilt beyond reasonable doubt is on the prosecution throughout (*Woolmington v DPP*, 1935, the "golden thread"). Where two views are possible on the evidence, the one favourable to the accused is adopted.
 - **Reverse burdens**: some statutes shift a burden to the accused once the prosecution proves foundational facts (s.35 and s.54 NDPS Act on culpable mental state and possession; s.29 POCSO; s.24 PMLA; s.118 BSA on dowry death). These are upheld if the foundational facts must first be proved by the prosecution and the accused needs to establish his defence only on a preponderance of probabilities (*Noor Aga v State of Punjab*, 2008).
@@ -352,6 +367,7 @@ CASE: Syed Iftikhar Andrabi v NIA (2026) :: Facts: An accused under a special an
 
 CASE: Sumit v State of UP (2026) :: Facts: A court granted anticipatory bail for a fixed period. || Issue: Should anticipatory bail have an expiry date? || Held: Anticipatory bail ordinarily continues until the end of the trial without a fixed expiry date. || Significance: Follows Sushila Aggarwal.
 
+* Default bail under s.187(3) after 60 or 90 days is an indefeasible right if claimed before the charge sheet (Bikramjit Singh; M. Ravindran).
 * Involuntary narco tests unconstitutional (Amlesh Kumar, 2025); delay justifies bail even under special laws (Andrabi, 2026).
 * Complaints: hearing the accused before cognizance (new); inquiry; dismissal or process.
 * Bail: a right in bailable offences; discretionary in non-bailable; undertrial release after half or one-third; anticipatory bail (Sibbia; Sushila Aggarwal); appellate bail (s.430); bail is the rule (Satender Kumar Antil).
@@ -495,14 +511,39 @@ MCQ: Under the BNSS, a Judicial Magistrate of the first class may impose a fine 
 
 CASE: Bachan Singh v State of Punjab (1980) :: Facts: Bachan Singh, sentenced to death for murder, challenged the death penalty and the sentencing provisions of the CrPC, 1973. || Issue: When may death be imposed, and what is the role of the sentencing hearing? || Held: The Court upheld the death penalty but required "special reasons" and the "rarest of rare cases" test, which makes the hearing on sentence (s.235(2) CrPC, now s.258(2) BNSS) a substantive right. || Significance: In Manoj (2022), courts were directed to collect mitigating information before sentencing in capital cases.
 
+## 7.3 Trials before Magistrates: warrant and summons cases
+| Stage | Warrant case on police report (ss.261 to 266 [238 to 243]) | Warrant case on complaint (ss.267 to 271 [244 to 247]) | Summons case (ss.274 to 282 [251 to 259]) |
+|---|---|---|---|
+| Start | Supply of copies of police report and documents (s.230) | Prosecution evidence taken before charge | Particulars of the offence stated to the accused; no formal charge (s.274) |
+| Discharge | If the charge is groundless, after hearing; application within 60 days of supply of documents (s.262) | If no case is made out after the pre-charge evidence | No discharge stage, but the Magistrate may release the accused if proceedings are stopped |
+| Charge | Framed within 60 days of the first hearing (s.263) | Framed after the evidence | Not framed |
+| Plea and evidence | Plea, prosecution evidence, defence evidence | Accused may recall prosecution witnesses for cross-examination | Plea of guilty may be accepted; otherwise evidence |
+| Special points | | Absence of the complainant may lead to discharge in some cases (s.271) | Absence of the complainant may lead to acquittal (s.279); proceedings may be stopped in cases not on complaint (s.281); a summons case may be converted into a warrant case (s.282) |
+
+## 7.4 Plea bargaining (ss.289 to 300 [265A to 265L])
+- **Scope**: available for offences punishable with imprisonment of up to **seven years**, but not for offences affecting the socio-economic condition of the country, or offences against a woman or a child below fourteen years.
+- **Application**: by the accused, within **thirty days of framing of charge** (BNSS), with an affidavit that it is voluntary and that he has not been convicted earlier of the same offence.
+- **Mutually satisfactory disposition**: the court gives time to the prosecution, the accused and the victim (and the investigating officer) to work out a settlement, which may include compensation to the victim.
+- **Sentence**:
+  - where a minimum punishment is provided, half of the minimum; for a first offender, one-fourth of the minimum;
+  - where no minimum is provided, one-fourth of the maximum; for a first offender, one-sixth;
+  - or release on probation or admonition.
+- **Finality**: the judgment is final, and no appeal lies except by special leave or writ (s.294 [265G]). Detention already undergone is set off against the sentence (s.297 [265I]), and statements made in the application cannot be used for any other purpose (s.299 [265K]).
+- **Assessment**: it reduces pendency and gives victims compensation, but it is little used in practice, and there is concern that poor undertrials may plead guilty to obtain release.
+
 * Commitment, discharge or charge, plea, prosecution evidence, s.351 examination, acquittal or defence, arguments, judgment.
 * Timelines: discharge application within 60 days; charge within 60 days; judgment within 30 to 45 days.
 * Hearing on sentence; rarest of rare (Bachan Singh); mitigation investigation (Manoj).
+* Warrant trials on police report and on complaint, and summons trials, differ in discharge and charge (ss.261 to 282).
+* Plea bargaining for offences up to seven years, applied for within 30 days of charge; reduced sentences; no appeal (ss.289 to 300).
 
 QL: Describe the procedure for trial before a Court of Session under the BNSS.
 QS: Discharge under s.250 BNSS
 QS: Hearing on sentence
+QS: Plea bargaining
+QS: Conversion of a summons case into a warrant case
 
+MCQ: Plea bargaining under the BNSS is available for offences punishable with imprisonment up to || three years | *seven years | ten years | life || Not for socio-economic offences or offences against women and children below 14.
 MCQ: The "rarest of rare" test for the death penalty was laid down in || Manoj v State of MP | *Bachan Singh v State of Punjab | Zahira Sheikh | Maneka Gandhi || 1980.
 
 # 8 | Judgment
@@ -592,6 +633,19 @@ CASE: Mallikarjun Kodagali v State of Karnataka (2018) :: Facts: The family of a
 
 CASE: M.H. Hoskot v State of Maharashtra (1978) :: Facts: A university reader convicted of an offence could not file his appeal in time because he was not given a copy of the judgment and had no lawyer. || Issue: Is the right to appeal and legal aid part of Article 21? || Held: Yes. The right to appeal is part of fair procedure under Article 21. The State must furnish a free copy of the judgment in time to appeal, and provide free legal services to a prisoner who cannot afford a lawyer. || Significance: A foundation of legal aid.
 
+## 9.3A Revision, inherent powers, quashing and compounding
+- **Revision** (ss.438 to 442 [397 to 401]): the High Court and Sessions Court may call for records of an inferior criminal court to satisfy themselves of the correctness, legality or propriety of any finding, sentence or order. No revision lies against interlocutory orders, and a person who has chosen to go to one revisional court cannot go to the other (s.438(3)). The High Court cannot convert an acquittal into a conviction in revision (s.442(3)).
+- **Inherent powers** (s.528 [482]): nothing in the Sanhita limits the inherent powers of the High Court to make orders to give effect to any order, to prevent abuse of the process of any court, or otherwise to secure the ends of justice.
+- **Quashing of FIRs and proceedings**: in *State of Haryana v Bhajan Lal* (1992), the Supreme Court listed categories in which the High Court may quash, including where:
+  - the allegations, taken at face value, do not disclose an offence;
+  - the allegations do not disclose a cognizable offence justifying investigation without a Magistrate's order;
+  - the allegations are absurd and inherently improbable;
+  - there is an express legal bar to the proceedings;
+  - the proceeding is manifestly attended with mala fides or instituted with an ulterior motive.
+  The power must be used sparingly, and the High Court does not conduct a mini-trial at this stage. Courts should not pass blanket orders of "no coercive steps" while refusing to quash (*Neeharika Infrastructure v State of Maharashtra*, 2021).
+- **Quashing on settlement**: the High Court may quash proceedings for non-compoundable offences that are predominantly private (commercial, matrimonial, family disputes) where the parties have settled, but not for heinous offences or offences against society, such as murder, rape or corruption (*Gian Singh v State of Punjab*, 2012; *Narinder Singh v State of Punjab*, 2014).
+- **Compounding** (s.359 [320]): the offences listed in the section may be compounded by the person aggrieved, some without and some with the court's permission (for example, simple hurt, wrongful restraint and criminal trespass; theft and cheating with permission). Composition has the effect of an acquittal. Offences not listed cannot be compounded.
+
 ## 9.4 Recent judgments (2025–26)
 
 CASE: Mukesh Kumar Yadav v State (2026) :: Facts: An appellate court reversed an acquittal and sentenced the accused without hearing him on sentence. || Issue: Must the accused be heard on sentence? || Held: Yes. An appellate court that reverses an acquittal must itself hear the accused on sentence. || Significance: Sentencing hearing on appeal.
@@ -601,16 +655,19 @@ CASE: Surendra Koli v State of UP (2025) :: Facts: Surendra Koli was convicted i
 * Appellate court reversing acquittal must hear on sentence (2026).
 * No appeal except as provided (s.413); victim's appeal without leave (Mallikarjun Kodagali).
 * No appeal on guilty plea (s.416) or in petty cases (s.417).
+* Quashing under s.528 follows Bhajan Lal's categories; settlement-based quashing for private disputes (Gian Singh); compounding under s.359.
 * Appeal, revision (not against interlocutory orders) and limited review.
 * Appeals to the Supreme Court, High Court and Sessions Court; special right of appeal (s.421); State appeals (ss.418 and 419).
 * Appellate powers (s.427); free copy and legal aid (M.H. Hoskot).
 
 QL: Discuss the various appellate remedies available under the BNSS, including the victim's right of appeal.
 QL: Distinguish between appeal and revision. Can a criminal court review its judgment?
+QL: Explain the inherent powers of the High Court under s.528 BNSS with reference to Bhajan Lal and quashing on settlement.
 QS: Appeal against acquittal
 QS: Special right of appeal
 QS: M.H. Hoskot v State of Maharashtra
 
+MCQ: The categories for quashing FIRs under the High Court's inherent powers were laid down in || Gian Singh | *State of Haryana v Bhajan Lal | Neeharika Infrastructure | Lalita Kumari || 1992.
 MCQ: A victim may appeal against acquittal without leave, as held in || M.H. Hoskot | *Mallikarjun Kodagali v State of Karnataka | Bachan Singh | Ankush Gaikwad || 2018.
 MCQ: Revision does not lie against || final orders | *interlocutory orders | convictions | acquittals || s.438(2) BNSS.
 
