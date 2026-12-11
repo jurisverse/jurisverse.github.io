@@ -89,23 +89,124 @@ Canon law and English ecclesiastical law historically; now statutes: the Indian 
 
 TIP: For "Who is a Hindu?", write out s.2 of the HMA in three parts (Hindus by religion, Buddhists, Jains and Sikhs, and others not Muslim, Christian, Parsi or Jew), the Explanation on children and converts, the Scheduled Tribes exclusion, and cite Yagnapurushadji and Perumal Nadar.
 
+## 1.5 Formation of marriage
+
+### 1.5.1 Nature of Muslim marriage (nikah)
+- **Definition**: the Hedaya describes nikah as a contract for the legalisation of intercourse and the procreation of children.
+- **Civil contract**: Mahmood J called it "purely a civil contract" (*Abdul Kadir v Salima*, 1886): it is formed by offer and acceptance, needs capacity and consent, can carry terms, and can be dissolved.
+- **Also a religious institution**: Sulaiman CJ observed that it is not merely a civil contract, as it has a religious and sacramental side (*Anis Begum v Muhammad Istafa Wali Khan*, 1933). The Quran and Sunna govern who may marry whom, and marriage is regarded as a religious duty.
+- **No ceremony or priest is essential**: no religious rite, qazi, writing or registration is required by Muslim law. In practice a qazi reads the khutba and a **nikahnama** (marriage document recording the parties, witnesses and mahr) is signed.
+
+### 1.5.2 Essentials of a valid Muslim marriage
+1. **Proposal (ijab) and acceptance (qubul)**:
+   - made by the parties or by their agents (vakil) or guardians;
+   - at **one and the same meeting** (majlis); a proposal made at one meeting and accepted at another does not make a valid marriage;
+   - the acceptance must correspond to the proposal, and the words must clearly show an intention to marry now; no particular form of words is needed, and the contract may be oral or written.
+2. **Capacity**: each party must be of **sound mind** and have attained **puberty**, which is presumed, in the absence of evidence, at **fifteen** years. A minor or a person of unsound mind can be married only through a guardian (1.5.3).
+3. **Free consent**: a marriage of a Muslim who has attained puberty and is of sound mind, without his or her consent, is void.
+4. **Witnesses** (Sunni law only): two adult, sane Muslim men, or one man and two women, must be present and hear the proposal and acceptance. Without witnesses the marriage is **irregular** (fasid), not void. **Shia law does not require witnesses** for marriage.
+5. **Mahr (dower)**: a sum of money or property that the wife is entitled to receive from the husband in consideration of the marriage. It is an obligation imposed by law as a mark of respect for the wife, not a price.
+   - It need not be fixed: if no mahr is specified, or the parties agree there will be none, the marriage is still valid and the wife gets **proper dower** (mahr-ul-mithl), fixed by reference to the dower of women of her father's family.
+   - **Specified dower** may be **prompt** (muajjal: payable on demand) or **deferred** (muwajjal: payable on death or divorce).
+   - The wife may refuse cohabitation until prompt dower is paid (*Abdul Kadir*), and a widow in lawful possession of her husband's property may retain it until her dower is paid.
+   - Minimum: ten dirhams in Hanafi law; no minimum in Shia law, where proper dower should not exceed 500 dirhams.
+6. **Absence of impediments**: the parties must not be within the prohibited relationships, and no other bar must exist (1.5.4).
+
+### 1.5.3 Guardianship in marriage (jabr) and age
+- **Adults**: under Hanafi law, a woman who has attained puberty and is of sound mind may marry without the consent of a guardian. Under the view followed by Indian courts, an adult Shia woman may also contract her own marriage.
+- **Minors**:
+  - Hanafi law recognises, in order: the father, the paternal grandfather, the brother and other male paternal relations, the mother, maternal relations, and finally the qazi (court);
+  - Shia law recognises only the **father** and the **paternal grandfather**;
+  - a minor married by a guardian may repudiate the marriage on attaining puberty (option of puberty; DMMA s.2(vii); see 4.4).
+- **Statutory age**: the **Prohibition of Child Marriage Act, 2006** applies to all communities: a marriage where the man is under 21 or the woman under 18 is voidable at the option of the child party, and performing or promoting it is an offence. Sexual intercourse with a wife under 18 is rape (*Independent Thought v Union of India*, 2017), and POCSO applies.
+- **Conflict**: High Courts have differed on whether a Muslim girl who has attained puberty but is under 18 can validly marry under personal law. The question has been taken to the Supreme Court, so check the latest position.
+
+### 1.5.4 Prohibitions (impediments)
+- **Absolute (marriage void)**:
+  - **consanguinity**: ascendants, descendants, descendants of one's parents (brother, sister, nephew, niece) and the immediate children of one's grandparents (uncles and aunts);
+  - **affinity**: the wife's ascendants and descendants (a step-daughter only if the marriage with her mother was consummated), and the wives of one's ascendants and descendants;
+  - **fosterage** (rida: a child under two suckled by a woman other than its mother): the same relations by fosterage are prohibited. Hanafi law allows a few exceptions (for example, a man may marry his foster sister's mother); Shia law treats fosterage almost exactly like consanguinity.
+- **Relative and other bars, and the Sunni–Shia difference**:
+
+| Point | Sunni (Hanafi) | Shia (Ithna Ashari) |
+|---|---|---|
+| Witnesses | Required; without them the marriage is irregular | Not required |
+| Fifth wife while four subsist | Irregular | Void |
+| Unlawful conjunction (two sisters, or a woman and her aunt or niece) | Irregular | Void |
+| Woman undergoing iddat | Irregular | Void |
+| Man marrying a kitabiya (Christian or Jew) | Valid | Only a muta marriage is valid |
+| Man marrying a non-kitabiya (idolater) | Irregular | Void (muta with a fire-worshipper is allowed) |
+| Muslim woman marrying a non-Muslim | Irregular according to Mulla; many writers (Fyzee) treat it as void | Void |
+| Classes of marriage | Valid, irregular, void | Valid and void only; no irregular class |
+| Temporary (muta) marriage | Not recognised | Recognised |
+| Guardians for a minor's marriage | Father, grandfather and others in order | Father and paternal grandfather only |
+| Minimum dower | Ten dirhams | None |
+
+- **Remarriage with a divorced wife**: after an irrevocable triple divorce, the husband may remarry her only after she has validly married another man, that marriage has been consummated and dissolved, and she has completed iddat (**halala**). Instant triple talaq is now void (*Shayara Bano*, 2017; 2019 Act). The validity of nikah halala and polygamy has been challenged in the Supreme Court.
+- **Where an irregular marriage leads**: see 4.3 for the effects of void and irregular marriages.
+
+### 1.5.5 Effects of a valid Muslim marriage
+- Intercourse becomes lawful and children are legitimate.
+- The wife becomes entitled to mahr and to maintenance.
+- Mutual rights of inheritance arise.
+- Prohibited degrees of affinity are created.
+- The wife must observe **iddat** on divorce or the husband's death (three menstrual courses after divorce if the marriage was consummated; four months and ten days after death).
+- The wife does not lose her legal identity or property: she remains owner of her property and can sue and contract in her own name.
+- Neither spouse acquires rights in the other's property during the marriage.
+
+### 1.5.6 Muta (temporary) marriage under Shia law
+- **Meaning**: a marriage for a **fixed period** (a day, months or years) for a **specified dower**, recognised by the Ithna Ashari Shias and not by Sunnis.
+- **Essentials**: the period and the dower must be specified. If the dower is not specified, the muta is void; if the period is not specified, courts have treated the marriage as permanent.
+- **Who**: a Shia man may contract muta with a Muslim, a kitabiya or a fire-worshipper; a Shia woman may contract it only with a Muslim. There is no limit on the number of muta wives.
+- **Effects**:
+  - children are legitimate and inherit from both parents;
+  - the spouses do not inherit from each other unless (according to some authorities) it is agreed;
+  - the wife is not entitled to maintenance under personal law, though courts have held that she is a "wife" for maintenance under s.144 BNSS (s.125 CrPC);
+  - if not consummated, the wife gets half the dower; if consummated, the full dower.
+- **Termination**: it ends automatically on expiry of the term, by death, or by the husband making a gift of the unexpired term (**hiba-i-muddat**); there is no talaq. After consummation, the wife observes iddat (two menstrual courses; four months and ten days on death).
+
+### 1.5.7 Registration of Muslim marriages
+- Muslim law does not require registration, but the Supreme Court directed that marriages of all citizens be compulsorily registered under State laws (*Seema v Ashwani Kumar*, 2006).
+- Some States have specific laws, such as the **Assam Compulsory Registration of Muslim Marriages and Divorces Act, 2024**, which replaced the 1935 Act and forbids registration of child marriages. In Uttarakhand, the Uniform Civil Code, 2024 (in force from January 2025) requires registration of marriages and prohibits polygamy and halala for residents other than Scheduled Tribes (Unit 9).
+
+### 1.5.8 How other marriages are solemnised
+- **Hindu marriage**:
+  - conditions in **s.5 HMA**: monogamy, mental capacity, age (21 and 18), and no prohibited relationship or sapinda relationship unless custom permits (see 4.3);
+  - **ceremonies** (s.7): a Hindu marriage may be solemnised according to the customary rites and ceremonies of either party; where they include the **saptapadi** (seven steps before the sacred fire), the marriage is complete and binding when the seventh step is taken;
+  - proof of the essential ceremonies is required, for example in a bigamy prosecution (*Bhaurao Shankar Lokhande v State of Maharashtra*, 1965); without the ceremonies there is no valid Hindu marriage, and a registration certificate alone does not prove one (*Dolly Rani v Manish Kumar Chanchal*, 2024);
+  - registration (s.8) is for proof, and its absence does not invalidate the marriage.
+- **Christian marriage** (Indian Christian Marriage Act, 1872): solemnised by a licensed minister of religion, a clergyman of the Church of England or Scotland, a Marriage Registrar, or a person licensed to solemnise marriages between Indian Christians (s.5); after notice, ordinarily between 6 a.m. and 7 p.m. (s.10), in the presence of at least two witnesses.
+- **Special Marriage Act, 1954** (any two persons, of any religion): notice to the Marriage Officer of the district where at least one party has lived for thirty days (s.5); publication and thirty days for objections (s.7); declaration signed by both parties and three witnesses (s.11); solemnisation in any form, with each party saying to the other that he or she takes the other as lawful wife or husband (s.12); and a marriage certificate (s.13). Existing marriages may also be registered under s.15.
+
+
 * Hindu marriage is a sacrament; Muslim marriage is a civil contract (Abdul Kadir v Salima); Christian marriage is sacramental and monogamous.
 * Families are classified by lineage, authority, residence and size.
 * s.2 HMA defines Hindu broadly and partly negatively; Scheduled Tribes excluded unless notified.
 * Hinduism is a way of life (Yagnapurushadji); conversion needs bona fide intention and acceptance (Perumal Nadar).
 * Muslim law applies through the Shariat Act, 1937; sources are Quran, Sunna, Ijma and Qiyas.
+* Muslim marriage needs offer and acceptance at one meeting, capacity (puberty, sound mind), free consent, mahr, and two witnesses in Sunni law (not in Shia law).
+* Sunni law has valid, irregular and void marriages; Shia law only valid and void, and recognises muta (fixed term, fixed dower).
+* Hindu marriage is complete on the seventh step of saptapadi where that is the custom (s.7 HMA); ceremonies must be proved (Dolly Rani, 2024).
 * Hindu law sources: Shruti, Smriti, commentaries (Mitakshara, Dayabhaga), custom, and modern legislation.
 
 QL: Who is a Hindu? Discuss the application of Hindu law with reference to s.2 of the Hindu Marriage Act, 1955 and decided cases.
 QL: Discuss the sources of Hindu law and Muslim law.
 QL: Compare the nature of marriage under Hindu, Muslim and Christian law.
 QL: Write an essay on the evolution and types of family.
+QL: What are the essentials of a valid Muslim marriage? Bring out the differences between Sunni and Shia law.
+QL: Explain the classification of Muslim marriages into valid, irregular and void, and the effects of each.
 QS: Mitakshara and Dayabhaga
 QS: Custom as a source of Hindu law
 QS: Ijma and Qiyas
 QS: Shariat Application Act, 1937
 QS: Matrilineal family
+QS: Muta marriage
+QS: Mahr (dower)
+QS: Guardianship in marriage under Muslim law
+QS: Saptapadi and s.7 HMA
 
+MCQ: Witnesses are NOT required for a valid marriage under || Hanafi law | Shafi'i law | *Ithna Ashari (Shia) law | all schools || Under Sunni law their absence makes the marriage irregular.
+MCQ: A muta marriage is void if || no period is fixed | *no dower is specified | it is not registered | there are no witnesses || If no period is fixed, courts have treated it as permanent.
 MCQ: Muslim marriage was described as a civil contract in || Shah Bano | *Abdul Kadir v Salima | Sarla Mudgal | Danial Latifi || Mahmood J, 1886.
 MCQ: The Hindu Marriage Act does NOT apply to || Sikhs | Jains | Buddhists | *members of Scheduled Tribes, unless notified || s.2(2).
 MCQ: The Mitakshara is a commentary on || the Manusmriti | *the Yajnavalkya Smriti | the Narada Smriti | the Vedas || By Vijnaneshwara.
