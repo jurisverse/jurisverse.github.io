@@ -46,6 +46,23 @@
 - **Social defence** (the continental approach): Filippo Gramatica and Marc Ancel ("New Social Defence", 1954) argued that society should protect itself through the resocialisation of offenders, respect for human dignity, and individualised treatment rather than retributive punishment.
 - **Crime prevention**: social prevention (education, employment, youth programmes), situational prevention (reducing opportunities through design, lighting, surveillance, CCTV), and community policing.
 
+## 1.7A Theories of crime causation
+- **Classical school** (Cesare Beccaria, *On Crimes and Punishments*, 1764; Jeremy Bentham): people act rationally and choose crime when its pleasure exceeds its pain. Punishment should be certain, prompt and proportionate, not cruel; certainty deters more than severity. It influenced codified criminal law and the rule of legality.
+- **Neo-classical school**: accepted free will but allowed for mitigating factors such as age, insanity and provocation, which are reflected in the General Exceptions.
+- **Positivist school** (scientific study of the offender):
+  - **Cesare Lombroso** (*The Criminal Man*, 1876): the "born criminal" with physical stigmata (atavism), a theory later discredited by Charles Goring's comparative study (1913);
+  - **Enrico Ferri**: crime results from anthropological, physical and social factors; punishment should be replaced by social measures ("penal substitutes");
+  - **Raffaele Garofalo**: "natural crime" violates basic sentiments of pity and probity; punishment should be adapted to the offender's dangerousness.
+- **Sociological theories**:
+  - **anomie** (Émile Durkheim): crime is normal in every society and increases when social norms break down;
+  - **strain theory** (Robert Merton, 1938): crime arises when society stresses goals (wealth) but denies legitimate means; responses include conformity, innovation (crime), ritualism, retreatism and rebellion;
+  - **differential association** (Edwin Sutherland): criminal behaviour is learned in interaction with others, when definitions favourable to law-breaking outweigh unfavourable ones;
+  - **social disorganisation** (Shaw and McKay, Chicago School): crime concentrates in areas of poverty, mobility and weak community institutions;
+  - **subcultural theory** (Albert Cohen): delinquent subcultures form among youth denied status;
+  - **labelling theory** (Edwin Lemert, Howard Becker): deviance is a label applied by society; once labelled, a person may accept the identity and commit further (secondary) deviance. It warns against stigmatising first offenders;
+  - **control theory** (Travis Hirschi): people conform because of their bonds to family, school and society; weak bonds permit delinquency.
+- **Indian relevance**: poverty, unemployment, caste and gender inequality, urbanisation and migration are linked to crime; and the stigma of labelling underlies laws such as the removal of disqualifications (s.12 PO Act) and the repeal of the Criminal Tribes Act.
+
 ## 1.8 Crimes of the powerful and organised crime
 - **Crimes of the powerful**: crimes committed by persons with political, economic or social power, who are able to avoid detection and punishment: political corruption, corporate fraud, environmental crimes, misuse of office, and violence by dominant groups.
 - **Criminalisation of politics**: the Supreme Court has required candidates to disclose criminal antecedents (*Union of India v Association for Democratic Reforms*, 2002), and to publicise pending cases, with parties explaining why they chose such candidates (*Public Interest Foundation v Union of India*, 2018). Legislators convicted and sentenced to two years or more are disqualified immediately (*Lily Thomas v Union of India*, 2013).
@@ -89,6 +106,7 @@ CASE: People's Union for Civil Liberties v State of Maharashtra (2014) :: Facts:
 - **Status offences**: vagrancy and begging (State anti-begging laws). The Delhi High Court in *Harsh Mander v Union of India* (2018) struck down the provisions criminalising begging under the Bombay Prevention of Begging Act as extended to Delhi, holding that begging is a symptom of poverty.
 - **Prostitution**: the Immoral Traffic (Prevention) Act, 1956 punishes brothel-keeping, soliciting and trafficking, but not sex work as such. In *Budhadev Karmaskar v State of West Bengal* (orders of 2011 and 2022), the Supreme Court directed that sex workers be treated with dignity, that consenting adult sex workers not be harassed or arrested by police, and that their children not be separated from them merely because of their profession.
 
+* Theories of crime: classical (Beccaria), positivist (Lombroso, Ferri, Garofalo), sociological (anomie, strain, differential association, labelling, control).
 * NCRB records undercount crime: the dark figure; victim and self-report surveys.
 * Costs of crime; factors: territory, population, heterogeneity, values.
 * Approaches: classical, positivist, sociological; social defence (Ancel); prevention.
@@ -96,6 +114,7 @@ CASE: People's Union for Civil Liberties v State of Maharashtra (2014) :: Facts:
 * Crimes in professions; State criminality (PUCL encounter guidelines); types of offenders; crimes of the marginalised (Harsh Mander; Budhadev Karmaskar).
 * Crimes of the powerful and criminalisation of politics (ADR, 2002; Public Interest Foundation, 2018; Lily Thomas, 2013).
 
+QL: Critically examine the classical, positivist and sociological theories of crime causation.
 QL: Discuss the problems in the measurement and reporting of crime in India.
 QL: What is white collar crime? Discuss its forms and the legal measures to control it in India.
 QL: Explain the social defence approach to crime control.
@@ -104,6 +123,8 @@ QS: Dark figure of crime
 QS: Organised crime under the BNS
 QS: Crimes of the marginalised
 
+MCQ: The theory that deviance results from society attaching a criminal label to a person is || differential association | anomie | *labelling theory | strain theory || Lemert and Becker.
+MCQ: The concept of the "born criminal" was proposed by || Beccaria | *Lombroso | Garofalo | Sutherland || The Criminal Man, 1876.
 MCQ: The concept of white collar crime was introduced by || Lombroso | *Edwin Sutherland | Marc Ancel | Durkheim || 1939 and 1949.
 MCQ: Guidelines for investigating police encounters were laid down in || D.K. Basu | *PUCL v State of Maharashtra | Neeraj Dutta | Prakash Singh || 2014.
 MCQ: Organised crime is defined in || s.103 BNS | *s.111 BNS | s.113 BNS | s.152 BNS || s.112 covers petty organised crime.
@@ -213,6 +234,18 @@ MCQ: The National Police Commission (1977 to 1981) was chaired by || Soli Sorabj
 @topics Discarded modes of punishment: corporal punishment, whipping and flogging, mutilation and branding, transportation and exile, public execution; Appraisal; Punishments under Indian criminal law; Capital punishment; Imprisonment, fine, cancellation of licences
 >> Punishment has moved from bodily pain and public spectacle to imprisonment and fines, and now towards alternatives such as community service. The death penalty survives in India for the "rarest of rare" cases.
 
+## 3.0 Theories of punishment
+| Theory | Aim | Criticism |
+|---|---|---|
+| **Deterrent** | To deter the offender (specific deterrence) and others (general deterrence) by making an example | Excessive punishment; deterrence depends on certainty of detection more than severity |
+| **Retributive** | Punishment as the offender's just deserts, proportionate to the wrong ("an eye for an eye" in crude form; Kant, Hegel) | Seen as vengeance; ignores reform and social causes |
+| **Preventive** | To disable the offender from repeating the crime (imprisonment, death, disqualification) | May punish for what the offender might do |
+| **Reformative** | To reform the offender through education, work and treatment, so that he returns as a law-abiding citizen | May fail with hardened offenders; may seem lenient to victims |
+| **Expiatory** | The offender atones for the wrong by suffering or penance | Moral rather than legal basis |
+| **Restorative** | To repair the harm to the victim and community through compensation, apology and reconciliation | Not suitable for all crimes; needs victim's participation |
+- **Indian approach**: a mix of theories. Courts emphasise proportionality and reformation (*Mohammad Giasuddin v State of AP*, 1977, where Krishna Iyer J described the reformative approach), while recognising deterrence for grave offences. Sentencing must consider aggravating and mitigating circumstances.
+- **Capital punishment and theory**: the death penalty rests on deterrence and retribution. Its constitutionality was upheld in *Jagmohan Singh v State of UP* (1973) and *Bachan Singh* (1980), which confined it to the "rarest of rare" cases where the alternative option is "unquestionably foreclosed".
+
 ## 3.1 to 3.4 Discarded modes of punishment
 | Mode | History in India | Status |
 |---|---|---|
@@ -279,6 +312,7 @@ CASE: Aman Singh v State of Bihar (2026) :: Facts: Concerns were raised that dea
 
 CASE: Rishi Malhotra v Union of India (2026) :: Facts: A petition argued that hanging is a cruel method of execution and sought reference to a larger bench. || Issue: Should the method of execution be reconsidered by a larger bench? || Held: The Court declined to refer the question to a larger bench. || Significance: Hanging remains the method of execution.
 
+* Theories of punishment: deterrent, retributive, preventive, reformative, expiatory, restorative; India mixes them (Giasuddin); death penalty upheld (Jagmohan; Bachan Singh).
 * Structured mitigation in capital sentencing (Aman Singh, 2026).
 * Discarded punishments: whipping (abolished 1955), mutilation, transportation (replaced 1955), public execution (Lachma Devi).
 * Punishments under s.4 BNS, including community service (new).
@@ -287,6 +321,7 @@ CASE: Rishi Malhotra v Union of India (2026) :: Facts: A petition argued that ha
 * Death sentence: special reasons (s.393(3) BNSS), High Court confirmation (s.407), open-court review (Mohd. Arif), mercy under Arts. 72 and 161 with limited judicial review (Kehar Singh; Epuru Sudhakar).
 * Solitary confinement limits (ss.11 and 12 BNS); default imprisonment for fine capped at one-fourth of the maximum term (s.8 BNS).
 
+QL: Discuss the theories of punishment. Which theory does the Indian criminal justice system follow?
 QL: Trace the history of discarded modes of punishment and explain why they were abandoned.
 QL: "Life imprisonment is the rule and death sentence an exception." Discuss with reference to Bachan Singh and later cases.
 QL: Discuss community service as a new form of punishment under the BNS.
@@ -296,6 +331,7 @@ QS: Union of India v V. Sriharan
 QS: Confirmation of death sentence by the High Court
 QS: Machhi Singh categories
 
+MCQ: The reformative theory of punishment was emphasised by Krishna Iyer J in || Bachan Singh | *Mohammad Giasuddin v State of AP | Jagmohan Singh | Machhi Singh || 1977.
 MCQ: Public hanging was held to violate Art. 21 in || Bachan Singh | *Attorney General of India v Lachma Devi | Mithu | Deena Dayal || 1986.
 MCQ: The mandatory death penalty under s.303 IPC was struck down in || Bachan Singh | *Mithu v State of Punjab | Machhi Singh | Shatrughan Chauhan || 1983.
 MCQ: Community service is a punishment under || s.53 IPC | *s.4(f) BNS | s.401 BNSS | the Probation of Offenders Act || New in 2023.
