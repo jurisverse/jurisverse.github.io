@@ -290,6 +290,8 @@ CASE: Ssangyong Engineering and Construction Co Ltd v National Highways Authorit
 
 CASE: Gayatri Balasamy v ISG Novasoft Technologies Ltd (2025) :: Facts: In an employment-related arbitration, courts modified the amount awarded, and conflicting views on the power to modify awards led to a reference to five judges. || Issue: Can courts modify arbitral awards under ss.34 and 37? || Held: Yes, to a limited extent (4:1): they may sever the invalid part from the valid part, correct clerical, computational or typographical errors, and modify post-award interest in some circumstances. Article 142 may be used sparingly by the Supreme Court, but courts cannot review the merits or rewrite the award. This qualified NHAI v M. Hakeem (2021). || Significance: The current law on modifying awards.
 
+- **How "public policy" evolved**: for foreign awards, *Renusagar Power Co v General Electric Co* (1994) confined public policy to fundamental policy of Indian law, the interests of India, and justice or morality. *ONGC v Saw Pipes* (2003) widened it for domestic awards to include "patent illegality", and *ONGC v Western Geco* (2014) added a "Wednesbury" reasonableness test, inviting merits review. The **2015 amendment** narrowed the ground: an award conflicts with public policy only if it was induced by fraud or corruption, contravenes the fundamental policy of Indian law, or conflicts with the most basic notions of morality or justice, and the court cannot review the merits. *Ssangyong* (2019) applied this narrower test.
+
 ## 5.4 Finality and enforcement (ss.35 and 36)
 - **Finality** (s.35): an award is final and binding on the parties and persons claiming under them.
 - **Enforcement as a decree** (s.36(1)): once the time for making a s.34 application has expired (three months, extendable by thirty days), or the application has been refused, the award is enforced under the CPC in the same manner as a decree of the court.
@@ -317,6 +319,12 @@ CASE: Gayatri Balasamy v ISG Novasoft Technologies Ltd (2025) :: Facts: In an em
 
 CASE: Bharat Aluminium Co v Kaiser Aluminium Technical Services Inc (BALCO) (2012) :: Facts: In a dispute under an agreement providing for arbitration in England, a party sought to challenge the foreign award in Indian courts under Part I of the 1996 Act. || Issue: Does Part I apply to foreign-seated arbitrations? || Held: No. A Constitution Bench held that Part I (including ss.9 and 34) does not apply to arbitrations seated outside India; the seat determines the curial law and supervisory courts. Bhatia International (2002) and Venture Global (2008) were overruled, prospectively for agreements made after 6 September 2012. || Significance: The 2015 amendment later allowed ss.9, 27 and 37 to apply to foreign-seated arbitrations unless excluded.
 
+## 5.6A Institutional arbitration in India
+- **Ad hoc and institutional arbitration**: in ad hoc arbitration, the parties and tribunal manage the procedure themselves; in institutional arbitration, an institution administers the case under its rules (appointments, fees, timelines, scrutiny of awards).
+- **Why institutions**: predictable rules, panels of trained arbitrators, controlled costs and fewer court applications.
+- **Indian institutions**: the **India International Arbitration Centre**, set up as an institution of national importance by the India International Arbitration Centre Act, 2019 (replacing the ICADR); the **Delhi International Arbitration Centre** (Delhi High Court); the **Mumbai Centre for International Arbitration**; and arbitration centres attached to other High Courts and chambers of commerce. Indian parties also use foreign institutions such as SIAC and ICC.
+- **Statutory support**: courts may designate arbitral institutions to appoint arbitrators (s.11(3A), 2019 amendment), and the Arbitration Council of India was envisaged to grade institutions and accredit arbitrators.
+
 ## 5.7 Recent judgments (2025–26)
 
 CASE: MCM Worldwide v State (2026) :: Facts: A party sought to challenge immediately the tribunal's rejection of its plea that the tribunal lacked jurisdiction. || Issue: Can such a decision be challenged at once? || Held: No. Rejection of a jurisdiction plea under s.16(2) can be challenged only in a s.34 petition against the final award. || Significance: Minimal court interference during arbitration.
@@ -327,6 +335,8 @@ CASE: Home Care Retail Marts v State (2026) :: Facts: A losing party sought inte
 
 CASE: Saisudhir Energy Ltd v NTPC Vidyut Vyapar Nigam Ltd (2026) :: Facts: An appellate court under s.37 recomputed the damages awarded by the arbitral tribunal. || Issue: Can it do so? || Held: No. A s.37 appellate court cannot recompute damages awarded by the tribunal without a finding of perversity. || Significance: Limits on appellate review of awards.
 
+* Public policy: Renusagar (narrow) to Saw Pipes and Western Geco (wide) to the 2015 amendment and Ssangyong (narrow again).
+* Institutional arbitration: IIAC (2019 Act), DIAC, MCIA; designation of institutions under s.11(3A).
 * s.16 rejection challengeable only after the award (MCM Worldwide, 2026); limits on s.37 interference (Saisudhir, 2026).
 * Proceedings: equal treatment, no CPC or evidence law, time limit of 12 months plus 6 for domestic arbitrations (s.29A), fast track (s.29B), confidentiality (s.42A).
 * Award: reasoned, signed, with interest and costs; correction (s.33).
