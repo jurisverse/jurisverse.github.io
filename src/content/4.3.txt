@@ -158,12 +158,23 @@ CASE: Union of India v Ashish Agarwal (2022) :: Facts: After a new reassessment 
 
 CASE: Union of India v Azadi Bachao Andolan (2003) :: Facts: A CBDT circular said a Mauritius tax residency certificate was sufficient proof of residence for treaty benefits, so that investors routing money through Mauritius paid no Indian capital gains tax. A public interest group challenged it as permitting treaty shopping. || Issue: Was the circular valid? || Held: Yes. Treaty shopping was not illegal in itself, and legitimate tax planning within the law is permissible. || Significance: The treaty was amended in 2016 to give India source-based taxation of capital gains on shares; see Tiger Global (2026).
 
+## 2.9A Tax avoidance, tax evasion and GAAR
+- **Evasion** is illegal: concealing income or inflating expenses, punishable with penalties and prosecution. **Avoidance** uses the law to reduce tax; **tax planning** within the law is legitimate.
+- **Judicial approach**:
+  - *McDowell and Co v CTO* (1985): colourable devices cannot be part of tax planning, and it is wrong to encourage the belief that it is honourable to avoid tax by dubious methods;
+  - *Union of India v Azadi Bachao Andolan* (2003): treaty shopping is not illegal in itself, and a person may arrange his affairs to reduce tax, so long as the arrangement is not a sham (see above);
+  - *Vodafone International Holdings v Union of India* (2012): the transfer abroad of shares of a foreign company holding Indian assets was not taxable in India; the revenue must look at the transaction as a whole, and genuine strategic investment is not a sham.
+- **Legislative response**: the Finance Act, 2012 retrospectively taxed indirect transfers of Indian assets, leading to international arbitration claims; the **Taxation Laws (Amendment) Act, 2021** withdrew demands based on the retrospective amendment for past transactions, on conditions.
+- **General Anti-Avoidance Rule (GAAR)**: in force since 1 April 2017 (Chapter X-A of the 1961 Act, carried into the Income-tax Act, 2025). An **impermissible avoidance arrangement**, whose main purpose is a tax benefit and which lacks commercial substance, creates rights not normally created at arm's length, misuses the provisions of the Act, or is not carried out for bona fide purposes, may be disregarded, and the tax benefit denied, after approval by an Approving Panel.
+- **Treaties**: India's tax treaties were amended (Mauritius, 2016) and the OECD Multilateral Instrument (principal purpose test) now applies to many of them.
+
 ## 2.10 Recent judgments (2025–26)
 
 CASE: Authority for Advance Rulings v Tiger Global International II Holdings (2026) :: Facts: Mauritius entities sold shares of Flipkart Singapore, which derived its value from India, and claimed exemption from Indian capital gains tax under the India–Mauritius treaty. || Issue: Were the gains taxable in India? || Held: Yes. A Tax Residency Certificate is not conclusive; treaty benefits can be denied where the structure lacks commercial substance, and GAAR may apply. || Significance: Narrows Azadi Bachao Andolan.
 
 CASE: MEPCO Industries Ltd v CIT (2026) :: Facts: A company received a subsidy on electricity tariff and claimed it was a capital receipt. || Issue: Was the subsidy capital or revenue? || Held: It depends on its purpose. An electricity tariff subsidy to support running operations is a revenue receipt. || Significance: Applies the purpose test to subsidies.
 
+* Avoidance v evasion: McDowell (colourable devices), Azadi Bachao (treaty shopping not illegal), Vodafone (2012); GAAR since 2017; retrospective tax withdrawn in 2021.
 * TRC not conclusive; treaty shopping denied (Tiger Global, 2026); purpose test for subsidies (MEPCO, 2026).
 * The Income-tax Act 2025, in force from 1 April 2026, introduced the tax year.
 * Income is defined widely; agricultural income is exempt (Benoy Kumar Sahas Roy).
@@ -186,6 +197,7 @@ QS: Agricultural income
 QS: Clubbing of a minor's income
 QS: Faceless assessment
 
+MCQ: "Colourable devices cannot be part of tax planning" was held in || Azadi Bachao Andolan | Vodafone | *McDowell and Co v CTO | Tiger Global || 1985.
 MCQ: The Income-tax Act, 2025 came into force on || 1 April 2025 | *1 April 2026 | 1 July 2026 | 1 October 2025 || Replaces the 1961 Act.
 MCQ: Basic operations on land are essential for agricultural income, as held in || Kettlewell Bullen | *CIT v Raja Benoy Kumar Sahas Roy | Azadi Bachao | Ashish Agarwal || 1957.
 MCQ: Relief under a DTAA is provided by || s.91 | *s.90 | s.10 | s.143 || s.91 is unilateral relief.
