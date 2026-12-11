@@ -145,14 +145,14 @@ TIP: For "Who is a Hindu?", write out s.2 of the HMA in three parts (Hindus by r
 - **Remarriage with a divorced wife**: after an irrevocable triple divorce, the husband may remarry her only after she has validly married another man, that marriage has been consummated and dissolved, and she has completed iddat (**halala**). Instant triple talaq is now void (*Shayara Bano*, 2017; 2019 Act). The validity of nikah halala and polygamy has been challenged in the Supreme Court.
 - **Where an irregular marriage leads**: see 4.3 for the effects of void and irregular marriages.
 
-### 1.5.5 Can a Muslim marry a Christian? Interfaith marriage
+### 1.5.5 Interfaith marriage: Muslim, Christian and Hindu
 There are three different questions: what Muslim personal law says, what the Christian marriage statute says, and which secular route is safest.
 
 **A. Under Muslim personal law**
 - **Muslim man and Christian (or Jewish) woman**:
   - **Sunni law**: a Muslim man may validly marry a **kitabiya**, that is, a woman who believes in a revealed scripture (a Christian or a Jew). She need not convert. The marriage is **valid** (sahih).
   - **Shia (Ithna Ashari) law**: a permanent marriage with a kitabiya is void; only a **muta** (temporary) marriage with her is valid.
-- **Muslim man and a non-kitabiya** (for example, a Hindu woman): irregular under Sunni law (it becomes valid if she converts to Islam, Judaism or Christianity); void under Shia law.
+- **Muslim man and a non-kitabiya** (for example, a Hindu woman): irregular under Sunni law (it becomes valid if she converts to Islam, Judaism or Christianity); void under Shia law. See part F and *Mohammed Salim* (2019).
 - **Muslim woman and Christian man** (or any non-Muslim man): not permitted. Mulla treats it as irregular under Hanafi law; Fyzee and others treat it as void; under Shia law it is void. If the man converts to Islam before the marriage, the marriage is valid.
 
 **B. Under the Indian Christian Marriage Act, 1872**
@@ -176,6 +176,37 @@ There are three different questions: what Muslim personal law says, what the Chr
 **E. Constitutional protection and State laws**
 - An adult has the right to choose a spouse and a faith, and neither family nor the State may interfere (*Lata Singh v State of UP*, 2006; *Shafin Jahan v Asokan K.M.*, 2018, the Hadiya case).
 - Several States have laws against conversion by force, fraud or allurement "or by marriage" (for example, Uttar Pradesh, 2021), requiring notice to the District Magistrate before conversion. A conversion done only for the purpose of marriage may be declared void under these laws. Their validity is under challenge in the Supreme Court.
+
+**F. Muslim man and Hindu (or other non-kitabiya) woman**
+- **The rule**: a Hindu woman is not a kitabiya, because Muslim law regards Hindus as idol-worshippers. If she does not convert, her marriage with a Muslim man is **irregular (fasid)** under Sunni law, and **void** under Shia law. It becomes fully valid if she converts to Islam (or Christianity or Judaism).
+- **Leading case**: *Mohammed Salim v Shamsudeen* (2019): the Supreme Court held that the marriage of a Muslim man with a Hindu woman who had not converted was irregular, not void. Consequences:
+  - the **child is legitimate** and entitled to inherit from the father, like a child of a valid marriage;
+  - the **wife cannot inherit** from the husband;
+  - if the marriage has been consummated, the wife is entitled to her **dower**;
+  - either party may end an irregular marriage at any time, without the formalities of talaq.
+- **Hindu man and Muslim woman**: impossible under Muslim law unless he converts to Islam (part A), and impossible under the Hindu Marriage Act unless she converts to Hinduism (part G).
+
+**G. A Hindu man or woman marrying outside the faith**
+- **Who can marry under the HMA**: s.5 HMA allows a marriage only "between any two Hindus". "Hindu" includes Buddhists, Jains and Sikhs (s.2), so a Hindu may marry a Sikh, Jain or Buddhist under the HMA.
+- **A Hindu and a non-Hindu**: a marriage between a Hindu and a Christian or Muslim performed by Hindu rites is **void**, because the HMA requires both parties to be Hindus (*Gullipilli Sowria Raj v Bandaru Pavani*, 2009: a Christian man's marriage with a Hindu woman at a temple was held void).
+- **The options**:
+  1. **Special Marriage Act**: both keep their religions. A Hindu (or Buddhist, Sikh or Jain) who marries under the SMA is deemed to sever from his undivided family (s.19). Succession is governed by the Indian Succession Act (s.21), except that if both parties are Hindus, the Hindu Succession Act applies (s.21A).
+  2. **Genuine conversion of one party**: if the non-Hindu converts to Hinduism (for example, through an Arya Samaj ceremony) and is accepted as a Hindu, an HMA marriage is valid; if the Hindu converts to Islam, a nikah is valid; if one becomes a Christian, the Christian Marriage Act applies.
+- **Limits on conversion**:
+  - conversion to Islam by a married Hindu in order to marry again does not dissolve the first marriage; the second marriage is void and is bigamy (*Sarla Mudgal*, 1995; *Lily Thomas*, 2000);
+  - under State anti-conversion laws, a marriage performed solely for unlawful conversion, or a conversion done solely for marriage, may be declared void (for example, the Uttar Pradesh Prohibition of Unlawful Conversion of Religion Act, 2021).
+- **Arya Samaj certificates**: an Arya Samaj certificate is not by itself proof of a valid marriage; the ceremonies and the parties' status as Hindus must be proved, and registration under the HMA or SMA is advisable.
+
+**H. Quick reference**
+
+| Couple | Under personal law | Safe route |
+|---|---|---|
+| Muslim man + Christian or Jewish woman | Valid (Sunni); only muta (Shia); but s.4 ICMA makes it void if she stays Christian and the ICMA is not followed | SMA, or ICMA, or her conversion |
+| Muslim man + Hindu woman (no conversion) | Irregular (Sunni): child legitimate, no inheritance between spouses (*Mohammed Salim*, 2019); void (Shia) | SMA, or her conversion |
+| Muslim woman + any non-Muslim man | Irregular or void under Muslim law | SMA, or his conversion to Islam |
+| Hindu + Sikh, Jain or Buddhist | Valid under the HMA | HMA or SMA |
+| Hindu + Muslim, Christian or Parsi (no conversion) | Void under the HMA (*Gullipilli Sowria Raj*, 2009) | SMA |
+| Christian + any non-Christian | Valid only if solemnised under the ICMA (s.4) | ICMA or SMA |
 
 ### 1.5.6 Effects of a valid Muslim marriage
 - Intercourse becomes lawful and children are legitimate.
@@ -219,6 +250,7 @@ There are three different questions: what Muslim personal law says, what the Chr
 * Muslim marriage needs offer and acceptance at one meeting, capacity (puberty, sound mind), free consent, mahr, and two witnesses in Sunni law (not in Shia law).
 * Sunni law has valid, irregular and void marriages; Shia law only valid and void, and recognises muta (fixed term, fixed dower).
 * A Sunni Muslim man may marry a Christian or Jewish woman (kitabiya) without her converting; a Muslim woman may not marry a non-Muslim; Shia law allows only muta with a kitabiya. But s.4 of the Christian Marriage Act makes any marriage of a Christian not solemnised under that Act void, so the safe routes are the ICMA or the Special Marriage Act.
+* A Muslim man's marriage with an unconverted Hindu woman is irregular: the child is legitimate and inherits, the wife does not inherit (Mohammed Salim, 2019). A Hindu–Muslim or Hindu–Christian marriage by Hindu rites is void (Gullipilli Sowria Raj, 2009); the Special Marriage Act is the route.
 * Hindu marriage is complete on the seventh step of saptapadi where that is the custom (s.7 HMA); ceremonies must be proved (Dolly Rani, 2024).
 * Hindu law sources: Shruti, Smriti, commentaries (Mitakshara, Dayabhaga), custom, and modern legislation.
 
@@ -229,6 +261,7 @@ QL: Write an essay on the evolution and types of family.
 QL: What are the essentials of a valid Muslim marriage? Bring out the differences between Sunni and Shia law.
 QL: Explain the classification of Muslim marriages into valid, irregular and void, and the effects of each.
 QL: Can a Muslim marry a Christian? Discuss under Muslim law, the Indian Christian Marriage Act, 1872 and the Special Marriage Act, 1954.
+QL: Discuss the validity and effects of a marriage between a Muslim man and a Hindu woman, and between a Hindu and a non-Hindu under the Hindu Marriage Act.
 QS: Mitakshara and Dayabhaga
 QS: Custom as a source of Hindu law
 QS: Ijma and Qiyas
@@ -239,6 +272,8 @@ QS: Mahr (dower)
 QS: Guardianship in marriage under Muslim law
 QS: Saptapadi and s.7 HMA
 
+MCQ: In Mohammed Salim v Shamsudeen (2019), the marriage of a Muslim man with an unconverted Hindu woman was held || void, and the child illegitimate | *irregular, and the child legitimate and entitled to inherit | valid in all respects | valid only if registered || The wife does not inherit from the husband.
+MCQ: A marriage between a Christian man and a Hindu woman under Hindu rites was held void in || Sarla Mudgal | Lily Thomas | *Gullipilli Sowria Raj v Bandaru Pavani | Shafin Jahan || 2009; s.5 HMA requires both to be Hindus.
 MCQ: Under Sunni law, the marriage of a Muslim man with a Christian woman who does not convert is || void | irregular | *valid | valid only as muta || She is a kitabiya; under Shia law only muta is valid.
 MCQ: A marriage in which one party is a Christian, not solemnised under the Indian Christian Marriage Act, is void under || s.2 | *s.4 | s.60 | s.88 || Section 4, ICMA.
 MCQ: Witnesses are NOT required for a valid marriage under || Hanafi law | Shafi'i law | *Ithna Ashari (Shia) law | all schools || Under Sunni law their absence makes the marriage irregular.
