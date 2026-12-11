@@ -406,11 +406,22 @@ CASE: Konda Lakshmana Bapuji v Government of Andhra Pradesh (2002) :: Facts: A f
 ## 9.2 New law
 NOTE: Current law. The **AP Land Grabbing (Prohibition) Bill, 2024** was introduced in the Assembly on 14 November 2024 and passed later that month, to repeal and replace the 1982 Act. It was modelled on the Gujarat Land Grabbing (Prohibition) Act, 2020. It extends to the whole State (rural areas included), provides special courts with civil court powers, much higher punishment (the Bill proposed imprisonment up to 14 years and a fine up to the market value of the land), and aims at disposal within six months. Check the notified Act's final section numbers before citing them in an exam. Telangana repealed the 1982 Act in 2016.
 
+## 9.3 Land records, titling and real estate regulation
+- **Land records in Andhra Pradesh**: rights in land are recorded under the **AP Rights in Land and Pattadar Pass Books Act, 1971**: the record of rights (1-B register and Adangal or pahani) and pattadar passbooks, maintained online (Webland and Meebhoomi). Revenue entries show possession and liability to pay revenue; they are not conclusive proof of title, which courts decide on documents and evidence.
+- **Resurvey**: a comprehensive resurvey of lands using drone and satellite technology was begun in 2020 under the AP Survey and Boundaries Act, 1923, to update maps and records and reduce boundary disputes.
+- **Conclusive titling**: the **AP Land Titling Act, 2022** sought to create a register of conclusive titles with Title Registration Officers and limited the jurisdiction of civil courts. After objections from lawyers and landowners, it was repealed by the **AP Land Titling (Repeal) Act, 2024**.
+- **National programmes**: the Digital India Land Records Modernisation Programme, and the Unique Land Parcel Identification Number (ULPIN, "Bhu-Aadhaar") for each parcel.
+- **Real estate regulation**: the **Real Estate (Regulation and Development) Act, 2016** requires registration of real estate projects and agents with the State's Real Estate Regulatory Authority, deposit of 70% of buyers' money in a separate account, disclosure of approvals, and compensation for delay; complaints go to the Authority and appeals to the Appellate Tribunal.
+
+
+* Revenue records are not proof of title; AP Land Titling Act, 2022 repealed in 2024; RERA, 2016 regulates real estate projects.
 * The 1982 Act made land grabbing an offence; Special Courts; burden on the accused.
 * Mens rea is needed to be a land grabber (Konda Lakshmana Bapuji).
 * A new AP law (2024) extends to the whole State with harsher penalties.
 
 QL: Discuss the provisions of the AP Land Grabbing (Prohibition) Act, 1982 and the changes proposed by the 2024 law.
+QS: Record of rights and pattadar passbooks
+QS: RERA, 2016
 QS: Land grabber
 QS: Special Court under the land grabbing law
 
