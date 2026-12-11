@@ -697,9 +697,16 @@ Directive Principles guide the interpretation of Fundamental Rights (Art. 21 exp
 
 TIP: In any constitutional interpretation question, contrast the narrow approach (A.K. Gopalan) with the broad, purposive approach (Maneka Gandhi; Kesavananda), and illustrate the federal doctrines (pith and substance, occupied field, repugnancy, residuary power) with one case each.
 
+## 10.11 Severability, eclipse and colourable legislation
+- **Severability** (Art. 13): where only part of a law is unconstitutional, the court strikes down that part and saves the rest, if the valid part is independent and can stand on its own, and the legislature would have enacted it without the invalid part (*R.M.D. Chamarbaugwalla v Union of India*, 1957). If the parts are so inseparable that the remainder would be a different law, the whole is struck down.
+- **Doctrine of eclipse**: a pre-Constitution law inconsistent with Fundamental Rights is not void from the beginning; it is overshadowed (eclipsed) and becomes unenforceable, but revives if the constitutional bar is removed by an amendment (*Bhikaji Narain Dhakras v State of MP*, 1955). It does not apply to post-Constitution laws, which are void from inception to the extent of inconsistency (*Deep Chand v State of UP*, 1959), though they remain valid against non-citizens where only citizens' rights are infringed (*State of Gujarat v Shri Ambica Mills*, 1974).
+- **Colourable legislation**: a legislature cannot do indirectly what it cannot do directly. The question is one of competence, not motive: if the legislature lacks power over the subject, disguising the law in another form does not save it (*K.C. Gajapati Narayan Deo v State of Orissa*, 1953).
+- **Casus omissus**: a court cannot supply an omission in a statute by adding words, because that would be legislating; but where the omission is clear from the scheme and leads to absurdity, courts may read the statute purposively, and a casus omissus may be supplied only in case of clear necessity (*Padma Sundara Rao v State of Tamil Nadu*, 2002).
+
 * A constitution is interpreted broadly; the Indian legislature has plenary powers (Queen v Burah).
 * Harmonious construction (Venkataramana Devaru).
 * Constituent Assembly debates are now freely used.
+* Severability (Chamarbaugwalla); eclipse for pre-Constitution laws (Bhikaji Narain); colourable legislation is about competence (Gajapati Narayan Deo); casus omissus supplied only in clear necessity (Padma Sundara Rao).
 * Pith and substance (Prafulla Kumar Mukherjee); occupied field and repugnancy (Art. 254).
 * Residuary power with Parliament, broadly read (H.S. Dhillon).
 * Amending power subject to basic structure; Directive Principles guide interpretation.
@@ -710,10 +717,14 @@ TIP: In any constitutional interpretation question, contrast the narrow approach
 QL: How does constitutional interpretation differ from statutory interpretation? Refer to Queen v Burah.
 QL: Explain the doctrines of pith and substance, occupied field and repugnancy.
 QL: Discuss the use of Constituent Assembly debates and Directive Principles in constitutional interpretation.
+QS: Doctrine of eclipse
+QS: Doctrine of severability
+QS: Casus omissus
 QS: Harmonious construction
 QS: Residuary power
 QS: Queen v Burah
 
+MCQ: The doctrine of eclipse applies to || *pre-Constitution laws inconsistent with Fundamental Rights | all post-Constitution laws | constitutional amendments | delegated legislation only || Bhikaji Narain Dhakras, 1955; not post-Constitution laws (Deep Chand).
 MCQ: The doctrine of pith and substance was applied by the Privy Council in || Queen v Burah | *Prafulla Kumar Mukherjee v Bank of Commerce | H.S. Dhillon | Venkataramana Devaru || 1947.
 MCQ: Harmonious construction of Arts. 25(2)(b) and 26(b) was applied in || Kesavananda | *Venkataramana Devaru v State of Mysore | A.K. Gopalan | Zaverbhai || 1958.
 MCQ: The Indian legislature was held to have plenary powers, not delegated powers, in || Prafulla Kumar | *The Queen v Burah | Bengal Immunity | Golak Nath || 1878.

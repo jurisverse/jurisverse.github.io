@@ -204,6 +204,37 @@ MCQ: A scientific law differs from a legal law in that it is || prescriptive | *
 | Promise | An undertaking that creates an expectation; binding when law so provides | s.2(b) Contract Act |
 | Dharma | Duty and righteousness; the cosmic and social order binding rulers and subjects | Dharma as the foundation of law in classical Indian thought |
 
+## 5.1A Rights and duties: Hohfeld's analysis
+- **The problem**: the word "right" is used loosely for different legal relations. Wesley Newcomb Hohfeld (*Fundamental Legal Conceptions*, 1913 and 1917) distinguished eight concepts arranged in pairs.
+
+| Concept | Correlative (in the other person) | Opposite (in the same person) |
+|---|---|---|
+| Right (claim) | Duty | No-right |
+| Privilege (liberty) | No-right | Duty |
+| Power | Liability | Disability |
+| Immunity | Disability | Liability |
+- **Claim and duty**: A has a claim that B shall not enter A's land; B has a duty not to enter.
+- **Liberty and no-right**: A is free to use his own land; B has no right that A shall not use it.
+- **Power and liability**: A, as owner, has the power to sell or gift; the buyer or donee is liable to have his legal position changed.
+- **Immunity and disability**: a person whose property cannot be taken without law has an immunity; the State has a disability (Art. 300A).
+- **Use**: the scheme clarifies what a "right" means in a given dispute: for example, a fundamental right is often an immunity against the State, while a right to education under Art. 21A is a claim correlated with the State's duty.
+- **Salmond's elements of a legal right**: the person of inherence (holder), the person of incidence (bound by the duty), the content (act or omission), the subject matter (object), and the title (the facts by which the right is acquired).
+
+## 5.1B Legal personality
+- **Meaning**: a legal person is any being whom the law regards as capable of rights and duties. Natural persons are human beings; legal (juristic) persons include companies, corporations, the State, trade unions, and in Indian law, idols and certain other entities.
+- **Theories**:
+  - **fiction theory** (Savigny, Salmond): legal personality is a fiction created by law;
+  - **concession theory**: a corporation's personality is conceded by the State;
+  - **realist theory** (Gierke): a group has a real personality and will of its own;
+  - **bracket or symbolist theory** (Ihering): the corporation is a shorthand for its members.
+- **Corporate personality**: a company is distinct from its members (*Salomon v Salomon*, 1897), though the veil may be lifted in cases of fraud or evasion.
+- **Indian examples**:
+  - a **Hindu idol** is a juristic person capable of holding property, acting through its shebait (*Pramatha Nath Mullick v Pradyumna Kumar Mullick*, 1925). In the *Ayodhya* case (*M. Siddiq v Mahant Suresh Das*, 2019), the deity Ram Lalla was held to be a juristic person, but the birthplace (Janmasthan) was not;
+  - the Guru Granth Sahib was held a juristic entity (*Shiromani Gurdwara Prabandhak Committee v Som Nath Dass*, 2000);
+  - the Uttarakhand High Court declared the Ganga and Yamuna rivers legal persons (2017), but the Supreme Court stayed that order;
+  - animals have been held to have rights to live with dignity under Art. 21 read with welfare laws (*Animal Welfare Board of India v A. Nagaraja*, 2014).
+- **Unborn and dead persons**: a child in the womb is treated as a person for certain purposes (inheritance, s.20 TPA); the dead have limited protection (reputation, burial with dignity).
+
 ## 5.2 Theories of obligation
 ### Contractarian theories
 - **Hobbes**: in the state of nature life is "solitary, poor, nasty, brutish and short"; people surrender rights to an absolute sovereign for security; obligation rests on that covenant.
@@ -240,6 +271,8 @@ CASE: I.C. Golak Nath v State of Punjab (1967) :: Facts: The Golak Nath family c
 
 TIP: When asked "why is law obligatory?", compare at least four theories (sanction, social acceptance, consent, justice) and end with an Indian synthesis: constitutional supremacy grounded in popular sovereignty and justice, enforced by courts.
 
+* Hohfeld's eight concepts: claim, liberty, power and immunity, with correlatives duty, no-right, liability and disability.
+* Legal personality: fiction, concession, realist and bracket theories; idols, Guru Granth Sahib, companies; Ram Lalla a juristic person, Janmasthan not (2019).
 * Key concepts: duty, obligation, liability, sanction, coercion, estoppel, promise, dharma.
 * Contractarians (Hobbes, Locke, Rousseau, Kant) base obligation on consent or rational will.
 * Positivists (Austin, Kelsen, Hart) on command, validity or acceptance.
@@ -250,11 +283,14 @@ QL: Why are laws obligatory? Critically examine the contractarian and positivist
 QL: Explain Rawls's theory of justice.
 QL: Discuss the Marxian theory of law and the doctrine of withering away of the State.
 QL: Whom does the law obligate? Discuss with reference to legal personality, the State and Directive Principles.
+QS: Hohfeld's analysis of rights
+QS: Legal personality of a Hindu idol
 QS: Veil of ignorance
 QS: General will
 QS: Idol as a juristic person
 QS: Randhir Singh v Union of India
 
+MCQ: In Hohfeld's scheme, the correlative of a power is || duty | no-right | *liability | disability || Power–liability; immunity–disability.
 MCQ: The "veil of ignorance" is associated with || Dworkin | *Rawls | Hart | Rousseau || A Theory of Justice (1971).
 MCQ: "Equal pay for equal work" was held enforceable through Arts. 14 and 16 in || Golak Nath | *Randhir Singh v Union of India | Maneka Gandhi | Kesavananda || 1982.
 MCQ: The "general will" theory is associated with || Hobbes | Locke | *Rousseau | Kant || Social contract.
@@ -342,6 +378,9 @@ MCQ: Law declared by the Supreme Court binds all courts under || Art. 136 | *Art
 ## 7.2 The natural law view: limits of morality and natural justice
 - **Aquinas**: law is an ordinance of reason for the common good, made by one who has care of the community and promulgated. Human law that conflicts with natural law is not law but a perversion of law.
 - **John Finnis** (Natural Law and Natural Rights, 1980): there are basic goods (life, knowledge, play, aesthetic experience, sociability, practical reasonableness, religion) and requirements of practical reasonableness; an unjust law lacks the full moral authority of law, though it may be legally valid.
+- **Lon Fuller** (*The Morality of Law*, 1964): law has an "inner morality". A system that fails grossly in any of eight requirements is not a legal system at all: generality, promulgation, non-retroactivity, clarity, non-contradiction, possibility of compliance, constancy over time, and congruence between declared rules and official action.
+- **The Hart–Fuller debate** (1958): Hart defended the separation of law and morals, arguing that an unjust law is still law, though it may be morally wrong to obey it. Fuller replied that the Nazi legal order so lacked the inner morality of law that its "laws" were not law. The debate arose from post-war German cases punishing informers who had relied on Nazi statutes.
+- **Radbruch's formula**: an extremely unjust statute loses its validity as law; positive law prevails unless its conflict with justice is so intolerable that it must yield. German courts applied this after the Second World War.
 - **Natural justice** in India: *audi alteram partem* and *nemo judex in causa sua* are read into statutes and constitutional rights (Maneka Gandhi, 1978).
 
 ## 7.3 The rationalist view: limits of rational principles of justice
@@ -374,6 +413,7 @@ CASE: Madras Bar Association v Union of India (2025) :: Facts: Parliament re-ena
 
 CASE: Ashwini Kumar Upadhyay v Union of India (2026) :: Facts: A petitioner asked the Supreme Court to direct the creation of a specific offence of hate speech. || Issue: Can the Court create a new offence? || Held: No. Creating new offences is a legislative function, and the Court declined to frame a hate-speech offence by judicial direction. || Significance: Separation of powers in criminal law.
 
+* Fuller's inner morality of law (eight requirements); the Hart–Fuller debate; Radbruch's formula.
 * No legislative override of judgments (MBA, 2025); courts do not create offences (2026).
 * Positivists (Austin, Kelsen) see no limits on the sovereign; but repromulgation of ordinances is a fraud on the Constitution (D.C. Wadhwa; Krishna Kumar Singh).
 * Natural law (Aquinas, Finnis) limits law by morality and natural justice.
@@ -445,6 +485,8 @@ MCQ: Termination of air hostesses on first pregnancy was struck down in || V.G. 
 - **Social control** works through formal sanctions, and through law's educative and expressive effect: law can change attitudes over time, not only punish.
 - **Law as an instrument of social change in India**: abolition of untouchability (Art. 17; Protection of Civil Rights Act, 1955), land reforms and abolition of zamindari, Hindu Code reforms (1955 to 1956), reservations, dowry and domestic violence laws, the Right to Education Act, 2009, and the decriminalisation of same-sex relations.
 - **Limits**: law cannot change social behaviour on its own where it lacks legitimacy or enforcement (child marriage and dowry persisted after prohibition); it works best when supported by education, economic change and social movements.
+
+- **Eugen Ehrlich**: the centre of legal development lies not in legislation or judicial decisions but in society itself. The **"living law"**, the rules people actually follow in their associations (family, trade, community), matters more than the formal law in the books.
 
 ## 8.6 Law as Volksgeist
 - **Savigny** (historical school): law is not made by legislators but grows organically from the common consciousness or spirit of the people (*Volksgeist*), like language. He opposed a hasty codification of German law (1814).
