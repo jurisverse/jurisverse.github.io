@@ -1,0 +1,781 @@
+@title Acts and Statutes
+@subtitle Every Act, Code and Sanhita discussed in the thirty subject books, listed in chronological order and by subject, with what each does and where to read it
+@paper Companion
+@sem All semesters
+@color #2e4a5e
+@dark #223847
+@marks1 Statutes in this guide :: 270 Acts, from 1773 to 2025
+@marks2 Each entry links to :: the subject books (by paper number) where the Act is discussed
+@intro Indian law students meet hundreds of statutes across the course. This guide gathers every Act that the thirty subject books discuss, so that you can see the whole statute book at a glance: first in the order in which the laws were made, and then grouped by subject. Each entry gives the short title and year, a one-line note on what the Act does or what has happened to it, and links to the books where it is explained. Repealed laws are kept where they still matter for understanding the present law or older cases.
+@reading India Code, the official database of Central and State Acts: [indiacode.nic.in](https://www.indiacode.nic.in/)
+@reading Legislative Department, Ministry of Law and Justice: [legislative.gov.in](https://legislative.gov.in/)
+@reading The Gazette of India: [egazette.gov.in](https://egazette.gov.in/)
+@reading The subject books in this library (each entry links to them by paper number)
+
+# 1 | Using this index
+@topics How Acts are named and cited; Central and State Acts; repealed and replaced laws; where to find the official text
+>> Learn an Act by its short title and year, know whether it is still in force, and read it with the book that explains it.
+
+## 1.1 How to cite an Act
+- Cite an Act by its **short title and year**, as given in its first section: for example, the *Indian Contract Act, 1872*, or the *Bharatiya Nyaya Sanhita, 2023*.
+- The year is the year the Act was passed (received assent), which may differ from the date it came into force. For example, the BNS, BNSS and BSA were passed in December 2023 and came into force on 1 July 2024; the four labour codes were passed in 2019 and 2020 and came into force on 21 November 2025.
+- **Central Acts** are made by Parliament; **State Acts** by State legislatures (for example, the *Andhra Pradesh Assigned Lands (Prohibition of Transfers) Act, 1977*). This guide marks Andhra Pradesh laws, because the syllabus is taught at Vikrama Simhapuri University.
+- **Amending Acts** change an existing Act without replacing it (for example, the *Criminal Law (Amendment) Act, 2013*). They are listed here only where the books discuss them separately.
+- Always check the current text on India Code, since Acts are amended often.
+
+## 1.2 Old laws and their replacements
+| Old law | Replaced by | From |
+|---|---|---|
+| Indian Penal Code, 1860 | Bharatiya Nyaya Sanhita, 2023 | 1 July 2024 |
+| Code of Criminal Procedure, 1973 | Bharatiya Nagarik Suraksha Sanhita, 2023 | 1 July 2024 |
+| Indian Evidence Act, 1872 | Bharatiya Sakshya Adhiniyam, 2023 | 1 July 2024 |
+| Income-tax Act, 1961 | Income-tax Act, 2025 | 1 April 2026 |
+| 29 Central labour laws (Industrial Disputes, Factories, Minimum Wages, EPF, ESI and others) | Code on Wages, 2019; Industrial Relations Code, 2020; Code on Social Security, 2020; OSH Code, 2020 | 21 November 2025 |
+| Land Acquisition Act, 1894 | Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 | 1 January 2014 |
+| Consumer Protection Act, 1986 | Consumer Protection Act, 2019 | 20 July 2020 |
+| Companies Act, 1956 | Companies Act, 2013 | in phases from 2013 |
+| Monopolies and Restrictive Trade Practices Act, 1969 | Competition Act, 2002 | 2009 |
+| Indian Telegraph Act, 1885 | Telecommunications Act, 2023 | in phases from 2024 |
+| Press and Registration of Books Act, 1867 (for periodicals) | Press and Registration of Periodicals Act, 2023 | 2024 |
+| Child Marriage Restraint Act, 1929 | Prohibition of Child Marriage Act, 2006 | 2007 |
+| Arbitration Act, 1940; Foreign Awards Act, 1961 | Arbitration and Conciliation Act, 1996 | 1996 |
+| Forest (Conservation) Act, 1980 | Renamed Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980 by the 2023 amendment | 2023 |
+
+## 1.3 Subjects used in this guide
+
+- **Constitutional and administrative law**: 28 Acts (Unit 3)
+- **Criminal law, procedure and evidence**: 39 Acts (Unit 4)
+- **Civil procedure, limitation and courts**: 5 Acts (Unit 5)
+- **Contracts, torts, commercial and consumer law**: 17 Acts (Unit 6)
+- **Property, land and registration**: 24 Acts (Unit 7)
+- **Family and personal laws**: 34 Acts (Unit 8)
+- **Labour and employment**: 30 Acts (Unit 9)
+- **Company, banking, finance and insolvency**: 23 Acts (Unit 10)
+- **Taxation**: 10 Acts (Unit 11)
+- **Intellectual property, media, technology and information**: 21 Acts (Unit 12)
+- **Environment, forests and natural resources**: 22 Acts (Unit 13)
+- **Courts, ADR and the legal profession**: 15 Acts (Unit 14)
+- **International law in Indian statutes**: 2 Acts (Unit 15)
+
+* Cite an Act by its short title and year; check whether it is Central or State law and whether it is still in force.
+* The criminal codes changed on 1 July 2024, the labour codes on 21 November 2025, and the Income-tax Act on 1 April 2026.
+
+QS: How is an Act cited?
+QS: Name the laws that replaced the IPC, CrPC and Indian Evidence Act.
+
+MCQ: The Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam came into force on || 1 January 2024 | *1 July 2024 | 26 January 2025 | 1 April 2026 || They were passed in December 2023.
+MCQ: The four labour codes came into force on || 1 April 2021 | 1 July 2024 | *21 November 2025 | 1 April 2026 || They replaced 29 Central labour laws.
+
+# 2 | Chronological index
+@topics All Acts in the order in which they were made, period by period
+>> Reading the statute book in time order shows how Indian law grew: codification under the British, welfare and rights laws after independence, and the new codes of the 2020s.
+
+## 1773 to 1856: early British rule
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 1773 | Regulating Act | Courts and ADR | [5.1](https://jurisverse.github.io/cpc.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 1829 | Bengal Sati Regulation | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1847 | Indian Copyright Act | IP, media and IT | [4.4](https://jurisverse.github.io/ipr.html) |
+| 1850 | Caste Disabilities Removal Act | Family | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 1850 | Judicial Officers' Protection Act | Courts and ADR | [1.3](https://jurisverse.github.io/torts.html) |
+| 1850 | Public Servants (Inquiries) Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1855 | Fatal Accidents Act | Contract and commercial | [1.3](https://jurisverse.github.io/torts.html) |
+| 1855 | Legal Representatives' Suits Act | Civil procedure | [1.3](https://jurisverse.github.io/torts.html) |
+| 1856 | Hindu Widows' Remarriage Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+
+## 1857 to 1899: codification under the Crown
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 1860 | Indian Penal Code | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 1861 | Indian High Courts Act | Courts and ADR | [5.1](https://jurisverse.github.io/cpc.html) |
+| 1861 | Police Act | Criminal | [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1865 | Carriers Act | Contract and commercial | [1.3](https://jurisverse.github.io/torts.html) |
+| 1866 | Converts' Marriage Dissolution Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1867 | Press and Registration of Books Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1869 | Indian Divorce Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1871 | Cattle Trespass Act | Contract and commercial | [1.3](https://jurisverse.github.io/torts.html) |
+| 1871 | Criminal Tribes Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1872 | Indian Christian Marriage Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1872 | Indian Contract Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 1872 | Indian Evidence Act | Criminal | [5.3](https://jurisverse.github.io/bsa.html) |
+| 1875 | Indian Majority Act | Family | [1.1](https://jurisverse.github.io/contracts-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 1879 | Legal Practitioners Act | Courts and ADR | [6.2](https://jurisverse.github.io/ethics.html) |
+| 1881 | Negotiable Instruments Act | Contract and commercial | [2.1](https://jurisverse.github.io/contracts-2.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 1882 | Indian Easements Act | Property and land | [1.3](https://jurisverse.github.io/torts.html), [3.1](https://jurisverse.github.io/property.html) |
+| 1882 | Powers of Attorney Act | Property and land | [6.1](https://jurisverse.github.io/drafting.html) |
+| 1882 | Transfer of Property Act | Property and land | [3.1](https://jurisverse.github.io/property.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1885 | Indian Telegraph Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1890 | Guardians and Wards Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1891 | Bankers' Books Evidence Act | Criminal | [5.3](https://jurisverse.github.io/bsa.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 1894 | Land Acquisition Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1894 | Prisons Act | Criminal | [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1897 | General Clauses Act | Constitutional | [2.5](https://jurisverse.github.io/administrative.html), [3.5](https://jurisverse.github.io/interpretation.html) |
+| 1899 | Indian Stamp Act | Property and land | [3.1](https://jurisverse.github.io/property.html), [6.1](https://jurisverse.github.io/drafting.html) |
+
+## 1900 to 1946: late colonial period
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 1900 | Prisoners Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1908 | Code of Civil Procedure | Civil procedure | [5.1](https://jurisverse.github.io/cpc.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1908 | Registration Act | Property and land | [1.1](https://jurisverse.github.io/contracts-1.html), [3.1](https://jurisverse.github.io/property.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1909 | Anand Marriage Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1912 | Co-operative Societies Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1918 | Usurious Loans Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html) |
+| 1923 | Andhra Pradesh Survey and Boundaries Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1923 | Employees' Compensation Act | Labour | [1.3](https://jurisverse.github.io/torts.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1925 | Indian Succession Act | Family | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1926 | Trade Unions Act | Labour | [1.3](https://jurisverse.github.io/torts.html), [3.2](https://jurisverse.github.io/labour-1.html) |
+| 1927 | Indian Forest Act | Environment | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1929 | Child Marriage Restraint Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1930 | Sale of Goods Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 1932 | Indian Partnership Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html), [2.1](https://jurisverse.github.io/contracts-2.html), [3.3](https://jurisverse.github.io/company.html) |
+| 1934 | Reserve Bank of India Act | Company and banking | [2.1](https://jurisverse.github.io/contracts-2.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 1935 | Government of India Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html), [2.2](https://jurisverse.github.io/constitution-2.html), [3.5](https://jurisverse.github.io/interpretation.html) |
+| 1936 | Parsi Marriage and Divorce Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1936 | Payment of Wages Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1937 | Hindu Women's Rights to Property Act | Family | [4.2](https://jurisverse.github.io/family-2.html) |
+| 1937 | Muslim Personal Law (Shariat) Application Act | Family | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 1938 | Employers' Liability Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1938 | Insurance Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1939 | Dissolution of Muslim Marriages Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1940 | Drugs and Cosmetics Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1946 | Delhi Special Police Establishment Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1946 | Industrial Employment (Standing Orders) Act | Labour | [3.2](https://jurisverse.github.io/labour-1.html) |
+| 1946 | Mica Mines Labour Welfare Fund Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+
+## 1947 to 1969: independence and nation-building
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 1947 | Industrial Disputes Act | Labour | [3.2](https://jurisverse.github.io/labour-1.html) |
+| 1948 | Employees' State Insurance Act | Labour | [2.5](https://jurisverse.github.io/administrative.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1948 | Factories Act | Labour | [2.3](https://jurisverse.github.io/environmental.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1948 | Minimum Wages Act | Labour | [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1949 | Banking Regulation Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1950 | Preventive Detention Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1950 | Telangana Area Tenancy and Agricultural Lands Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1951 | Plantations Labour Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1951 | Representation of the People Act | Constitutional | [2.2](https://jurisverse.github.io/constitution-2.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1952 | Cinematograph Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1952 | Commissions of Inquiry Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html), [2.5](https://jurisverse.github.io/administrative.html), [5.3](https://jurisverse.github.io/bsa.html) |
+| 1952 | Employees' Provident Funds and Miscellaneous Provisions Act | Labour | [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1952 | Mines Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1954 | Drugs and Magic Remedies (Objectionable Advertisements) Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1954 | Prevention of Food Adulteration Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1954 | Special Marriage Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1955 | Abolition of Whipping Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1955 | Citizenship Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1955 | Essential Commodities Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1955 | Hindu Marriage Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1955 | Protection of Civil Rights Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html), [2.4](https://jurisverse.github.io/jurisprudence.html) |
+| 1955 | State Bank of India Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1955 | Working Journalists and Other Newspaper Employees Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html), [5.5](https://jurisverse.github.io/media.html) |
+| 1956 | Andhra Pradesh (Andhra Area) Tenancy Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1956 | Central Sales Tax Act | Tax | [4.3](https://jurisverse.github.io/taxation.html) |
+| 1956 | Companies Act | Company and banking | [3.3](https://jurisverse.github.io/company.html) |
+| 1956 | Hindu Adoptions and Maintenance Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1956 | Hindu Minority and Guardianship Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1956 | Hindu Succession Act | Family | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 1956 | Immoral Traffic (Prevention) Act | Criminal | [1.2](https://jurisverse.github.io/constitution-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1956 | Inter-State River Water Disputes Act | Constitutional | [2.2](https://jurisverse.github.io/constitution-2.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1956 | States Reorganisation Act | Constitutional | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 1957 | Copyright Act | IP, media and IT | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 1957 | Mines and Minerals (Development and Regulation) Act | Environment | [2.3](https://jurisverse.github.io/environmental.html) |
+| 1957 | Wealth Tax Act | Tax | [4.3](https://jurisverse.github.io/taxation.html) |
+| 1958 | Probation of Offenders Act | Criminal | [1.2](https://jurisverse.github.io/constitution-1.html), [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1959 | Andhra Pradesh Scheduled Areas Land Transfer Regulation | Property and land | [4.1](https://jurisverse.github.io/labour-2.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1960 | Prevention of Cruelty to Animals Act | Environment | [2.4](https://jurisverse.github.io/jurisprudence.html) |
+| 1961 | Advocates Act | Courts and ADR | [6.2](https://jurisverse.github.io/ethics.html) |
+| 1961 | Deposit Insurance and Credit Guarantee Corporation Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1961 | Dowry Prohibition Act | Family | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 1961 | Foreign Awards (Recognition and Enforcement) Act | Courts and ADR | [6.3](https://jurisverse.github.io/adr.html) |
+| 1961 | Income-tax Act | Tax | [3.3](https://jurisverse.github.io/company.html), [4.3](https://jurisverse.github.io/taxation.html) |
+| 1961 | Maternity Benefit Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1962 | Atomic Energy Act | Environment | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 1962 | Customs Act | Tax | [4.3](https://jurisverse.github.io/taxation.html), [5.3](https://jurisverse.github.io/bsa.html) |
+| 1963 | Kerala Land Reforms Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1963 | Limitation Act | Civil procedure | [1.1](https://jurisverse.github.io/contracts-1.html), [1.3](https://jurisverse.github.io/torts.html), [5.1](https://jurisverse.github.io/cpc.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1963 | Specific Relief Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html), [3.3](https://jurisverse.github.io/company.html) |
+| 1964 | Andhra Pradesh Co-operative Societies Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1965 | Payment of Bonus Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1966 | Beedi and Cigar Workers (Conditions of Employment) Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1967 | Andhra Pradesh Forest Act | Environment | [4.5](https://jurisverse.github.io/land.html) |
+| 1967 | Passports Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1967 | Unlawful Activities (Prevention) Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html), [3.4](https://jurisverse.github.io/pil.html) |
+| 1968 | Insecticides Act | Environment | [2.3](https://jurisverse.github.io/environmental.html) |
+| 1968 | Judges (Inquiry) Act | Constitutional | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 1969 | Monopolies and Restrictive Trade Practices Act | Company and banking | [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html) |
+| 1969 | Oaths Act | Criminal | [5.3](https://jurisverse.github.io/bsa.html) |
+| 1969 | Registration of Births and Deaths Act | Family | [4.2](https://jurisverse.github.io/family-2.html) |
+
+## 1970 to 1989: welfare and environment
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 1970 | Banking Companies (Acquisition and Transfer of Undertakings) Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1970 | Contract Labour (Regulation and Abolition) Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1970 | Patents Act | IP, media and IT | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 1971 | Andhra Pradesh Rights in Land and Pattadar Pass Books Act | Property and land | [3.1](https://jurisverse.github.io/property.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1971 | Contempt of Courts Act | Courts and ADR | [1.2](https://jurisverse.github.io/constitution-1.html), [5.5](https://jurisverse.github.io/media.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 1971 | Medical Termination of Pregnancy Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 1971 | Prevention of Insults to National Honour Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1972 | Andhra Pradesh Civil Courts Act | Civil procedure | [5.1](https://jurisverse.github.io/cpc.html) |
+| 1972 | Carriage by Air Act | Contract and commercial | [3.4](https://jurisverse.github.io/pil.html) |
+| 1972 | Payment of Gratuity Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1972 | Wild Life (Protection) Act | Environment | [1.2](https://jurisverse.github.io/constitution-1.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1973 | Andhra Pradesh Land Reforms (Ceiling on Agricultural Holdings) Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1973 | Code of Criminal Procedure | Criminal | [5.2](https://jurisverse.github.io/bnss.html) |
+| 1974 | Conservation of Foreign Exchange and Prevention of Smuggling Activities Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1974 | Water (Prevention and Control of Pollution) Act | Environment | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1976 | Bonded Labour System (Abolition) Act | Labour | [1.1](https://jurisverse.github.io/contracts-1.html), [1.2](https://jurisverse.github.io/constitution-1.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1976 | Equal Remuneration Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1976 | Regional Rural Banks Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1976 | Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act | International | [3.4](https://jurisverse.github.io/pil.html) |
+| 1976 | Urban Land (Ceiling and Regulation) Act | Property and land | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1977 | Andhra Pradesh Assigned Lands (Prohibition of Transfers) Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1978 | Press Council Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1979 | Inter-State Migrant Workmen Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1980 | Forest (Conservation) Act | Environment | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1981 | Air (Prevention and Control of Pollution) Act | Environment | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1982 | Andhra Pradesh Land Grabbing (Prohibition) Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 1984 | Family Courts Act | Family | [1.5](https://jurisverse.github.io/family-1.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1985 | Administrative Tribunals Act | Courts and ADR | [2.5](https://jurisverse.github.io/administrative.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1985 | Bhopal Gas Leak Disaster (Processing of Claims) Act | Contract and commercial | [1.3](https://jurisverse.github.io/torts.html) |
+| 1985 | Judges (Protection) Act | Courts and ADR | [1.3](https://jurisverse.github.io/torts.html) |
+| 1985 | Narcotic Drugs and Psychotropic Substances Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1986 | Child and Adolescent Labour (Prohibition and Regulation) Act | Labour | [1.2](https://jurisverse.github.io/constitution-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1986 | Consumer Protection Act | Contract and commercial | [1.3](https://jurisverse.github.io/torts.html) |
+| 1986 | Environment (Protection) Act | Environment | [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1986 | Indecent Representation of Women (Prohibition) Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 1986 | Muslim Women (Protection of Rights on Divorce) Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1987 | Commission of Sati (Prevention) Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1987 | Legal Services Authorities Act | Courts and ADR | [1.3](https://jurisverse.github.io/torts.html), [2.2](https://jurisverse.github.io/constitution-2.html), [5.2](https://jurisverse.github.io/bnss.html), [6.3](https://jurisverse.github.io/adr.html), [6.4](https://jurisverse.github.io/moot.html) |
+| 1988 | Motor Vehicles Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html), [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [6.1](https://jurisverse.github.io/drafting.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1988 | Prevention of Corruption Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html), [2.5](https://jurisverse.github.io/administrative.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1988 | Prohibition of Benami Property Transactions Act | Property and land | [3.1](https://jurisverse.github.io/property.html) |
+| 1989 | Railways Act | Contract and commercial | [1.3](https://jurisverse.github.io/torts.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 1989 | Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act | Criminal | [1.2](https://jurisverse.github.io/constitution-1.html) |
+
+## 1990 to 2009: liberalisation and rights
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 1990 | Prasar Bharati (Broadcasting Corporation of India) Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1991 | Public Liability Insurance Act | Environment | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1992 | National Commission for Minorities Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1993 | Protection of Human Rights Act | Constitutional | [6.5](https://jurisverse.github.io/penology.html) |
+| 1993 | Recovery of Debts Due to Banks and Financial Institutions Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1994 | Pre-Conception and Pre-Natal Diagnostic Techniques (Prohibition of Sex Selection) Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1994 | Transplantation of Human Organs and Tissues Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 1995 | Cable Television Networks (Regulation) Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1995 | National Environment Tribunal Act | Environment | [2.3](https://jurisverse.github.io/environmental.html) |
+| 1996 | Arbitration and Conciliation Act | Courts and ADR | [3.1](https://jurisverse.github.io/property.html), [5.3](https://jurisverse.github.io/bsa.html), [6.1](https://jurisverse.github.io/drafting.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1996 | Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1996 | Depositories Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 1996 | Panchayats (Extension to Scheduled Areas) Act | Environment | [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1997 | Telecom Regulatory Authority of India Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 1999 | Foreign Exchange Management Act | Company and banking | [3.3](https://jurisverse.github.io/company.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 1999 | Geographical Indications of Goods (Registration and Protection) Act | IP, media and IT | [4.4](https://jurisverse.github.io/ipr.html) |
+| 1999 | Maharashtra Control of Organised Crime Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1999 | Trade Marks Act | IP, media and IT | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 1999 | Urban Land (Ceiling and Regulation) Repeal Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 2000 | Designs Act | IP, media and IT | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 2000 | Information Technology Act | IP, media and IT | [1.1](https://jurisverse.github.io/contracts-1.html), [1.4](https://jurisverse.github.io/crimes-1.html), [5.3](https://jurisverse.github.io/bsa.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2000 | Semiconductor Integrated Circuits Layout-Design Act | IP, media and IT | [4.4](https://jurisverse.github.io/ipr.html) |
+| 2001 | Protection of Plant Varieties and Farmers' Rights Act | IP, media and IT | [4.4](https://jurisverse.github.io/ipr.html) |
+| 2002 | Biological Diversity Act | Environment | [2.3](https://jurisverse.github.io/environmental.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 2002 | Competition Act | Company and banking | [1.1](https://jurisverse.github.io/contracts-1.html), [2.5](https://jurisverse.github.io/administrative.html), [3.3](https://jurisverse.github.io/company.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2002 | Multi-State Co-operative Societies Act | Company and banking | [3.3](https://jurisverse.github.io/company.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2002 | Prevention of Money-laundering Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2002 | Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act | Company and banking | [3.1](https://jurisverse.github.io/property.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2003 | Central Vigilance Commission Act | Constitutional | [2.5](https://jurisverse.github.io/administrative.html) |
+| 2005 | Andhra Pradesh Value Added Tax Act | Tax | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2005 | Protection of Women from Domestic Violence Act | Family | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 2005 | Right to Information Act | IP, media and IT | [2.3](https://jurisverse.github.io/environmental.html), [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2006 | Food Safety and Standards Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 2006 | Micro, Small and Medium Enterprises Development Act | Company and banking | [3.3](https://jurisverse.github.io/company.html) |
+| 2006 | Prohibition of Child Marriage Act | Family | [1.1](https://jurisverse.github.io/contracts-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 2006 | Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act | Environment | [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html), [4.5](https://jurisverse.github.io/land.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2007 | Carriage by Road Act | Contract and commercial | [1.3](https://jurisverse.github.io/torts.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 2007 | Maintenance and Welfare of Parents and Senior Citizens Act | Family | [1.5](https://jurisverse.github.io/family-1.html), [3.1](https://jurisverse.github.io/property.html) |
+| 2007 | Payment and Settlement Systems Act | Company and banking | [5.4](https://jurisverse.github.io/banking.html) |
+| 2008 | Gram Nyayalayas Act | Courts and ADR | [2.2](https://jurisverse.github.io/constitution-2.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2008 | Limited Liability Partnership Act | Company and banking | [2.1](https://jurisverse.github.io/contracts-2.html), [3.3](https://jurisverse.github.io/company.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 2008 | National Investigation Agency Act | Criminal | [3.4](https://jurisverse.github.io/pil.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2008 | Unorganised Workers' Social Security Act | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2009 | Right of Children to Free and Compulsory Education Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [1.5](https://jurisverse.github.io/family-1.html), [2.4](https://jurisverse.github.io/jurisprudence.html) |
+
+## 2010 to 2019
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 2010 | Civil Liability for Nuclear Damage Act | Environment | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 2010 | National Green Tribunal Act | Environment | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2013 | Companies Act | Company and banking | [2.5](https://jurisverse.github.io/administrative.html), [3.3](https://jurisverse.github.io/company.html), [4.5](https://jurisverse.github.io/land.html), [6.2](https://jurisverse.github.io/ethics.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2013 | Criminal Law (Amendment) Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 2013 | Lokpal and Lokayuktas Act | Constitutional | [2.5](https://jurisverse.github.io/administrative.html), [6.3](https://jurisverse.github.io/adr.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2013 | Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act | Property and land | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 2013 | Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act | Labour | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [3.5](https://jurisverse.github.io/interpretation.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2014 | Andhra Pradesh Capital Region Development Authority Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 2014 | Andhra Pradesh Reorganisation Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 2014 | National Judicial Appointments Commission Act | Constitutional | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 2014 | Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 2014 | Whistle Blowers Protection Act | Constitutional | [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2015 | Commercial Courts Act | Civil procedure | [5.1](https://jurisverse.github.io/cpc.html), [6.3](https://jurisverse.github.io/adr.html), [6.4](https://jurisverse.github.io/moot.html) |
+| 2015 | Juvenile Justice (Care and Protection of Children) Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2016 | Compensatory Afforestation Fund Act | Environment | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 2016 | Insolvency and Bankruptcy Code | Company and banking | [3.1](https://jurisverse.github.io/property.html), [3.3](https://jurisverse.github.io/company.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2016 | Real Estate (Regulation and Development) Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 2016 | Rights of Persons with Disabilities Act | Constitutional | [3.4](https://jurisverse.github.io/pil.html), [4.4](https://jurisverse.github.io/ipr.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2017 | Andhra Pradesh Goods and Services Tax Act | Tax | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Central Goods and Services Tax Act | Tax | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Goods and Services Tax (Compensation to States) Act | Tax | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Integrated Goods and Services Tax Act | Tax | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Mental Healthcare Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 2018 | Fugitive Economic Offenders Act | Criminal | [1.4](https://jurisverse.github.io/crimes-1.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2019 | Andhra Pradesh Crop Cultivators Rights Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 2019 | Citizenship (Amendment) Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 2019 | Code on Wages | Labour | [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2019 | Consumer Protection Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html), [1.3](https://jurisverse.github.io/torts.html), [2.1](https://jurisverse.github.io/contracts-2.html), [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html), [6.1](https://jurisverse.github.io/drafting.html), [6.3](https://jurisverse.github.io/adr.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2019 | India International Arbitration Centre Act | Courts and ADR | [6.3](https://jurisverse.github.io/adr.html) |
+| 2019 | Jammu and Kashmir Reorganisation Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html), [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 2019 | Muslim Women (Protection of Rights on Marriage) Act | Family | [1.2](https://jurisverse.github.io/constitution-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 2019 | Transgender Persons (Protection of Rights) Act | Constitutional | [1.2](https://jurisverse.github.io/constitution-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+
+## 2020 onwards: the new codes
+| Year | Act | Subject | Books |
+|---|---|---|---|
+| 2020 | Code on Social Security | Labour | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2020 | Industrial Relations Code | Labour | [1.3](https://jurisverse.github.io/torts.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 2020 | Occupational Safety, Health and Working Conditions Code | Labour | [2.3](https://jurisverse.github.io/environmental.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2021 | Assisted Reproductive Technology (Regulation) Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2021 | Commission for Air Quality Management in National Capital Region and Adjoining Areas Act | Environment | [2.3](https://jurisverse.github.io/environmental.html) |
+| 2021 | Surrogacy (Regulation) Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2021 | Tribunals Reforms Act | Courts and ADR | [2.2](https://jurisverse.github.io/constitution-2.html), [2.5](https://jurisverse.github.io/administrative.html), [4.4](https://jurisverse.github.io/ipr.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2021 | Uttar Pradesh Prohibition of Unlawful Conversion of Religion Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2022 | Andhra Pradesh Land Titling Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 2022 | Criminal Procedure (Identification) Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 2022 | Indian Antarctic Act | International | [3.4](https://jurisverse.github.io/pil.html) |
+| 2023 | Bharatiya Nagarik Suraksha Sanhita | Criminal | [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [1.5](https://jurisverse.github.io/family-1.html), [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2023 | Bharatiya Nyaya Sanhita | Criminal | [1.1](https://jurisverse.github.io/contracts-1.html), [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [1.4](https://jurisverse.github.io/crimes-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2023 | Bharatiya Sakshya Adhiniyam | Criminal | [1.1](https://jurisverse.github.io/contracts-1.html), [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [2.5](https://jurisverse.github.io/administrative.html), [5.3](https://jurisverse.github.io/bsa.html) |
+| 2023 | Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act | Constitutional | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 2023 | Digital Personal Data Protection Act | IP, media and IT | [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2023 | Government of National Capital Territory of Delhi (Amendment) Act | Constitutional | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 2023 | Jan Vishwas (Amendment of Provisions) Act | Company and banking | [2.3](https://jurisverse.github.io/environmental.html), [3.3](https://jurisverse.github.io/company.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 2023 | Mediation Act | Courts and ADR | [2.2](https://jurisverse.github.io/constitution-2.html), [6.3](https://jurisverse.github.io/adr.html), [6.4](https://jurisverse.github.io/moot.html) |
+| 2023 | Model Prisons and Correctional Services Act | Criminal | [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2023 | Press and Registration of Periodicals Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 2023 | Telecommunications Act | IP, media and IT | [5.5](https://jurisverse.github.io/media.html) |
+| 2024 | Andhra Pradesh Land Titling (Repeal) Act | Property and land | [4.5](https://jurisverse.github.io/land.html) |
+| 2024 | Assam Compulsory Registration of Muslim Marriages and Divorces Act | Family | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2024 | Public Examinations (Prevention of Unfair Means) Act | Criminal | [6.5](https://jurisverse.github.io/penology.html) |
+| 2024 | Uniform Civil Code, Uttarakhand | Family | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 2024 | Water (Prevention and Control of Pollution) Amendment Act | Environment | [2.3](https://jurisverse.github.io/environmental.html) |
+| 2025 | Income-tax Act | Tax | [3.3](https://jurisverse.github.io/company.html), [4.2](https://jurisverse.github.io/family-2.html), [4.3](https://jurisverse.github.io/taxation.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 2025 | Promotion and Regulation of Online Gaming Act | Contract and commercial | [1.1](https://jurisverse.github.io/contracts-1.html) |
+| 2025 | Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act | Environment | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.4](https://jurisverse.github.io/ipr.html) |
+
+* The great codes of the 1860s to 1880s (Penal Code, Contract, Evidence, Transfer of Property, Negotiable Instruments) shaped Indian law for over 150 years.
+* After 1947 came land reform, personal law codification (1955 and 1956), labour and welfare laws; after 1970, environmental laws; after 1991, regulatory and rights-based laws; and from 2019 to 2025, new codes replacing colonial statutes.
+
+QS: Name four Acts of the 1950s that codified Hindu personal law.
+
+MCQ: Which of these is the oldest? || Indian Contract Act | *Indian Penal Code | Transfer of Property Act | Negotiable Instruments Act || 1860; the others are 1872, 1882 and 1881.
+
+# 3 | Constitutional and administrative law
+@topics Andhra Pradesh Reorganisation Act, Central Vigilance Commission Act, Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, Citizenship (Amendment) Act, Citizenship Act, Commissions of Inquiry Act and others
+>> 28 Acts in chronological order, with what each does and where to read it.
+
+## 3.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1850 | Public Servants (Inquiries) Act | Inquiries into misbehaviour of public servants | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1897 | General Clauses Act | Definitions, repeal (s.6), rules of construction | [2.5](https://jurisverse.github.io/administrative.html), [3.5](https://jurisverse.github.io/interpretation.html) |
+| 1935 | Government of India Act | Source of much of the Constitution | [1.2](https://jurisverse.github.io/constitution-1.html), [2.2](https://jurisverse.github.io/constitution-2.html), [3.5](https://jurisverse.github.io/interpretation.html) |
+| 1950 | Preventive Detention Act | Upheld in Gopalan | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1951 | Representation of the People Act | Elections, disqualifications | [2.2](https://jurisverse.github.io/constitution-2.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1952 | Commissions of Inquiry Act | Commissions of inquiry | [1.2](https://jurisverse.github.io/constitution-1.html), [2.5](https://jurisverse.github.io/administrative.html), [5.3](https://jurisverse.github.io/bsa.html) |
+| 1955 | Citizenship Act | Acquisition and loss of citizenship; amended 2019 | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1955 | Protection of Civil Rights Act | Formerly Untouchability (Offences) Act | [1.2](https://jurisverse.github.io/constitution-1.html), [2.4](https://jurisverse.github.io/jurisprudence.html) |
+| 1956 | Inter-State River Water Disputes Act | Water dispute tribunals (Art. 262) | [2.2](https://jurisverse.github.io/constitution-2.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1956 | States Reorganisation Act | Linguistic States; Zonal Councils | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 1967 | Passports Act | Maneka Gandhi | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1968 | Judges (Inquiry) Act | Removal of judges | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 1971 | Prevention of Insults to National Honour Act | Respect for flag and anthem | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1992 | National Commission for Minorities Act | Minority commission | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1993 | Protection of Human Rights Act | NHRC and State commissions | [6.5](https://jurisverse.github.io/penology.html) |
+| 2003 | Central Vigilance Commission Act | CVC | [2.5](https://jurisverse.github.io/administrative.html) |
+| 2009 | Right of Children to Free and Compulsory Education Act | Art. 21A | [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [1.5](https://jurisverse.github.io/family-1.html), [2.4](https://jurisverse.github.io/jurisprudence.html) |
+| 2013 | Lokpal and Lokayuktas Act | Lokpal | [2.5](https://jurisverse.github.io/administrative.html), [6.3](https://jurisverse.github.io/adr.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2014 | Andhra Pradesh Reorganisation Act | Bifurcation of AP | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 2014 | National Judicial Appointments Commission Act | Struck down in 2015 | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 2014 | Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act | Street vending | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 2014 | Whistle Blowers Protection Act | Protection of whistle-blowers | [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2016 | Rights of Persons with Disabilities Act | Disability rights | [3.4](https://jurisverse.github.io/pil.html), [4.4](https://jurisverse.github.io/ipr.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2019 | Citizenship (Amendment) Act | Citizenship for certain minorities | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 2019 | Jammu and Kashmir Reorganisation Act | Two Union territories | [1.2](https://jurisverse.github.io/constitution-1.html), [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 2019 | Transgender Persons (Protection of Rights) Act | Transgender rights | [1.2](https://jurisverse.github.io/constitution-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2023 | Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act | Appointment of Election Commissioners | [2.2](https://jurisverse.github.io/constitution-2.html) |
+| 2023 | Government of National Capital Territory of Delhi (Amendment) Act | Services in Delhi | [2.2](https://jurisverse.github.io/constitution-2.html) |
+
+* 28 Acts, from the Public Servants (Inquiries) Act, 1850 to the Government of National Capital Territory of Delhi (Amendment) Act, 2023.
+
+# 4 | Criminal law, procedure and evidence
+@topics Abolition of Whipping Act, Bankers' Books Evidence Act, Bharatiya Nagarik Suraksha Sanhita, Bharatiya Nyaya Sanhita, Bharatiya Sakshya Adhiniyam, Code of Criminal Procedure and others
+>> 39 Acts in chronological order, with what each does and where to read it.
+
+## 4.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1860 | Indian Penal Code | Replaced by the BNS from 1 July 2024 | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 1861 | Police Act | Organisation of State police forces | [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1871 | Criminal Tribes Act | Repealed 1952; example of labelling | [6.5](https://jurisverse.github.io/penology.html) |
+| 1872 | Indian Evidence Act | Replaced by the BSA from 1 July 2024 | [5.3](https://jurisverse.github.io/bsa.html) |
+| 1891 | Bankers' Books Evidence Act | Certified copies of bank entries | [5.3](https://jurisverse.github.io/bsa.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 1894 | Prisons Act | Prison administration | [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1900 | Prisoners Act | Custody and removal of prisoners | [6.5](https://jurisverse.github.io/penology.html) |
+| 1940 | Drugs and Cosmetics Act | Spurious and adulterated drugs | [6.5](https://jurisverse.github.io/penology.html) |
+| 1946 | Delhi Special Police Establishment Act | The CBI | [6.5](https://jurisverse.github.io/penology.html) |
+| 1954 | Prevention of Food Adulteration Act | Replaced by the FSS Act, 2006 | [6.5](https://jurisverse.github.io/penology.html) |
+| 1955 | Abolition of Whipping Act | Ended whipping as punishment | [6.5](https://jurisverse.github.io/penology.html) |
+| 1955 | Essential Commodities Act | Hoarding and black-marketing | [6.5](https://jurisverse.github.io/penology.html) |
+| 1956 | Immoral Traffic (Prevention) Act | Trafficking for prostitution | [1.2](https://jurisverse.github.io/constitution-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1958 | Probation of Offenders Act | Probation and admonition | [1.2](https://jurisverse.github.io/constitution-1.html), [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1967 | Unlawful Activities (Prevention) Act | Terrorism and unlawful associations | [1.4](https://jurisverse.github.io/crimes-1.html), [3.4](https://jurisverse.github.io/pil.html) |
+| 1969 | Oaths Act | Oaths and affirmations | [5.3](https://jurisverse.github.io/bsa.html) |
+| 1971 | Medical Termination of Pregnancy Act | Abortion law; amended 2021 | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 1973 | Code of Criminal Procedure | Replaced by the BNSS from 1 July 2024 | [5.2](https://jurisverse.github.io/bnss.html) |
+| 1974 | Conservation of Foreign Exchange and Prevention of Smuggling Activities Act | Preventive detention for smuggling | [6.5](https://jurisverse.github.io/penology.html) |
+| 1985 | Narcotic Drugs and Psychotropic Substances Act | Drug offences | [1.4](https://jurisverse.github.io/crimes-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1986 | Indecent Representation of Women (Prohibition) Act | Indecent depiction of women | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 1988 | Prevention of Corruption Act | Bribery; amended 2018 (s.17A) | [1.4](https://jurisverse.github.io/crimes-1.html), [2.5](https://jurisverse.github.io/administrative.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 1989 | Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act | Atrocities against SC and ST | [1.2](https://jurisverse.github.io/constitution-1.html) |
+| 1994 | Pre-Conception and Pre-Natal Diagnostic Techniques (Prohibition of Sex Selection) Act | Sex selection | [6.5](https://jurisverse.github.io/penology.html) |
+| 1994 | Transplantation of Human Organs and Tissues Act | Organ trade | [6.5](https://jurisverse.github.io/penology.html) |
+| 1999 | Maharashtra Control of Organised Crime Act | State organised crime law | [1.4](https://jurisverse.github.io/crimes-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2002 | Prevention of Money-laundering Act | Money laundering, ED, attachment | [1.4](https://jurisverse.github.io/crimes-1.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2006 | Food Safety and Standards Act | Food safety | [6.5](https://jurisverse.github.io/penology.html) |
+| 2008 | National Investigation Agency Act | NIA | [3.4](https://jurisverse.github.io/pil.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2013 | Criminal Law (Amendment) Act | After the Verma Committee | [1.4](https://jurisverse.github.io/crimes-1.html) |
+| 2015 | Juvenile Justice (Care and Protection of Children) Act | Children in conflict with law; adoption | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2017 | Mental Healthcare Act | Decriminalised attempted suicide in effect | [6.5](https://jurisverse.github.io/penology.html) |
+| 2018 | Fugitive Economic Offenders Act | Confiscation of property | [1.4](https://jurisverse.github.io/crimes-1.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2022 | Criminal Procedure (Identification) Act | Measurements of convicts and suspects | [6.5](https://jurisverse.github.io/penology.html) |
+| 2023 | Bharatiya Nagarik Suraksha Sanhita | Criminal procedure from 1 July 2024 | [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [1.5](https://jurisverse.github.io/family-1.html), [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2023 | Bharatiya Nyaya Sanhita | Substantive criminal law from 1 July 2024 | [1.1](https://jurisverse.github.io/contracts-1.html), [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [1.4](https://jurisverse.github.io/crimes-1.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2023 | Bharatiya Sakshya Adhiniyam | Evidence from 1 July 2024 | [1.1](https://jurisverse.github.io/contracts-1.html), [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [2.5](https://jurisverse.github.io/administrative.html), [5.3](https://jurisverse.github.io/bsa.html) |
+| 2023 | Model Prisons and Correctional Services Act | Model law for States | [5.2](https://jurisverse.github.io/bnss.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2024 | Public Examinations (Prevention of Unfair Means) Act | Paper leaks | [6.5](https://jurisverse.github.io/penology.html) |
+
+* 39 Acts, from the Indian Penal Code, 1860 to the Public Examinations (Prevention of Unfair Means) Act, 2024.
+
+# 5 | Civil procedure, limitation and courts
+@topics Andhra Pradesh Civil Courts Act, Code of Civil Procedure, Commercial Courts Act, Legal Representatives' Suits Act, Limitation Act and others
+>> 5 Acts in chronological order, with what each does and where to read it.
+
+## 5.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1855 | Legal Representatives' Suits Act | Survival of actions for and against estates | [1.3](https://jurisverse.github.io/torts.html) |
+| 1908 | Code of Civil Procedure | Civil procedure: sections and Orders | [5.1](https://jurisverse.github.io/cpc.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1963 | Limitation Act | Periods of limitation | [1.1](https://jurisverse.github.io/contracts-1.html), [1.3](https://jurisverse.github.io/torts.html), [5.1](https://jurisverse.github.io/cpc.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1972 | Andhra Pradesh Civil Courts Act | Courts and pecuniary jurisdiction in AP | [5.1](https://jurisverse.github.io/cpc.html) |
+| 2015 | Commercial Courts Act | Commercial disputes | [5.1](https://jurisverse.github.io/cpc.html), [6.3](https://jurisverse.github.io/adr.html), [6.4](https://jurisverse.github.io/moot.html) |
+
+* 5 Acts, from the Legal Representatives' Suits Act, 1855 to the Commercial Courts Act, 2015.
+
+# 6 | Contracts, torts, commercial and consumer law
+@topics Bhopal Gas Leak Disaster (Processing of Claims) Act, Carriage by Air Act, Carriage by Road Act, Carriers Act, Cattle Trespass Act, Consumer Protection Act and others
+>> 17 Acts in chronological order, with what each does and where to read it.
+
+## 6.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1855 | Fatal Accidents Act | Compensation to families for wrongful death | [1.3](https://jurisverse.github.io/torts.html) |
+| 1865 | Carriers Act | Liability of common carriers (replaced in 2007) | [1.3](https://jurisverse.github.io/torts.html) |
+| 1871 | Cattle Trespass Act | Pounds for trespassing cattle | [1.3](https://jurisverse.github.io/torts.html) |
+| 1872 | Indian Contract Act | General contract law, indemnity, guarantee, bailment, agency | [1.1](https://jurisverse.github.io/contracts-1.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 1881 | Negotiable Instruments Act | Notes, bills, cheques; s.138 dishonour | [2.1](https://jurisverse.github.io/contracts-2.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 1918 | Usurious Loans Act | Relief against unconscionable interest | [1.1](https://jurisverse.github.io/contracts-1.html) |
+| 1930 | Sale of Goods Act | Sale of movable goods | [1.1](https://jurisverse.github.io/contracts-1.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 1932 | Indian Partnership Act | Partnership firms; registration (s.69) | [1.1](https://jurisverse.github.io/contracts-1.html), [2.1](https://jurisverse.github.io/contracts-2.html), [3.3](https://jurisverse.github.io/company.html) |
+| 1963 | Specific Relief Act | Specific performance, injunctions, rectification | [1.1](https://jurisverse.github.io/contracts-1.html), [3.3](https://jurisverse.github.io/company.html) |
+| 1972 | Carriage by Air Act | Air carrier liability (Warsaw and Montreal) | [3.4](https://jurisverse.github.io/pil.html) |
+| 1985 | Bhopal Gas Leak Disaster (Processing of Claims) Act | Union as parens patriae | [1.3](https://jurisverse.github.io/torts.html) |
+| 1986 | Consumer Protection Act | Replaced by the 2019 Act | [1.3](https://jurisverse.github.io/torts.html) |
+| 1988 | Motor Vehicles Act | Accident claims and tribunals | [1.1](https://jurisverse.github.io/contracts-1.html), [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [6.1](https://jurisverse.github.io/drafting.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1989 | Railways Act | Railway liability | [1.3](https://jurisverse.github.io/torts.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 2007 | Carriage by Road Act | Road carrier liability | [1.3](https://jurisverse.github.io/torts.html), [2.1](https://jurisverse.github.io/contracts-2.html) |
+| 2019 | Consumer Protection Act | Consumer commissions, CCPA, product liability | [1.1](https://jurisverse.github.io/contracts-1.html), [1.3](https://jurisverse.github.io/torts.html), [2.1](https://jurisverse.github.io/contracts-2.html), [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html), [6.1](https://jurisverse.github.io/drafting.html), [6.3](https://jurisverse.github.io/adr.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2025 | Promotion and Regulation of Online Gaming Act | Bans online money games | [1.1](https://jurisverse.github.io/contracts-1.html) |
+
+* 17 Acts, from the Fatal Accidents Act, 1855 to the Promotion and Regulation of Online Gaming Act, 2025.
+
+# 7 | Property, land and registration
+@topics Andhra Pradesh (Andhra Area) Tenancy Act, Andhra Pradesh Assigned Lands (Prohibition of Transfers) Act, Andhra Pradesh Capital Region Development Authority Act, Andhra Pradesh Crop Cultivators Rights Act, Andhra Pradesh Land Grabbing (Prohibition) Act, Andhra Pradesh Land Reforms (Ceiling on Agricultural Holdings) Act and others
+>> 24 Acts in chronological order, with what each does and where to read it.
+
+## 7.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1882 | Indian Easements Act | Easements and licences | [1.3](https://jurisverse.github.io/torts.html), [3.1](https://jurisverse.github.io/property.html) |
+| 1882 | Powers of Attorney Act | Execution and effect of powers of attorney | [6.1](https://jurisverse.github.io/drafting.html) |
+| 1882 | Transfer of Property Act | Sale, mortgage, lease, gift, exchange | [3.1](https://jurisverse.github.io/property.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1894 | Land Acquisition Act | Replaced by the 2013 Act | [4.5](https://jurisverse.github.io/land.html) |
+| 1899 | Indian Stamp Act | Stamp duty on instruments | [3.1](https://jurisverse.github.io/property.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1908 | Registration Act | Compulsory and optional registration | [1.1](https://jurisverse.github.io/contracts-1.html), [3.1](https://jurisverse.github.io/property.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1923 | Andhra Pradesh Survey and Boundaries Act | Survey and resurvey of land | [4.5](https://jurisverse.github.io/land.html) |
+| 1950 | Telangana Area Tenancy and Agricultural Lands Act | Protected tenants in Telangana | [4.5](https://jurisverse.github.io/land.html) |
+| 1956 | Andhra Pradesh (Andhra Area) Tenancy Act | Tenancy in the Andhra area | [4.5](https://jurisverse.github.io/land.html) |
+| 1959 | Andhra Pradesh Scheduled Areas Land Transfer Regulation | Bars transfer of tribal land (Samatha) | [4.1](https://jurisverse.github.io/labour-2.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1963 | Kerala Land Reforms Act | Land to the tiller | [4.5](https://jurisverse.github.io/land.html) |
+| 1971 | Andhra Pradesh Rights in Land and Pattadar Pass Books Act | Record of rights | [3.1](https://jurisverse.github.io/property.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1973 | Andhra Pradesh Land Reforms (Ceiling on Agricultural Holdings) Act | Land ceiling in AP | [4.5](https://jurisverse.github.io/land.html) |
+| 1976 | Urban Land (Ceiling and Regulation) Act | Repealed 1999 | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1977 | Andhra Pradesh Assigned Lands (Prohibition of Transfers) Act | Bars transfer of assigned land; amended 2023 | [4.5](https://jurisverse.github.io/land.html) |
+| 1982 | Andhra Pradesh Land Grabbing (Prohibition) Act | Special courts for land grabbing | [4.5](https://jurisverse.github.io/land.html) |
+| 1988 | Prohibition of Benami Property Transactions Act | Benami transactions; amended 2016 | [3.1](https://jurisverse.github.io/property.html) |
+| 1999 | Urban Land (Ceiling and Regulation) Repeal Act | Repealed the 1976 Act | [4.5](https://jurisverse.github.io/land.html) |
+| 2013 | Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act | Land acquisition with R&R | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 2014 | Andhra Pradesh Capital Region Development Authority Act | Amaravati capital region | [4.5](https://jurisverse.github.io/land.html) |
+| 2016 | Real Estate (Regulation and Development) Act | RERA | [4.5](https://jurisverse.github.io/land.html) |
+| 2019 | Andhra Pradesh Crop Cultivators Rights Act | Rights of tenant cultivators | [4.5](https://jurisverse.github.io/land.html) |
+| 2022 | Andhra Pradesh Land Titling Act | Repealed in 2024 | [4.5](https://jurisverse.github.io/land.html) |
+| 2024 | Andhra Pradesh Land Titling (Repeal) Act | Repealed the 2022 Act | [4.5](https://jurisverse.github.io/land.html) |
+
+* 24 Acts, from the Indian Easements Act, 1882 to the Andhra Pradesh Land Titling (Repeal) Act, 2024.
+
+# 8 | Family and personal laws
+@topics Anand Marriage Act, Assam Compulsory Registration of Muslim Marriages and Divorces Act, Assisted Reproductive Technology (Regulation) Act, Bengal Sati Regulation, Caste Disabilities Removal Act, Child Marriage Restraint Act and others
+>> 34 Acts in chronological order, with what each does and where to read it.
+
+## 8.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1829 | Bengal Sati Regulation | Abolished sati in Bengal | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1850 | Caste Disabilities Removal Act | No forfeiture of property on conversion | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 1856 | Hindu Widows' Remarriage Act | Legalised remarriage of Hindu widows | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1866 | Converts' Marriage Dissolution Act | Dissolution of marriage of converts to Christianity | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1869 | Indian Divorce Act | Divorce and judicial separation for Christians | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1872 | Indian Christian Marriage Act | Solemnisation of Christian marriages (s.4) | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1875 | Indian Majority Act | Age of majority 18 | [1.1](https://jurisverse.github.io/contracts-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 1890 | Guardians and Wards Act | Appointment and removal of guardians | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1909 | Anand Marriage Act | Sikh marriages; registration since 2012 | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1925 | Indian Succession Act | Wills; Christian and Parsi succession | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html), [6.1](https://jurisverse.github.io/drafting.html) |
+| 1929 | Child Marriage Restraint Act | Replaced by the PCMA, 2006 | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1936 | Parsi Marriage and Divorce Act | Parsi marriage and divorce | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1937 | Hindu Women's Rights to Property Act | Widow's limited estate (repealed 1956) | [4.2](https://jurisverse.github.io/family-2.html) |
+| 1937 | Muslim Personal Law (Shariat) Application Act | Shariat applies to Muslims in listed matters | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 1939 | Dissolution of Muslim Marriages Act | Grounds for a Muslim wife's divorce | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1954 | Special Marriage Act | Civil marriage for all religions | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1955 | Hindu Marriage Act | Hindu marriage, nullity, divorce | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1956 | Hindu Adoptions and Maintenance Act | Adoption and maintenance | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1956 | Hindu Minority and Guardianship Act | Natural and testamentary guardians | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1956 | Hindu Succession Act | Intestate succession; daughters coparceners since 2005 | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 1961 | Dowry Prohibition Act | Prohibits giving and taking dowry | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 1969 | Registration of Births and Deaths Act | Registration of births and deaths | [4.2](https://jurisverse.github.io/family-2.html) |
+| 1984 | Family Courts Act | Family Courts | [1.5](https://jurisverse.github.io/family-1.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1986 | Muslim Women (Protection of Rights on Divorce) Act | Upheld in Danial Latifi | [1.5](https://jurisverse.github.io/family-1.html) |
+| 1987 | Commission of Sati (Prevention) Act | Sati and its glorification | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2005 | Protection of Women from Domestic Violence Act | Protection, residence and monetary orders | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+| 2006 | Prohibition of Child Marriage Act | Child marriage voidable; offences | [1.1](https://jurisverse.github.io/contracts-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 2007 | Maintenance and Welfare of Parents and Senior Citizens Act | Maintenance tribunals; revocation of transfers | [1.5](https://jurisverse.github.io/family-1.html), [3.1](https://jurisverse.github.io/property.html) |
+| 2019 | Muslim Women (Protection of Rights on Marriage) Act | Instant triple talaq void and an offence | [1.2](https://jurisverse.github.io/constitution-1.html), [1.5](https://jurisverse.github.io/family-1.html) |
+| 2021 | Assisted Reproductive Technology (Regulation) Act | ART clinics and banks | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2021 | Surrogacy (Regulation) Act | Altruistic surrogacy only | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2021 | Uttar Pradesh Prohibition of Unlawful Conversion of Religion Act | Conversion by marriage | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2024 | Assam Compulsory Registration of Muslim Marriages and Divorces Act | Replaced the 1935 Act | [1.5](https://jurisverse.github.io/family-1.html) |
+| 2024 | Uniform Civil Code, Uttarakhand | In force from January 2025 | [1.5](https://jurisverse.github.io/family-1.html), [4.2](https://jurisverse.github.io/family-2.html) |
+
+* 34 Acts, from the Bengal Sati Regulation, 1829 to the Uniform Civil Code, Uttarakhand, 2024.
+
+# 9 | Labour and employment
+@topics Beedi and Cigar Workers (Conditions of Employment) Act, Bonded Labour System (Abolition) Act, Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, Child and Adolescent Labour (Prohibition and Regulation) Act, Code on Social Security, Code on Wages and others
+>> 30 Acts in chronological order, with what each does and where to read it.
+
+## 9.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1923 | Employees' Compensation Act | Formerly Workmen's Compensation Act; now in the Social Security Code | [1.3](https://jurisverse.github.io/torts.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1926 | Trade Unions Act | Registration and immunities of unions; now in the IR Code | [1.3](https://jurisverse.github.io/torts.html), [3.2](https://jurisverse.github.io/labour-1.html) |
+| 1936 | Payment of Wages Act | Now in the Code on Wages | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1938 | Employers' Liability Act | Abolished the defence of common employment | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1946 | Industrial Employment (Standing Orders) Act | Certified standing orders; now in the IR Code | [3.2](https://jurisverse.github.io/labour-1.html) |
+| 1946 | Mica Mines Labour Welfare Fund Act | Welfare fund by cess | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1947 | Industrial Disputes Act | Disputes, strikes, lay-off, retrenchment; now in the IR Code | [3.2](https://jurisverse.github.io/labour-1.html) |
+| 1948 | Employees' State Insurance Act | Social insurance; now in the Social Security Code | [2.5](https://jurisverse.github.io/administrative.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1948 | Factories Act | Health, safety, welfare; now in the OSH Code | [2.3](https://jurisverse.github.io/environmental.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1948 | Minimum Wages Act | Now in the Code on Wages | [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1951 | Plantations Labour Act | Now in the OSH Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1952 | Employees' Provident Funds and Miscellaneous Provisions Act | Provident fund, pension; now in the Social Security Code | [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1952 | Mines Act | Now in the OSH Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1955 | Working Journalists and Other Newspaper Employees Act | Now in the labour codes | [4.1](https://jurisverse.github.io/labour-2.html), [5.5](https://jurisverse.github.io/media.html) |
+| 1961 | Maternity Benefit Act | Now in the Social Security Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1965 | Payment of Bonus Act | Now in the Code on Wages | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1966 | Beedi and Cigar Workers (Conditions of Employment) Act | Now in the OSH Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1970 | Contract Labour (Regulation and Abolition) Act | Now in the OSH Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1972 | Payment of Gratuity Act | Now in the Social Security Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1976 | Bonded Labour System (Abolition) Act | Abolished bonded labour | [1.1](https://jurisverse.github.io/contracts-1.html), [1.2](https://jurisverse.github.io/constitution-1.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1976 | Equal Remuneration Act | Now in the Code on Wages | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1979 | Inter-State Migrant Workmen Act | Now in the OSH Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1986 | Child and Adolescent Labour (Prohibition and Regulation) Act | Title from 2016 | [1.2](https://jurisverse.github.io/constitution-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1996 | Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act | Now in the labour codes | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2008 | Unorganised Workers' Social Security Act | Now in the Social Security Code | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2013 | Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act | POSH | [1.4](https://jurisverse.github.io/crimes-1.html), [1.5](https://jurisverse.github.io/family-1.html), [3.5](https://jurisverse.github.io/interpretation.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2019 | Code on Wages | Wages, bonus, equal pay | [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2020 | Code on Social Security | PF, ESI, gratuity, maternity, gig workers | [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2020 | Industrial Relations Code | Unions, standing orders, disputes | [1.3](https://jurisverse.github.io/torts.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 2020 | Occupational Safety, Health and Working Conditions Code | Factories, mines, contract labour | [2.3](https://jurisverse.github.io/environmental.html), [3.2](https://jurisverse.github.io/labour-1.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+
+* 30 Acts, from the Employees' Compensation Act, 1923 to the Occupational Safety, Health and Working Conditions Code, 2020.
+
+# 10 | Company, banking, finance and insolvency
+@topics Andhra Pradesh Co-operative Societies Act, Banking Companies (Acquisition and Transfer of Undertakings) Act, Banking Regulation Act, Co-operative Societies Act, Companies Act, Competition Act and others
+>> 23 Acts in chronological order, with what each does and where to read it.
+
+## 10.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1912 | Co-operative Societies Act | Co-operative credit and societies | [5.4](https://jurisverse.github.io/banking.html) |
+| 1934 | Reserve Bank of India Act | RBI; regulation of NBFCs | [2.1](https://jurisverse.github.io/contracts-2.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 1938 | Insurance Act | Regulation of insurance | [5.4](https://jurisverse.github.io/banking.html) |
+| 1949 | Banking Regulation Act | Licensing and regulation of banks (title from 1966) | [5.4](https://jurisverse.github.io/banking.html) |
+| 1955 | State Bank of India Act | SBI | [5.4](https://jurisverse.github.io/banking.html) |
+| 1956 | Companies Act | Replaced by the 2013 Act | [3.3](https://jurisverse.github.io/company.html) |
+| 1961 | Deposit Insurance and Credit Guarantee Corporation Act | Deposit insurance up to ₹5 lakh | [5.4](https://jurisverse.github.io/banking.html) |
+| 1964 | Andhra Pradesh Co-operative Societies Act | State co-operatives | [5.4](https://jurisverse.github.io/banking.html) |
+| 1969 | Monopolies and Restrictive Trade Practices Act | Replaced by the Competition Act | [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html) |
+| 1970 | Banking Companies (Acquisition and Transfer of Undertakings) Act | Bank nationalisation (R.C. Cooper) | [5.4](https://jurisverse.github.io/banking.html) |
+| 1976 | Regional Rural Banks Act | Rural banks | [5.4](https://jurisverse.github.io/banking.html) |
+| 1993 | Recovery of Debts Due to Banks and Financial Institutions Act | Debts Recovery Tribunals | [5.4](https://jurisverse.github.io/banking.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1996 | Depositories Act | Dematerialised securities | [5.4](https://jurisverse.github.io/banking.html) |
+| 1999 | Foreign Exchange Management Act | Foreign exchange and investment | [3.3](https://jurisverse.github.io/company.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2002 | Competition Act | Competition Commission | [1.1](https://jurisverse.github.io/contracts-1.html), [2.5](https://jurisverse.github.io/administrative.html), [3.3](https://jurisverse.github.io/company.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2002 | Multi-State Co-operative Societies Act | Multi-State co-operatives | [3.3](https://jurisverse.github.io/company.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2002 | Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act | SARFAESI | [3.1](https://jurisverse.github.io/property.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2006 | Micro, Small and Medium Enterprises Development Act | MSMEs and delayed payments | [3.3](https://jurisverse.github.io/company.html) |
+| 2007 | Payment and Settlement Systems Act | Payment systems (UPI) | [5.4](https://jurisverse.github.io/banking.html) |
+| 2008 | Limited Liability Partnership Act | LLPs | [2.1](https://jurisverse.github.io/contracts-2.html), [3.3](https://jurisverse.github.io/company.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 2013 | Companies Act | Company law; CSR (s.135) | [2.5](https://jurisverse.github.io/administrative.html), [3.3](https://jurisverse.github.io/company.html), [4.5](https://jurisverse.github.io/land.html), [6.2](https://jurisverse.github.io/ethics.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2016 | Insolvency and Bankruptcy Code | Corporate insolvency | [3.1](https://jurisverse.github.io/property.html), [3.3](https://jurisverse.github.io/company.html), [5.4](https://jurisverse.github.io/banking.html) |
+| 2023 | Jan Vishwas (Amendment of Provisions) Act | Decriminalised minor offences | [2.3](https://jurisverse.github.io/environmental.html), [3.3](https://jurisverse.github.io/company.html), [4.4](https://jurisverse.github.io/ipr.html) |
+
+* 23 Acts, from the Co-operative Societies Act, 1912 to the Jan Vishwas (Amendment of Provisions) Act, 2023.
+
+# 11 | Taxation
+@topics Andhra Pradesh Goods and Services Tax Act, Andhra Pradesh Value Added Tax Act, Central Goods and Services Tax Act, Central Sales Tax Act, Customs Act, Goods and Services Tax (Compensation to States) Act and others
+>> 10 Acts in chronological order, with what each does and where to read it.
+
+## 11.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1956 | Central Sales Tax Act | Inter-State sales (now largely GST) | [4.3](https://jurisverse.github.io/taxation.html) |
+| 1957 | Wealth Tax Act | Abolished from 2015-16 | [4.3](https://jurisverse.github.io/taxation.html) |
+| 1961 | Income-tax Act | Replaced by the Income-tax Act, 2025 from 1 April 2026 | [3.3](https://jurisverse.github.io/company.html), [4.3](https://jurisverse.github.io/taxation.html) |
+| 1962 | Customs Act | Customs duties; s.123 burden of proof | [4.3](https://jurisverse.github.io/taxation.html), [5.3](https://jurisverse.github.io/bsa.html) |
+| 2005 | Andhra Pradesh Value Added Tax Act | State VAT (largely replaced by GST) | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Andhra Pradesh Goods and Services Tax Act | State GST | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Central Goods and Services Tax Act | GST (with IGST and State GST Acts) | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Goods and Services Tax (Compensation to States) Act | GST compensation cess | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2017 | Integrated Goods and Services Tax Act | Inter-State GST | [4.3](https://jurisverse.github.io/taxation.html) |
+| 2025 | Income-tax Act | In force from 1 April 2026 | [3.3](https://jurisverse.github.io/company.html), [4.2](https://jurisverse.github.io/family-2.html), [4.3](https://jurisverse.github.io/taxation.html), [6.2](https://jurisverse.github.io/ethics.html) |
+
+* 10 Acts, from the Central Sales Tax Act, 1956 to the Income-tax Act, 2025.
+
+# 12 | Intellectual property, media, technology and information
+@topics Cable Television Networks (Regulation) Act, Cinematograph Act, Copyright Act, Designs Act, Digital Personal Data Protection Act, Drugs and Magic Remedies (Objectionable Advertisements) Act and others
+>> 21 Acts in chronological order, with what each does and where to read it.
+
+## 12.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1847 | Indian Copyright Act | First Indian copyright law | [4.4](https://jurisverse.github.io/ipr.html) |
+| 1867 | Press and Registration of Books Act | Replaced for periodicals by the PRP Act, 2023 | [5.5](https://jurisverse.github.io/media.html) |
+| 1885 | Indian Telegraph Act | Interception powers; largely replaced in 2023 | [5.5](https://jurisverse.github.io/media.html) |
+| 1952 | Cinematograph Act | Film certification; amended 2023 | [5.5](https://jurisverse.github.io/media.html) |
+| 1954 | Drugs and Magic Remedies (Objectionable Advertisements) Act | Bans magic-remedy adverts | [5.5](https://jurisverse.github.io/media.html) |
+| 1957 | Copyright Act | Copyright; major amendment 2012 | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 1970 | Patents Act | Patents; s.3(d) | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 1978 | Press Council Act | Press Council of India | [5.5](https://jurisverse.github.io/media.html) |
+| 1990 | Prasar Bharati (Broadcasting Corporation of India) Act | Public broadcaster | [5.5](https://jurisverse.github.io/media.html) |
+| 1995 | Cable Television Networks (Regulation) Act | Programme and Advertising Codes | [5.5](https://jurisverse.github.io/media.html) |
+| 1997 | Telecom Regulatory Authority of India Act | TRAI | [5.5](https://jurisverse.github.io/media.html) |
+| 1999 | Geographical Indications of Goods (Registration and Protection) Act | GIs | [4.4](https://jurisverse.github.io/ipr.html) |
+| 1999 | Trade Marks Act | Trade marks | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 2000 | Designs Act | Industrial designs | [3.1](https://jurisverse.github.io/property.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 2000 | Information Technology Act | Electronic records, cyber offences, s.69A | [1.1](https://jurisverse.github.io/contracts-1.html), [1.4](https://jurisverse.github.io/crimes-1.html), [5.3](https://jurisverse.github.io/bsa.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2000 | Semiconductor Integrated Circuits Layout-Design Act | Layout designs | [4.4](https://jurisverse.github.io/ipr.html) |
+| 2001 | Protection of Plant Varieties and Farmers' Rights Act | Plant varieties | [4.4](https://jurisverse.github.io/ipr.html) |
+| 2005 | Right to Information Act | RTI; amended 2019 and 2023 | [2.3](https://jurisverse.github.io/environmental.html), [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html) |
+| 2023 | Digital Personal Data Protection Act | Personal data; amended RTI s.8(1)(j) | [2.5](https://jurisverse.github.io/administrative.html), [5.5](https://jurisverse.github.io/media.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2023 | Press and Registration of Periodicals Act | Registration of periodicals | [5.5](https://jurisverse.github.io/media.html) |
+| 2023 | Telecommunications Act | Replaced the Telegraph Act | [5.5](https://jurisverse.github.io/media.html) |
+
+* 21 Acts, from the Indian Copyright Act, 1847 to the Telecommunications Act, 2023.
+
+# 13 | Environment, forests and natural resources
+@topics Air (Prevention and Control of Pollution) Act, Andhra Pradesh Forest Act, Atomic Energy Act, Biological Diversity Act, Civil Liability for Nuclear Damage Act, Commission for Air Quality Management in National Capital Region and Adjoining Areas Act and others
+>> 22 Acts in chronological order, with what each does and where to read it.
+
+## 13.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1927 | Indian Forest Act | Reserved, protected and village forests | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1957 | Mines and Minerals (Development and Regulation) Act | Mining leases | [2.3](https://jurisverse.github.io/environmental.html) |
+| 1960 | Prevention of Cruelty to Animals Act | Animal welfare (Nagaraja) | [2.4](https://jurisverse.github.io/jurisprudence.html) |
+| 1962 | Atomic Energy Act | Nuclear energy (see SHANTI Act, 2025) | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 1967 | Andhra Pradesh Forest Act | State forest law | [4.5](https://jurisverse.github.io/land.html) |
+| 1968 | Insecticides Act | Regulates pesticides | [2.3](https://jurisverse.github.io/environmental.html) |
+| 1972 | Wild Life (Protection) Act | Protected areas and species | [1.2](https://jurisverse.github.io/constitution-1.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1974 | Water (Prevention and Control of Pollution) Act | Pollution control boards; amended 2024 | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1980 | Forest (Conservation) Act | Now Van (Sanrakshan Evam Samvardhan) Adhiniyam after 2023 | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 1981 | Air (Prevention and Control of Pollution) Act | Air pollution control | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 1986 | Environment (Protection) Act | Umbrella environmental law | [1.2](https://jurisverse.github.io/constitution-1.html), [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1991 | Public Liability Insurance Act | No-fault relief for hazardous accidents | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 1995 | National Environment Tribunal Act | Never brought into force | [2.3](https://jurisverse.github.io/environmental.html) |
+| 1996 | Panchayats (Extension to Scheduled Areas) Act | PESA | [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html) |
+| 2002 | Biological Diversity Act | Access and benefit-sharing; amended 2023 | [2.3](https://jurisverse.github.io/environmental.html), [4.4](https://jurisverse.github.io/ipr.html) |
+| 2006 | Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act | Forest rights | [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html), [4.5](https://jurisverse.github.io/land.html), [6.5](https://jurisverse.github.io/penology.html) |
+| 2010 | Civil Liability for Nuclear Damage Act | Nuclear liability (see SHANTI Act, 2025) | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html) |
+| 2010 | National Green Tribunal Act | NGT; no-fault liability | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.1](https://jurisverse.github.io/labour-2.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2016 | Compensatory Afforestation Fund Act | CAMPA | [2.3](https://jurisverse.github.io/environmental.html), [4.5](https://jurisverse.github.io/land.html) |
+| 2021 | Commission for Air Quality Management in National Capital Region and Adjoining Areas Act | CAQM | [2.3](https://jurisverse.github.io/environmental.html) |
+| 2024 | Water (Prevention and Control of Pollution) Amendment Act | Decriminalised many offences | [2.3](https://jurisverse.github.io/environmental.html) |
+| 2025 | Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act | Nuclear energy and liability | [1.3](https://jurisverse.github.io/torts.html), [2.3](https://jurisverse.github.io/environmental.html), [4.4](https://jurisverse.github.io/ipr.html) |
+
+* 22 Acts, from the Indian Forest Act, 1927 to the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act, 2025.
+
+# 14 | Courts, ADR and the legal profession
+@topics Administrative Tribunals Act, Advocates Act, Arbitration and Conciliation Act, Contempt of Courts Act, Foreign Awards (Recognition and Enforcement) Act, Gram Nyayalayas Act and others
+>> 15 Acts in chronological order, with what each does and where to read it.
+
+## 14.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1773 | Regulating Act | Supreme Court at Calcutta; start of British courts | [5.1](https://jurisverse.github.io/cpc.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 1850 | Judicial Officers' Protection Act | Immunity for judicial acts in good faith | [1.3](https://jurisverse.github.io/torts.html) |
+| 1861 | Indian High Courts Act | High Courts at Calcutta, Bombay and Madras | [5.1](https://jurisverse.github.io/cpc.html) |
+| 1879 | Legal Practitioners Act | Pleaders and mukhtars (largely repealed) | [6.2](https://jurisverse.github.io/ethics.html) |
+| 1961 | Advocates Act | Bar Councils, enrolment, misconduct | [6.2](https://jurisverse.github.io/ethics.html) |
+| 1961 | Foreign Awards (Recognition and Enforcement) Act | Replaced by the 1996 Act | [6.3](https://jurisverse.github.io/adr.html) |
+| 1971 | Contempt of Courts Act | Civil and criminal contempt | [1.2](https://jurisverse.github.io/constitution-1.html), [5.5](https://jurisverse.github.io/media.html), [6.2](https://jurisverse.github.io/ethics.html) |
+| 1985 | Administrative Tribunals Act | Tribunals under Art. 323A | [2.5](https://jurisverse.github.io/administrative.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 1985 | Judges (Protection) Act | Protection of judges for official acts | [1.3](https://jurisverse.github.io/torts.html) |
+| 1987 | Legal Services Authorities Act | Legal aid and Lok Adalats | [1.3](https://jurisverse.github.io/torts.html), [2.2](https://jurisverse.github.io/constitution-2.html), [5.2](https://jurisverse.github.io/bnss.html), [6.3](https://jurisverse.github.io/adr.html), [6.4](https://jurisverse.github.io/moot.html) |
+| 1996 | Arbitration and Conciliation Act | Arbitration and conciliation | [3.1](https://jurisverse.github.io/property.html), [5.3](https://jurisverse.github.io/bsa.html), [6.1](https://jurisverse.github.io/drafting.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2008 | Gram Nyayalayas Act | Village courts | [2.2](https://jurisverse.github.io/constitution-2.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2019 | India International Arbitration Centre Act | Institutional arbitration | [6.3](https://jurisverse.github.io/adr.html) |
+| 2021 | Tribunals Reforms Act | Abolished several tribunals | [2.2](https://jurisverse.github.io/constitution-2.html), [2.5](https://jurisverse.github.io/administrative.html), [4.4](https://jurisverse.github.io/ipr.html), [6.3](https://jurisverse.github.io/adr.html) |
+| 2023 | Mediation Act | Mediation and pre-litigation mediation | [2.2](https://jurisverse.github.io/constitution-2.html), [6.3](https://jurisverse.github.io/adr.html), [6.4](https://jurisverse.github.io/moot.html) |
+
+* 15 Acts, from the Regulating Act, 1773 to the Mediation Act, 2023.
+
+# 15 | International law in Indian statutes
+@topics Indian Antarctic Act, Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act and others
+>> 2 Acts in chronological order, with what each does and where to read it.
+
+## 15.1 Acts
+| Year | Act | What it does, or what happened to it | Read in |
+|---|---|---|---|
+| 1976 | Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act | India's maritime zones | [3.4](https://jurisverse.github.io/pil.html) |
+| 2022 | Indian Antarctic Act | Antarctic activities | [3.4](https://jurisverse.github.io/pil.html) |
+
+* 2 Acts, from the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 to the Indian Antarctic Act, 2022.
+
