@@ -26,6 +26,7 @@ def inline(s):
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
     s = re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", r'<a class="xl" href="\2" target="_blank" rel="noopener">\1</a>', s)
+    s = re.sub(r"\[([^\]]+)\]\((#[\w-]+)\)", r'<a href="\2">\1</a>', s)
     return s
 
 CASE_LABELS = ("Facts", "Issue", "Issues", "Held", "Significance", "Now", "Read more")
@@ -209,7 +210,8 @@ def render_body(lines, cases, unit):
         if s.startswith("## "):
             flush(); out.append(f"<h3>{inline(s[3:])}</h3>")
         elif s.startswith("### "):
-            flush(); out.append(f"<h4>{inline(s[4:])}</h4>")
+            flush(); hm = re.match(r"^(.*?)\s*\{#([\w-]+)\}$", s[4:])
+            out.append(f'<h4 id="{hm.group(2)}">{inline(hm.group(1))}</h4>' if hm else f"<h4>{inline(s[4:])}</h4>")
         elif s.startswith("- "):
             if para or ol: flush()
             ul.append(s[2:])
